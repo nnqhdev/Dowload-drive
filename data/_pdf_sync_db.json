@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-25T23:28:20.829Z",
+  "updatedAt": "2026-11-27T01:40:04.286Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -169141,6 +169141,735 @@
       "dstFileId": "1VW6aUhE0HMXN1mADKcrEP1A2koyvWyXF",
       "isUni": true,
       "syncedAt": "2026-11-25T23:21:31.558Z"
+    },
+    "1muSLbP0_R8Nke32cZiLWFDeNpl6-Tf4f": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/4.1 PHÒNG THỰC CHIẾN THÁNG 9 - 2026/1. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 20/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/4.1 phòng thực chiến tháng 9 - 2026/1. [bổ trợ]_chữa bài tập - tư duy định lượng số 20/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 552018,
+      "dstFileId": "1re8CaPbveg_Np2yiEmMsSLfB43UubK0A",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:11:48.114Z"
+    },
+    "1Uc7vcvNvk48NcNwzpSzX2neoD9a9SsBR": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/4.1 PHÒNG THỰC CHIẾN THÁNG 9 - 2026/2. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 21/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/4.1 phòng thực chiến tháng 9 - 2026/2. [bổ trợ]_chữa bài tập - tư duy định lượng số 21/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 593798,
+      "dstFileId": "1YoXxutsgDBy48nQrJnFbzTIlKmuLyq0g",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:12:02.253Z"
+    },
+    "19ht3PWGLicC6mMH8Pkg59MZMNUdQZoJ_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/4.1 PHÒNG THỰC CHIẾN THÁNG 9 - 2026/3. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 22/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/4.1 phòng thực chiến tháng 9 - 2026/3. [bổ trợ]_chữa bài tập - tư duy định lượng số 22/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 2233565,
+      "dstFileId": "1iviGak9jJmRdeb5f0N56m7hL0Qw5ufwd",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:12:13.583Z"
+    },
+    "1nR_OpYnIHkNK5RlB-eFsdlXMJ1VMUQ5b": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/5. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 11/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/5. [bổ trợ]_chữa bài tập - tư duy định lượng số 11/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 483091,
+      "dstFileId": "1dg7Qg_WcYUWREjbtgNeEKjERfYRXKrrc",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:12:25.600Z"
+    },
+    "1gosmISgOiraTns3SfSEjHFbvsHoUMntg": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/6. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 12/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/6. [bổ trợ]_chữa bài tập - tư duy định lượng số 12/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 500706,
+      "dstFileId": "15So2D0qTkPtxoNumQIGdrgLEDaGglBb2",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:12:58.765Z"
+    },
+    "1qpuZ_ATtnsPRUf2TC6yt8PJa9rmYqH0A": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/7. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 13/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/7. [bổ trợ]_chữa bài tập - tư duy định lượng số 13/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 484445,
+      "dstFileId": "1kQW4LPPEKeOOyGbE1y9QcGG6H-aFBill",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:03.409Z"
+    },
+    "1xU1lwTxqnZ112jgVTLgeliIztBJ5kKdv": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/8. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 14/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/8. [bổ trợ]_chữa bài tập - tư duy định lượng số 14/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 502775,
+      "dstFileId": "11yb4Vb0XtHSF_8vFp1vsyCDCIVDqFexk",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:08.456Z"
+    },
+    "1ALRGEr5VBoWrStLTIMwEdPl9ltviaO0w": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/9. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 15/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/9. [bổ trợ]_chữa bài tập - tư duy định lượng số 15/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 477072,
+      "dstFileId": "1er32-uFyRDqiGGFsMpzoGctNTle_boqR",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:13.051Z"
+    },
+    "1y9HSoqqEEigedNDHj_FTwMEpx959zfo5": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/7. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 13/Tài liệu viết tay.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/7. [bổ trợ]_chữa bài tập - tư duy định lượng số 13/tài liệu viết tay.pdf",
+      "title": "UNI Tài liệu viết tay.pdf",
+      "size": 14878772,
+      "dstFileId": "1qAe52vBvj9itG1AlrCqEDGOU3Ae4syes",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:22.822Z"
+    },
+    "1942ewzkJ-hU3XmXfjXDxEdIFF9boPt_5": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/8. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 14/Tài liệu viết tay.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/8. [bổ trợ]_chữa bài tập - tư duy định lượng số 14/tài liệu viết tay.pdf",
+      "title": "UNI Tài liệu viết tay.pdf",
+      "size": 710283,
+      "dstFileId": "1GkBABLfr5mMvEHgz3i93EBjmKxdnO2Wf",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:28.032Z"
+    },
+    "1v7Odg_qFLp66HkyxKly-UmFhD76fAPLs": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/9. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 15/Tài liệu viết tay.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/9. [bổ trợ]_chữa bài tập - tư duy định lượng số 15/tài liệu viết tay.pdf",
+      "title": "UNI Tài liệu viết tay.pdf",
+      "size": 1710537,
+      "dstFileId": "1tNQo5NI0xJXnuCeqrA5bO1B0AokOmYMk",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:34.044Z"
+    },
+    "1jML1tESMltFTeK_L5TMft8p0gM1lneVh": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/1. Đại cương về kim loại/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/1. đại cương về kim loại/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 488090,
+      "dstFileId": "1WMdlBrXsLq7Vg5uxnWtpq1SyaumaM3wJ",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:24.099Z"
+    },
+    "1fetMgNYJgu6wcatiSjufyACkIUtzEqA_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/1. Đại cương về kim loại/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/1. đại cương về kim loại/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 496791,
+      "dstFileId": "1QtSU3siqauHqOo9FEks195TRkJNhkABF",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:29.309Z"
+    },
+    "16G4sL6Dmh1eUDiVcWIymGWqNT0XPP6jK": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/10. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 16/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/10. [bổ trợ]_chữa bài tập - tư duy định lượng số 16/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 441560,
+      "dstFileId": "1Mn28TbgZ5Df0NYEzyQxpvY90iDKT8osr",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:34.126Z"
+    },
+    "1I0-BzV1GgffHtK-9g19lY6dL5rHHCNvH": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/11. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 17/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/11. [bổ trợ]_chữa bài tập - tư duy định lượng số 17/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 617729,
+      "dstFileId": "1eadrZv8X-IgAqmXliEqTmf_DC5CSw6M0",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:39.209Z"
+    },
+    "1K_GyoLYBA4FZ0bgfk4xhb487EPjJ83i0": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/12. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 18/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/12. [bổ trợ]_chữa bài tập - tư duy định lượng số 18/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 552809,
+      "dstFileId": "1qNE8f3yO39JFomXlkLA3FGij42wYvYiE",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:44.083Z"
+    },
+    "1C11MRe_zLn64V7JylLwrw-OWXJHoJYKX": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/13. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 19/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/13. [bổ trợ]_chữa bài tập - tư duy định lượng số 19/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1220481,
+      "dstFileId": "1Pc06NPSBwXT11ByywANAUpMN3ujl9rZJ",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:50.213Z"
+    },
+    "1mVfiyrKpLjVoEDW_rVVW6Y8ax2B5jrj5": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/5.1 PHÒNG THỰC CHIẾN THÁNG 10 - 2026/1. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 23/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/5.1 phòng thực chiến tháng 10 - 2026/1. [bổ trợ]_chữa bài tập - tư duy định lượng số 23/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 733797,
+      "dstFileId": "1PSrJHnSBINym6MDuRu3tcvwOVxF0GC6z",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:55.384Z"
+    },
+    "1hXUGMToGbZjwwVasHWns5NeClrGu86NJ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/1. Đại cương về kim loại/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/1. đại cương về kim loại/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 5087828,
+      "dstFileId": "1YY5lHzCRrUN0uCOgDl0tvby5U7IJzDlc",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:15:02.924Z"
+    },
+    "1io-bRrVZtowCQr_47jV5_DB9Q0GrnHSh": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/10. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 16/Tài liệu viết tay.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/10. [bổ trợ]_chữa bài tập - tư duy định lượng số 16/tài liệu viết tay.pdf",
+      "title": "UNI Tài liệu viết tay.pdf",
+      "size": 10276040,
+      "dstFileId": "1krk_rLwgNHKgvuumQHe2U-cQTjHZEy38",
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:15:11.006Z"
+    },
+    "1aI3IHU39ymOrGqjJvNnSq0hM7S2OJJ9o": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/1. Phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/1. phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 524618,
+      "dstFileId": "1prpZ1YAV5ME2NeBwAivUNEtHIl0f7HwL",
+      "isUni": true,
+      "syncedAt": "2026-11-27T00:57:03.174Z"
+    },
+    "1DITmHlss_buU8KFEl0VDA-TX0paqeIic": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/1. Quy luật DT mở rộng - Tương tác - Liên kết - Hoán vị - LK giới tính/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/1. quy luật dt mở rộng - tương tác - liên kết - hoán vị - lk giới tính/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 523670,
+      "dstFileId": "1WjW7XcqaY9uQFwELN_sIr3VpvieJGXZA",
+      "isUni": true,
+      "syncedAt": "2026-11-27T00:57:10.208Z"
+    },
+    "1esW0fTOKyQV3uZx9FxHWxCOJsNUzEngN": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/6. THÁNG 11 - 2026/1. Tổng luyện đề và chiến thuật làm bài/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/6. tháng 11 - 2026/1. tổng luyện đề và chiến thuật làm bài/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 472418,
+      "dstFileId": "1yZMJkVhEbZVwtszxrlqYxhuUNhryTFO8",
+      "isUni": true,
+      "syncedAt": "2026-11-27T00:57:14.847Z"
+    },
+    "19syEuJtqEXt6-f3Ix_lw1aMoIBdxz8h9": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/6. THÁNG 11 - 2026/1. Tổng ôn chiến thuật làm bài HSA & QDA/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/6. tháng 11 - 2026/1. tổng ôn chiến thuật làm bài hsa & qda/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 648667,
+      "dstFileId": "1YqspajpaLnsAZptiQA1etL2rMCpW_29C",
+      "isUni": true,
+      "syncedAt": "2026-11-27T00:57:20.417Z"
+    },
+    "1sgEkbodEPtxE8voY33kJHo0h9OKOJ2ey": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/1. Từ trường - lực từ/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/1. từ trường - lực từ/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 703810,
+      "dstFileId": "1U1QxrHRRXqM04oRlSr-sbgsNhBgJKBp9",
+      "isUni": true,
+      "syncedAt": "2026-11-27T00:57:25.642Z"
+    },
+    "1-f-sA8cOxXMOpGxlweKwpNA67j7QNrhW": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/2. Các dạng câu hỏi về min - max và cực trị trong hình học Oxyz/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/2. các dạng câu hỏi về min - max và cực trị trong hình học oxyz/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 467482,
+      "dstFileId": "1C49ryCrSBkLnrd9av8z0E5tGaOUrPMFB",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:26.155Z"
+    },
+    "1eD6rDRzxQ2YGXqIBGXGueO-j_qACzCH0": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/2. DT quần thể - DT người + Luyện HSA tính xác suất/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/2. dt quần thể - dt người + luyện hsa tính xác suất/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 464254,
+      "dstFileId": "1-pRkLHgUCcGh43lNH6faItHGFomucWoJ",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:32.325Z"
+    },
+    "1LtslfX1G7jXDwfeX-ryEJZ9IIcdMG8tX": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/2. Hiện tượng cảm ứng điện từ và ứng dụng/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/2. hiện tượng cảm ứng điện từ và ứng dụng/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 560195,
+      "dstFileId": "1Lr2hmZi_A7IGGN5B8DVKRflrELFQXNFx",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:39.315Z"
+    },
+    "1Sm1oTtUUhsvPUwNAGPuzQ8CuJlA7_joB": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/2. Kim loại nhóm IA, IIA và hợp chất - nước cứng/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/2. kim loại nhóm ia, iia và hợp chất - nước cứng/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 516274,
+      "dstFileId": "1Dq1iqiPidqREUPWszMCQBBPORwsbVjgK",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:45.010Z"
+    },
+    "1mPqVRDp3TYzEQivenI5276ULQu0Dr3xU": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/1. Phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/1. phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 538306,
+      "dstFileId": "1RhswIPpqY6IcMYn7MiGiGdfNs4VCOlHo",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:50.306Z"
+    },
+    "11O6KEQ2I7EMuYuLjjDgYRrPF5n2ZGSz_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/1. Quy luật DT mở rộng - Tương tác - Liên kết - Hoán vị - LK giới tính/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/1. quy luật dt mở rộng - tương tác - liên kết - hoán vị - lk giới tính/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 533727,
+      "dstFileId": "1x_y0BCo4sK-6NKd5Po6rMTHxxjdqXBnw",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:55.861Z"
+    },
+    "1u6gMmQJfeuWHookl0Mhpt2tn73TcyOqp": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/6. THÁNG 11 - 2026/1. Tổng luyện đề và chiến thuật làm bài/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/6. tháng 11 - 2026/1. tổng luyện đề và chiến thuật làm bài/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 485112,
+      "dstFileId": "178oJoZtJ8DT5hkG0JPTLHfCi3vTXHORb",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:02:00.835Z"
+    },
+    "1RumBs_rVixVVsBZyKsSDrk9b3GFZyB1W": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/6. THÁNG 11 - 2026/1. Tổng ôn chiến thuật làm bài HSA & QDA/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/6. tháng 11 - 2026/1. tổng ôn chiến thuật làm bài hsa & qda/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 658620,
+      "dstFileId": "1wTgyDne0CgpOACU8Fresds8QUG_ocCtj",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:01.621Z"
+    },
+    "1I_-T-jSBRvOJycf3NCDe7XoodZ6rqcDy": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/1. Từ trường - lực từ/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/1. từ trường - lực từ/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 713765,
+      "dstFileId": "1XHEIfFDG7z_h1ZUX_hPiugnV7mj0-pno",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:07.942Z"
+    },
+    "1eMUpkuQ93ftasY0ClHa6MvLolfc8Fb55": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/2. Các dạng câu hỏi về min - max và cực trị trong hình học Oxyz/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/2. các dạng câu hỏi về min - max và cực trị trong hình học oxyz/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 478103,
+      "dstFileId": "12iL1xkuGaithlltewJHqUDJc8pwx8CQ7",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:12.637Z"
+    },
+    "1XLmDcY-vDKNpUuTgq_E2ugo5mREOoDDr": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/2. DT quần thể - DT người + Luyện HSA tính xác suất/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/2. dt quần thể - dt người + luyện hsa tính xác suất/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 533727,
+      "dstFileId": "19J2EM7IB__tGm7S0ywqkFYIQCglNpoX7",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:17.670Z"
+    },
+    "15oN2D6-kyn_3Wypz-6srU9I2DP9x9Ezf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/2. Hiện tượng cảm ứng điện từ và ứng dụng/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/2. hiện tượng cảm ứng điện từ và ứng dụng/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 569153,
+      "dstFileId": "1IneiRbP_DYWT8ovH4kkWGH3c_bYYrt2j",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:23.319Z"
+    },
+    "17h6aR9wU82va9ZhxZp9GCVoQwaMvM_4y": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/2. Kim loại nhóm IA, IIA và hợp chất - nước cứng/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/2. kim loại nhóm ia, iia và hợp chất - nước cứng/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 524409,
+      "dstFileId": "1dCifmauS4nNMV_R0nasNWm_i3CM9WJD-",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:27.918Z"
+    },
+    "1rdKJKs8Dob8vkObCIx8LV8ZInyNWUKCr": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/1. Phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/1. phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 5753975,
+      "dstFileId": "1cfOzu-VgRV-3F-Z3oKie_XYPoZ-ylzGW",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:36.268Z"
+    },
+    "1xilsNA6-K5O_BqVI0NddzWjjJP5Ylxql": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/1. Quy luật DT mở rộng - Tương tác - Liên kết - Hoán vị - LK giới tính/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/1. quy luật dt mở rộng - tương tác - liên kết - hoán vị - lk giới tính/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1212193,
+      "dstFileId": "14W3sdHki6BjATgyrk09rRwrUF-y4RX8K",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:08:44.155Z"
+    },
+    "1FgQJvW-RmGDDiqP0YmzwwRfKzr_H80L5": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/6. THÁNG 11 - 2026/1. Tổng luyện đề và chiến thuật làm bài/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/6. tháng 11 - 2026/1. tổng luyện đề và chiến thuật làm bài/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 3213912,
+      "dstFileId": "1jV3HquZQKUhnTsw0ISbB0yOGViE8HHR-",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:15.271Z"
+    },
+    "196CWyOUR3gfdV6vozJgSnx_RNuLYcpFC": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/6. THÁNG 11 - 2026/1. Tổng ôn chiến thuật làm bài HSA & QDA/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/6. tháng 11 - 2026/1. tổng ôn chiến thuật làm bài hsa & qda/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1050489,
+      "dstFileId": "193zv8HCFrtzCN4E0rLQ6IJc4slAxFOF3",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:21.965Z"
+    },
+    "1JnYYRjcWOMFSBz7pRIMOCRFOlViqy9-I": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/1. Từ trường - lực từ/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/1. từ trường - lực từ/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1036765,
+      "dstFileId": "1kcl_Wx3wIylF41OkzipHEtdNIRqY23Fz",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:28.291Z"
+    },
+    "1bZQh_i5NNf-F_wkIqRWbPJqAX0pPb2Eg": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/2. Các dạng câu hỏi về min - max và cực trị trong hình học Oxyz/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/2. các dạng câu hỏi về min - max và cực trị trong hình học oxyz/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 5240050,
+      "dstFileId": "14FNIfZ8GAmn3iWel4BHz-cNQ9PqGsxvG",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:39.328Z"
+    },
+    "1sIDGydEEeGH5GCrPTq38JYA0TV3hPeM0": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/2. DT quần thể - DT người + Luyện HSA tính xác suất/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/2. dt quần thể - dt người + luyện hsa tính xác suất/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 6300980,
+      "dstFileId": "1wXj_YnBuu-_q-w3_l5uGBB8DHgrjhr45",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:50.785Z"
+    },
+    "1raXDU_SuBbiNERaXlljANV8L8YjSuMiG": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/2. Hiện tượng cảm ứng điện từ và ứng dụng/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/2. hiện tượng cảm ứng điện từ và ứng dụng/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1123333,
+      "dstFileId": "1vrIS29jReG2GAD8mfgwUJU7F8kclRGFU",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:58.252Z"
+    },
+    "1h1YZXMbnN1B7mIxw7q5jAEM6OlRisK4z": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/2. Kim loại nhóm IA, IIA và hợp chất - nước cứng/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/2. kim loại nhóm ia, iia và hợp chất - nước cứng/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 5152703,
+      "dstFileId": "15RkRnZYlxDOXqgXg4Ok7pyb9yskBkvRz",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:10:06.996Z"
+    },
+    "1bliHOzwaQ_Gl-DPgGMcWckvZBJ73Rl8j": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/3. Các bài toán về thống kế lớp 10 - 11 - 12/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/3. các bài toán về thống kế lớp 10 - 11 - 12/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 1004191,
+      "dstFileId": "1PIJLIoHleo6cj84FAa-6J1H3MP1n4nX0",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:16:50.516Z"
+    },
+    "1OK89pjZibApX2mrAGRSHuPF9sZPq37Ym": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/3. Kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/3. kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 499944,
+      "dstFileId": "1aalwSsKGSaqjv1KiUzCL4C84vUdY-VyE",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:16:55.045Z"
+    },
+    "13Bv8jwz5Ms_vxDvSPa93bFym5lXNF8W_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/3. Ôn tập chủ đề Nhiệt và Khí lí tưởng/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/3. ôn tập chủ đề nhiệt và khí lí tưởng/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 713298,
+      "dstFileId": "11l0YIzuQRiLJczigVLp2kLkCBMG-Jr1Z",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:16:59.524Z"
+    },
+    "1Zs9FkVPcaeCGXbw16Pw6nhARj88-TzAv": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/3.Tiến hóa - Bằng chứng - Darwin - Thuyết tổng hợp - Hình thành loài/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/3.tiến hóa - bằng chứng - darwin - thuyết tổng hợp - hình thành loài/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 466141,
+      "dstFileId": "1E2CJ6bkllnqur3k6iI-ACoMBB6fa2TLl",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:04.077Z"
+    },
+    "1v8w-1sHCCKt5b7Di4eygA6euhIPmlKYf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/3. Các bài toán về thống kế lớp 10 - 11 - 12/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/3. các bài toán về thống kế lớp 10 - 11 - 12/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 1017312,
+      "dstFileId": "1cHP46WYZXj7t5jn404zygeP5oHsnJ2av",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:09.269Z"
+    },
+    "127r8dh8reXBPrWSHbNNq9IZdVmEtAF-W": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/3. Kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/3. kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 511263,
+      "dstFileId": "1mhaorb-1xCZANygdiQ6YBjjjksKT5_YI",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:13.642Z"
+    },
+    "1gy1Ih3UNFzRYAnBOgj-d5mW_MsfsW9AR": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/3. Ôn tập chủ đề Nhiệt và Khí lí tưởng/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/3. ôn tập chủ đề nhiệt và khí lí tưởng/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 726549,
+      "dstFileId": "18IJTTRDK4SPrQsKebuWK7j2ol2QY9eVi",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:21.461Z"
+    },
+    "1On0iFawrBZkolcdvfEqHicM10QcBgnyO": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/3.Tiến hóa - Bằng chứng - Darwin - Thuyết tổng hợp - Hình thành loài/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/3.tiến hóa - bằng chứng - darwin - thuyết tổng hợp - hình thành loài/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 476963,
+      "dstFileId": "1R2KvZbQYNpXLObaOGVxdzcBaBnUDJGgb",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:26.686Z"
+    },
+    "1hvEKxGTJI3BKNUj7ozTfMgp3jvfC_fEX": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/5.1 PHÒNG THỰC CHIẾN THÁNG 10 - 2026/3. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 25/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/5.1 phòng thực chiến tháng 10 - 2026/3. [bổ trợ]_chữa bài tập - tư duy định lượng số 25/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1020512,
+      "dstFileId": "1Md26acoVnAGKFwFxwfWOcXwjMf_cv_Vj",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:32.500Z"
+    },
+    "1pmmn9u8tvB4LYkR8CbJshkPjPgEO2ci3": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/3. Các bài toán về thống kế lớp 10 - 11 - 12/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/3. các bài toán về thống kế lớp 10 - 11 - 12/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 6105100,
+      "dstFileId": "1_B0JUcTOx1C6XqAUQOzOQqnd2pFrMMfH",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:40.758Z"
+    },
+    "1HwuY06gRruUBRnv98YhP0n30IRw_wpLY": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/3. Kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/3. kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 5014804,
+      "dstFileId": "167pDWcxw-DKisscZPX9nyWgLA7XG6hIN",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:48.690Z"
+    },
+    "1pPzoZZDrXZDPgwaeMOMAXRkboEUw2Td1": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/3. Ôn tập chủ đề Nhiệt và Khí lí tưởng/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/3. ôn tập chủ đề nhiệt và khí lí tưởng/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 969229,
+      "dstFileId": "1x80NmIifw_STFLXmqtONWd7x7pbkrFih",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:54.385Z"
+    },
+    "1xJeJHUXwC97voJq9GC7A9Vxgi1CjLmag": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/3.Tiến hóa - Bằng chứng - Darwin - Thuyết tổng hợp - Hình thành loài/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/3.tiến hóa - bằng chứng - darwin - thuyết tổng hợp - hình thành loài/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 3251467,
+      "dstFileId": "1Lu2b7Ziuo1_UxfwMT3vvMtxKQ-jWCLSW",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:18:02.978Z"
+    },
+    "1qbTxyuM-vOuTuzDybc2rcZKOXDVWv1LG": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/4. Các bài toán về logic điển hình cần biết/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/4. các bài toán về logic điển hình cần biết/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 600431,
+      "dstFileId": "1ewI_pqAp5XhJOMJlj2OfGzYE19BkGhBM",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:24:41.853Z"
+    },
+    "1l69Fv1S45Ig8-qSMUXm1tFiQ9HC0wgNW": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/4. Hạt nhân - Phản ứng hạt nhân - Phóng xạ/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/4. hạt nhân - phản ứng hạt nhân - phóng xạ/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 487338,
+      "dstFileId": "1ogG3iHSiwF6OWLlR_hF0oCuae3xCdFEn",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:24:46.744Z"
+    },
+    "1roRrn444_xZ-_Wx_Pxk28sKzAz2vH0o1": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/4. Sinh thái I - Môi trường - Quần thể - Quần xã/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/4. sinh thái i - môi trường - quần thể - quần xã/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 851379,
+      "dstFileId": "11Oxd3b3ZjCO-FJg8FbbE4lIoD1frIv0P",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:24:52.122Z"
+    },
+    "1NwbVZSzTcBVh-xUf3I6GCS8CIzyTxv3F": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/4. Tổng ôn về phương pháp, kĩ năng làm bài/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/4. tổng ôn về phương pháp, kĩ năng làm bài/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 523364,
+      "dstFileId": "1urk3-ucnnF9Bb-22vCMDKYoGXgFtetxn",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:24:57.118Z"
+    },
+    "1FttOI3NUVpsXCnqAP1KwZ9y0K5t8Qjaw": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/4. Các bài toán về logic điển hình cần biết/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/4. các bài toán về logic điển hình cần biết/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 610144,
+      "dstFileId": "11lgpScx6Ua9Sv7a-JWJExj5PI2PrNfsQ",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:01.983Z"
+    },
+    "1XJu3ADrpntTy4qPjb9R1kBxrNe2AV9vk": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/4. Hạt nhân - Phản ứng hạt nhân - Phóng xạ/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/4. hạt nhân - phản ứng hạt nhân - phóng xạ/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 500317,
+      "dstFileId": "15y0KdJ7Ga_w_O3V3sIVj5Goh9rgqUsVV",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:06.958Z"
+    },
+    "16QwxVSdd63SZ9vrz6UCZvrqxZT2US52G": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/4. Sinh thái I - Môi trường - Quần thể - Quần xã/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/4. sinh thái i - môi trường - quần thể - quần xã/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 1078972,
+      "dstFileId": "1KU68hjnszjESM2O4-3mSDdaptWKqQ7Rf",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:12.864Z"
+    },
+    "1m2ZXuEXVyxMWLjIw7GqPYvgm-n6n5Aea": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/4. Tổng ôn về phương pháp, kĩ năng làm bài/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/4. tổng ôn về phương pháp, kĩ năng làm bài/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 530798,
+      "dstFileId": "1WVirVay0ESiux8YTHdGwio9meUyU9B_N",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:17.269Z"
+    },
+    "1GziqkkqGtXY828JDmB-oDLKyt-CizRk7": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/4. Các bài toán về logic điển hình cần biết/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/4. các bài toán về logic điển hình cần biết/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 5460534,
+      "dstFileId": "1qHzqrak9rlN8JhjvuAypVt-bjMkw9x3e",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:24.848Z"
+    },
+    "1eVrlooZ-fTuhsEnvX7ReZ9zLHDPQIduq": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/4. Hạt nhân - Phản ứng hạt nhân - Phóng xạ/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/4. hạt nhân - phản ứng hạt nhân - phóng xạ/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1119369,
+      "dstFileId": "1OUkSV2BM_fyDK_0zKXTYh_Fhd1U43yxd",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:30.481Z"
+    },
+    "1tA8O3jv0lVHHaR3QgJuJLXh0jHgXfZH3": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/4. Sinh thái I - Môi trường - Quần thể - Quần xã/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/4. sinh thái i - môi trường - quần thể - quần xã/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 2781405,
+      "dstFileId": "1nDsUGTtgCtn1QaUatbOPmSGnYObvIehB",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:37.832Z"
+    },
+    "1Qv1xRD5KAjhpD1R6zMDyV5cldou9-MxQ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/4. Tổng ôn về phương pháp, kĩ năng làm bài/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/4. tổng ôn về phương pháp, kĩ năng làm bài/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 5695133,
+      "dstFileId": "1ZUAKXrRAFi1MLvYE7V5X15CA84JFAklh",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:46.523Z"
+    },
+    "1LDczNLMNeZXjNk5qmU4XXtBQHoCEbeSf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/5. Ôn tập chủ đề Từ trường - Vật lí hạt nhân/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/5. ôn tập chủ đề từ trường - vật lí hạt nhân/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 1272988,
+      "dstFileId": "1HyPBoezW5GfDm29sIS33IADTaIsTWF2g",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:33.426Z"
+    },
+    "1wD6mKoFXJFW38e3Uv4CfhZ0vtsuCG6Uz": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/5. Sinh thái II - Hệ sinh thái - Dòng năng lượng - Chu trình vật chất - Bền vững/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/5. sinh thái ii - hệ sinh thái - dòng năng lượng - chu trình vật chất - bền vững/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 504415,
+      "dstFileId": "1XtEX2Z1f2zwom54PH-OpsaEfnigNwR2G",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:39.219Z"
+    },
+    "1iO8zVns7yW9W5Evxv7O0MXByHad99Pzq": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/5. Xác suất có điều kiện/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/5. xác suất có điều kiện/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 642260,
+      "dstFileId": "1ihw__luHP5CCQ3A4tyIyWAHejJY3cYCn",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:43.873Z"
+    },
+    "1qcBHRoXzDI5TNf1LSYbJvuDs2jpaxCvz": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/5. Ôn tập chủ đề Từ trường - Vật lí hạt nhân/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/5. ôn tập chủ đề từ trường - vật lí hạt nhân/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 1282683,
+      "dstFileId": "1_PbO49BpDHE0ZsWkGvSftQenE7f1xoAC",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:49.199Z"
+    },
+    "10-SZzdjfv96nnirckXzsxwNKjaTw2sN0": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/5. Sinh thái II - Hệ sinh thái - Dòng năng lượng - Chu trình vật chất - Bền vững/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/5. sinh thái ii - hệ sinh thái - dòng năng lượng - chu trình vật chất - bền vững/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 513124,
+      "dstFileId": "1Rs58nSc1FV2ImyJSTb1o-pU_01JjiC4I",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:54.691Z"
+    },
+    "1IB_CEG8CxR6LaQMprC0leXHhfKgB84Tp": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/5. Xác suất có điều kiện/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/5. xác suất có điều kiện/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 658444,
+      "dstFileId": "1uNkgY5_tBzBhWS3r60lgbRLlTTqGjhRS",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:59.737Z"
+    },
+    "1LZrmTPPSqRdsgekN5wzczuBXFcZKMA1m": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/5. Ôn tập chủ đề Từ trường - Vật lí hạt nhân/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/5. ôn tập chủ đề từ trường - vật lí hạt nhân/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1164544,
+      "dstFileId": "1IUcB66STDdeENtsaegMQ8qqit554I4Lj",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:33:05.550Z"
+    },
+    "1U9IisC4rlO8mm3s3i4_WSL7mUqV0Yfig": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/5. Sinh thái II - Hệ sinh thái - Dòng năng lượng - Chu trình vật chất - Bền vững/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/5. sinh thái ii - hệ sinh thái - dòng năng lượng - chu trình vật chất - bền vững/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 13196776,
+      "dstFileId": "1W30E1dp9W9NeSKnW91MxZB_uuSairPyQ",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:33:19.209Z"
+    },
+    "1Bw7F_lc2Cj2jjksmD8XI-I0iX3CcVzo5": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/5. Xác suất có điều kiện/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/5. xác suất có điều kiện/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 6074321,
+      "dstFileId": "1MB0EfQrtUY1wwxs5XJ2eR-2nxAVMtl26",
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:33:27.207Z"
     }
   },
   "syncedNormPaths": {
@@ -430304,6 +431033,654 @@
       "size": 1020497,
       "isUni": true,
       "syncedAt": "2026-11-25T23:21:31.558Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/4.1 phòng thực chiến tháng 9 - 2026/1. [bổ trợ]_chữa bài tập - tư duy định lượng số 20/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/4.1 PHÒNG THỰC CHIẾN THÁNG 9 - 2026/1. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 20/UNI Tài liệu live.pdf",
+      "sourceFileId": "1muSLbP0_R8Nke32cZiLWFDeNpl6-Tf4f",
+      "dstFileId": "1re8CaPbveg_Np2yiEmMsSLfB43UubK0A",
+      "size": 552018,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:11:48.114Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/4.1 phòng thực chiến tháng 9 - 2026/2. [bổ trợ]_chữa bài tập - tư duy định lượng số 21/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/4.1 PHÒNG THỰC CHIẾN THÁNG 9 - 2026/2. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 21/UNI Tài liệu live.pdf",
+      "sourceFileId": "1Uc7vcvNvk48NcNwzpSzX2neoD9a9SsBR",
+      "dstFileId": "1YoXxutsgDBy48nQrJnFbzTIlKmuLyq0g",
+      "size": 593798,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:12:02.253Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/4.1 phòng thực chiến tháng 9 - 2026/3. [bổ trợ]_chữa bài tập - tư duy định lượng số 22/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/4.1 PHÒNG THỰC CHIẾN THÁNG 9 - 2026/3. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 22/UNI Tài liệu live.pdf",
+      "sourceFileId": "19ht3PWGLicC6mMH8Pkg59MZMNUdQZoJ_",
+      "dstFileId": "1iviGak9jJmRdeb5f0N56m7hL0Qw5ufwd",
+      "size": 2233565,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:12:13.584Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/5. [bổ trợ]_chữa bài tập - tư duy định lượng số 11/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/5. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 11/UNI Tài liệu live.pdf",
+      "sourceFileId": "1nR_OpYnIHkNK5RlB-eFsdlXMJ1VMUQ5b",
+      "dstFileId": "1dg7Qg_WcYUWREjbtgNeEKjERfYRXKrrc",
+      "size": 483091,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:12:25.600Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/6. [bổ trợ]_chữa bài tập - tư duy định lượng số 12/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/6. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 12/UNI Tài liệu live.pdf",
+      "sourceFileId": "1gosmISgOiraTns3SfSEjHFbvsHoUMntg",
+      "dstFileId": "15So2D0qTkPtxoNumQIGdrgLEDaGglBb2",
+      "size": 500706,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:12:58.765Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/7. [bổ trợ]_chữa bài tập - tư duy định lượng số 13/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/7. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 13/UNI Tài liệu live.pdf",
+      "sourceFileId": "1qpuZ_ATtnsPRUf2TC6yt8PJa9rmYqH0A",
+      "dstFileId": "1kQW4LPPEKeOOyGbE1y9QcGG6H-aFBill",
+      "size": 484445,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:03.409Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/8. [bổ trợ]_chữa bài tập - tư duy định lượng số 14/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/8. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 14/UNI Tài liệu live.pdf",
+      "sourceFileId": "1xU1lwTxqnZ112jgVTLgeliIztBJ5kKdv",
+      "dstFileId": "11yb4Vb0XtHSF_8vFp1vsyCDCIVDqFexk",
+      "size": 502775,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:08.456Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/9. [bổ trợ]_chữa bài tập - tư duy định lượng số 15/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/9. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 15/UNI Tài liệu live.pdf",
+      "sourceFileId": "1ALRGEr5VBoWrStLTIMwEdPl9ltviaO0w",
+      "dstFileId": "1er32-uFyRDqiGGFsMpzoGctNTle_boqR",
+      "size": 477072,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:13.051Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/7. [bổ trợ]_chữa bài tập - tư duy định lượng số 13/tài liệu viết tay.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/7. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 13/UNI Tài liệu viết tay.pdf",
+      "sourceFileId": "1y9HSoqqEEigedNDHj_FTwMEpx959zfo5",
+      "dstFileId": "1qAe52vBvj9itG1AlrCqEDGOU3Ae4syes",
+      "size": 14878772,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:22.822Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/8. [bổ trợ]_chữa bài tập - tư duy định lượng số 14/tài liệu viết tay.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/8. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 14/UNI Tài liệu viết tay.pdf",
+      "sourceFileId": "1942ewzkJ-hU3XmXfjXDxEdIFF9boPt_5",
+      "dstFileId": "1GkBABLfr5mMvEHgz3i93EBjmKxdnO2Wf",
+      "size": 710283,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:28.032Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/9. [bổ trợ]_chữa bài tập - tư duy định lượng số 15/tài liệu viết tay.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/9. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 15/UNI Tài liệu viết tay.pdf",
+      "sourceFileId": "1v7Odg_qFLp66HkyxKly-UmFhD76fAPLs",
+      "dstFileId": "1tNQo5NI0xJXnuCeqrA5bO1B0AokOmYMk",
+      "size": 1710537,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:13:34.044Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/1. đại cương về kim loại/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/1. Đại cương về kim loại/UNI Bài tập.pdf",
+      "sourceFileId": "1jML1tESMltFTeK_L5TMft8p0gM1lneVh",
+      "dstFileId": "1WMdlBrXsLq7Vg5uxnWtpq1SyaumaM3wJ",
+      "size": 488090,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:24.099Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/1. đại cương về kim loại/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/1. Đại cương về kim loại/UNI Đáp án.pdf",
+      "sourceFileId": "1fetMgNYJgu6wcatiSjufyACkIUtzEqA_",
+      "dstFileId": "1QtSU3siqauHqOo9FEks195TRkJNhkABF",
+      "size": 496791,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:29.309Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/10. [bổ trợ]_chữa bài tập - tư duy định lượng số 16/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/10. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 16/UNI Tài liệu live.pdf",
+      "sourceFileId": "16G4sL6Dmh1eUDiVcWIymGWqNT0XPP6jK",
+      "dstFileId": "1Mn28TbgZ5Df0NYEzyQxpvY90iDKT8osr",
+      "size": 441560,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:34.126Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/11. [bổ trợ]_chữa bài tập - tư duy định lượng số 17/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/11. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 17/UNI Tài liệu live.pdf",
+      "sourceFileId": "1I0-BzV1GgffHtK-9g19lY6dL5rHHCNvH",
+      "dstFileId": "1eadrZv8X-IgAqmXliEqTmf_DC5CSw6M0",
+      "size": 617729,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:39.210Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/12. [bổ trợ]_chữa bài tập - tư duy định lượng số 18/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/12. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 18/UNI Tài liệu live.pdf",
+      "sourceFileId": "1K_GyoLYBA4FZ0bgfk4xhb487EPjJ83i0",
+      "dstFileId": "1qNE8f3yO39JFomXlkLA3FGij42wYvYiE",
+      "size": 552809,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:44.083Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/13. [bổ trợ]_chữa bài tập - tư duy định lượng số 19/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/13. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 19/UNI Tài liệu live.pdf",
+      "sourceFileId": "1C11MRe_zLn64V7JylLwrw-OWXJHoJYKX",
+      "dstFileId": "1Pc06NPSBwXT11ByywANAUpMN3ujl9rZJ",
+      "size": 1220481,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:50.213Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/5.1 phòng thực chiến tháng 10 - 2026/1. [bổ trợ]_chữa bài tập - tư duy định lượng số 23/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/5.1 PHÒNG THỰC CHIẾN THÁNG 10 - 2026/1. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 23/UNI Tài liệu live.pdf",
+      "sourceFileId": "1mVfiyrKpLjVoEDW_rVVW6Y8ax2B5jrj5",
+      "dstFileId": "1PSrJHnSBINym6MDuRu3tcvwOVxF0GC6z",
+      "size": 733797,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:14:55.384Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/1. đại cương về kim loại/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/1. Đại cương về kim loại/UNI Tài liệu live.pdf",
+      "sourceFileId": "1hXUGMToGbZjwwVasHWns5NeClrGu86NJ",
+      "dstFileId": "1YY5lHzCRrUN0uCOgDl0tvby5U7IJzDlc",
+      "size": 5087828,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:15:02.924Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/10. [bổ trợ]_chữa bài tập - tư duy định lượng số 16/tài liệu viết tay.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/3.1 PHÒNG THỰC CHIẾN THÁNG 8 - 2026/10. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 16/UNI Tài liệu viết tay.pdf",
+      "sourceFileId": "1io-bRrVZtowCQr_47jV5_DB9Q0GrnHSh",
+      "dstFileId": "1krk_rLwgNHKgvuumQHe2U-cQTjHZEy38",
+      "size": 10276040,
+      "isUni": true,
+      "syncedAt": "2026-11-26T23:15:11.006Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/1. phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/1. Phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/UNI Bài tập.pdf",
+      "sourceFileId": "1aI3IHU39ymOrGqjJvNnSq0hM7S2OJJ9o",
+      "dstFileId": "1prpZ1YAV5ME2NeBwAivUNEtHIl0f7HwL",
+      "size": 524618,
+      "isUni": true,
+      "syncedAt": "2026-11-27T00:57:03.174Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/1. quy luật dt mở rộng - tương tác - liên kết - hoán vị - lk giới tính/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/1. Quy luật DT mở rộng - Tương tác - Liên kết - Hoán vị - LK giới tính/UNI Bài tập.pdf",
+      "sourceFileId": "1DITmHlss_buU8KFEl0VDA-TX0paqeIic",
+      "dstFileId": "1WjW7XcqaY9uQFwELN_sIr3VpvieJGXZA",
+      "size": 523670,
+      "isUni": true,
+      "syncedAt": "2026-11-27T00:57:10.208Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/6. tháng 11 - 2026/1. tổng luyện đề và chiến thuật làm bài/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/6. THÁNG 11 - 2026/1. Tổng luyện đề và chiến thuật làm bài/UNI Bài tập.pdf",
+      "sourceFileId": "1esW0fTOKyQV3uZx9FxHWxCOJsNUzEngN",
+      "dstFileId": "1yZMJkVhEbZVwtszxrlqYxhuUNhryTFO8",
+      "size": 472418,
+      "isUni": true,
+      "syncedAt": "2026-11-27T00:57:14.847Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/6. tháng 11 - 2026/1. tổng ôn chiến thuật làm bài hsa & qda/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/6. THÁNG 11 - 2026/1. Tổng ôn chiến thuật làm bài HSA & QDA/UNI Bài tập.pdf",
+      "sourceFileId": "19syEuJtqEXt6-f3Ix_lw1aMoIBdxz8h9",
+      "dstFileId": "1YqspajpaLnsAZptiQA1etL2rMCpW_29C",
+      "size": 648667,
+      "isUni": true,
+      "syncedAt": "2026-11-27T00:57:20.417Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/1. từ trường - lực từ/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/1. Từ trường - lực từ/UNI Bài tập.pdf",
+      "sourceFileId": "1sgEkbodEPtxE8voY33kJHo0h9OKOJ2ey",
+      "dstFileId": "1U1QxrHRRXqM04oRlSr-sbgsNhBgJKBp9",
+      "size": 703810,
+      "isUni": true,
+      "syncedAt": "2026-11-27T00:57:25.642Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/2. các dạng câu hỏi về min - max và cực trị trong hình học oxyz/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/2. Các dạng câu hỏi về min - max và cực trị trong hình học Oxyz/UNI Bài tập.pdf",
+      "sourceFileId": "1-f-sA8cOxXMOpGxlweKwpNA67j7QNrhW",
+      "dstFileId": "1C49ryCrSBkLnrd9av8z0E5tGaOUrPMFB",
+      "size": 467482,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:26.155Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/2. dt quần thể - dt người + luyện hsa tính xác suất/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/2. DT quần thể - DT người + Luyện HSA tính xác suất/UNI Bài tập.pdf",
+      "sourceFileId": "1eD6rDRzxQ2YGXqIBGXGueO-j_qACzCH0",
+      "dstFileId": "1-pRkLHgUCcGh43lNH6faItHGFomucWoJ",
+      "size": 464254,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:32.325Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/2. hiện tượng cảm ứng điện từ và ứng dụng/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/2. Hiện tượng cảm ứng điện từ và ứng dụng/UNI Bài tập.pdf",
+      "sourceFileId": "1LtslfX1G7jXDwfeX-ryEJZ9IIcdMG8tX",
+      "dstFileId": "1Lr2hmZi_A7IGGN5B8DVKRflrELFQXNFx",
+      "size": 560195,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:39.315Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/2. kim loại nhóm ia, iia và hợp chất - nước cứng/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/2. Kim loại nhóm IA, IIA và hợp chất - nước cứng/UNI Bài tập.pdf",
+      "sourceFileId": "1Sm1oTtUUhsvPUwNAGPuzQ8CuJlA7_joB",
+      "dstFileId": "1Dq1iqiPidqREUPWszMCQBBPORwsbVjgK",
+      "size": 516274,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:45.010Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/1. phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/1. Phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/UNI Đáp án.pdf",
+      "sourceFileId": "1mPqVRDp3TYzEQivenI5276ULQu0Dr3xU",
+      "dstFileId": "1RhswIPpqY6IcMYn7MiGiGdfNs4VCOlHo",
+      "size": 538306,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:50.306Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/1. quy luật dt mở rộng - tương tác - liên kết - hoán vị - lk giới tính/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/1. Quy luật DT mở rộng - Tương tác - Liên kết - Hoán vị - LK giới tính/UNI Đáp án.pdf",
+      "sourceFileId": "11O6KEQ2I7EMuYuLjjDgYRrPF5n2ZGSz_",
+      "dstFileId": "1x_y0BCo4sK-6NKd5Po6rMTHxxjdqXBnw",
+      "size": 533727,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:01:55.861Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/6. tháng 11 - 2026/1. tổng luyện đề và chiến thuật làm bài/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/6. THÁNG 11 - 2026/1. Tổng luyện đề và chiến thuật làm bài/UNI Đáp án.pdf",
+      "sourceFileId": "1u6gMmQJfeuWHookl0Mhpt2tn73TcyOqp",
+      "dstFileId": "178oJoZtJ8DT5hkG0JPTLHfCi3vTXHORb",
+      "size": 485112,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:02:00.835Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/6. tháng 11 - 2026/1. tổng ôn chiến thuật làm bài hsa & qda/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/6. THÁNG 11 - 2026/1. Tổng ôn chiến thuật làm bài HSA & QDA/UNI Đáp án.pdf",
+      "sourceFileId": "1RumBs_rVixVVsBZyKsSDrk9b3GFZyB1W",
+      "dstFileId": "1wTgyDne0CgpOACU8Fresds8QUG_ocCtj",
+      "size": 658620,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:01.621Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/1. từ trường - lực từ/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/1. Từ trường - lực từ/UNI Đáp án.pdf",
+      "sourceFileId": "1I_-T-jSBRvOJycf3NCDe7XoodZ6rqcDy",
+      "dstFileId": "1XHEIfFDG7z_h1ZUX_hPiugnV7mj0-pno",
+      "size": 713765,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:07.942Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/2. các dạng câu hỏi về min - max và cực trị trong hình học oxyz/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/2. Các dạng câu hỏi về min - max và cực trị trong hình học Oxyz/UNI Đáp án.pdf",
+      "sourceFileId": "1eMUpkuQ93ftasY0ClHa6MvLolfc8Fb55",
+      "dstFileId": "12iL1xkuGaithlltewJHqUDJc8pwx8CQ7",
+      "size": 478103,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:12.637Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/2. dt quần thể - dt người + luyện hsa tính xác suất/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/2. DT quần thể - DT người + Luyện HSA tính xác suất/UNI Đáp án.pdf",
+      "sourceFileId": "1XLmDcY-vDKNpUuTgq_E2ugo5mREOoDDr",
+      "dstFileId": "19J2EM7IB__tGm7S0ywqkFYIQCglNpoX7",
+      "size": 533727,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:17.670Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/2. hiện tượng cảm ứng điện từ và ứng dụng/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/2. Hiện tượng cảm ứng điện từ và ứng dụng/UNI Đáp án.pdf",
+      "sourceFileId": "15oN2D6-kyn_3Wypz-6srU9I2DP9x9Ezf",
+      "dstFileId": "1IneiRbP_DYWT8ovH4kkWGH3c_bYYrt2j",
+      "size": 569153,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:23.319Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/2. kim loại nhóm ia, iia và hợp chất - nước cứng/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/2. Kim loại nhóm IA, IIA và hợp chất - nước cứng/UNI Đáp án.pdf",
+      "sourceFileId": "17h6aR9wU82va9ZhxZp9GCVoQwaMvM_4y",
+      "dstFileId": "1dCifmauS4nNMV_R0nasNWm_i3CM9WJD-",
+      "size": 524409,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:27.918Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/1. phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/1. Phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu/UNI Tài liệu live.pdf",
+      "sourceFileId": "1rdKJKs8Dob8vkObCIx8LV8ZInyNWUKCr",
+      "dstFileId": "1cfOzu-VgRV-3F-Z3oKie_XYPoZ-ylzGW",
+      "size": 5753975,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:06:36.268Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/1. quy luật dt mở rộng - tương tác - liên kết - hoán vị - lk giới tính/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/1. Quy luật DT mở rộng - Tương tác - Liên kết - Hoán vị - LK giới tính/UNI Tài liệu live.pdf",
+      "sourceFileId": "1xilsNA6-K5O_BqVI0NddzWjjJP5Ylxql",
+      "dstFileId": "14W3sdHki6BjATgyrk09rRwrUF-y4RX8K",
+      "size": 1212193,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:08:44.155Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/6. tháng 11 - 2026/1. tổng luyện đề và chiến thuật làm bài/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/6. THÁNG 11 - 2026/1. Tổng luyện đề và chiến thuật làm bài/UNI Tài liệu live.pdf",
+      "sourceFileId": "1FgQJvW-RmGDDiqP0YmzwwRfKzr_H80L5",
+      "dstFileId": "1jV3HquZQKUhnTsw0ISbB0yOGViE8HHR-",
+      "size": 3213912,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:15.271Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/6. tháng 11 - 2026/1. tổng ôn chiến thuật làm bài hsa & qda/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/6. THÁNG 11 - 2026/1. Tổng ôn chiến thuật làm bài HSA & QDA/UNI Tài liệu live.pdf",
+      "sourceFileId": "196CWyOUR3gfdV6vozJgSnx_RNuLYcpFC",
+      "dstFileId": "193zv8HCFrtzCN4E0rLQ6IJc4slAxFOF3",
+      "size": 1050489,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:21.965Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/1. từ trường - lực từ/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/1. Từ trường - lực từ/UNI Tài liệu live.pdf",
+      "sourceFileId": "1JnYYRjcWOMFSBz7pRIMOCRFOlViqy9-I",
+      "dstFileId": "1kcl_Wx3wIylF41OkzipHEtdNIRqY23Fz",
+      "size": 1036765,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:28.291Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/2. các dạng câu hỏi về min - max và cực trị trong hình học oxyz/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/2. Các dạng câu hỏi về min - max và cực trị trong hình học Oxyz/UNI Tài liệu live.pdf",
+      "sourceFileId": "1bZQh_i5NNf-F_wkIqRWbPJqAX0pPb2Eg",
+      "dstFileId": "14FNIfZ8GAmn3iWel4BHz-cNQ9PqGsxvG",
+      "size": 5240050,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:39.328Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/2. dt quần thể - dt người + luyện hsa tính xác suất/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/2. DT quần thể - DT người + Luyện HSA tính xác suất/UNI Tài liệu live.pdf",
+      "sourceFileId": "1sIDGydEEeGH5GCrPTq38JYA0TV3hPeM0",
+      "dstFileId": "1wXj_YnBuu-_q-w3_l5uGBB8DHgrjhr45",
+      "size": 6300980,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:50.785Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/2. hiện tượng cảm ứng điện từ và ứng dụng/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/2. Hiện tượng cảm ứng điện từ và ứng dụng/UNI Tài liệu live.pdf",
+      "sourceFileId": "1raXDU_SuBbiNERaXlljANV8L8YjSuMiG",
+      "dstFileId": "1vrIS29jReG2GAD8mfgwUJU7F8kclRGFU",
+      "size": 1123333,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:09:58.252Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/2. kim loại nhóm ia, iia và hợp chất - nước cứng/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/2. Kim loại nhóm IA, IIA và hợp chất - nước cứng/UNI Tài liệu live.pdf",
+      "sourceFileId": "1h1YZXMbnN1B7mIxw7q5jAEM6OlRisK4z",
+      "dstFileId": "15RkRnZYlxDOXqgXg4Ok7pyb9yskBkvRz",
+      "size": 5152703,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:10:06.996Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/3. các bài toán về thống kế lớp 10 - 11 - 12/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/3. Các bài toán về thống kế lớp 10 - 11 - 12/UNI Bài tập.pdf",
+      "sourceFileId": "1bliHOzwaQ_Gl-DPgGMcWckvZBJ73Rl8j",
+      "dstFileId": "1PIJLIoHleo6cj84FAa-6J1H3MP1n4nX0",
+      "size": 1004191,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:16:50.516Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/3. kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/3. Kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/UNI Bài tập.pdf",
+      "sourceFileId": "1OK89pjZibApX2mrAGRSHuPF9sZPq37Ym",
+      "dstFileId": "1aalwSsKGSaqjv1KiUzCL4C84vUdY-VyE",
+      "size": 499944,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:16:55.045Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/3. ôn tập chủ đề nhiệt và khí lí tưởng/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/3. Ôn tập chủ đề Nhiệt và Khí lí tưởng/UNI Bài tập.pdf",
+      "sourceFileId": "13Bv8jwz5Ms_vxDvSPa93bFym5lXNF8W_",
+      "dstFileId": "11l0YIzuQRiLJczigVLp2kLkCBMG-Jr1Z",
+      "size": 713298,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:16:59.524Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/3.tiến hóa - bằng chứng - darwin - thuyết tổng hợp - hình thành loài/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/3.Tiến hóa - Bằng chứng - Darwin - Thuyết tổng hợp - Hình thành loài/UNI Bài tập.pdf",
+      "sourceFileId": "1Zs9FkVPcaeCGXbw16Pw6nhARj88-TzAv",
+      "dstFileId": "1E2CJ6bkllnqur3k6iI-ACoMBB6fa2TLl",
+      "size": 466141,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:04.077Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/3. các bài toán về thống kế lớp 10 - 11 - 12/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/3. Các bài toán về thống kế lớp 10 - 11 - 12/UNI Đáp án.pdf",
+      "sourceFileId": "1v8w-1sHCCKt5b7Di4eygA6euhIPmlKYf",
+      "dstFileId": "1cHP46WYZXj7t5jn404zygeP5oHsnJ2av",
+      "size": 1017312,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:09.269Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/3. kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/3. Kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/UNI Đáp án.pdf",
+      "sourceFileId": "127r8dh8reXBPrWSHbNNq9IZdVmEtAF-W",
+      "dstFileId": "1mhaorb-1xCZANygdiQ6YBjjjksKT5_YI",
+      "size": 511263,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:13.642Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/3. ôn tập chủ đề nhiệt và khí lí tưởng/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/3. Ôn tập chủ đề Nhiệt và Khí lí tưởng/UNI Đáp án.pdf",
+      "sourceFileId": "1gy1Ih3UNFzRYAnBOgj-d5mW_MsfsW9AR",
+      "dstFileId": "18IJTTRDK4SPrQsKebuWK7j2ol2QY9eVi",
+      "size": 726549,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:21.461Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/3.tiến hóa - bằng chứng - darwin - thuyết tổng hợp - hình thành loài/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/3.Tiến hóa - Bằng chứng - Darwin - Thuyết tổng hợp - Hình thành loài/UNI Đáp án.pdf",
+      "sourceFileId": "1On0iFawrBZkolcdvfEqHicM10QcBgnyO",
+      "dstFileId": "1R2KvZbQYNpXLObaOGVxdzcBaBnUDJGgb",
+      "size": 476963,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:26.686Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/5.1 phòng thực chiến tháng 10 - 2026/3. [bổ trợ]_chữa bài tập - tư duy định lượng số 25/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/5.1 PHÒNG THỰC CHIẾN THÁNG 10 - 2026/3. [Bổ trợ]_Chữa bài tập - Tư duy Định lượng số 25/UNI Tài liệu live.pdf",
+      "sourceFileId": "1hvEKxGTJI3BKNUj7ozTfMgp3jvfC_fEX",
+      "dstFileId": "1Md26acoVnAGKFwFxwfWOcXwjMf_cv_Vj",
+      "size": 1020512,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:32.500Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/3. các bài toán về thống kế lớp 10 - 11 - 12/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/3. Các bài toán về thống kế lớp 10 - 11 - 12/UNI Tài liệu live.pdf",
+      "sourceFileId": "1pmmn9u8tvB4LYkR8CbJshkPjPgEO2ci3",
+      "dstFileId": "1_B0JUcTOx1C6XqAUQOzOQqnd2pFrMMfH",
+      "size": 6105100,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:40.759Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/3. kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/3. Kim loại chuyển tiếp - phức chất - thực nghiệm định lượng/UNI Tài liệu live.pdf",
+      "sourceFileId": "1HwuY06gRruUBRnv98YhP0n30IRw_wpLY",
+      "dstFileId": "167pDWcxw-DKisscZPX9nyWgLA7XG6hIN",
+      "size": 5014804,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:48.690Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/3. ôn tập chủ đề nhiệt và khí lí tưởng/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/3. Ôn tập chủ đề Nhiệt và Khí lí tưởng/UNI Tài liệu live.pdf",
+      "sourceFileId": "1pPzoZZDrXZDPgwaeMOMAXRkboEUw2Td1",
+      "dstFileId": "1x80NmIifw_STFLXmqtONWd7x7pbkrFih",
+      "size": 969229,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:17:54.385Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/3.tiến hóa - bằng chứng - darwin - thuyết tổng hợp - hình thành loài/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/3.Tiến hóa - Bằng chứng - Darwin - Thuyết tổng hợp - Hình thành loài/UNI Tài liệu live.pdf",
+      "sourceFileId": "1xJeJHUXwC97voJq9GC7A9Vxgi1CjLmag",
+      "dstFileId": "1Lu2b7Ziuo1_UxfwMT3vvMtxKQ-jWCLSW",
+      "size": 3251467,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:18:02.979Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/4. các bài toán về logic điển hình cần biết/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/4. Các bài toán về logic điển hình cần biết/UNI Bài tập.pdf",
+      "sourceFileId": "1qbTxyuM-vOuTuzDybc2rcZKOXDVWv1LG",
+      "dstFileId": "1ewI_pqAp5XhJOMJlj2OfGzYE19BkGhBM",
+      "size": 600431,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:24:41.853Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/4. hạt nhân - phản ứng hạt nhân - phóng xạ/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/4. Hạt nhân - Phản ứng hạt nhân - Phóng xạ/UNI Bài tập.pdf",
+      "sourceFileId": "1l69Fv1S45Ig8-qSMUXm1tFiQ9HC0wgNW",
+      "dstFileId": "1ogG3iHSiwF6OWLlR_hF0oCuae3xCdFEn",
+      "size": 487338,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:24:46.744Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/4. sinh thái i - môi trường - quần thể - quần xã/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/4. Sinh thái I - Môi trường - Quần thể - Quần xã/UNI Bài tập.pdf",
+      "sourceFileId": "1roRrn444_xZ-_Wx_Pxk28sKzAz2vH0o1",
+      "dstFileId": "11Oxd3b3ZjCO-FJg8FbbE4lIoD1frIv0P",
+      "size": 851379,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:24:52.122Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/4. tổng ôn về phương pháp, kĩ năng làm bài/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/4. Tổng ôn về phương pháp, kĩ năng làm bài/UNI Bài tập.pdf",
+      "sourceFileId": "1NwbVZSzTcBVh-xUf3I6GCS8CIzyTxv3F",
+      "dstFileId": "1urk3-ucnnF9Bb-22vCMDKYoGXgFtetxn",
+      "size": 523364,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:24:57.118Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/4. các bài toán về logic điển hình cần biết/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/4. Các bài toán về logic điển hình cần biết/UNI Đáp án.pdf",
+      "sourceFileId": "1FttOI3NUVpsXCnqAP1KwZ9y0K5t8Qjaw",
+      "dstFileId": "11lgpScx6Ua9Sv7a-JWJExj5PI2PrNfsQ",
+      "size": 610144,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:01.984Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/4. hạt nhân - phản ứng hạt nhân - phóng xạ/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/4. Hạt nhân - Phản ứng hạt nhân - Phóng xạ/UNI Đáp án.pdf",
+      "sourceFileId": "1XJu3ADrpntTy4qPjb9R1kBxrNe2AV9vk",
+      "dstFileId": "15y0KdJ7Ga_w_O3V3sIVj5Goh9rgqUsVV",
+      "size": 500317,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:06.958Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/4. sinh thái i - môi trường - quần thể - quần xã/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/4. Sinh thái I - Môi trường - Quần thể - Quần xã/UNI Đáp án.pdf",
+      "sourceFileId": "16QwxVSdd63SZ9vrz6UCZvrqxZT2US52G",
+      "dstFileId": "1KU68hjnszjESM2O4-3mSDdaptWKqQ7Rf",
+      "size": 1078972,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:12.864Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/4. tổng ôn về phương pháp, kĩ năng làm bài/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/4. Tổng ôn về phương pháp, kĩ năng làm bài/UNI Đáp án.pdf",
+      "sourceFileId": "1m2ZXuEXVyxMWLjIw7GqPYvgm-n6n5Aea",
+      "dstFileId": "1WVirVay0ESiux8YTHdGwio9meUyU9B_N",
+      "size": 530798,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:17.269Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/4. các bài toán về logic điển hình cần biết/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/4. Các bài toán về logic điển hình cần biết/UNI Tài liệu live.pdf",
+      "sourceFileId": "1GziqkkqGtXY828JDmB-oDLKyt-CizRk7",
+      "dstFileId": "1qHzqrak9rlN8JhjvuAypVt-bjMkw9x3e",
+      "size": 5460534,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:24.848Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/4. hạt nhân - phản ứng hạt nhân - phóng xạ/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/4. Hạt nhân - Phản ứng hạt nhân - Phóng xạ/UNI Tài liệu live.pdf",
+      "sourceFileId": "1eVrlooZ-fTuhsEnvX7ReZ9zLHDPQIduq",
+      "dstFileId": "1OUkSV2BM_fyDK_0zKXTYh_Fhd1U43yxd",
+      "size": 1119369,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:30.481Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/4. sinh thái i - môi trường - quần thể - quần xã/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/4. Sinh thái I - Môi trường - Quần thể - Quần xã/UNI Tài liệu live.pdf",
+      "sourceFileId": "1tA8O3jv0lVHHaR3QgJuJLXh0jHgXfZH3",
+      "dstFileId": "1nDsUGTtgCtn1QaUatbOPmSGnYObvIehB",
+      "size": 2781405,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:37.832Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/4. tổng ôn về phương pháp, kĩ năng làm bài/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/4. Tổng ôn HSA/QDA - Môn Hóa học - V/5. THÁNG 10+11/4. Tổng ôn về phương pháp, kĩ năng làm bài/UNI Tài liệu live.pdf",
+      "sourceFileId": "1Qv1xRD5KAjhpD1R6zMDyV5cldou9-MxQ",
+      "dstFileId": "1ZUAKXrRAFi1MLvYE7V5X15CA84JFAklh",
+      "size": 5695133,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:25:46.523Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/5. ôn tập chủ đề từ trường - vật lí hạt nhân/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/5. Ôn tập chủ đề Từ trường - Vật lí hạt nhân/UNI Bài tập.pdf",
+      "sourceFileId": "1LDczNLMNeZXjNk5qmU4XXtBQHoCEbeSf",
+      "dstFileId": "1HyPBoezW5GfDm29sIS33IADTaIsTWF2g",
+      "size": 1272988,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:33.426Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/5. sinh thái ii - hệ sinh thái - dòng năng lượng - chu trình vật chất - bền vững/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/5. Sinh thái II - Hệ sinh thái - Dòng năng lượng - Chu trình vật chất - Bền vững/UNI Bài tập.pdf",
+      "sourceFileId": "1wD6mKoFXJFW38e3Uv4CfhZ0vtsuCG6Uz",
+      "dstFileId": "1XtEX2Z1f2zwom54PH-OpsaEfnigNwR2G",
+      "size": 504415,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:39.219Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/5. xác suất có điều kiện/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/5. Xác suất có điều kiện/UNI Bài tập.pdf",
+      "sourceFileId": "1iO8zVns7yW9W5Evxv7O0MXByHad99Pzq",
+      "dstFileId": "1ihw__luHP5CCQ3A4tyIyWAHejJY3cYCn",
+      "size": 642260,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:43.873Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/5. ôn tập chủ đề từ trường - vật lí hạt nhân/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/5. Ôn tập chủ đề Từ trường - Vật lí hạt nhân/UNI Đáp án.pdf",
+      "sourceFileId": "1qcBHRoXzDI5TNf1LSYbJvuDs2jpaxCvz",
+      "dstFileId": "1_PbO49BpDHE0ZsWkGvSftQenE7f1xoAC",
+      "size": 1282683,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:49.199Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/5. sinh thái ii - hệ sinh thái - dòng năng lượng - chu trình vật chất - bền vững/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/5. Sinh thái II - Hệ sinh thái - Dòng năng lượng - Chu trình vật chất - Bền vững/UNI Đáp án.pdf",
+      "sourceFileId": "10-SZzdjfv96nnirckXzsxwNKjaTw2sN0",
+      "dstFileId": "1Rs58nSc1FV2ImyJSTb1o-pU_01JjiC4I",
+      "size": 513124,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:54.691Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/5. xác suất có điều kiện/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/5. Xác suất có điều kiện/UNI Đáp án.pdf",
+      "sourceFileId": "1IB_CEG8CxR6LaQMprC0leXHhfKgB84Tp",
+      "dstFileId": "1uNkgY5_tBzBhWS3r60lgbRLlTTqGjhRS",
+      "size": 658444,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:32:59.737Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/5. ôn tập chủ đề từ trường - vật lí hạt nhân/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/3. Tổng ôn HSA/QDA - Môn Vật lí - V/5. THÁNG 10 - 2026/5. Ôn tập chủ đề Từ trường - Vật lí hạt nhân/UNI Tài liệu live.pdf",
+      "sourceFileId": "1LZrmTPPSqRdsgekN5wzczuBXFcZKMA1m",
+      "dstFileId": "1IUcB66STDdeENtsaegMQ8qqit554I4Lj",
+      "size": 1164544,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:33:05.550Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/5. sinh thái ii - hệ sinh thái - dòng năng lượng - chu trình vật chất - bền vững/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/5. Tổng ôn HSA/QDA - Môn Sinh học - V/5. THÁNG 10 - 2026/5. Sinh thái II - Hệ sinh thái - Dòng năng lượng - Chu trình vật chất - Bền vững/UNI Tài liệu live.pdf",
+      "sourceFileId": "1U9IisC4rlO8mm3s3i4_WSL7mUqV0Yfig",
+      "dstFileId": "1W30E1dp9W9NeSKnW91MxZB_uuSairPyQ",
+      "size": 13196776,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:33:19.209Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/5. xác suất có điều kiện/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN HSA/QDA/1. Tổng ôn HSA/QDA - Phần Định lượng - V/6. THÁNG 11 - 2026/5. Xác suất có điều kiện/UNI Tài liệu live.pdf",
+      "sourceFileId": "1Bw7F_lc2Cj2jjksmD8XI-I0iX3CcVzo5",
+      "dstFileId": "1MB0EfQrtUY1wwxs5XJ2eR-2nxAVMtl26",
+      "size": 6074321,
+      "isUni": true,
+      "syncedAt": "2026-11-27T01:33:27.207Z"
     }
   },
   "dstFolderCache": {
@@ -445735,7 +447112,50 @@
     "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/3. địa lý 12 phần 2 - dân cư/6. cđ11. vấn đề phát triển nông nghiệp/5. cđ11. vấn đề phát triển công nghiệp p2": "1wRPKD0itCqvPjXF5v8sU3pEv4NxAzNRr",
     "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/3. địa lý 12 phần 2 - dân cư/6. cđ11. vấn đề phát triển nông nghiệp/3. cđ11. live 26 chữa bài tập": "1Dmx-kiVulKTMSLkkojJPjZkbym2ZU_nx",
     "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/3. địa lý 12 phần 2 - dân cư/6. cđ11. vấn đề phát triển nông nghiệp/4. chuyên đề 11. live 27 - phần 2": "1P4gPJVznGDCjQWr1ROe2hHcUwFYsxoM-",
-    "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/3. địa lý 12 phần 2 - dân cư/6. cđ11. vấn đề phát triển nông nghiệp/6. live 28 - cđ11 - p2 (chữa bài tập)": "1PHCQPuo5Gmbq8a2-mRs6ZuCj72UugJsG"
+    "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/3. địa lý 12 phần 2 - dân cư/6. cđ11. vấn đề phát triển nông nghiệp/6. live 28 - cđ11 - p2 (chữa bài tập)": "1PHCQPuo5Gmbq8a2-mRs6ZuCj72UugJsG",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/4.1 phòng thực chiến tháng 9 - 2026": "1mfSdkrm70TWjFh-tNfMJEObY3_e-MaDx",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/4.1 phòng thực chiến tháng 9 - 2026/1. [bổ trợ]_chữa bài tập - tư duy định lượng số 20": "1F4Fi_er7b7piabiJPJbUK9y7yGaa-KHl",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/4.1 phòng thực chiến tháng 9 - 2026/2. [bổ trợ]_chữa bài tập - tư duy định lượng số 21": "1kGmJ8lN5QaLFSG5rSfM1AxzeMvvL5qgr",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/4.1 phòng thực chiến tháng 9 - 2026/3. [bổ trợ]_chữa bài tập - tư duy định lượng số 22": "1adTLnk1zGxwWvzU3g3acA4N9WiAZRamT",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/5. [bổ trợ]_chữa bài tập - tư duy định lượng số 11": "1driJ2VdfFEtQPZVM65V0iY3HriPkzy6b",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/6. [bổ trợ]_chữa bài tập - tư duy định lượng số 12": "1vF26632vVHAW7CkJXMNL0DSVImUdNq_w",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/7. [bổ trợ]_chữa bài tập - tư duy định lượng số 13": "1T_maIXnUK8n9MUjfIpQEmNO_E_BiqtuE",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/8. [bổ trợ]_chữa bài tập - tư duy định lượng số 14": "1yS2a3X7bXDWbhLtZPe-isu2jFUxWVskT",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/9. [bổ trợ]_chữa bài tập - tư duy định lượng số 15": "1Z2uIejL1H041Cj1EG6Ozce9-0Cvu8wEu",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/10. [bổ trợ]_chữa bài tập - tư duy định lượng số 16": "1m-tM9fz_ImZhU4pgImQz-HX2M7lUPyZz",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/11. [bổ trợ]_chữa bài tập - tư duy định lượng số 17": "1RPZnK1NfUCQ91HkqaNd44B9J_-L6xrgg",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/12. [bổ trợ]_chữa bài tập - tư duy định lượng số 18": "1sehAnWjy4g9q7HGrG4NOjQc_pORGmoH_",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/3.1 phòng thực chiến tháng 8 - 2026/13. [bổ trợ]_chữa bài tập - tư duy định lượng số 19": "1rpdYmoUdBaG-PLH3AfKWD-pUQ6A8k1eR",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/5.1 phòng thực chiến tháng 10 - 2026": "1wwg63hq4PrSA8l7-WDEc4HOgTu_NbH7b",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/5.1 phòng thực chiến tháng 10 - 2026/1. [bổ trợ]_chữa bài tập - tư duy định lượng số 23": "1x263QjXeAysJppmMtYbvLtTfOAKARqA2",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11": "1uoDJ-x8kJ6GkEYvs4St4vkkpLLYTTZNl",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/1. đại cương về kim loại": "1LoBuWiQeX66jaGHGLRDwNSurJjwzZMCB",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026": "1N42jOonRYgXm3TgrAcdJjeNU5Nd1sSru",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/1. phương pháp viết phương trình đường thẳng, mặt phẳng, mặt cầu": "1EF9iBEOK7fQ8Y1peAwUFZzh9Xbm_n2dw",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026": "1hOi13AOFfI9wDaW--NwCa324d4uDLCIo",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/1. quy luật dt mở rộng - tương tác - liên kết - hoán vị - lk giới tính": "1r2-f6byjBVqkh3lkYDQVkBomP9EjO22v",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/6. tháng 11 - 2026": "19sFadowUCHsZp02AX4Cu2jIg8QpqmTkA",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/6. tháng 11 - 2026/1. tổng luyện đề và chiến thuật làm bài": "1NSn0Ir-MszZZnn0IOGWlPy1WZUjV-nG4",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/6. tháng 11 - 2026": "1y2fd5aI_ID6fuPTuz3M7I8BwA3eWLDRq",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/6. tháng 11 - 2026/1. tổng ôn chiến thuật làm bài hsa & qda": "1Sj1YAm7aRMywz3lxH0SgNschLb7hJj8z",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026": "1TtDlcB8kjiw5SDImzcYEk6fC_M3MLGYo",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/1. từ trường - lực từ": "1HGQviMOslT2lJd4iQ7m3QoV0qtZKFSYM",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/2. các dạng câu hỏi về min - max và cực trị trong hình học oxyz": "1h0tqrQjlrl5d-MoeC2jFxbfC67OU4AtX",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/2. dt quần thể - dt người + luyện hsa tính xác suất": "1j3UzN4ZloURK-PT-7kab4imR2oWJNhVx",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/2. hiện tượng cảm ứng điện từ và ứng dụng": "1hUK0nDtHPPYm6T6oufW5HcViFZYrMLv7",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/2. kim loại nhóm ia, iia và hợp chất - nước cứng": "1uAJ-KsY5e-XfI54CXXKVFBL3-rYKMU7C",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/5.1 phòng thực chiến tháng 10 - 2026/3. [bổ trợ]_chữa bài tập - tư duy định lượng số 25": "1ro_yRhuIwHbICxkY4sTUX900ChuapH1W",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/3. các bài toán về thống kế lớp 10 - 11 - 12": "1wgOgUguQDOeLvrCKndrKa6sYCJXstPzZ",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/3. kim loại chuyển tiếp - phức chất - thực nghiệm định lượng": "1nywRbX2Ggr3R6zPJniXGE7wRITF0sT7C",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/3. ôn tập chủ đề nhiệt và khí lí tưởng": "1_S8YVS-5iPLoWfk1OqCuQ_QQyJXMEXWd",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/3.tiến hóa - bằng chứng - darwin - thuyết tổng hợp - hình thành loài": "1hVxQRWGOJvZszvziqNEbG4SE8BOwZhb4",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/4. các bài toán về logic điển hình cần biết": "1ThORkvjKvinHjoTD_QLJ_fNDYbHbdK-i",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/4. hạt nhân - phản ứng hạt nhân - phóng xạ": "1LKdszMjoY0_gxi7Gd4XXAybpyBBiuiaj",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/4. sinh thái i - môi trường - quần thể - quần xã": "1KxfcntwT9asrmbdqBtRc-EyhqeMpVWLX",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/4. tổng ôn hsa/qda - môn hóa học - v/5. tháng 10+11/4. tổng ôn về phương pháp, kĩ năng làm bài": "1dA174MyL2bER-tKtjVwD8aoo31feMQM_",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/3. tổng ôn hsa/qda - môn vật lí - v/5. tháng 10 - 2026/5. ôn tập chủ đề từ trường - vật lí hạt nhân": "1ARtrXPI5LP3Owh0RIDHuh8qpKklL0bix",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/5. tổng ôn hsa/qda - môn sinh học - v/5. tháng 10 - 2026/5. sinh thái ii - hệ sinh thái - dòng năng lượng - chu trình vật chất - bền vững": "1yaNps1NIrgFk5mWo5bxQn-a5gxAMYXsH",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/6. tháng 11 - 2026/5. xác suất có điều kiện": "1KJiU0JB_kbOo48me09poH5VZ5776zt16"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
