@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-27T23:58:02.642Z",
+  "updatedAt": "2026-11-28T23:29:29.720Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -170752,6 +170752,195 @@
       "dstFileId": "1sRZjAvQ_U84GY27mBXrSMSDP3oW6yvZi",
       "isUni": true,
       "syncedAt": "2026-11-27T23:56:38.484Z"
+    },
+    "12YSjco1857GExjql2N0spCSIv4lqT5xm": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 68. Phát triển bàn luận/Buổi 68. Phát triển bàn luận.pdf",
+      "normRelPath": "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 68. phát triển bàn luận/buổi 68. phát triển bàn luận.pdf",
+      "title": "UNI Buổi 68. Phát triển bàn luận.pdf",
+      "size": 5295937,
+      "dstFileId": "1DCK3yhINiSXwoCvRnW7DiEwWGTu8wHVJ",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:04:50.490Z"
+    },
+    "1P9T0JNA_GS6crzwvn8p8qB5Tfh6N5rrq": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/15. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)/ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-8.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/15. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)/ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-8.pdf",
+      "title": "UNI ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-8.pdf",
+      "size": 9113468,
+      "dstFileId": "1KKr7aAILXOU-hVG50DT76A2i5rdhaX9b",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:07:31.932Z"
+    },
+    "1xqqsj8aOUGN6Cf6ucxjyQ1RORfsCbdgC": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/16. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)/DA_Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8).pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/16. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)/da_thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8).pdf",
+      "title": "UNI DA_Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8).pdf",
+      "size": 17282913,
+      "dstFileId": "1LC1uuCAga_zwi9-uQsjCmcrEXn4chCnb",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:07:56.397Z"
+    },
+    "1gFOq6RC-gIvn4lxmmo23fJUGbUduDq_x": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/18. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)/DA_Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9).pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/18. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)/da_thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9).pdf",
+      "title": "UNI DA_Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9).pdf",
+      "size": 17426447,
+      "dstFileId": "1553BxHZMTrrm6x9D6_FAec_AIKP_N45i",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:08:37.471Z"
+    },
+    "1XqgewN2EPcO5_LWzAk49_WwOufGlAAX6": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/20. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10)/DA_Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10).pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/20. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)/da_thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10).pdf",
+      "title": "UNI DA_Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10).pdf",
+      "size": 17668781,
+      "dstFileId": "1k2i6fBhp0HZq1aBYxs2C3ggnl0ORAP5r",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:09:18.010Z"
+    },
+    "1zWrZnFi984tdVP2durtk62sOgin_iCe4": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/17. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)/ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-9.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/17. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)/ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-9.pdf",
+      "title": "UNI ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-9.pdf",
+      "size": 7724919,
+      "dstFileId": "105nE8UCZONjYmlX8TT9iXLMSEFlqPqVR",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:09:42.534Z"
+    },
+    "1_mMaGuLKDB2FOHB_8MPRd5d0rxaYFxGc": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/19. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10)/ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-10.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/19. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)/ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-10.pdf",
+      "title": "UNI ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-10.pdf",
+      "size": 9008233,
+      "dstFileId": "1t_jXVhR9sIdGvVOjG91NuVhtwALmNCu5",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:10:00.627Z"
+    },
+    "17WYnX0zqVFExoJjUBBoislGIEU-sILmV": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/16. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)/thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-8.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/16. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)/thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-8.pdf",
+      "title": "UNI thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-8.pdf",
+      "size": 16018062,
+      "dstFileId": "1LsqrlINkp7evrW3svvvGAhUGMPIQCers",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:10:28.477Z"
+    },
+    "1FslaHHZZzVwGnO792ESSKYSoJQ0D-PTQ": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/18. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)/thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-9-1.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/18. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)/thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-9-1.pdf",
+      "title": "UNI thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-9-1.pdf",
+      "size": 35274677,
+      "dstFileId": "1olCTp1_3sx8mBxJmmJ87w-TVfi1ILKvw",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:11:20.317Z"
+    },
+    "11_hWZtBC2EJv2w9f0dlOuwYW997YwVIw": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/20. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10)/thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-10.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/20. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)/thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-10.pdf",
+      "title": "UNI thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-10.pdf",
+      "size": 11319415,
+      "dstFileId": "1xVvHJRxtaM2ert9SkkuI7T2avCisTYam",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:11:41.111Z"
+    },
+    "1zy15LY4eeoKzlpLCEfuNUChn5IAIOZsb": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/10. Topic 10 Academic Misconduct/Topic 10 Academic Misconduct.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/10. topic 10 academic misconduct/topic 10 academic misconduct.pdf",
+      "title": "UNI Topic 10 Academic Misconduct.pdf",
+      "size": 5165404,
+      "dstFileId": "1tPP6g4UMqvj6E52Ghx8-WVmgPy-bLNER",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:11:50.640Z"
+    },
+    "17gcNpux65aRcLNUoRbOkwOuXfQ9-VrTN": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/16. Topic 16 Lifestyle & Wellbeing/Topic 16 Lifestyle & Wellbeing.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/16. topic 16 lifestyle & wellbeing/topic 16 lifestyle & wellbeing.pdf",
+      "title": "UNI Topic 16 Lifestyle & Wellbeing.pdf",
+      "size": 8028369,
+      "dstFileId": "1PSLp4-1jY4pICXJZ7f2kG8THLSWUs3l7",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:12:11.670Z"
+    },
+    "18R4A8fJV4_8w4CN75aUamcZ8Y3vBg1U5": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/17. Topic 17 AGENT OF WHOM/Topic 17 AGENT OF WHOM.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/17. topic 17 agent of whom/topic 17 agent of whom.pdf",
+      "title": "UNI Topic 17 AGENT OF WHOM.pdf",
+      "size": 9940521,
+      "dstFileId": "1tdyYUHGyczo3cpP7J9JW7a3XihLE7cyT",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:12:34.290Z"
+    },
+    "19-pGytiBJHn4PnW-7FwjeWrCygBuX7Ma": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/18. Topic 18 SUCCESS & LUCK/Topic 18 SUCCESS & LUCK.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/18. topic 18 success & luck/topic 18 success & luck.pdf",
+      "title": "UNI Topic 18 SUCCESS & LUCK.pdf",
+      "size": 10780473,
+      "dstFileId": "1SXwJGAJRZDUuKNOMjcYgVOpoHQx8x8J6",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:12:58.306Z"
+    },
+    "11hmr467IBL5RcIv4E6aGtoHhu_pc4gMR": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/19. Topic 19 Environmental Conservation & Biodiversity Loss/Topic 19 Environmental Conservation & Biodiversity Loss.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/19. topic 19 environmental conservation & biodiversity loss/topic 19 environmental conservation & biodiversity loss.pdf",
+      "title": "UNI Topic 19 Environmental Conservation & Biodiversity Loss.pdf",
+      "size": 9690610,
+      "dstFileId": "1VvshA3RWSgx2X6BSFShWhR0o_8-b_kNB",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:13:24.624Z"
+    },
+    "1283z4gMtMtwmexB3sw4SZYM0pqp_ZESc": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/20. Topic 20 Popping off/Topic 20 Popping off.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/20. topic 20 popping off/topic 20 popping off.pdf",
+      "title": "UNI Topic 20 Popping off.pdf",
+      "size": 9811429,
+      "dstFileId": "17eG-CkjBaefDQjgdIYPzaF0ce5SXUQ6k",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:13:48.634Z"
+    },
+    "1cJ-Zolw5BhPibJGfQ6IM9FpH4SVrJ8rE": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/16. Topic 16 Lifestyle & Wellbeing/Vocab_Topic 16 Lifestyle & Wellbeing.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/16. topic 16 lifestyle & wellbeing/vocab_topic 16 lifestyle & wellbeing.pdf",
+      "title": "UNI Vocab_Topic 16 Lifestyle & Wellbeing.pdf",
+      "size": 15178859,
+      "dstFileId": "1OxtefyX_-7DVJ1tv8BzsFdppwnmnj1en",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:14:14.138Z"
+    },
+    "1sfGjNx43HuHiwFBwNJHVZ8Y6SZpH5fr5": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/17. Topic 17 AGENT OF WHOM/Vocab_Topic 17 AGENT OF WHOM.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/17. topic 17 agent of whom/vocab_topic 17 agent of whom.pdf",
+      "title": "UNI Vocab_Topic 17 AGENT OF WHOM.pdf",
+      "size": 11632339,
+      "dstFileId": "1XMmybYgYoz-PFFWvXDUghPmhmnFKWh5b",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:14:34.881Z"
+    },
+    "1ywGg2ek49dPvEyb0b4D7sZ5Ic3ID60O-": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/18. Topic 18 SUCCESS & LUCK/Vocab_Topic 18 SUCCESS & LUCK.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/18. topic 18 success & luck/vocab_topic 18 success & luck.pdf",
+      "title": "UNI Vocab_Topic 18 SUCCESS & LUCK.pdf",
+      "size": 12082619,
+      "dstFileId": "1IwgL6ASpc4sknV0Ns-RfkU2l8gfhV-8M",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:14:58.982Z"
+    },
+    "1Uvo-Zloho-XWIsUsqpQX8T6y1gMzsxf4": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/19. Topic 19 Environmental Conservation & Biodiversity Loss/Vocab_Topic 19 Environmental Conservation & Biodiversity Loss.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/19. topic 19 environmental conservation & biodiversity loss/vocab_topic 19 environmental conservation & biodiversity loss.pdf",
+      "title": "UNI Vocab_Topic 19 Environmental Conservation & Biodiversity Loss.pdf",
+      "size": 23594362,
+      "dstFileId": "1WaPxXJ44SuhPcAPp2wzv4-Kr3CRkuJaU",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:15:39.376Z"
+    },
+    "1hwr-_oLj0WHOON1kTIfHQ-0xtlTnld2g": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/20. Topic 20 Popping off/Vocab_Topic 20 Popping off.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/20. topic 20 popping off/vocab_topic 20 popping off.pdf",
+      "title": "UNI Vocab_Topic 20 Popping off.pdf",
+      "size": 13268994,
+      "dstFileId": "1qWyshR3gWOMhe7gfEYopiDn9EvQTeqzz",
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:16:04.254Z"
     }
   },
   "syncedNormPaths": {
@@ -433371,6 +433560,174 @@
       "size": 3742038,
       "isUni": true,
       "syncedAt": "2026-11-27T23:56:38.484Z"
+    },
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 68. phát triển bàn luận/buổi 68. phát triển bàn luận.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 68. Phát triển bàn luận/UNI Buổi 68. Phát triển bàn luận.pdf",
+      "sourceFileId": "12YSjco1857GExjql2N0spCSIv4lqT5xm",
+      "dstFileId": "1DCK3yhINiSXwoCvRnW7DiEwWGTu8wHVJ",
+      "size": 5295937,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:04:50.490Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/15. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)/ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-8.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/15. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)/UNI ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-8.pdf",
+      "sourceFileId": "1P9T0JNA_GS6crzwvn8p8qB5Tfh6N5rrq",
+      "dstFileId": "1KKr7aAILXOU-hVG50DT76A2i5rdhaX9b",
+      "size": 9113468,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:07:31.932Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/16. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)/da_thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8).pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/16. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)/UNI DA_Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8).pdf",
+      "sourceFileId": "1xqqsj8aOUGN6Cf6ucxjyQ1RORfsCbdgC",
+      "dstFileId": "1LC1uuCAga_zwi9-uQsjCmcrEXn4chCnb",
+      "size": 17282913,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:07:56.397Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/18. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)/da_thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9).pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/18. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)/UNI DA_Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9).pdf",
+      "sourceFileId": "1gFOq6RC-gIvn4lxmmo23fJUGbUduDq_x",
+      "dstFileId": "1553BxHZMTrrm6x9D6_FAec_AIKP_N45i",
+      "size": 17426447,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:08:37.471Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/20. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)/da_thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10).pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/20. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10)/UNI DA_Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10).pdf",
+      "sourceFileId": "1XqgewN2EPcO5_LWzAk49_WwOufGlAAX6",
+      "dstFileId": "1k2i6fBhp0HZq1aBYxs2C3ggnl0ORAP5r",
+      "size": 17668781,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:09:18.010Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/17. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)/ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-9.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/17. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)/UNI ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-9.pdf",
+      "sourceFileId": "1zWrZnFi984tdVP2durtk62sOgin_iCe4",
+      "dstFileId": "105nE8UCZONjYmlX8TT9iXLMSEFlqPqVR",
+      "size": 7724919,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:09:42.534Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/19. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)/ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-10.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/19. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10)/UNI ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-10.pdf",
+      "sourceFileId": "1_mMaGuLKDB2FOHB_8MPRd5d0rxaYFxGc",
+      "dstFileId": "1t_jXVhR9sIdGvVOjG91NuVhtwALmNCu5",
+      "size": 9008233,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:10:00.627Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/16. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)/thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-8.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/16. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)/UNI thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-8.pdf",
+      "sourceFileId": "17WYnX0zqVFExoJjUBBoislGIEU-sILmV",
+      "dstFileId": "1LsqrlINkp7evrW3svvvGAhUGMPIQCers",
+      "size": 16018062,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:10:28.478Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/18. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)/thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-9-1.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/18. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)/UNI thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-9-1.pdf",
+      "sourceFileId": "1FslaHHZZzVwGnO792ESSKYSoJQ0D-PTQ",
+      "dstFileId": "1olCTp1_3sx8mBxJmmJ87w-TVfi1ILKvw",
+      "size": 35274677,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:11:20.317Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/20. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)/thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-10.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/20. Thi Online Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10)/UNI thi-online-ha-guc-cau-hoi-tu-cum-tu-van-dung-cao-buoi-10.pdf",
+      "sourceFileId": "11_hWZtBC2EJv2w9f0dlOuwYW997YwVIw",
+      "dstFileId": "1xVvHJRxtaM2ert9SkkuI7T2avCisTYam",
+      "size": 11319415,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:11:41.111Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/10. topic 10 academic misconduct/topic 10 academic misconduct.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/10. Topic 10 Academic Misconduct/UNI Topic 10 Academic Misconduct.pdf",
+      "sourceFileId": "1zy15LY4eeoKzlpLCEfuNUChn5IAIOZsb",
+      "dstFileId": "1tPP6g4UMqvj6E52Ghx8-WVmgPy-bLNER",
+      "size": 5165404,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:11:50.640Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/16. topic 16 lifestyle & wellbeing/topic 16 lifestyle & wellbeing.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/16. Topic 16 Lifestyle & Wellbeing/UNI Topic 16 Lifestyle & Wellbeing.pdf",
+      "sourceFileId": "17gcNpux65aRcLNUoRbOkwOuXfQ9-VrTN",
+      "dstFileId": "1PSLp4-1jY4pICXJZ7f2kG8THLSWUs3l7",
+      "size": 8028369,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:12:11.670Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/17. topic 17 agent of whom/topic 17 agent of whom.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/17. Topic 17 AGENT OF WHOM/UNI Topic 17 AGENT OF WHOM.pdf",
+      "sourceFileId": "18R4A8fJV4_8w4CN75aUamcZ8Y3vBg1U5",
+      "dstFileId": "1tdyYUHGyczo3cpP7J9JW7a3XihLE7cyT",
+      "size": 9940521,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:12:34.291Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/18. topic 18 success & luck/topic 18 success & luck.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/18. Topic 18 SUCCESS & LUCK/UNI Topic 18 SUCCESS & LUCK.pdf",
+      "sourceFileId": "19-pGytiBJHn4PnW-7FwjeWrCygBuX7Ma",
+      "dstFileId": "1SXwJGAJRZDUuKNOMjcYgVOpoHQx8x8J6",
+      "size": 10780473,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:12:58.307Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/19. topic 19 environmental conservation & biodiversity loss/topic 19 environmental conservation & biodiversity loss.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/19. Topic 19 Environmental Conservation & Biodiversity Loss/UNI Topic 19 Environmental Conservation & Biodiversity Loss.pdf",
+      "sourceFileId": "11hmr467IBL5RcIv4E6aGtoHhu_pc4gMR",
+      "dstFileId": "1VvshA3RWSgx2X6BSFShWhR0o_8-b_kNB",
+      "size": 9690610,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:13:24.624Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/20. topic 20 popping off/topic 20 popping off.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/20. Topic 20 Popping off/UNI Topic 20 Popping off.pdf",
+      "sourceFileId": "1283z4gMtMtwmexB3sw4SZYM0pqp_ZESc",
+      "dstFileId": "17eG-CkjBaefDQjgdIYPzaF0ce5SXUQ6k",
+      "size": 9811429,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:13:48.634Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/16. topic 16 lifestyle & wellbeing/vocab_topic 16 lifestyle & wellbeing.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/16. Topic 16 Lifestyle & Wellbeing/UNI Vocab_Topic 16 Lifestyle & Wellbeing.pdf",
+      "sourceFileId": "1cJ-Zolw5BhPibJGfQ6IM9FpH4SVrJ8rE",
+      "dstFileId": "1OxtefyX_-7DVJ1tv8BzsFdppwnmnj1en",
+      "size": 15178859,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:14:14.138Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/17. topic 17 agent of whom/vocab_topic 17 agent of whom.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/17. Topic 17 AGENT OF WHOM/UNI Vocab_Topic 17 AGENT OF WHOM.pdf",
+      "sourceFileId": "1sfGjNx43HuHiwFBwNJHVZ8Y6SZpH5fr5",
+      "dstFileId": "1XMmybYgYoz-PFFWvXDUghPmhmnFKWh5b",
+      "size": 11632339,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:14:34.881Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/18. topic 18 success & luck/vocab_topic 18 success & luck.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/18. Topic 18 SUCCESS & LUCK/UNI Vocab_Topic 18 SUCCESS & LUCK.pdf",
+      "sourceFileId": "1ywGg2ek49dPvEyb0b4D7sZ5Ic3ID60O-",
+      "dstFileId": "1IwgL6ASpc4sknV0Ns-RfkU2l8gfhV-8M",
+      "size": 12082619,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:14:58.982Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/19. topic 19 environmental conservation & biodiversity loss/vocab_topic 19 environmental conservation & biodiversity loss.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/19. Topic 19 Environmental Conservation & Biodiversity Loss/UNI Vocab_Topic 19 Environmental Conservation & Biodiversity Loss.pdf",
+      "sourceFileId": "1Uvo-Zloho-XWIsUsqpQX8T6y1gMzsxf4",
+      "dstFileId": "1WaPxXJ44SuhPcAPp2wzv4-Kr3CRkuJaU",
+      "size": 23594362,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:15:39.376Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/20. topic 20 popping off/vocab_topic 20 popping off.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/CHUYÊN MỤC ĐỌC BÁO/TẠP CHÍ - HIỂU VÀ VẬN DỤNG/20. Topic 20 Popping off/UNI Vocab_Topic 20 Popping off.pdf",
+      "sourceFileId": "1hwr-_oLj0WHOON1kTIfHQ-0xtlTnld2g",
+      "dstFileId": "1qWyshR3gWOMhe7gfEYopiDn9EvQTeqzz",
+      "size": 13268994,
+      "isUni": true,
+      "syncedAt": "2026-11-28T23:16:04.254Z"
     }
   },
   "dstFolderCache": {
@@ -448930,7 +449287,22 @@
     "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 10 lifelong learning/tài liệu": "1U0400_nD33zxTikTIhrn-AuZ2m4iywjt",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 8. dãy số, cấp số cộng, cấp số nhân/tài liệu": "140pmOjU3HpVv5Yze6wy1KL_TdtkBRUrL",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/3. di truyền học phân tử - tế bào/tài liệu": "1TXS9gEXxtVFHx5yyhlhQvS7LBA_CSR7z",
-    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/4. các quy luật di truyền - di truyền quần thể và người/tài liệu": "1J-0Vq67JklFLQHr-IkrbpInmRi4yUZ9l"
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/4. các quy luật di truyền - di truyền quần thể và người/tài liệu": "1J-0Vq67JklFLQHr-IkrbpInmRi4yUZ9l",
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 68. phát triển bàn luận": "19THccYZK--gMAM-nZevAe9X1qvN07SJ8",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/15. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)": "1XJJZ03idQHfheIvjLr1FxbsH6BxhR96b",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/16. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)": "1E89EvHVQnKLfanY7oPhcMC-sVYSl1mm1",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/18. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)": "1q27Q2rjGv9kR-QKKbXvmcyJ2u4yWz1jb",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/20. thi online hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)": "1OItpn6Ovy-E6P9UmK7xZBlR06d6nGeo8",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/17. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)": "1kHVykvQQks7Mhb7vbWlvqU3UxOJaMSbL",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/19. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)": "1Xlp5v8wd-ecw3Ax4Vq2HuQ1FPk5yOkLb",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/16. topic 16 lifestyle & wellbeing": "1-I7TEpT8WExvHcghGw2VOudHCwS6w8lE",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/17. topic 17 agent of whom": "1Vl_Yk6zRnAQeJKyV5ThiM0FTljTjov6d",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/18. topic 18 success & luck": "1Nzub_JogmNqr7pSYSmOKvdxJM5rRHe3-",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/19. topic 19 environmental conservation & biodiversity loss": "1GA7DBew0OOo4hdWVIX2lBuIRdXQS61qg",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/chuyên mục đọc báo/tạp chí - hiểu và vận dụng/20. topic 20 popping off": "1Z-AiBS1tT-2nuySCtx3GHc1L5VP2C3Fa",
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân": "1fuRm1nScYc67ugPFeEkTOjaAv6IezB3G",
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/1. bài 1. cấu tạo hạt nhân": "1KN0XCNPmMt6vdWhRU7CBzbGv-D9QQ4DP",
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/29. bài 21: thương mại và du lịch": "1k7FyfAc7fLxCa1jbnY660LAxLfxPaKMW"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {

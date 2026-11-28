@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T23:58:02.865Z",
+  "updatedAt": "2026-11-28T23:29:29.935Z",
   "syncedFileIds": {
     "1uPSv4e6so8n3mp5YeBt_H8wYfLvIr1xF": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN QUỐC CHÍ THAYCHI 2K9/1. KHÓA KIẾN THỨC NỀN TẢNG LỚP 12 - 2009/ÔN TẬP GIỮA HỌC KÌ I/6.ĐỀ THI GIỮA HỌC KÌ 1 - ĐỀ SỐ 6/CHỮA ĐỀ ÔN TẬP GIỮA HK1 SỐ 6.mp4",
@@ -178369,6 +178369,70 @@
       "size": 354788414,
       "dstFileId": "1n44P_P1XLHAzTj_qtTAxyGHec2oJhXb_",
       "syncedAt": "2026-11-27T23:55:16.538Z"
+    },
+    "1q8KC90NcyhaEohvUkl1e_tZ4y6_LUEU0": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 16 Luyện tập viết đoạn văn Nghị luận văn học (10 video)/16.5 Thực hành viết đoạn văn Nghị luận văn học số 7.mp4",
+      "normRelPath": "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 16 luyện tập viết đoạn văn nghị luận văn học (10 video)/16.5 thực hành viết đoạn văn nghị luận văn học số 7.mp4",
+      "title": "16.5 Thực hành viết đoạn văn Nghị luận văn học số 7.mp4",
+      "size": 668547891,
+      "dstFileId": "1ICY3k5ZOfNfI3-4vftYK_7JiYMQ9dXXd",
+      "syncedAt": "2026-11-28T23:03:34.619Z"
+    },
+    "1OJT-G30nyA0-b-_LUAcSPQ4XXMbUMzyT": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 68. Phát triển bàn luận/Buổi 68. Phát triển bàn luận.mp4",
+      "normRelPath": "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 68. phát triển bàn luận/buổi 68. phát triển bàn luận.mp4",
+      "title": "Buổi 68. Phát triển bàn luận.mp4",
+      "size": 955272240,
+      "dstFileId": "1TbJ9qOH_o5y_Id4dmt5T9agNiMCCn1TA",
+      "syncedAt": "2026-11-28T23:04:43.590Z"
+    },
+    "1nCShtmAU9dixx2lAga1XT8PPKfzwKBE_": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/15. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)/Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)^.mp4",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/15. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)/hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)^.mp4",
+      "title": "Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)^.mp4",
+      "size": 309438846,
+      "dstFileId": "1S74KgOdYxzSdGBsjTNBI8w6b-bQ0W2Oi",
+      "syncedAt": "2026-11-28T23:07:13.830Z"
+    },
+    "1RIUXxfZiU7u-r8X5ydFzS09nLyprKNyV": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/17. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)/Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)^.mp4",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/17. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)/hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)^.mp4",
+      "title": "Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)^.mp4",
+      "size": 310816853,
+      "dstFileId": "1mqhjiQGakdHD8y0JmlSbymLMGDYzIvDs",
+      "syncedAt": "2026-11-28T23:09:22.357Z"
+    },
+    "1U1vEmLaYsgrzebVfSj-Dt7ZFiDytm_S5": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/19. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10)/Hạ gục câu hỏi Từ - Cụm từ Vận dụng cao (Buổi 10)^.mp4",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/19. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)/hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)^.mp4",
+      "title": "Hạ gục câu hỏi Từ - Cụm từ Vận dụng cao (Buổi 10)^.mp4",
+      "size": 294840579,
+      "dstFileId": "1FO_7bgD86CSZpJgQUS0FDWZ66IC8K_7k",
+      "syncedAt": "2026-11-28T23:09:26.658Z"
+    },
+    "1c8Y8LGJa-9-L9tA6Kgnyd9iiuSOKcbwK": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/1. Bài 1. Cấu tạo hạt nhân/Bài 1. Cấu tạo Hạt nhân.mp4",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/1. bài 1. cấu tạo hạt nhân/bài 1. cấu tạo hạt nhân.mp4",
+      "title": "Bài 1. Cấu tạo Hạt nhân.mp4",
+      "size": 432884668,
+      "dstFileId": "1ZSZDWqlqPUwRu1oQqRRfaBtPqptDRq6d",
+      "syncedAt": "2026-11-28T23:18:29.364Z"
+    },
+    "1JH7jPQrFtMpMTFvG2ZqLRX1GD2mdlYCf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/29. BÀI 21: THƯƠNG MẠI VÀ DU LỊCH/BÀI 21 THƯƠNG MẠI VÀ DU LỊCH.mp4",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/29. bài 21: thương mại và du lịch/bài 21 thương mại và du lịch.mp4",
+      "title": "BÀI 21 THƯƠNG MẠI VÀ DU LỊCH.mp4",
+      "size": 313532529,
+      "dstFileId": "1PFir4mHlrlm5oCw54M6HQGTnZwScBqrK",
+      "syncedAt": "2026-11-28T23:23:05.114Z"
+    },
+    "1ChSnw7apAELdPncZuwa342ykc1tVX1ev": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/28. BÀI 19 + BÀI 20: NGÀNH DỊCH VỤ - GIAO THÔNG VẬN TẢI VÀ BƯU CHÍNH VIỄN THÔNG/Video chữa BT 19 20.mp4",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/28. bài 19 + bài 20: ngành dịch vụ - giao thông vận tải và bưu chính viễn thông/video chữa bt 19 20.mp4",
+      "title": "Video chữa BT 19 20.mp4",
+      "size": 380586949,
+      "dstFileId": "1PZXsFueizUWYvNAcEMj3pveJcPn4Rios",
+      "syncedAt": "2026-11-28T23:23:36.900Z"
     }
   },
   "syncedNormPaths": {
@@ -378263,6 +378327,62 @@
       "dstFileId": "1n44P_P1XLHAzTj_qtTAxyGHec2oJhXb_",
       "size": 354788414,
       "syncedAt": "2026-11-27T23:55:16.538Z"
+    },
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 16 luyện tập viết đoạn văn nghị luận văn học (10 video)/16.5 thực hành viết đoạn văn nghị luận văn học số 7.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 16 Luyện tập viết đoạn văn Nghị luận văn học (10 video)/16.5 Thực hành viết đoạn văn Nghị luận văn học số 7.mp4",
+      "sourceFileId": "1q8KC90NcyhaEohvUkl1e_tZ4y6_LUEU0",
+      "dstFileId": "1ICY3k5ZOfNfI3-4vftYK_7JiYMQ9dXXd",
+      "size": 668547891,
+      "syncedAt": "2026-11-28T23:03:34.619Z"
+    },
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 68. phát triển bàn luận/buổi 68. phát triển bàn luận.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 68. Phát triển bàn luận/Buổi 68. Phát triển bàn luận.mp4",
+      "sourceFileId": "1OJT-G30nyA0-b-_LUAcSPQ4XXMbUMzyT",
+      "dstFileId": "1TbJ9qOH_o5y_Id4dmt5T9agNiMCCn1TA",
+      "size": 955272240,
+      "syncedAt": "2026-11-28T23:04:43.590Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/15. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)/hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 8)^.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/15. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)/Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 8)^.mp4",
+      "sourceFileId": "1nCShtmAU9dixx2lAga1XT8PPKfzwKBE_",
+      "dstFileId": "1S74KgOdYxzSdGBsjTNBI8w6b-bQ0W2Oi",
+      "size": 309438846,
+      "syncedAt": "2026-11-28T23:07:13.830Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/17. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)/hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 9)^.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/17. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)/Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 9)^.mp4",
+      "sourceFileId": "1RIUXxfZiU7u-r8X5ydFzS09nLyprKNyV",
+      "dstFileId": "1mqhjiQGakdHD8y0JmlSbymLMGDYzIvDs",
+      "size": 310816853,
+      "syncedAt": "2026-11-28T23:09:22.357Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/1. plus 1: luyện đọc điền và đọc hiểu chuyên sâu (2027)/03. chuyên đề 3: từ và cụm từ vận dụng cao/19. hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)/hạ gục câu hỏi từ - cụm từ vận dụng cao (buổi 10)^.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/1. PLUS 1: LUYỆN ĐỌC ĐIỀN VÀ ĐỌC HIỂU CHUYÊN SÂU (2027)/03. CHUYÊN ĐỀ 3: TỪ VÀ CỤM TỪ VẬN DỤNG CAO/19. Hạ gục câu hỏi Từ - Cụm từ vận dụng cao (Buổi 10)/Hạ gục câu hỏi Từ - Cụm từ Vận dụng cao (Buổi 10)^.mp4",
+      "sourceFileId": "1U1vEmLaYsgrzebVfSj-Dt7ZFiDytm_S5",
+      "dstFileId": "1FO_7bgD86CSZpJgQUS0FDWZ66IC8K_7k",
+      "size": 294840579,
+      "syncedAt": "2026-11-28T23:09:26.658Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/1. bài 1. cấu tạo hạt nhân/bài 1. cấu tạo hạt nhân.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/1. Bài 1. Cấu tạo hạt nhân/Bài 1. Cấu tạo Hạt nhân.mp4",
+      "sourceFileId": "1c8Y8LGJa-9-L9tA6Kgnyd9iiuSOKcbwK",
+      "dstFileId": "1ZSZDWqlqPUwRu1oQqRRfaBtPqptDRq6d",
+      "size": 432884668,
+      "syncedAt": "2026-11-28T23:18:29.365Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/29. bài 21: thương mại và du lịch/bài 21 thương mại và du lịch.mp4": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/29. BÀI 21: THƯƠNG MẠI VÀ DU LỊCH/BÀI 21 THƯƠNG MẠI VÀ DU LỊCH.mp4",
+      "sourceFileId": "1JH7jPQrFtMpMTFvG2ZqLRX1GD2mdlYCf",
+      "dstFileId": "1PFir4mHlrlm5oCw54M6HQGTnZwScBqrK",
+      "size": 313532529,
+      "syncedAt": "2026-11-28T23:23:05.114Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/28. bài 19 + bài 20: ngành dịch vụ - giao thông vận tải và bưu chính viễn thông/video chữa bt 19 20.mp4": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/28. BÀI 19 + BÀI 20: NGÀNH DỊCH VỤ - GIAO THÔNG VẬN TẢI VÀ BƯU CHÍNH VIỄN THÔNG/Video chữa BT 19 20.mp4",
+      "sourceFileId": "1ChSnw7apAELdPncZuwa342ykc1tVX1ev",
+      "dstFileId": "1PZXsFueizUWYvNAcEMj3pveJcPn4Rios",
+      "size": 380586949,
+      "syncedAt": "2026-11-28T23:23:36.900Z"
     }
   }
 }
