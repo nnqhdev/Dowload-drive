@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T05:12:43.754Z",
+  "updatedAt": "2026-12-02T23:33:17.054Z",
   "syncedFileIds": {
     "1uPSv4e6so8n3mp5YeBt_H8wYfLvIr1xF": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN QUỐC CHÍ THAYCHI 2K9/1. KHÓA KIẾN THỨC NỀN TẢNG LỚP 12 - 2009/ÔN TẬP GIỮA HỌC KÌ I/6.ĐỀ THI GIỮA HỌC KÌ 1 - ĐỀ SỐ 6/CHỮA ĐỀ ÔN TẬP GIỮA HK1 SỐ 6.mp4",
@@ -182697,6 +182697,86 @@
       "size": 271023115,
       "dstFileId": "1DL0iZhmSlzf9SbCpPs-NZ_mst3PYZ6N0",
       "syncedAt": "2026-12-02T05:08:47.984Z"
+    },
+    "1sDhTfqfIvtpsvXMexOPVy28jTOYfrFrT": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/19. Theme 15. Các mô hình cực trị Oxyz – nền tảng toán thực tế vận dụng cao - Buổi 1/Theme 15. Các mô hình cực trị Oxyz – nền tảng toán thực tế vận dụng cao - Buổi 1.mp4",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/19. theme 15. các mô hình cực trị oxyz – nền tảng toán thực tế vận dụng cao - buổi 1/theme 15. các mô hình cực trị oxyz – nền tảng toán thực tế vận dụng cao - buổi 1.mp4",
+      "title": "Theme 15. Các mô hình cực trị Oxyz – nền tảng toán thực tế vận dụng cao - Buổi 1.mp4",
+      "size": 1059143496,
+      "dstFileId": "1UQ6xEcmjS6kocodgf014xEWC22_trzxk",
+      "syncedAt": "2026-12-02T23:02:18.879Z"
+    },
+    "1bQZ3Ic17RkCUKBqZHMCoMLc1gAQp2fzU": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/20. Theme 15. Các mô hình cực trị Oxyz – nền tảng toán thực tế vận dụng cao - Buổi 2/Theme 15. Các mô hình cực trị Oxyz – nền tảng toán thực tế vận dụng cao - Buổi 2.mp4",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/20. theme 15. các mô hình cực trị oxyz – nền tảng toán thực tế vận dụng cao - buổi 2/theme 15. các mô hình cực trị oxyz – nền tảng toán thực tế vận dụng cao - buổi 2.mp4",
+      "title": "Theme 15. Các mô hình cực trị Oxyz – nền tảng toán thực tế vận dụng cao - Buổi 2.mp4",
+      "size": 670582088,
+      "dstFileId": "1vWsiw76NtL-jlGi-QGooaS6A3aertmcI",
+      "syncedAt": "2026-12-02T23:02:21.131Z"
+    },
+    "18_yfLPrkMjZO4BCy15ifV3f21BN5IJJU": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 69. Luyện tập bài văn Nghị luận xã hội (Buổi 3)/Buổi 69. Luyện tập bài văn Nghị luận xã hội.mp4",
+      "normRelPath": "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 69. luyện tập bài văn nghị luận xã hội (buổi 3)/buổi 69. luyện tập bài văn nghị luận xã hội.mp4",
+      "title": "Buổi 69. Luyện tập bài văn Nghị luận xã hội.mp4",
+      "size": 786126129,
+      "dstFileId": "1tCKazPWpQdsdLbAFjVha4joJBdDEWXyB",
+      "syncedAt": "2026-12-02T23:05:43.698Z"
+    },
+    "1zceW-AgBojg2ZdBPYvyRgbzn1biSXsRO": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 71. Phát triển tư duy bàn luận/Buổi 71. Phát triển tư duy bàn luận.mp4",
+      "normRelPath": "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 71. phát triển tư duy bàn luận/buổi 71. phát triển tư duy bàn luận.mp4",
+      "title": "Buổi 71. Phát triển tư duy bàn luận.mp4",
+      "size": 508945498,
+      "dstFileId": "1HAtCPVsCa2MqA17kpV0eq0yLHlv1gxU3",
+      "syncedAt": "2026-12-02T23:06:36.478Z"
+    },
+    "1dQbhSYHcRiXD0UG9ltQ_CMOiAEgXuclH": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Văn 2K9 - PMN/61. nâng tầm diễn đạt B3/nâng tầm diễn đạt B3.mp4",
+      "normRelPath": "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/2. live c - luyện thi chuyên đề - văn 2k9 - pmn/61. nâng tầm diễn đạt b3/nâng tầm diễn đạt b3.mp4",
+      "title": "nâng tầm diễn đạt B3.mp4",
+      "size": 1282536954,
+      "dstFileId": "1x4bazOFQMxqie_aTdvPxscD5rcjMakxq",
+      "syncedAt": "2026-12-02T23:08:27.959Z"
+    },
+    "1F_U-TIZT7mVvZcu4izoo7Dg1p2FUzwgY": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/2. CHƯƠNG 2: KHÍ LÍ TƯỞNG/8. Bài 5. Định luật Charles/Bài 5- Định luật Charles.mp4",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/2. chương 2: khí lí tưởng/8. bài 5. định luật charles/bài 5- định luật charles.mp4",
+      "title": "Bài 5- Định luật Charles.mp4",
+      "size": 360199521,
+      "dstFileId": "1nBPpyyfZEvTrwa_Fw47yD53y_M5nXMCa",
+      "syncedAt": "2026-12-02T23:14:06.775Z"
+    },
+    "1eFS4q7G3KB9KjP7UZWEo1nxRUW7v38Y6": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/Bài 2. Năng lượng liên kết/Bài 2. Năng lượng liên kết.mp4",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/bài 2. năng lượng liên kết/bài 2. năng lượng liên kết.mp4",
+      "title": "Bài 2. Năng lượng liên kết.mp4",
+      "size": 396197909,
+      "dstFileId": "1FVn9EuXtQu5j1i9UKYWGcCs15Fpc-Ltd",
+      "syncedAt": "2026-12-02T23:14:44.386Z"
+    },
+    "1j6qD5F86pN5uxOr89zWxG-8uFvT02cXk": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 7 - [SÁCH] - 14 NGÀY CHINH PHỤC NGUYÊN TỐ NHÓM IA & IIA/LIVE 3 - LÝ THUYẾT ĐƠN CHẤT KIM LOẠI NHÓM IIA/2. LIVE 32.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 7 - [sách] - 14 ngày chinh phục nguyên tố nhóm ia & iia/live 3 - lý thuyết đơn chất kim loại nhóm iia/2. live 32.mp4",
+      "title": "2. LIVE 32.mp4",
+      "size": 264583868,
+      "dstFileId": "1Q_pfq8isXcZer6OHiKlWQD28YLm8eIws",
+      "syncedAt": "2026-12-02T23:22:21.023Z"
+    },
+    "1IA4ozoZ09fn20gSJvN0wcHm9V7Llz6nd": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 7 - [SÁCH] - 14 NGÀY CHINH PHỤC NGUYÊN TỐ NHÓM IA & IIA/LIVE 4 - LÝ THUYẾT HỢP CHẤT KIM LOẠI NHÓM IIA/3. LIVE 42.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 7 - [sách] - 14 ngày chinh phục nguyên tố nhóm ia & iia/live 4 - lý thuyết hợp chất kim loại nhóm iia/3. live 42.mp4",
+      "title": "3. LIVE 42.mp4",
+      "size": 709084676,
+      "dstFileId": "1BrzBgParE3F4bXlOs4t1qESoKN6rzWX3",
+      "syncedAt": "2026-12-02T23:22:22.817Z"
+    },
+    "1CffZoIF24ZmQXaDpYl7i9wH-AQTI7gnj": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 5. ĐƯỜNG TIỆM CẬN CỦA ĐỒ THỊ HÀM SỐ/Chuyên đề 5 đường tiệm cận của đồ thị hàm số buổi 2 - đề luyện tập số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 5. đường tiệm cận của đồ thị hàm số/chuyên đề 5 đường tiệm cận của đồ thị hàm số buổi 2 - đề luyện tập số 1.mp4",
+      "title": "Chuyên đề 5 đường tiệm cận của đồ thị hàm số buổi 2 - đề luyện tập số 1.mp4",
+      "size": 923686363,
+      "dstFileId": "1fBEyFNf2a92Vt0gwhtl1viK6v4B_qiRn",
+      "syncedAt": "2026-12-02T23:26:36.189Z"
     }
   },
   "syncedNormPaths": {
@@ -387022,6 +387102,76 @@
       "dstFileId": "1DL0iZhmSlzf9SbCpPs-NZ_mst3PYZ6N0",
       "size": 271023115,
       "syncedAt": "2026-12-02T05:08:47.985Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/19. theme 15. các mô hình cực trị oxyz – nền tảng toán thực tế vận dụng cao - buổi 1/theme 15. các mô hình cực trị oxyz – nền tảng toán thực tế vận dụng cao - buổi 1.mp4": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/19. Theme 15. Các mô hình cực trị Oxyz – nền tảng toán thực tế vận dụng cao - Buổi 1/Theme 15. Các mô hình cực trị Oxyz – nền tảng toán thực tế vận dụng cao - Buổi 1.mp4",
+      "sourceFileId": "1sDhTfqfIvtpsvXMexOPVy28jTOYfrFrT",
+      "dstFileId": "1UQ6xEcmjS6kocodgf014xEWC22_trzxk",
+      "size": 1059143496,
+      "syncedAt": "2026-12-02T23:02:18.879Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/20. theme 15. các mô hình cực trị oxyz – nền tảng toán thực tế vận dụng cao - buổi 2/theme 15. các mô hình cực trị oxyz – nền tảng toán thực tế vận dụng cao - buổi 2.mp4": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/20. Theme 15. Các mô hình cực trị Oxyz – nền tảng toán thực tế vận dụng cao - Buổi 2/Theme 15. Các mô hình cực trị Oxyz – nền tảng toán thực tế vận dụng cao - Buổi 2.mp4",
+      "sourceFileId": "1bQZ3Ic17RkCUKBqZHMCoMLc1gAQp2fzU",
+      "dstFileId": "1vWsiw76NtL-jlGi-QGooaS6A3aertmcI",
+      "size": 670582088,
+      "syncedAt": "2026-12-02T23:02:21.131Z"
+    },
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 69. luyện tập bài văn nghị luận xã hội (buổi 3)/buổi 69. luyện tập bài văn nghị luận xã hội.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 69. Luyện tập bài văn Nghị luận xã hội (Buổi 3)/Buổi 69. Luyện tập bài văn Nghị luận xã hội.mp4",
+      "sourceFileId": "18_yfLPrkMjZO4BCy15ifV3f21BN5IJJU",
+      "dstFileId": "1tCKazPWpQdsdLbAFjVha4joJBdDEWXyB",
+      "size": 786126129,
+      "syncedAt": "2026-12-02T23:05:43.698Z"
+    },
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 71. phát triển tư duy bàn luận/buổi 71. phát triển tư duy bàn luận.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 71. Phát triển tư duy bàn luận/Buổi 71. Phát triển tư duy bàn luận.mp4",
+      "sourceFileId": "1zceW-AgBojg2ZdBPYvyRgbzn1biSXsRO",
+      "dstFileId": "1HAtCPVsCa2MqA17kpV0eq0yLHlv1gxU3",
+      "size": 508945498,
+      "syncedAt": "2026-12-02T23:06:36.478Z"
+    },
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/2. live c - luyện thi chuyên đề - văn 2k9 - pmn/61. nâng tầm diễn đạt b3/nâng tầm diễn đạt b3.mp4": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Văn 2K9 - PMN/61. nâng tầm diễn đạt B3/nâng tầm diễn đạt B3.mp4",
+      "sourceFileId": "1dQbhSYHcRiXD0UG9ltQ_CMOiAEgXuclH",
+      "dstFileId": "1x4bazOFQMxqie_aTdvPxscD5rcjMakxq",
+      "size": 1282536954,
+      "syncedAt": "2026-12-02T23:08:27.959Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/2. chương 2: khí lí tưởng/8. bài 5. định luật charles/bài 5- định luật charles.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/2. CHƯƠNG 2: KHÍ LÍ TƯỞNG/8. Bài 5. Định luật Charles/Bài 5- Định luật Charles.mp4",
+      "sourceFileId": "1F_U-TIZT7mVvZcu4izoo7Dg1p2FUzwgY",
+      "dstFileId": "1nBPpyyfZEvTrwa_Fw47yD53y_M5nXMCa",
+      "size": 360199521,
+      "syncedAt": "2026-12-02T23:14:06.775Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/bài 2. năng lượng liên kết/bài 2. năng lượng liên kết.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/Bài 2. Năng lượng liên kết/Bài 2. Năng lượng liên kết.mp4",
+      "sourceFileId": "1eFS4q7G3KB9KjP7UZWEo1nxRUW7v38Y6",
+      "dstFileId": "1FVn9EuXtQu5j1i9UKYWGcCs15Fpc-Ltd",
+      "size": 396197909,
+      "syncedAt": "2026-12-02T23:14:44.387Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 7 - [sách] - 14 ngày chinh phục nguyên tố nhóm ia & iia/live 3 - lý thuyết đơn chất kim loại nhóm iia/2. live 32.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 7 - [SÁCH] - 14 NGÀY CHINH PHỤC NGUYÊN TỐ NHÓM IA & IIA/LIVE 3 - LÝ THUYẾT ĐƠN CHẤT KIM LOẠI NHÓM IIA/2. LIVE 32.mp4",
+      "sourceFileId": "1j6qD5F86pN5uxOr89zWxG-8uFvT02cXk",
+      "dstFileId": "1Q_pfq8isXcZer6OHiKlWQD28YLm8eIws",
+      "size": 264583868,
+      "syncedAt": "2026-12-02T23:22:21.023Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 7 - [sách] - 14 ngày chinh phục nguyên tố nhóm ia & iia/live 4 - lý thuyết hợp chất kim loại nhóm iia/3. live 42.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 7 - [SÁCH] - 14 NGÀY CHINH PHỤC NGUYÊN TỐ NHÓM IA & IIA/LIVE 4 - LÝ THUYẾT HỢP CHẤT KIM LOẠI NHÓM IIA/3. LIVE 42.mp4",
+      "sourceFileId": "1IA4ozoZ09fn20gSJvN0wcHm9V7Llz6nd",
+      "dstFileId": "1BrzBgParE3F4bXlOs4t1qESoKN6rzWX3",
+      "size": 709084676,
+      "syncedAt": "2026-12-02T23:22:22.817Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 5. đường tiệm cận của đồ thị hàm số/chuyên đề 5 đường tiệm cận của đồ thị hàm số buổi 2 - đề luyện tập số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 5. ĐƯỜNG TIỆM CẬN CỦA ĐỒ THỊ HÀM SỐ/Chuyên đề 5 đường tiệm cận của đồ thị hàm số buổi 2 - đề luyện tập số 1.mp4",
+      "sourceFileId": "1CffZoIF24ZmQXaDpYl7i9wH-AQTI7gnj",
+      "dstFileId": "1fBEyFNf2a92Vt0gwhtl1viK6v4B_qiRn",
+      "size": 923686363,
+      "syncedAt": "2026-12-02T23:26:36.189Z"
     }
   }
 }

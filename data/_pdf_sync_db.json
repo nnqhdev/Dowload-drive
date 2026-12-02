@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T05:12:43.483Z",
+  "updatedAt": "2026-12-02T23:33:16.781Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -175504,6 +175504,42 @@
       "dstFileId": "1eAsOs-Np9xw-mpQjLv1HJdF0z3bB1xfK",
       "isUni": true,
       "syncedAt": "2026-12-02T05:11:06.614Z"
+    },
+    "1N1CKH28ANV3wqQslXpO15L1Z2-_GXY9D": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 71. Phát triển tư duy bàn luận/Buổi 71. Phát triển bàn luận và tư duy xử lý đề.pdf",
+      "normRelPath": "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 71. phát triển tư duy bàn luận/buổi 71. phát triển bàn luận và tư duy xử lý đề.pdf",
+      "title": "UNI Buổi 71. Phát triển bàn luận và tư duy xử lý đề.pdf",
+      "size": 5145893,
+      "dstFileId": "1Bf-mCdj9amemHXZSl0I-2LmmKZaNvXY2",
+      "isUni": true,
+      "syncedAt": "2026-12-02T23:05:51.451Z"
+    },
+    "1hyNaDqOxdgVtutMR8M9kFBwvl24BA1NA": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/1. Cuộc chiến số 1 ( đề số 1 sách 50 đề thi thử )/Bộ 50 đề thi minh họa môn ngữ văn 12.pdf",
+      "normRelPath": "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/1. cuộc chiến số 1 ( đề số 1 sách 50 đề thi thử )/bộ 50 đề thi minh họa môn ngữ văn 12.pdf",
+      "title": "UNI Bộ 50 đề thi minh họa môn ngữ văn 12.pdf",
+      "size": 9794871,
+      "dstFileId": "1ayIA7KRrMjOR2pQirFYPcWJOOYJ4xRKZ",
+      "isUni": true,
+      "syncedAt": "2026-12-02T23:07:04.558Z"
+    },
+    "1AHCw5pMl_Y8EN7016-O_GUXeeAOHBJgI": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/1. Bài 1. Cấu tạo hạt nhân/Tập 4. Hạt nhân.pdf",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/1. bài 1. cấu tạo hạt nhân/tập 4. hạt nhân.pdf",
+      "title": "UNI Tập 4. Hạt nhân.pdf",
+      "size": 1026652,
+      "dstFileId": "1GH-s_0YXham6T9TvJmUwxEzfPXYlXhUO",
+      "isUni": true,
+      "syncedAt": "2026-12-02T23:13:32.126Z"
+    },
+    "1n9gsSZ977a7TETqOXZ94IunxmcrdtZt4": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/Bài 2. Năng lượng liên kết/T4.pdf",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/bài 2. năng lượng liên kết/t4.pdf",
+      "title": "UNI T4.pdf",
+      "size": 674540,
+      "dstFileId": "1V8AoDQwCxDqiga5t4T9pmC-yoBEK03_j",
+      "isUni": true,
+      "syncedAt": "2026-12-02T23:14:51.014Z"
     }
   },
   "syncedNormPaths": {
@@ -446507,6 +446543,38 @@
       "size": 15814060,
       "isUni": true,
       "syncedAt": "2026-12-02T05:11:06.615Z"
+    },
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 71. phát triển tư duy bàn luận/buổi 71. phát triển bàn luận và tư duy xử lý đề.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 71. Phát triển tư duy bàn luận/UNI Buổi 71. Phát triển bàn luận và tư duy xử lý đề.pdf",
+      "sourceFileId": "1N1CKH28ANV3wqQslXpO15L1Z2-_GXY9D",
+      "dstFileId": "1Bf-mCdj9amemHXZSl0I-2LmmKZaNvXY2",
+      "size": 5145893,
+      "isUni": true,
+      "syncedAt": "2026-12-02T23:05:51.451Z"
+    },
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/1. cuộc chiến số 1 ( đề số 1 sách 50 đề thi thử )/bộ 50 đề thi minh họa môn ngữ văn 12.pdf": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/1. Cuộc chiến số 1 ( đề số 1 sách 50 đề thi thử )/UNI Bộ 50 đề thi minh họa môn ngữ văn 12.pdf",
+      "sourceFileId": "1hyNaDqOxdgVtutMR8M9kFBwvl24BA1NA",
+      "dstFileId": "1ayIA7KRrMjOR2pQirFYPcWJOOYJ4xRKZ",
+      "size": 9794871,
+      "isUni": true,
+      "syncedAt": "2026-12-02T23:07:04.558Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/1. bài 1. cấu tạo hạt nhân/tập 4. hạt nhân.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/1. Bài 1. Cấu tạo hạt nhân/UNI Tập 4. Hạt nhân.pdf",
+      "sourceFileId": "1AHCw5pMl_Y8EN7016-O_GUXeeAOHBJgI",
+      "dstFileId": "1GH-s_0YXham6T9TvJmUwxEzfPXYlXhUO",
+      "size": 1026652,
+      "isUni": true,
+      "syncedAt": "2026-12-02T23:13:32.126Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/bài 2. năng lượng liên kết/t4.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/Bài 2. Năng lượng liên kết/UNI T4.pdf",
+      "sourceFileId": "1n9gsSZ977a7TETqOXZ94IunxmcrdtZt4",
+      "dstFileId": "1V8AoDQwCxDqiga5t4T9pmC-yoBEK03_j",
+      "size": 674540,
+      "isUni": true,
+      "syncedAt": "2026-12-02T23:14:51.014Z"
     }
   },
   "dstFolderCache": {
@@ -462484,7 +462552,12 @@
     "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học": "1kEkyN30ouwYa5lNTEZpXy8NWNEGawlKQ",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 4. giải bài toán bằng cách lập phương trình - hệ phương trình/tài liệu": "1H0g0aig5eZd3OntJUMu_1rPUCcSD5H5m",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 6. đường thẳng, đường tròn trong hệ tọa độ oxy/tài liệu": "1BwsXkSf2jqqsKIU6tipSrwqrFePEAMd_",
-    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học/tài liệu": "1X9O8qDkLYLFlxRQmRVwHUITVU-ImDOII"
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học/tài liệu": "1X9O8qDkLYLFlxRQmRVwHUITVU-ImDOII",
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 69. luyện tập bài văn nghị luận xã hội (buổi 3)": "1_Ulx9dtbDvwZRp5mGz3W6fidphQB4ZpM",
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 71. phát triển tư duy bàn luận": "1g1O-TESzM6RcdycovTBh6KPSD5hIPess",
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/1. cuộc chiến số 1 ( đề số 1 sách 50 đề thi thử )": "1q4tGkaleAGWXt6bVi9z4qC9ow1VHaXBl",
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/2. live c - luyện thi chuyên đề - văn 2k9 - pmn/61. nâng tầm diễn đạt b3": "12GmHF5rDaC2R8ZYMrqzeEJcBh-EaW5Es",
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/bài 2. năng lượng liên kết": "10RaFlZJdJFL6rsLSDL92MPJ0PCtR62QO"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
