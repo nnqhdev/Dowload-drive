@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T00:30:52.026Z",
+  "updatedAt": "2026-12-02T05:12:43.754Z",
   "syncedFileIds": {
     "1uPSv4e6so8n3mp5YeBt_H8wYfLvIr1xF": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN QUỐC CHÍ THAYCHI 2K9/1. KHÓA KIẾN THỨC NỀN TẢNG LỚP 12 - 2009/ÔN TẬP GIỮA HỌC KÌ I/6.ĐỀ THI GIỮA HỌC KÌ 1 - ĐỀ SỐ 6/CHỮA ĐỀ ÔN TẬP GIỮA HK1 SỐ 6.mp4",
@@ -182313,6 +182313,390 @@
       "size": 177820970,
       "dstFileId": "1wBHe_nRROj8soERSDgkF6Vw300bXx1f6",
       "syncedAt": "2026-12-01T00:27:37.370Z"
+    },
+    "1FU9tmXi24PbGQst06dErx-HgDxjgG-oj": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/(Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng/Ôn Tập NH TP _ Ứng dụng.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng/ôn tập nh tp _ ứng dụng.mp4",
+      "title": "Ôn Tập NH TP _ Ứng dụng.mp4",
+      "size": 401059427,
+      "dstFileId": "1aJECiL71dMd2bhqPVDEhEx09pDENdmSu",
+      "syncedAt": "2026-12-01T23:03:47.937Z"
+    },
+    "1luWfax0ublTgJcgoHurc403cxHSZmkKg": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Ứng dụng tích phân tính thể tích - ok.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/ứng dụng tích phân tính thể tích - ok.mp4",
+      "title": "Ứng dụng tích phân tính thể tích - ok.mp4",
+      "size": 469446387,
+      "dstFileId": "1oMxVXshFh02u0oQv3b4vEtV-G7oq0Ofp",
+      "syncedAt": "2026-12-01T23:06:19.082Z"
+    },
+    "17VP41KIQPBvkO4P01HwyxA7H9bWjnKEl": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/(Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng/Test 6 - Ôn tập Nguyên Hàm, Tích Phân & Ứng Dụng/Bài 3.3 BTVN - Ôn Tập Nguyên hàm tích phân _ ứng dụng.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng/test 6 - ôn tập nguyên hàm, tích phân & ứng dụng/bài 3.3 btvn - ôn tập nguyên hàm tích phân _ ứng dụng.mp4",
+      "title": "Bài 3.3 BTVN - Ôn Tập Nguyên hàm tích phân _ ứng dụng.mp4",
+      "size": 156246470,
+      "dstFileId": "1Msd92mJQDt8c51UJvZH5_p2LmM8nQ9fF",
+      "syncedAt": "2026-12-01T23:06:47.256Z"
+    },
+    "1ZGk5XzEQ08k1CeolvPkXaKFmgc7Dc5lZ": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.1. Ứng Dụng Hình Học Của Tích Phân - Phần 1 - Phiếu Mới/Test 4 - Phần 2 - Ứng dụng Tích phân tính diện tích (là BTVN 2 của phiếu mới)/Phần 2 - Ứng dụng tích phân tính thể tích.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/test 4 - phần 2 - ứng dụng tích phân tính diện tích (là btvn 2 của phiếu mới)/phần 2 - ứng dụng tích phân tính thể tích.mp4",
+      "title": "Phần 2 - Ứng dụng tích phân tính thể tích.mp4",
+      "size": 364975153,
+      "dstFileId": "1zxAW5f-r0WlL2YfO-eJ-zPmPuByxmquE",
+      "syncedAt": "2026-12-01T23:07:48.806Z"
+    },
+    "1L4J-EFfUbLBmx5OHWJUXKXBuTgIv_afl": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Test 5 - Phần 1. Ứng Dụng TP tính Thể Tích (là BTTL 1 trong sách)/Test 5 phần 1. Ứng dụng TP tính Thể tích.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/test 5 - phần 1. ứng dụng tp tính thể tích (là bttl 1 trong sách)/test 5 phần 1. ứng dụng tp tính thể tích.mp4",
+      "title": "Test 5 phần 1. Ứng dụng TP tính Thể tích.mp4",
+      "size": 343398111,
+      "dstFileId": "1uFLafUeqr3t0Z_A5dtKfO18Zzw-mT4Ro",
+      "syncedAt": "2026-12-01T23:08:43.113Z"
+    },
+    "1Lb2n9rgk2VVqDHjnLZKKR0qqLCqqwEmi": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Test 5 - Phần 2. Ứng dụng TP tính thể tích (là BTTL 2 trong sách)/Test 5 phần 2. Ứng dụng tp tính thể tích.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/test 5 - phần 2. ứng dụng tp tính thể tích (là bttl 2 trong sách)/test 5 phần 2. ứng dụng tp tính thể tích.mp4",
+      "title": "Test 5 phần 2. Ứng dụng tp tính thể tích.mp4",
+      "size": 384712362,
+      "dstFileId": "169J-uPxCKl0APMmSVd0gWPrjg7RBGwWv",
+      "syncedAt": "2026-12-01T23:09:24.586Z"
+    },
+    "19r0BT0O-fF69PXVh58LCVfI8Mk7oUg9w": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.1. Ứng Dụng Hình Học Của Tích Phân - Phần 1 - Phiếu Mới/Test 4 - Phần 1 - Ứng dụng Tích phân tính diện tích (là Ví Dụ trong sách)/Video Test 4 - Phần 1- ứng dụng tích phân tính diện tích.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/test 4 - phần 1 - ứng dụng tích phân tính diện tích (là ví dụ trong sách)/video test 4 - phần 1- ứng dụng tích phân tính diện tích.mp4",
+      "title": "Video Test 4 - Phần 1- ứng dụng tích phân tính diện tích.mp4",
+      "size": 236717589,
+      "dstFileId": "1vtd7U5v1j6aaEaXvxt0YkmpWmNPUBKlL",
+      "syncedAt": "2026-12-01T23:10:26.731Z"
+    },
+    "1eAOEhmypMC3wyyO5JS6Q4dQnECPLJ_67": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/3. HỌC PHỤ ĐẠO CÙNG CÁC ANH CHỊ TRỢ GIẢNG/09. BẢNG HÓA KIẾN THỨC - ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/Phần 1.mp4",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/3. học phụ đạo cùng các anh chị trợ giảng/09. bảng hóa kiến thức - đọc hiểu văn bản nghị luận/phần 1.mp4",
+      "title": "Phần 1.mp4",
+      "size": 435996692,
+      "dstFileId": "1aHqothSUKhDjZHmQxbkk1rHeLJPfQLyw",
+      "syncedAt": "2026-12-01T23:13:08.166Z"
+    },
+    "1iJEhwYLiyj6PIqgin6r5b09qKVndmjF9": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/3. HỌC PHỤ ĐẠO CÙNG CÁC ANH CHỊ TRỢ GIẢNG/09. BẢNG HÓA KIẾN THỨC - ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/Phần 2.mp4",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/3. học phụ đạo cùng các anh chị trợ giảng/09. bảng hóa kiến thức - đọc hiểu văn bản nghị luận/phần 2.mp4",
+      "title": "Phần 2.mp4",
+      "size": 42526147,
+      "dstFileId": "1fS3E0JhaHegyal-W5urZhGhrvW0TWl6S",
+      "syncedAt": "2026-12-01T23:13:27.860Z"
+    },
+    "1CQ7AAolhV78Fc4-IS-HE6Mg_Je9gGrm7": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/05. CHUYÊN ĐỀ VĂN BẢN NGHỊ LUẬN/02. KỸ NĂNG ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/02. KỸ NĂNG ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN.mp4",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/02. kỹ năng đọc hiểu văn bản nghị luận/02. kỹ năng đọc hiểu văn bản nghị luận.mp4",
+      "title": "02. KỸ NĂNG ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN.mp4",
+      "size": 372156208,
+      "dstFileId": "1SoTutyxAsRx84OZyt4s1tN8x9nwyQ3Ir",
+      "syncedAt": "2026-12-01T23:14:06.646Z"
+    },
+    "1xwpNtW68RVly2JBgk2JV0OdgFl6iRfb7": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/05. CHUYÊN ĐỀ VĂN BẢN NGHỊ LUẬN/03. LUYỆN TẬP ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/Phần 1.mp4",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/03. luyện tập đọc hiểu văn bản nghị luận/phần 1.mp4",
+      "title": "Phần 1.mp4",
+      "size": 370265380,
+      "dstFileId": "12_4SrV74HpZjpLyImzekvjvpRzFVKN_w",
+      "syncedAt": "2026-12-01T23:15:34.638Z"
+    },
+    "1oFkzPBfnNrjV091aELF-a3uM3hDYlNFf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/05. CHUYÊN ĐỀ VĂN BẢN NGHỊ LUẬN/03. LUYỆN TẬP ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/Phần 2.mp4",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/03. luyện tập đọc hiểu văn bản nghị luận/phần 2.mp4",
+      "title": "Phần 2.mp4",
+      "size": 38565924,
+      "dstFileId": "1CJXLqf-UHY5RJNVzlj51ErfQ0fZZuxdX",
+      "syncedAt": "2026-12-01T23:15:53.676Z"
+    },
+    "1lqgML0uEf__K-NC6tzTE-pbTk30yDQEi": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/37. 🌿 𝐓𝐓𝐒 – BUỔI 37 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤/🌿 𝐓𝐓𝐒 – BUỔI 37 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤.mp4",
+      "normRelPath": "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/37. 🌿 𝐓𝐓𝐒 – buổi 37 – chuyên đề bài văn nghị luận xã hội ❤/🌿 𝐓𝐓𝐒 – buổi 37 – chuyên đề bài văn nghị luận xã hội ❤.mp4",
+      "title": "🌿 𝐓𝐓𝐒 – BUỔI 37 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤.mp4",
+      "size": 353006764,
+      "dstFileId": "1kibBJyMnfeXGFKREXjD4sE8bOf3DcW1P",
+      "syncedAt": "2026-12-01T23:18:22.184Z"
+    },
+    "18nliwGlsn0QyoHzLsH2uYMMuT2Pc4dnV": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/36. 🌿𝐓𝐓𝐒 - BUỔI 36 - CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI 💚/🌿𝐓𝐓𝐒 - BUỔI 36 - CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI 💚.mp4",
+      "normRelPath": "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/36. 🌿𝐓𝐓𝐒 - buổi 36 - chuyên đề bài văn nghị luận xã hội 💚/🌿𝐓𝐓𝐒 - buổi 36 - chuyên đề bài văn nghị luận xã hội 💚.mp4",
+      "title": "🌿𝐓𝐓𝐒 - BUỔI 36 - CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI 💚.mp4",
+      "size": 482581924,
+      "dstFileId": "1SutI6pxWNRJFN0JT49WLbws_thRAV9nl",
+      "syncedAt": "2026-12-01T23:18:33.619Z"
+    },
+    "14bjRwztTyou26_iXtewgQvheakUem-d5": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/37/#VIDEOBUOIHOC #VIDEOBUOIHOC37 --ÔN TẬP CUỐI CHƯƠNG TỪ TRƯỜNG--.mp4",
+      "normRelPath": "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37/#videobuoihoc #videobuoihoc37 --ôn tập cuối chương từ trường--.mp4",
+      "title": "#VIDEOBUOIHOC #VIDEOBUOIHOC37 --ÔN TẬP CUỐI CHƯƠNG TỪ TRƯỜNG--.mp4",
+      "size": 290643943,
+      "dstFileId": "10IwYxTG9luPar_6eP2M4Y4lwp04csJLx",
+      "syncedAt": "2026-12-01T23:23:14.600Z"
+    },
+    "1GrNuih6RP0FqB27zWoukZtEOTHasZx2d": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 1 - LÝ THUYẾT KIM LOẠI CHUYỂN TIẾP/2. LIVE 1.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 1 - lý thuyết kim loại chuyển tiếp/2. live 1.mp4",
+      "title": "2. LIVE 1.mp4",
+      "size": 385097320,
+      "dstFileId": "1pJmta8YNXgfwAs3Lh7W1ADYu4_KrOEyb",
+      "syncedAt": "2026-12-01T23:26:27.914Z"
+    },
+    "1sOX_CTICFdRMqPy64OWgS0ENDo5bYH1G": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 2 - LÝ THUYẾT SƠ LƯỢC VỀ PHỨC CHẤT/3. LIVE 2.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 2 - lý thuyết sơ lược về phức chất/3. live 2.mp4",
+      "title": "3. LIVE 2.mp4",
+      "size": 623276588,
+      "dstFileId": "1swp2k5zjjKxkj7gKfluvGLfnIu7qG_Na",
+      "syncedAt": "2026-12-01T23:26:32.309Z"
+    },
+    "1McdfctwWwaWI92qtEo6_ZpMGlMeyqoI8": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 3 - TÍNH CHẤT VÀ ỨNG DỤNG CỦA PHỨC CHẤT/4. LIVE 3.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 3 - tính chất và ứng dụng của phức chất/4. live 3.mp4",
+      "title": "4. LIVE 3.mp4",
+      "size": 817061348,
+      "dstFileId": "1065QZo4ox44HiMNpxlgxLeShHrfDFNjg",
+      "syncedAt": "2026-12-01T23:26:49.341Z"
+    },
+    "16TL-S_C5RCIurcED9C_VbpRh7A68oFIe": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT/5. LIVE 4.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 4 - bài toán thực tế chuẩn độ sắt/5. live 4.mp4",
+      "title": "5. LIVE 4.mp4",
+      "size": 346913768,
+      "dstFileId": "1PDhagW2brxHR0eVU_IonYiXn_c-daql1",
+      "syncedAt": "2026-12-01T23:26:53.207Z"
+    },
+    "18h2nfyQgM-RKPr2s8morOJlkAGu6w0Ls": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT/6. LIVE 42.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 4 - bài toán thực tế chuẩn độ sắt/6. live 42.mp4",
+      "title": "6. LIVE 42.mp4",
+      "size": 839527912,
+      "dstFileId": "1-joXX6vMmT83oCWzjvWO3eLmuqIHCz3E",
+      "syncedAt": "2026-12-01T23:26:55.046Z"
+    },
+    "14oNjjH-2yFiyGULBXQeNVbe1kq4YjRZO": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT/7. LIVE 43.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 4 - bài toán thực tế chuẩn độ sắt/7. live 43.mp4",
+      "title": "7. LIVE 43.mp4",
+      "size": 940728688,
+      "dstFileId": "1zmb0XVruMqaW8muOY8ZzOS6XmZFdocLa",
+      "syncedAt": "2026-12-01T23:26:56.846Z"
+    },
+    "1jLg5nXamHWhCCBWPEpdqaOkFwfZ7_I7i": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG/2. DA NANG.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử chuyên lê quý đôn - đà nẵng/2. da nang.mp4",
+      "title": "2. DA NANG.mp4",
+      "size": 443525652,
+      "dstFileId": "1bt_k_uoJQYo06R2dFCQucYy8gvRejo2e",
+      "syncedAt": "2026-12-01T23:27:17.813Z"
+    },
+    "1yUexKIZ3Xo6A9pa68_EtDILGgZLzQUdI": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ/3. HUE.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt nguyễn đình chiểu - huế/3. hue.mp4",
+      "title": "3. HUE.mp4",
+      "size": 253885352,
+      "dstFileId": "1zNLorRneDjKfPab36uKymjpeCsaznJpa",
+      "syncedAt": "2026-12-01T23:27:21.847Z"
+    },
+    "1M8MTVAZr6VDsj3ZrPHnwGH_LLPWFkr-C": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH/4. BAC NINH.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt lương tài 2 - bắc ninh/4. bac ninh.mp4",
+      "title": "4. BAC NINH.mp4",
+      "size": 392617132,
+      "dstFileId": "1sYx2BJ7jx_bByQvLh4-fqkSV3Gf5m2M5",
+      "syncedAt": "2026-12-01T23:27:25.660Z"
+    },
+    "1MWQQmvEJsSrtVJpxgk5npln5cv4_3XKx": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 7: NGUYÊN TỐ NHÓM IA, IIA/Buổi 1. LÝ THUYẾT KIM LOẠI NHÓM IA/BUỔI 1 LÝ THUYẾT KIM LOẠI NHÓM IA.mp4",
+      "normRelPath": "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia/buổi 1. lý thuyết kim loại nhóm ia/buổi 1 lý thuyết kim loại nhóm ia.mp4",
+      "title": "BUỔI 1 LÝ THUYẾT KIM LOẠI NHÓM IA.mp4",
+      "size": 335967010,
+      "dstFileId": "1GpPncHlrSnYfCaky4Knm1ygEUyl9-6Z8",
+      "syncedAt": "2026-12-01T23:31:37.146Z"
+    },
+    "1MvaI-FIQCukzmOEWsVGhJghQiLlZ3HFh": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 6: ĐẠI CƯƠNG KIM LOẠI/Buổi 12. GIẢI BT THỰC TẾ CHƯƠNG 6/GIẢI BT THỰC TẾ CƯƠNG 6.mp4",
+      "normRelPath": "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 6: đại cương kim loại/buổi 12. giải bt thực tế chương 6/giải bt thực tế cương 6.mp4",
+      "title": "GIẢI BT THỰC TẾ CƯƠNG 6.mp4",
+      "size": 294708347,
+      "dstFileId": "1kJbHKcElTPJmRnCqd78IkO9MPHx3i3dQ",
+      "syncedAt": "2026-12-01T23:32:14.731Z"
+    },
+    "1dEKBgEayYtkxvdOAptSMise-ywdRKv9e": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 6: ĐẠI CƯƠNG KIM LOẠI/Buổi 13. TỔNG ÔN CHƯƠNG 5/HÓA 12 TỔNG ÔN LÝ THUYẾT CHƯƠNG 5 THẾ ĐIỆN CỰC, PIN ĐIỆN.mp4",
+      "normRelPath": "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 6: đại cương kim loại/buổi 13. tổng ôn chương 5/hóa 12 tổng ôn lý thuyết chương 5 thế điện cực, pin điện.mp4",
+      "title": "HÓA 12 TỔNG ÔN LÝ THUYẾT CHƯƠNG 5 THẾ ĐIỆN CỰC, PIN ĐIỆN.mp4",
+      "size": 1659435777,
+      "dstFileId": "1l_n_ihvtcYNV5kiQLrmlQv9vT4JWLsET",
+      "syncedAt": "2026-12-01T23:33:54.298Z"
+    },
+    "1NE8R08wvzRUiYYtZrZhFU0P_L6kf5_GD": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 5. Thí nghiệm TDC và chuyển hoá năng lượng ở thực vật/Buổi 5. Thí nghiệm TDC và chuyển hoá năng lượng ở thực vật.mp4",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 5. thí nghiệm tdc và chuyển hoá năng lượng ở thực vật/buổi 5. thí nghiệm tdc và chuyển hoá năng lượng ở thực vật.mp4",
+      "title": "Buổi 5. Thí nghiệm TDC và chuyển hoá năng lượng ở thực vật.mp4",
+      "size": 443224086,
+      "dstFileId": "1ikt25HHkeldzoxMXkjO7-g-UJmJuKP8y",
+      "syncedAt": "2026-12-01T23:37:57.406Z"
+    },
+    "1tZf_Vgt-_-k8GOq6RwMG3D7NVA_RTJx_": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 6. Dinh dưỡng và tiêu hóa ở động vật/Buổi 6. Dinh dưỡng và tiêu hóa ở động vật.mp4",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 6. dinh dưỡng và tiêu hóa ở động vật/buổi 6. dinh dưỡng và tiêu hóa ở động vật.mp4",
+      "title": "Buổi 6. Dinh dưỡng và tiêu hóa ở động vật.mp4",
+      "size": 354550825,
+      "dstFileId": "1zmEje4kyK7ohHQHnnqpHREVYEVtQE7KM",
+      "syncedAt": "2026-12-01T23:38:34.415Z"
+    },
+    "1FIrJ89ji8aMDCVvs0ZUZnaFur0e2XlSy": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 7+8. Bài tập dinh dưỡng và hô hấp ở động vật/Buổi 7+8. Bài tập dinh dưỡng và hô hấp ở động vật.mp4",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 7+8. bài tập dinh dưỡng và hô hấp ở động vật/buổi 7+8. bài tập dinh dưỡng và hô hấp ở động vật.mp4",
+      "title": "Buổi 7+8. Bài tập dinh dưỡng và hô hấp ở động vật.mp4",
+      "size": 576419626,
+      "dstFileId": "1SmL8NXgeXWDgSJL7vYXJrOou9H1CcgXu",
+      "syncedAt": "2026-12-01T23:39:27.682Z"
+    },
+    "1A9DHwDtEB0PgfWjmy5sE3J9CdGNX1atI": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 17. NGUYÊN HÀM TÍCH PHÂN HÀM ẨN/(29.11) Chuyên đề 17 nguyên hàm tích phân hàm ẩn buổi 1 - lý thuyết.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 17. nguyên hàm tích phân hàm ẩn/(29.11) chuyên đề 17 nguyên hàm tích phân hàm ẩn buổi 1 - lý thuyết.mp4",
+      "title": "(29.11) Chuyên đề 17 nguyên hàm tích phân hàm ẩn buổi 1 - lý thuyết.mp4",
+      "size": 492511366,
+      "dstFileId": "1uASgh1SyQsyeywT2LH-v1bg2cLiApqHW",
+      "syncedAt": "2026-12-01T23:41:57.082Z"
+    },
+    "196fM7bei-uVcyShI22TKUXto1AqFL_C_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 2. ĐƠN ĐIỆU HÀM SỐ/Chuyên đề 2 đơn điệu hàm số buổi 3 - đề luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 2. đơn điệu hàm số/chuyên đề 2 đơn điệu hàm số buổi 3 - đề luyện tập số 2.mp4",
+      "title": "Chuyên đề 2 đơn điệu hàm số buổi 3 - đề luyện tập số 2.mp4",
+      "size": 339519936,
+      "dstFileId": "1JpmovHkEwiYbCvc1n5TplF_oe0G_NXl9",
+      "syncedAt": "2026-12-01T23:42:09.304Z"
+    },
+    "1OfQKFa2AGArCT27C9Q7StzuUp4mhIaN7": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 3. CỰC TRỊ CỦA HÀM SỐ/Chuyên đề 3 cực trị của hàm số buổi 2 - đề luyện tập số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 3. cực trị của hàm số/chuyên đề 3 cực trị của hàm số buổi 2 - đề luyện tập số 1.mp4",
+      "title": "Chuyên đề 3 cực trị của hàm số buổi 2 - đề luyện tập số 1.mp4",
+      "size": 808754268,
+      "dstFileId": "1K6y8YdtonV9EVDGy9av9wWCc4iDsu3LO",
+      "syncedAt": "2026-12-01T23:42:11.959Z"
+    },
+    "1vpIOWJcvDyuZEm79URkatWfXYmtUt54s": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 3. CỰC TRỊ CỦA HÀM SỐ/Chuyên đề 3 cực trị của hàm số buổi 3 - đề luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 3. cực trị của hàm số/chuyên đề 3 cực trị của hàm số buổi 3 - đề luyện tập số 2.mp4",
+      "title": "Chuyên đề 3 cực trị của hàm số buổi 3 - đề luyện tập số 2.mp4",
+      "size": 966773497,
+      "dstFileId": "16pa2sPTGvkboFkQVatc03WacOKHkaVuK",
+      "syncedAt": "2026-12-01T23:42:14.738Z"
+    },
+    "1_WI79Fqg1PvqDEmrlnIu1cXKB4FLOFc6": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 4. GTLN - GTNN/Chuyên đề 4 GTLN - GTNN buổi 2 - đề luyện tập số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 4. gtln - gtnn/chuyên đề 4 gtln - gtnn buổi 2 - đề luyện tập số 1.mp4",
+      "title": "Chuyên đề 4 GTLN - GTNN buổi 2 - đề luyện tập số 1.mp4",
+      "size": 1284385884,
+      "dstFileId": "1QWgOxw-r3o8raQAF3pqhRclGIWZGMXdB",
+      "syncedAt": "2026-12-01T23:42:17.924Z"
+    },
+    "1dPnNz7VbXnHz8anf1jGqTsYaNwefQNae": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 4. GTLN - GTNN/Chuyên đề 4 GTLN - GTNN buổi 3 - đề luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 4. gtln - gtnn/chuyên đề 4 gtln - gtnn buổi 3 - đề luyện tập số 2.mp4",
+      "title": "Chuyên đề 4 GTLN - GTNN buổi 3 - đề luyện tập số 2.mp4",
+      "size": 566122441,
+      "dstFileId": "1AAP-v8Kp4ngAl9l7r0YRL81cLQXRzhns",
+      "syncedAt": "2026-12-01T23:42:21.245Z"
+    },
+    "1sPV2xHOQYNz7iPnWkfqTkNVoEn1y7m__": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 7. HÀM HỢP, HÀM TRỊ TUYỆT ĐỐI VÀ PHƯƠNG PHÁP GHÉP TRỤC/Chuyên đề 7 hàm hợp, hàm trị tuyệt đối và phương pháp ghép trục buổi 2 - đề luyện tập số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 7. hàm hợp, hàm trị tuyệt đối và phương pháp ghép trục/chuyên đề 7 hàm hợp, hàm trị tuyệt đối và phương pháp ghép trục buổi 2 - đề luyện tập số 1.mp4",
+      "title": "Chuyên đề 7 hàm hợp, hàm trị tuyệt đối và phương pháp ghép trục buổi 2 - đề luyện tập số 1.mp4",
+      "size": 334307013,
+      "dstFileId": "1bTETMa5NVnuc0zijcJfKNIDnK_6620kp",
+      "syncedAt": "2026-12-02T05:04:00.906Z"
+    },
+    "1CxQB5MyaaThNJY5T8cydtEsLMQjYE9tJ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 8. ĐIỂM, VECTO VÀ CÁC PHÉP TOÁN TRONG HỆ TRỤC TỌA ĐỘ/Chuyên đề 8 điểm, vecto và các phép toán trong hệ trục tọa độ buổi 2 - đề luyện tập số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 8. điểm, vecto và các phép toán trong hệ trục tọa độ/chuyên đề 8 điểm, vecto và các phép toán trong hệ trục tọa độ buổi 2 - đề luyện tập số 1.mp4",
+      "title": "Chuyên đề 8 điểm, vecto và các phép toán trong hệ trục tọa độ buổi 2 - đề luyện tập số 1.mp4",
+      "size": 299586558,
+      "dstFileId": "1Se98Qh_ISQkU88WUMRAXF8GjJJIFBSbB",
+      "syncedAt": "2026-12-02T05:04:03.709Z"
+    },
+    "1-NBpftJ8kyV2J0f-t4VQg3V9ymFVI_ai": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/CHUYÊN ĐỀ 2 TIẾNG VIỆT MỞ RỘNG/(30.11) Chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/chuyên đề 2 tiếng việt mở rộng/(30.11) chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ.mp4",
+      "title": "(30.11) Chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ.mp4",
+      "size": 298121361,
+      "dstFileId": "1xdmKeKRFQyDvUsHHWx7GslnQJ8RG4GHk",
+      "syncedAt": "2026-12-02T05:08:25.931Z"
+    },
+    "15knrG82hKva1hFjGGb9DgWD6Lg5boTDA": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 1 LIFE STORIES WE ADMIRE/Chủ đề 1 life stories we admire - Reading passage 2 - Albert Einstein.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 1 life stories we admire/chủ đề 1 life stories we admire - reading passage 2 - albert einstein.mp4",
+      "title": "Chủ đề 1 life stories we admire - Reading passage 2 - Albert Einstein.mp4",
+      "size": 111667090,
+      "dstFileId": "1i8fJnBR5CDdA_5iavkaPttkA9_MlXYqX",
+      "syncedAt": "2026-12-02T05:08:28.140Z"
+    },
+    "11KhTp6CvOTkwR37mfcf0shTn52m6Uznd": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 1 LIFE STORIES WE ADMIRE/Chủ đề 1 life stories we admire buổi 1 bài luyện tập số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 1 life stories we admire/chủ đề 1 life stories we admire buổi 1 bài luyện tập số 1.mp4",
+      "title": "Chủ đề 1 life stories we admire buổi 1 bài luyện tập số 1.mp4",
+      "size": 84262367,
+      "dstFileId": "1WesxKShZAnfuOvk0FZ_lzNWr-7YKHaT-",
+      "syncedAt": "2026-12-02T05:08:30.335Z"
+    },
+    "1rZvrcezdypnr0eK8U5ANHNEg5xUzs0WO": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 3 SƠ ĐỒ VENN VÀ QUY HOẠCH TUYẾN TÍNH/Chuyên đề 3 sơ đồ Venn và quy hoạch tuyến tính buổi 3 - đề luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 3 sơ đồ venn và quy hoạch tuyến tính/chuyên đề 3 sơ đồ venn và quy hoạch tuyến tính buổi 3 - đề luyện tập số 2.mp4",
+      "title": "Chuyên đề 3 sơ đồ Venn và quy hoạch tuyến tính buổi 3 - đề luyện tập số 2.mp4",
+      "size": 801522106,
+      "dstFileId": "1YJ6KeDas-tJvfPsAXJBpCi05cpV0NQ5_",
+      "syncedAt": "2026-12-02T05:08:32.103Z"
+    },
+    "1fnBOIaFuE1GDlmvRHytEWgEUfB0bj4mQ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 4. GIẢI BÀI TOÁN BẰNG CÁCH LẬP PHƯƠNG TRÌNH - HỆ PHƯƠNG TRÌNH/Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 2 - đề luyện tập số 1 (bổ sung).mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 4. giải bài toán bằng cách lập phương trình - hệ phương trình/chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 2 - đề luyện tập số 1 (bổ sung).mp4",
+      "title": "Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 2 - đề luyện tập số 1 (bổ sung).mp4",
+      "size": 120170222,
+      "dstFileId": "1XeiQY06A2jtMHYBywcx9nMA1wyAt31TT",
+      "syncedAt": "2026-12-02T05:08:34.208Z"
+    },
+    "1bhYXkNVS1YjcH4fPhDQSSAZ7DhYAcvGH": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 5. GIẢI TAM GIÁC/(28.11) Chuyên đề 5 giải tam giác buổi 2 - đề luyện tập số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 5. giải tam giác/(28.11) chuyên đề 5 giải tam giác buổi 2 - đề luyện tập số 1.mp4",
+      "title": "(28.11) Chuyên đề 5 giải tam giác buổi 2 - đề luyện tập số 1.mp4",
+      "size": 321027548,
+      "dstFileId": "1WIDuNB0bSejV3EfkMisLJRCt0qtkSlEQ",
+      "syncedAt": "2026-12-02T05:08:35.932Z"
+    },
+    "1O39dFsJc8oRFL6YHc9i6l--OYCB0Gak2": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 6. ĐƯỜNG THẲNG, ĐƯỜNG TRÒN TRONG HỆ TỌA ĐỘ OXY/(29.11) Chuyên đề 6 đường thẳng, đường tròn trong hệ tọa độ Oxy buổi 1 - lý thuyết.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 6. đường thẳng, đường tròn trong hệ tọa độ oxy/(29.11) chuyên đề 6 đường thẳng, đường tròn trong hệ tọa độ oxy buổi 1 - lý thuyết.mp4",
+      "title": "(29.11) Chuyên đề 6 đường thẳng, đường tròn trong hệ tọa độ Oxy buổi 1 - lý thuyết.mp4",
+      "size": 297042314,
+      "dstFileId": "1Dr9isL5g84ppEKPoiilvfylYe7Pp4nD-",
+      "syncedAt": "2026-12-02T05:08:40.131Z"
+    },
+    "1ZuaqkPIDPD2g6BuIT09NO_TvRz7co6C_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 5. GIẢI TAM GIÁC/Chuyên đề 5 giải tam giác buổi 3 - đề luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 5. giải tam giác/chuyên đề 5 giải tam giác buổi 3 - đề luyện tập số 2.mp4",
+      "title": "Chuyên đề 5 giải tam giác buổi 3 - đề luyện tập số 2.mp4",
+      "size": 1008473531,
+      "dstFileId": "1IQ4VUXoRswiux_JOwJ0e25qA4jAdLAna",
+      "syncedAt": "2026-12-02T05:08:42.048Z"
+    },
+    "1aHIIRQapuYGqdB_YHjCTzjqdIZOrhI5c": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 8. DÃY SỐ, CẤP SỐ CỘNG, CẤP SỐ NHÂN/Chuyên đề 8 dãy số, cấp số cộng, cấp số nhân buổi 3 - đề luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 8. dãy số, cấp số cộng, cấp số nhân/chuyên đề 8 dãy số, cấp số cộng, cấp số nhân buổi 3 - đề luyện tập số 2.mp4",
+      "title": "Chuyên đề 8 dãy số, cấp số cộng, cấp số nhân buổi 3 - đề luyện tập số 2.mp4",
+      "size": 769902992,
+      "dstFileId": "1S0lG81Ui7vk3neoC4uazfYV9E_9whqYo",
+      "syncedAt": "2026-12-02T05:08:43.767Z"
+    },
+    "1KEy-68MRp8S7E9GN7yU6nzmghjQ4LDTx": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/5. SINH HỌC/5. TIẾN HOÁ HỌC - SINH THÁI HỌC/(27.11) Tiến hoá học - sinh thái học.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học/(27.11) tiến hoá học - sinh thái học.mp4",
+      "title": "(27.11) Tiến hoá học - sinh thái học.mp4",
+      "size": 271023115,
+      "dstFileId": "1DL0iZhmSlzf9SbCpPs-NZ_mst3PYZ6N0",
+      "syncedAt": "2026-12-02T05:08:47.984Z"
     }
   },
   "syncedNormPaths": {
@@ -386302,6 +386686,342 @@
       "dstFileId": "1wBHe_nRROj8soERSDgkF6Vw300bXx1f6",
       "size": 177820970,
       "syncedAt": "2026-12-01T00:27:37.370Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng/ôn tập nh tp _ ứng dụng.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/(Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng/Ôn Tập NH TP _ Ứng dụng.mp4",
+      "sourceFileId": "1FU9tmXi24PbGQst06dErx-HgDxjgG-oj",
+      "dstFileId": "1aJECiL71dMd2bhqPVDEhEx09pDENdmSu",
+      "size": 401059427,
+      "syncedAt": "2026-12-01T23:03:47.937Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/ứng dụng tích phân tính thể tích - ok.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Ứng dụng tích phân tính thể tích - ok.mp4",
+      "sourceFileId": "1luWfax0ublTgJcgoHurc403cxHSZmkKg",
+      "dstFileId": "1oMxVXshFh02u0oQv3b4vEtV-G7oq0Ofp",
+      "size": 469446387,
+      "syncedAt": "2026-12-01T23:06:19.082Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng/test 6 - ôn tập nguyên hàm, tích phân & ứng dụng/bài 3.3 btvn - ôn tập nguyên hàm tích phân _ ứng dụng.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/(Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng/Test 6 - Ôn tập Nguyên Hàm, Tích Phân & Ứng Dụng/Bài 3.3 BTVN - Ôn Tập Nguyên hàm tích phân _ ứng dụng.mp4",
+      "sourceFileId": "17VP41KIQPBvkO4P01HwyxA7H9bWjnKEl",
+      "dstFileId": "1Msd92mJQDt8c51UJvZH5_p2LmM8nQ9fF",
+      "size": 156246470,
+      "syncedAt": "2026-12-01T23:06:47.256Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/test 4 - phần 2 - ứng dụng tích phân tính diện tích (là btvn 2 của phiếu mới)/phần 2 - ứng dụng tích phân tính thể tích.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.1. Ứng Dụng Hình Học Của Tích Phân - Phần 1 - Phiếu Mới/Test 4 - Phần 2 - Ứng dụng Tích phân tính diện tích (là BTVN 2 của phiếu mới)/Phần 2 - Ứng dụng tích phân tính thể tích.mp4",
+      "sourceFileId": "1ZGk5XzEQ08k1CeolvPkXaKFmgc7Dc5lZ",
+      "dstFileId": "1zxAW5f-r0WlL2YfO-eJ-zPmPuByxmquE",
+      "size": 364975153,
+      "syncedAt": "2026-12-01T23:07:48.806Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/test 5 - phần 1. ứng dụng tp tính thể tích (là bttl 1 trong sách)/test 5 phần 1. ứng dụng tp tính thể tích.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Test 5 - Phần 1. Ứng Dụng TP tính Thể Tích (là BTTL 1 trong sách)/Test 5 phần 1. Ứng dụng TP tính Thể tích.mp4",
+      "sourceFileId": "1L4J-EFfUbLBmx5OHWJUXKXBuTgIv_afl",
+      "dstFileId": "1uFLafUeqr3t0Z_A5dtKfO18Zzw-mT4Ro",
+      "size": 343398111,
+      "syncedAt": "2026-12-01T23:08:43.113Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/test 5 - phần 2. ứng dụng tp tính thể tích (là bttl 2 trong sách)/test 5 phần 2. ứng dụng tp tính thể tích.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Test 5 - Phần 2. Ứng dụng TP tính thể tích (là BTTL 2 trong sách)/Test 5 phần 2. Ứng dụng tp tính thể tích.mp4",
+      "sourceFileId": "1Lb2n9rgk2VVqDHjnLZKKR0qqLCqqwEmi",
+      "dstFileId": "169J-uPxCKl0APMmSVd0gWPrjg7RBGwWv",
+      "size": 384712362,
+      "syncedAt": "2026-12-01T23:09:24.586Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/test 4 - phần 1 - ứng dụng tích phân tính diện tích (là ví dụ trong sách)/video test 4 - phần 1- ứng dụng tích phân tính diện tích.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.1. Ứng Dụng Hình Học Của Tích Phân - Phần 1 - Phiếu Mới/Test 4 - Phần 1 - Ứng dụng Tích phân tính diện tích (là Ví Dụ trong sách)/Video Test 4 - Phần 1- ứng dụng tích phân tính diện tích.mp4",
+      "sourceFileId": "19r0BT0O-fF69PXVh58LCVfI8Mk7oUg9w",
+      "dstFileId": "1vtd7U5v1j6aaEaXvxt0YkmpWmNPUBKlL",
+      "size": 236717589,
+      "syncedAt": "2026-12-01T23:10:26.731Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/3. học phụ đạo cùng các anh chị trợ giảng/09. bảng hóa kiến thức - đọc hiểu văn bản nghị luận/phần 1.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/3. HỌC PHỤ ĐẠO CÙNG CÁC ANH CHỊ TRỢ GIẢNG/09. BẢNG HÓA KIẾN THỨC - ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/Phần 1.mp4",
+      "sourceFileId": "1eAOEhmypMC3wyyO5JS6Q4dQnECPLJ_67",
+      "dstFileId": "1aHqothSUKhDjZHmQxbkk1rHeLJPfQLyw",
+      "size": 435996692,
+      "syncedAt": "2026-12-01T23:13:08.166Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/3. học phụ đạo cùng các anh chị trợ giảng/09. bảng hóa kiến thức - đọc hiểu văn bản nghị luận/phần 2.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/3. HỌC PHỤ ĐẠO CÙNG CÁC ANH CHỊ TRỢ GIẢNG/09. BẢNG HÓA KIẾN THỨC - ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/Phần 2.mp4",
+      "sourceFileId": "1iJEhwYLiyj6PIqgin6r5b09qKVndmjF9",
+      "dstFileId": "1fS3E0JhaHegyal-W5urZhGhrvW0TWl6S",
+      "size": 42526147,
+      "syncedAt": "2026-12-01T23:13:27.860Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/02. kỹ năng đọc hiểu văn bản nghị luận/02. kỹ năng đọc hiểu văn bản nghị luận.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/05. CHUYÊN ĐỀ VĂN BẢN NGHỊ LUẬN/02. KỸ NĂNG ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/02. KỸ NĂNG ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN.mp4",
+      "sourceFileId": "1CQ7AAolhV78Fc4-IS-HE6Mg_Je9gGrm7",
+      "dstFileId": "1SoTutyxAsRx84OZyt4s1tN8x9nwyQ3Ir",
+      "size": 372156208,
+      "syncedAt": "2026-12-01T23:14:06.646Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/03. luyện tập đọc hiểu văn bản nghị luận/phần 1.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/05. CHUYÊN ĐỀ VĂN BẢN NGHỊ LUẬN/03. LUYỆN TẬP ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/Phần 1.mp4",
+      "sourceFileId": "1xwpNtW68RVly2JBgk2JV0OdgFl6iRfb7",
+      "dstFileId": "12_4SrV74HpZjpLyImzekvjvpRzFVKN_w",
+      "size": 370265380,
+      "syncedAt": "2026-12-01T23:15:34.639Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/03. luyện tập đọc hiểu văn bản nghị luận/phần 2.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/05. CHUYÊN ĐỀ VĂN BẢN NGHỊ LUẬN/03. LUYỆN TẬP ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/Phần 2.mp4",
+      "sourceFileId": "1oFkzPBfnNrjV091aELF-a3uM3hDYlNFf",
+      "dstFileId": "1CJXLqf-UHY5RJNVzlj51ErfQ0fZZuxdX",
+      "size": 38565924,
+      "syncedAt": "2026-12-01T23:15:53.676Z"
+    },
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/37. 🌿 𝐓𝐓𝐒 – buổi 37 – chuyên đề bài văn nghị luận xã hội ❤/🌿 𝐓𝐓𝐒 – buổi 37 – chuyên đề bài văn nghị luận xã hội ❤.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/37. 🌿 𝐓𝐓𝐒 – BUỔI 37 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤/🌿 𝐓𝐓𝐒 – BUỔI 37 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤.mp4",
+      "sourceFileId": "1lqgML0uEf__K-NC6tzTE-pbTk30yDQEi",
+      "dstFileId": "1kibBJyMnfeXGFKREXjD4sE8bOf3DcW1P",
+      "size": 353006764,
+      "syncedAt": "2026-12-01T23:18:22.185Z"
+    },
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/36. 🌿𝐓𝐓𝐒 - buổi 36 - chuyên đề bài văn nghị luận xã hội 💚/🌿𝐓𝐓𝐒 - buổi 36 - chuyên đề bài văn nghị luận xã hội 💚.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/36. 🌿𝐓𝐓𝐒 - BUỔI 36 - CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI 💚/🌿𝐓𝐓𝐒 - BUỔI 36 - CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI 💚.mp4",
+      "sourceFileId": "18nliwGlsn0QyoHzLsH2uYMMuT2Pc4dnV",
+      "dstFileId": "1SutI6pxWNRJFN0JT49WLbws_thRAV9nl",
+      "size": 482581924,
+      "syncedAt": "2026-12-01T23:18:33.619Z"
+    },
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37/#videobuoihoc #videobuoihoc37 --ôn tập cuối chương từ trường--.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/37/#VIDEOBUOIHOC #VIDEOBUOIHOC37 --ÔN TẬP CUỐI CHƯƠNG TỪ TRƯỜNG--.mp4",
+      "sourceFileId": "14bjRwztTyou26_iXtewgQvheakUem-d5",
+      "dstFileId": "10IwYxTG9luPar_6eP2M4Y4lwp04csJLx",
+      "size": 290643943,
+      "syncedAt": "2026-12-01T23:23:14.600Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 1 - lý thuyết kim loại chuyển tiếp/2. live 1.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 1 - LÝ THUYẾT KIM LOẠI CHUYỂN TIẾP/2. LIVE 1.mp4",
+      "sourceFileId": "1GrNuih6RP0FqB27zWoukZtEOTHasZx2d",
+      "dstFileId": "1pJmta8YNXgfwAs3Lh7W1ADYu4_KrOEyb",
+      "size": 385097320,
+      "syncedAt": "2026-12-01T23:26:27.914Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 2 - lý thuyết sơ lược về phức chất/3. live 2.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 2 - LÝ THUYẾT SƠ LƯỢC VỀ PHỨC CHẤT/3. LIVE 2.mp4",
+      "sourceFileId": "1sOX_CTICFdRMqPy64OWgS0ENDo5bYH1G",
+      "dstFileId": "1swp2k5zjjKxkj7gKfluvGLfnIu7qG_Na",
+      "size": 623276588,
+      "syncedAt": "2026-12-01T23:26:32.309Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 3 - tính chất và ứng dụng của phức chất/4. live 3.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 3 - TÍNH CHẤT VÀ ỨNG DỤNG CỦA PHỨC CHẤT/4. LIVE 3.mp4",
+      "sourceFileId": "1McdfctwWwaWI92qtEo6_ZpMGlMeyqoI8",
+      "dstFileId": "1065QZo4ox44HiMNpxlgxLeShHrfDFNjg",
+      "size": 817061348,
+      "syncedAt": "2026-12-01T23:26:49.342Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 4 - bài toán thực tế chuẩn độ sắt/5. live 4.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT/5. LIVE 4.mp4",
+      "sourceFileId": "16TL-S_C5RCIurcED9C_VbpRh7A68oFIe",
+      "dstFileId": "1PDhagW2brxHR0eVU_IonYiXn_c-daql1",
+      "size": 346913768,
+      "syncedAt": "2026-12-01T23:26:53.207Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 4 - bài toán thực tế chuẩn độ sắt/6. live 42.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT/6. LIVE 42.mp4",
+      "sourceFileId": "18h2nfyQgM-RKPr2s8morOJlkAGu6w0Ls",
+      "dstFileId": "1-joXX6vMmT83oCWzjvWO3eLmuqIHCz3E",
+      "size": 839527912,
+      "syncedAt": "2026-12-01T23:26:55.046Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 4 - bài toán thực tế chuẩn độ sắt/7. live 43.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT/7. LIVE 43.mp4",
+      "sourceFileId": "14oNjjH-2yFiyGULBXQeNVbe1kq4YjRZO",
+      "dstFileId": "1zmb0XVruMqaW8muOY8ZzOS6XmZFdocLa",
+      "size": 940728688,
+      "syncedAt": "2026-12-01T23:26:56.847Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử chuyên lê quý đôn - đà nẵng/2. da nang.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG/2. DA NANG.mp4",
+      "sourceFileId": "1jLg5nXamHWhCCBWPEpdqaOkFwfZ7_I7i",
+      "dstFileId": "1bt_k_uoJQYo06R2dFCQucYy8gvRejo2e",
+      "size": 443525652,
+      "syncedAt": "2026-12-01T23:27:17.813Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt nguyễn đình chiểu - huế/3. hue.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ/3. HUE.mp4",
+      "sourceFileId": "1yUexKIZ3Xo6A9pa68_EtDILGgZLzQUdI",
+      "dstFileId": "1zNLorRneDjKfPab36uKymjpeCsaznJpa",
+      "size": 253885352,
+      "syncedAt": "2026-12-01T23:27:21.847Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt lương tài 2 - bắc ninh/4. bac ninh.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH/4. BAC NINH.mp4",
+      "sourceFileId": "1M8MTVAZr6VDsj3ZrPHnwGH_LLPWFkr-C",
+      "dstFileId": "1sYx2BJ7jx_bByQvLh4-fqkSV3Gf5m2M5",
+      "size": 392617132,
+      "syncedAt": "2026-12-01T23:27:25.660Z"
+    },
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia/buổi 1. lý thuyết kim loại nhóm ia/buổi 1 lý thuyết kim loại nhóm ia.mp4": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 7: NGUYÊN TỐ NHÓM IA, IIA/Buổi 1. LÝ THUYẾT KIM LOẠI NHÓM IA/BUỔI 1 LÝ THUYẾT KIM LOẠI NHÓM IA.mp4",
+      "sourceFileId": "1MWQQmvEJsSrtVJpxgk5npln5cv4_3XKx",
+      "dstFileId": "1GpPncHlrSnYfCaky4Knm1ygEUyl9-6Z8",
+      "size": 335967010,
+      "syncedAt": "2026-12-01T23:31:37.146Z"
+    },
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 6: đại cương kim loại/buổi 12. giải bt thực tế chương 6/giải bt thực tế cương 6.mp4": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 6: ĐẠI CƯƠNG KIM LOẠI/Buổi 12. GIẢI BT THỰC TẾ CHƯƠNG 6/GIẢI BT THỰC TẾ CƯƠNG 6.mp4",
+      "sourceFileId": "1MvaI-FIQCukzmOEWsVGhJghQiLlZ3HFh",
+      "dstFileId": "1kJbHKcElTPJmRnCqd78IkO9MPHx3i3dQ",
+      "size": 294708347,
+      "syncedAt": "2026-12-01T23:32:14.732Z"
+    },
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 6: đại cương kim loại/buổi 13. tổng ôn chương 5/hóa 12 tổng ôn lý thuyết chương 5 thế điện cực, pin điện.mp4": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 6: ĐẠI CƯƠNG KIM LOẠI/Buổi 13. TỔNG ÔN CHƯƠNG 5/HÓA 12 TỔNG ÔN LÝ THUYẾT CHƯƠNG 5 THẾ ĐIỆN CỰC, PIN ĐIỆN.mp4",
+      "sourceFileId": "1dEKBgEayYtkxvdOAptSMise-ywdRKv9e",
+      "dstFileId": "1l_n_ihvtcYNV5kiQLrmlQv9vT4JWLsET",
+      "size": 1659435777,
+      "syncedAt": "2026-12-01T23:33:54.299Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 5. thí nghiệm tdc và chuyển hoá năng lượng ở thực vật/buổi 5. thí nghiệm tdc và chuyển hoá năng lượng ở thực vật.mp4": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 5. Thí nghiệm TDC và chuyển hoá năng lượng ở thực vật/Buổi 5. Thí nghiệm TDC và chuyển hoá năng lượng ở thực vật.mp4",
+      "sourceFileId": "1NE8R08wvzRUiYYtZrZhFU0P_L6kf5_GD",
+      "dstFileId": "1ikt25HHkeldzoxMXkjO7-g-UJmJuKP8y",
+      "size": 443224086,
+      "syncedAt": "2026-12-01T23:37:57.406Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 6. dinh dưỡng và tiêu hóa ở động vật/buổi 6. dinh dưỡng và tiêu hóa ở động vật.mp4": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 6. Dinh dưỡng và tiêu hóa ở động vật/Buổi 6. Dinh dưỡng và tiêu hóa ở động vật.mp4",
+      "sourceFileId": "1tZf_Vgt-_-k8GOq6RwMG3D7NVA_RTJx_",
+      "dstFileId": "1zmEje4kyK7ohHQHnnqpHREVYEVtQE7KM",
+      "size": 354550825,
+      "syncedAt": "2026-12-01T23:38:34.415Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 7+8. bài tập dinh dưỡng và hô hấp ở động vật/buổi 7+8. bài tập dinh dưỡng và hô hấp ở động vật.mp4": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 7+8. Bài tập dinh dưỡng và hô hấp ở động vật/Buổi 7+8. Bài tập dinh dưỡng và hô hấp ở động vật.mp4",
+      "sourceFileId": "1FIrJ89ji8aMDCVvs0ZUZnaFur0e2XlSy",
+      "dstFileId": "1SmL8NXgeXWDgSJL7vYXJrOou9H1CcgXu",
+      "size": 576419626,
+      "syncedAt": "2026-12-01T23:39:27.682Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 17. nguyên hàm tích phân hàm ẩn/(29.11) chuyên đề 17 nguyên hàm tích phân hàm ẩn buổi 1 - lý thuyết.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 17. NGUYÊN HÀM TÍCH PHÂN HÀM ẨN/(29.11) Chuyên đề 17 nguyên hàm tích phân hàm ẩn buổi 1 - lý thuyết.mp4",
+      "sourceFileId": "1A9DHwDtEB0PgfWjmy5sE3J9CdGNX1atI",
+      "dstFileId": "1uASgh1SyQsyeywT2LH-v1bg2cLiApqHW",
+      "size": 492511366,
+      "syncedAt": "2026-12-01T23:41:57.082Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 2. đơn điệu hàm số/chuyên đề 2 đơn điệu hàm số buổi 3 - đề luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 2. ĐƠN ĐIỆU HÀM SỐ/Chuyên đề 2 đơn điệu hàm số buổi 3 - đề luyện tập số 2.mp4",
+      "sourceFileId": "196fM7bei-uVcyShI22TKUXto1AqFL_C_",
+      "dstFileId": "1JpmovHkEwiYbCvc1n5TplF_oe0G_NXl9",
+      "size": 339519936,
+      "syncedAt": "2026-12-01T23:42:09.304Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 3. cực trị của hàm số/chuyên đề 3 cực trị của hàm số buổi 2 - đề luyện tập số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 3. CỰC TRỊ CỦA HÀM SỐ/Chuyên đề 3 cực trị của hàm số buổi 2 - đề luyện tập số 1.mp4",
+      "sourceFileId": "1OfQKFa2AGArCT27C9Q7StzuUp4mhIaN7",
+      "dstFileId": "1K6y8YdtonV9EVDGy9av9wWCc4iDsu3LO",
+      "size": 808754268,
+      "syncedAt": "2026-12-01T23:42:11.959Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 3. cực trị của hàm số/chuyên đề 3 cực trị của hàm số buổi 3 - đề luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 3. CỰC TRỊ CỦA HÀM SỐ/Chuyên đề 3 cực trị của hàm số buổi 3 - đề luyện tập số 2.mp4",
+      "sourceFileId": "1vpIOWJcvDyuZEm79URkatWfXYmtUt54s",
+      "dstFileId": "16pa2sPTGvkboFkQVatc03WacOKHkaVuK",
+      "size": 966773497,
+      "syncedAt": "2026-12-01T23:42:14.738Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 4. gtln - gtnn/chuyên đề 4 gtln - gtnn buổi 2 - đề luyện tập số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 4. GTLN - GTNN/Chuyên đề 4 GTLN - GTNN buổi 2 - đề luyện tập số 1.mp4",
+      "sourceFileId": "1_WI79Fqg1PvqDEmrlnIu1cXKB4FLOFc6",
+      "dstFileId": "1QWgOxw-r3o8raQAF3pqhRclGIWZGMXdB",
+      "size": 1284385884,
+      "syncedAt": "2026-12-01T23:42:17.924Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 4. gtln - gtnn/chuyên đề 4 gtln - gtnn buổi 3 - đề luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 4. GTLN - GTNN/Chuyên đề 4 GTLN - GTNN buổi 3 - đề luyện tập số 2.mp4",
+      "sourceFileId": "1dPnNz7VbXnHz8anf1jGqTsYaNwefQNae",
+      "dstFileId": "1AAP-v8Kp4ngAl9l7r0YRL81cLQXRzhns",
+      "size": 566122441,
+      "syncedAt": "2026-12-01T23:42:21.245Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 7. hàm hợp, hàm trị tuyệt đối và phương pháp ghép trục/chuyên đề 7 hàm hợp, hàm trị tuyệt đối và phương pháp ghép trục buổi 2 - đề luyện tập số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 7. HÀM HỢP, HÀM TRỊ TUYỆT ĐỐI VÀ PHƯƠNG PHÁP GHÉP TRỤC/Chuyên đề 7 hàm hợp, hàm trị tuyệt đối và phương pháp ghép trục buổi 2 - đề luyện tập số 1.mp4",
+      "sourceFileId": "1sPV2xHOQYNz7iPnWkfqTkNVoEn1y7m__",
+      "dstFileId": "1bTETMa5NVnuc0zijcJfKNIDnK_6620kp",
+      "size": 334307013,
+      "syncedAt": "2026-12-02T05:04:00.908Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 8. điểm, vecto và các phép toán trong hệ trục tọa độ/chuyên đề 8 điểm, vecto và các phép toán trong hệ trục tọa độ buổi 2 - đề luyện tập số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 8. ĐIỂM, VECTO VÀ CÁC PHÉP TOÁN TRONG HỆ TRỤC TỌA ĐỘ/Chuyên đề 8 điểm, vecto và các phép toán trong hệ trục tọa độ buổi 2 - đề luyện tập số 1.mp4",
+      "sourceFileId": "1CxQB5MyaaThNJY5T8cydtEsLMQjYE9tJ",
+      "dstFileId": "1Se98Qh_ISQkU88WUMRAXF8GjJJIFBSbB",
+      "size": 299586558,
+      "syncedAt": "2026-12-02T05:04:03.709Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/chuyên đề 2 tiếng việt mở rộng/(30.11) chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/CHUYÊN ĐỀ 2 TIẾNG VIỆT MỞ RỘNG/(30.11) Chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ.mp4",
+      "sourceFileId": "1-NBpftJ8kyV2J0f-t4VQg3V9ymFVI_ai",
+      "dstFileId": "1xdmKeKRFQyDvUsHHWx7GslnQJ8RG4GHk",
+      "size": 298121361,
+      "syncedAt": "2026-12-02T05:08:25.931Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 1 life stories we admire/chủ đề 1 life stories we admire - reading passage 2 - albert einstein.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 1 LIFE STORIES WE ADMIRE/Chủ đề 1 life stories we admire - Reading passage 2 - Albert Einstein.mp4",
+      "sourceFileId": "15knrG82hKva1hFjGGb9DgWD6Lg5boTDA",
+      "dstFileId": "1i8fJnBR5CDdA_5iavkaPttkA9_MlXYqX",
+      "size": 111667090,
+      "syncedAt": "2026-12-02T05:08:28.140Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 1 life stories we admire/chủ đề 1 life stories we admire buổi 1 bài luyện tập số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 1 LIFE STORIES WE ADMIRE/Chủ đề 1 life stories we admire buổi 1 bài luyện tập số 1.mp4",
+      "sourceFileId": "11KhTp6CvOTkwR37mfcf0shTn52m6Uznd",
+      "dstFileId": "1WesxKShZAnfuOvk0FZ_lzNWr-7YKHaT-",
+      "size": 84262367,
+      "syncedAt": "2026-12-02T05:08:30.335Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 3 sơ đồ venn và quy hoạch tuyến tính/chuyên đề 3 sơ đồ venn và quy hoạch tuyến tính buổi 3 - đề luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 3 SƠ ĐỒ VENN VÀ QUY HOẠCH TUYẾN TÍNH/Chuyên đề 3 sơ đồ Venn và quy hoạch tuyến tính buổi 3 - đề luyện tập số 2.mp4",
+      "sourceFileId": "1rZvrcezdypnr0eK8U5ANHNEg5xUzs0WO",
+      "dstFileId": "1YJ6KeDas-tJvfPsAXJBpCi05cpV0NQ5_",
+      "size": 801522106,
+      "syncedAt": "2026-12-02T05:08:32.104Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 4. giải bài toán bằng cách lập phương trình - hệ phương trình/chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 2 - đề luyện tập số 1 (bổ sung).mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 4. GIẢI BÀI TOÁN BẰNG CÁCH LẬP PHƯƠNG TRÌNH - HỆ PHƯƠNG TRÌNH/Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 2 - đề luyện tập số 1 (bổ sung).mp4",
+      "sourceFileId": "1fnBOIaFuE1GDlmvRHytEWgEUfB0bj4mQ",
+      "dstFileId": "1XeiQY06A2jtMHYBywcx9nMA1wyAt31TT",
+      "size": 120170222,
+      "syncedAt": "2026-12-02T05:08:34.208Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 5. giải tam giác/(28.11) chuyên đề 5 giải tam giác buổi 2 - đề luyện tập số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 5. GIẢI TAM GIÁC/(28.11) Chuyên đề 5 giải tam giác buổi 2 - đề luyện tập số 1.mp4",
+      "sourceFileId": "1bhYXkNVS1YjcH4fPhDQSSAZ7DhYAcvGH",
+      "dstFileId": "1WIDuNB0bSejV3EfkMisLJRCt0qtkSlEQ",
+      "size": 321027548,
+      "syncedAt": "2026-12-02T05:08:35.932Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 6. đường thẳng, đường tròn trong hệ tọa độ oxy/(29.11) chuyên đề 6 đường thẳng, đường tròn trong hệ tọa độ oxy buổi 1 - lý thuyết.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 6. ĐƯỜNG THẲNG, ĐƯỜNG TRÒN TRONG HỆ TỌA ĐỘ OXY/(29.11) Chuyên đề 6 đường thẳng, đường tròn trong hệ tọa độ Oxy buổi 1 - lý thuyết.mp4",
+      "sourceFileId": "1O39dFsJc8oRFL6YHc9i6l--OYCB0Gak2",
+      "dstFileId": "1Dr9isL5g84ppEKPoiilvfylYe7Pp4nD-",
+      "size": 297042314,
+      "syncedAt": "2026-12-02T05:08:40.131Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 5. giải tam giác/chuyên đề 5 giải tam giác buổi 3 - đề luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 5. GIẢI TAM GIÁC/Chuyên đề 5 giải tam giác buổi 3 - đề luyện tập số 2.mp4",
+      "sourceFileId": "1ZuaqkPIDPD2g6BuIT09NO_TvRz7co6C_",
+      "dstFileId": "1IQ4VUXoRswiux_JOwJ0e25qA4jAdLAna",
+      "size": 1008473531,
+      "syncedAt": "2026-12-02T05:08:42.048Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 8. dãy số, cấp số cộng, cấp số nhân/chuyên đề 8 dãy số, cấp số cộng, cấp số nhân buổi 3 - đề luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 8. DÃY SỐ, CẤP SỐ CỘNG, CẤP SỐ NHÂN/Chuyên đề 8 dãy số, cấp số cộng, cấp số nhân buổi 3 - đề luyện tập số 2.mp4",
+      "sourceFileId": "1aHIIRQapuYGqdB_YHjCTzjqdIZOrhI5c",
+      "dstFileId": "1S0lG81Ui7vk3neoC4uazfYV9E_9whqYo",
+      "size": 769902992,
+      "syncedAt": "2026-12-02T05:08:43.767Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học/(27.11) tiến hoá học - sinh thái học.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/5. SINH HỌC/5. TIẾN HOÁ HỌC - SINH THÁI HỌC/(27.11) Tiến hoá học - sinh thái học.mp4",
+      "sourceFileId": "1KEy-68MRp8S7E9GN7yU6nzmghjQ4LDTx",
+      "dstFileId": "1DL0iZhmSlzf9SbCpPs-NZ_mst3PYZ6N0",
+      "size": 271023115,
+      "syncedAt": "2026-12-02T05:08:47.985Z"
     }
   }
 }

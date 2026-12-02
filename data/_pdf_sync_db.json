@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-01T00:30:51.832Z",
+  "updatedAt": "2026-12-02T05:12:43.483Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -156930,13 +156930,13 @@
       "syncedAt": "2026-11-17T06:27:38.396Z"
     },
     "1vBQXGc1AinKUyCA1HXMg83ZhGQWr4ssn": {
-      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.1. Ứng Dụng Hình Học Của Tích Phân - Phần 1 - Phiếu Mới/[Sách] Test 4 - Ứng dụng Tích phân tính diện tích.pdf",
-      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/[sách] test 4 - ứng dụng tích phân tính diện tích.pdf",
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.1. Ứng Dụng Hình Học Của Tích Phân - Phần 1 - Phiếu Mới/Test 4 - Phần 1 - Ứng dụng Tích phân tính diện tích (là Ví Dụ trong sách)/[Sách] Test 4 - Ứng dụng Tích phân tính diện tích.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/test 4 - phần 1 - ứng dụng tích phân tính diện tích (là ví dụ trong sách)/[sách] test 4 - ứng dụng tích phân tính diện tích.pdf",
       "title": "UNI [Sách] Test 4 - Ứng dụng Tích phân tính diện tích.pdf",
       "size": 4812032,
-      "dstFileId": "1Tn-Zxb43Qm9tkX_s8XNda-IsDopmmh_p",
+      "dstFileId": "1nv9HEg4aLHU6UmEIdvHpBkW9x4jKh4WK",
       "isUni": true,
-      "syncedAt": "2026-11-17T06:28:15.084Z"
+      "syncedAt": "2026-12-01T23:07:09.034Z"
     },
     "1219RQvVnDhQ2oDm6wzSRZ3ChQsVsq8SB": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.1. Ứng Dụng Hình Học Của Tích Phân - Phần 1 - Phiếu Mới/bai-31-ung-dung-hinh-hoc-cua-tich-phan-phan-1-phieu-moi-b09febfe-2c2d-4bcf-94c0-69371aa745a8.pdf",
@@ -174973,6 +174973,537 @@
       "dstFileId": "1343eyY05WkYCwmUxPtLpryqrWJnAh2QT",
       "isUni": true,
       "syncedAt": "2026-12-01T00:22:41.643Z"
+    },
+    "1_YtNzQdcC7XOlEphsCPF6S2n7ycnYt6S": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/(Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng/(Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng.pdf",
+      "title": "UNI (Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng.pdf",
+      "size": 8907164,
+      "dstFileId": "1__qNpKT-WUuQ4OuvMUY3h5AIcnm5QWi4",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:03:00.941Z"
+    },
+    "1XKQ1bPs-PFI_ginLgzJvDWS4YK1Q9Cqi": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 2. Tích Phân - Phiếu Mới/Bài 2. Tích Phân - phiếu mới.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 2. tích phân - phiếu mới/bài 2. tích phân - phiếu mới.pdf",
+      "title": "UNI Bài 2. Tích Phân - phiếu mới.pdf",
+      "size": 4974614,
+      "dstFileId": "1SGMmMNyT4IgoPmmb5viSM48yf8U6kJ77",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:04:04.240Z"
+    },
+    "1ZRWDrLcCky8zrI66k78V1_aIed-SNkAG": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 2. Tích Phân - Phiếu Mới/Bài 2. Tích Phân - phiếu mới[Lời giải + Đáp án].pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 2. tích phân - phiếu mới/bài 2. tích phân - phiếu mới[lời giải + đáp án].pdf",
+      "title": "UNI Bài 2. Tích Phân - phiếu mới[Lời giải + Đáp án].pdf",
+      "size": 20104458,
+      "dstFileId": "1Af4kYHpwQ4SvXUoBJ5_7MbtfGwaNcf8K",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:04:27.087Z"
+    },
+    "15fzdhmqthlYR0Vznc4_bRDYSs3NbP-Kh": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG IV. PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG VÀ MẶT CẦU/Bài 3. Công Thức Tính Góc Trong Không Gian/Bài 3. Công Thức Tính Góc Trong Không Gian.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương iv. phương trình mặt phẳng, đường thẳng và mặt cầu/bài 3. công thức tính góc trong không gian/bài 3. công thức tính góc trong không gian.pdf",
+      "title": "UNI Bài 3. Công Thức Tính Góc Trong Không Gian.pdf",
+      "size": 2215579,
+      "dstFileId": "10wsLOOuTb_iPrvn-osIZsQgkuB2awNmq",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:04:36.110Z"
+    },
+    "1asZxaX_fvJShce5DZmSMEQF9hyYrkVcO": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG IV. PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG VÀ MẶT CẦU/Bài 3. Công Thức Tính Góc Trong Không Gian/Bài 3. Công Thức Tính Góc Trong Không Gian[Lời giải + Đáp án].pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương iv. phương trình mặt phẳng, đường thẳng và mặt cầu/bài 3. công thức tính góc trong không gian/bài 3. công thức tính góc trong không gian[lời giải + đáp án].pdf",
+      "title": "UNI Bài 3. Công Thức Tính Góc Trong Không Gian[Lời giải + Đáp án].pdf",
+      "size": 13449120,
+      "dstFileId": "1vpSVYIUCxQmrLOAGAvcELc26y6pUHo5q",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:04:49.110Z"
+    },
+    "18OGrLt535-uGzGBQWJBk4KMhAo10x2H3": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Bài 3.2 Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/bài 3.2 ứng dụng tích phân tính thể tích - phiếu mới.pdf",
+      "title": "UNI Bài 3.2 Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới.pdf",
+      "size": 12980205,
+      "dstFileId": "1P-Y199qcdiFumIAQe-EH-_Hy6RT3J3w2",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:05:13.707Z"
+    },
+    "1N0VWUfOnFdFQXgRBxiWs5imjMlK62lAG": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Bài 3.2 Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới[Lời giải + Đáp án].pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/bài 3.2 ứng dụng tích phân tính thể tích - phiếu mới[lời giải + đáp án].pdf",
+      "title": "UNI Bài 3.2 Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới[Lời giải + Đáp án].pdf",
+      "size": 18715948,
+      "dstFileId": "1kuQSFwMzXQf88ZUvi8TWRa--VI3kXl7-",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:05:36.131Z"
+    },
+    "1EHOa5lzRRMfBD745Tf-cX--PpyBPSmCA": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/(Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng/Test 6 - Ôn tập Nguyên Hàm, Tích Phân & Ứng Dụng/Test 6 - Ôn tập Nguyên Hàm, Tích Phân & Ứng Dụng.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng/test 6 - ôn tập nguyên hàm, tích phân & ứng dụng/test 6 - ôn tập nguyên hàm, tích phân & ứng dụng.pdf",
+      "title": "UNI Test 6 - Ôn tập Nguyên Hàm, Tích Phân & Ứng Dụng.pdf",
+      "size": 5472950,
+      "dstFileId": "1zGT9Iv-DpcpSD7eErEVCKYLpUjoWiymW",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:07:04.768Z"
+    },
+    "1pycWCFzKY6TJGj6glHSDeYG-AtQYOiuy": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.1. Ứng Dụng Hình Học Của Tích Phân - Phần 1 - Phiếu Mới/Test 4 - Phần 2 - Ứng dụng Tích phân tính diện tích (là BTVN 2 của phiếu mới)/Test 4 - Phần 2 - Ứng dụng Tích phân tính diện tích (là BTVN 2 của phiếu mới).pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/test 4 - phần 2 - ứng dụng tích phân tính diện tích (là btvn 2 của phiếu mới)/test 4 - phần 2 - ứng dụng tích phân tính diện tích (là btvn 2 của phiếu mới).pdf",
+      "title": "UNI Test 4 - Phần 2 - Ứng dụng Tích phân tính diện tích (là BTVN 2 của phiếu mới).pdf",
+      "size": 5440943,
+      "dstFileId": "1kN6LAm92MbwMVWS7agdnqSyINuKHMf7-",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:08:06.785Z"
+    },
+    "194vPF0Zt56YSMyZ_F-Asgd13SJ6-qZ3R": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Test 5 - Phần 2. Ứng dụng TP tính thể tích (là BTTL 2 trong sách)/Test 5 - Phần 2 . Ứng dụng TP tính thể tích (là BTTL 2 trong sách).pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/test 5 - phần 2. ứng dụng tp tính thể tích (là bttl 2 trong sách)/test 5 - phần 2 . ứng dụng tp tính thể tích (là bttl 2 trong sách).pdf",
+      "title": "UNI Test 5 - Phần 2 . Ứng dụng TP tính thể tích (là BTTL 2 trong sách).pdf",
+      "size": 4768735,
+      "dstFileId": "1mfoy-lKqoDejD3rfijG6lbhOYXmfDVQA",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:09:41.034Z"
+    },
+    "1wq71yqL134Wn8e3XMdcEizrAc0f50AkR": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Test 5 - Phần 1. Ứng Dụng TP tính Thể Tích (là BTTL 1 trong sách)/Test 5- Phần 1. Ứng Dụng TP tính Thể Tích (là BTTL 1 trong sách).pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/test 5 - phần 1. ứng dụng tp tính thể tích (là bttl 1 trong sách)/test 5- phần 1. ứng dụng tp tính thể tích (là bttl 1 trong sách).pdf",
+      "title": "UNI Test 5- Phần 1. Ứng Dụng TP tính Thể Tích (là BTTL 1 trong sách).pdf",
+      "size": 4556751,
+      "dstFileId": "1gIdiT9gctniARfSe2Etrxr1BXjT_nmGu",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:09:56.563Z"
+    },
+    "1Qxunl8uwTYE-ixAnbFKae1h613DeNnhr": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/3. HỌC PHỤ ĐẠO CÙNG CÁC ANH CHỊ TRỢ GIẢNG/09. BẢNG HÓA KIẾN THỨC - ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/1796008668128-bang-he-thong-hoa-kien-thuc-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/3. học phụ đạo cùng các anh chị trợ giảng/09. bảng hóa kiến thức - đọc hiểu văn bản nghị luận/1796008668128-bang-he-thong-hoa-kien-thuc-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "title": "UNI 1796008668128-bang-he-thong-hoa-kien-thuc-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "size": 19745868,
+      "dstFileId": "1iUQVaOWoiEZ1WQ5iTnlob7D5EFMMog1I",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:12:26.427Z"
+    },
+    "1Kh1ghmwrN18eNdZ3vUP62mc0JuwrkfHp": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/05. CHUYÊN ĐỀ VĂN BẢN NGHỊ LUẬN/02. KỸ NĂNG ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/1795586063889-buoi-32-ki-nang-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/02. kỹ năng đọc hiểu văn bản nghị luận/1795586063889-buoi-32-ki-nang-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "title": "UNI 1795586063889-buoi-32-ki-nang-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "size": 11898214,
+      "dstFileId": "1qwNjxsI5jdieCFHkIGpc6U9OxGPdVHy_",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:14:28.558Z"
+    },
+    "1_Uu0cmX99W4oxgD-71smTScD_9rOpa9y": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/05. CHUYÊN ĐỀ VĂN BẢN NGHỊ LUẬN/03. LUYỆN TẬP ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/1795759664925-bai-33-luyen-tap-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/03. luyện tập đọc hiểu văn bản nghị luận/1795759664925-bai-33-luyen-tap-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "title": "UNI 1795759664925-bai-33-luyen-tap-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "size": 15863721,
+      "dstFileId": "1jqBDc3qHIFIPO5qXT4jOZtPtCrymGe90",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:14:58.531Z"
+    },
+    "1B7UFxwe49Bn7nFOSF4eIUQg18-PI33ZQ": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/11. ĐỀ 11/1795491208136-de-11-huong-dan-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/11. đề 11/1795491208136-de-11-huong-dan-pdf.pdf",
+      "title": "UNI 1795491208136-de-11-huong-dan-pdf.pdf",
+      "size": 19858363,
+      "dstFileId": "1J8UvoIgz9YioJDC_PxBNvlzuvDdCOX99",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:16:29.137Z"
+    },
+    "1Om_REHknCSUZLB7mmRi8lykGLYOfzbNN": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/1796009522800-de-14-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1796009522800-de-14-pdf.pdf",
+      "title": "UNI 1796009522800-de-14-pdf.pdf",
+      "size": 4880422,
+      "dstFileId": "1sZ7C07jFr1szIpFIMJhSyLT5LcvIUBuR",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:16:41.738Z"
+    },
+    "1XaQl3aw6DvG6oXZ0BkZVjc6PIZUqOcSk": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/11. ĐỀ 11/1796098058858-8-75-k2702419-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/11. đề 11/1796098058858-8-75-k2702419-pdf.pdf",
+      "title": "UNI 1796098058858-8-75-k2702419-pdf.pdf",
+      "size": 27912308,
+      "dstFileId": "1XO5FuAgoP0oPyxTavafcr5hIlKgv8V9h",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:17:01.047Z"
+    },
+    "1Mki7hG9DTVUmDQrepn9eZn18RPcJH9wL": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/11. ĐỀ 11/1796098058858-8-75-k2704961-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/11. đề 11/1796098058858-8-75-k2704961-pdf.pdf",
+      "title": "UNI 1796098058858-8-75-k2704961-pdf.pdf",
+      "size": 23392789,
+      "dstFileId": "1UwI9RfrZile1fQ8XCFb0YxSG-GgkjPlO",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:17:21.840Z"
+    },
+    "1LGE2N6roI2-4a14O1a2L33oHKvflFzUZ": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/11. ĐỀ 11/1796098058858-9-00-k2702451-2-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/11. đề 11/1796098058858-9-00-k2702451-2-pdf.pdf",
+      "title": "UNI 1796098058858-9-00-k2702451-2-pdf.pdf",
+      "size": 21750166,
+      "dstFileId": "14pjVQ0JQJj_owE0SRVOY7XQ2-IH35il9",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:17:35.460Z"
+    },
+    "1UEt1rXfRbiApdZ9bR92k_yTIZcbsNRv-": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/11. ĐỀ 11/1796098058858-9-00-k2703564-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/11. đề 11/1796098058858-9-00-k2703564-pdf.pdf",
+      "title": "UNI 1796098058858-9-00-k2703564-pdf.pdf",
+      "size": 13621618,
+      "dstFileId": "1qD8PEvOAoGHwE2WzWXE8jWjFXpmGF6I2",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:17:49.563Z"
+    },
+    "1N_7t1QK6ge74gQRcg_2ode8_Un0shSNS": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/2. LUYỆN ĐỀ CHUYÊN SÂU KIẾN THỨC/15. ĐỀ 15/🌿 𝐓𝐓𝐒 – 15 – ĐỀ LUYỆN + ĐÁP ÁN LẦN 15 – TTS-ER 2K9 ❤.pdf",
+      "normRelPath": "ngữ văn/văn chị linh thưởng thức sách tts 2k9/2. luyện đề chuyên sâu kiến thức/15. đề 15/🌿 𝐓𝐓𝐒 – 15 – đề luyện + đáp án lần 15 – tts-er 2k9 ❤.pdf",
+      "title": "UNI 🌿 𝐓𝐓𝐒 – 15 – ĐỀ LUYỆN + ĐÁP ÁN LẦN 15 – TTS-ER 2K9 ❤.pdf",
+      "size": 5131533,
+      "dstFileId": "1fA6LLo_kgn5hVssYARSQWOc9hqj_RVST",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:18:07.614Z"
+    },
+    "1jB8hBScIdRDAnDXr4234vfvUOOtXs5r4": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/36. 🌿𝐓𝐓𝐒 - BUỔI 36 - CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI 💚/🌿 𝐓𝐓𝐒 – BUỔI 36 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤.pdf",
+      "normRelPath": "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/36. 🌿𝐓𝐓𝐒 - buổi 36 - chuyên đề bài văn nghị luận xã hội 💚/🌿 𝐓𝐓𝐒 – buổi 36 – chuyên đề bài văn nghị luận xã hội ❤.pdf",
+      "title": "UNI 🌿 𝐓𝐓𝐒 – BUỔI 36 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤.pdf",
+      "size": 7440401,
+      "dstFileId": "1HHHt2I4lj015gGmunb4LxGPPGF7lfsl0",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:18:17.918Z"
+    },
+    "1cq3qP1KcEk-8VJa-Nl3OAY5JnS_A-40m": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/37. 🌿 𝐓𝐓𝐒 – BUỔI 37 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤/🌿 𝐓𝐓𝐒 – BUỔI 37 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤.pdf",
+      "normRelPath": "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/37. 🌿 𝐓𝐓𝐒 – buổi 37 – chuyên đề bài văn nghị luận xã hội ❤/🌿 𝐓𝐓𝐒 – buổi 37 – chuyên đề bài văn nghị luận xã hội ❤.pdf",
+      "title": "UNI 🌿 𝐓𝐓𝐒 – BUỔI 37 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤.pdf",
+      "size": 9910192,
+      "dstFileId": "1JpWddwBggQN6I74AJbOnYKoWedYzWo17",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:18:31.220Z"
+    },
+    "1QDDu8OlFqt5Id2vyPARF86WLvywOuOSa": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/37/BÀI TẬP TRÊN LỚP BUỔI 36 ZOOM-H 2K9.pdf",
+      "normRelPath": "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37/bài tập trên lớp buổi 36 zoom-h 2k9.pdf",
+      "title": "UNI BÀI TẬP TRÊN LỚP BUỔI 36 ZOOM-H 2K9.pdf",
+      "size": 463509,
+      "dstFileId": "1gMIZtyJv69KUQKwLBAKuvuM60jn3aZt8",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:23:19.820Z"
+    },
+    "1y3-KTTnjFBbkApbDMX8OS1ZZ2FIzwd3D": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/37/BTVN B37 ZOOM-H 2K9 2026-2027.pdf",
+      "normRelPath": "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37/btvn b37 zoom-h 2k9 2026-2027.pdf",
+      "title": "UNI BTVN B37 ZOOM-H 2K9 2026-2027.pdf",
+      "size": 501217,
+      "dstFileId": "1WfQ5srS8CItqQcHIPfqf89N_RBtXD1Jn",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:23:25.116Z"
+    },
+    "15vOIqBYzojIOE8nlptRw2C_3sxwa6DB0": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/36/ĐÁP ÁN BTVN B36 ZOOM-H 2K9 2026-2027.pdf",
+      "normRelPath": "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/36/đáp án btvn b36 zoom-h 2k9 2026-2027.pdf",
+      "title": "UNI ĐÁP ÁN BTVN B36 ZOOM-H 2K9 2026-2027.pdf",
+      "size": 282695,
+      "dstFileId": "1BqMVRv3xM4kl9_4Jquew2rGh7-Cx6CCL",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:23:29.917Z"
+    },
+    "1x7Gq5dMs5gYouf4niHLiciC5vZ4AeM4W": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/36/ĐỀ KIỂM TRA 36 ZOOM-H 2K9 2026-2027.pdf",
+      "normRelPath": "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/36/đề kiểm tra 36 zoom-h 2k9 2026-2027.pdf",
+      "title": "UNI ĐỀ KIỂM TRA 36 ZOOM-H 2K9 2026-2027.pdf",
+      "size": 402030,
+      "dstFileId": "1r2RSXRlYR5NR3b8AM7ph2AWyskaVfhbW",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:23:34.876Z"
+    },
+    "18FpaPa8Yo5ZCjnOGbJdoWqtk0pa-KsBE": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 1 - LÝ THUYẾT KIM LOẠI CHUYỂN TIẾP/LIVE 1 - LÝ THUYẾT KIM LOẠI CHUYỂN TIẾP.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 1 - lý thuyết kim loại chuyển tiếp/live 1 - lý thuyết kim loại chuyển tiếp.pdf",
+      "title": "UNI LIVE 1 - LÝ THUYẾT KIM LOẠI CHUYỂN TIẾP.pdf",
+      "size": 2266377,
+      "dstFileId": "1TIT1nMKGGUGipuCJa66C0lN2LFFfqrUN",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:26:38.612Z"
+    },
+    "1EDMLGX_55W9mM6gdeJVH77Mk9Di1Gl9b": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 2 - LÝ THUYẾT SƠ LƯỢC VỀ PHỨC CHẤT/LIVE 2 - LÝ THUYẾT SƠ LƯỢC VỀ PHỨC CHẤT.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 2 - lý thuyết sơ lược về phức chất/live 2 - lý thuyết sơ lược về phức chất.pdf",
+      "title": "UNI LIVE 2 - LÝ THUYẾT SƠ LƯỢC VỀ PHỨC CHẤT.pdf",
+      "size": 3323719,
+      "dstFileId": "1S8BlI9pNlw_lZ1mtXscMUgS04F5abRDl",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:26:45.305Z"
+    },
+    "1ss_dqHusuu617ZRyzaFG3ALzLBxoXJ0s": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 3 - TÍNH CHẤT VÀ ỨNG DỤNG CỦA PHỨC CHẤT/LIVE 3 - TÍNH CHẤT VÀ ỨNG DỤNG CỦA PHỨC CHẤT.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 3 - tính chất và ứng dụng của phức chất/live 3 - tính chất và ứng dụng của phức chất.pdf",
+      "title": "UNI LIVE 3 - TÍNH CHẤT VÀ ỨNG DỤNG CỦA PHỨC CHẤT.pdf",
+      "size": 3581148,
+      "dstFileId": "192H5n6Quvrm_XnnxOTcSKDyXPkCK16Gn",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:03.747Z"
+    },
+    "1jxefpkUvI6J6MzXw8_LSPlO_wHPyFOlL": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT/LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 4 - bài toán thực tế chuẩn độ sắt/live 4 - bài toán thực tế chuẩn độ sắt.pdf",
+      "title": "UNI LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT.pdf",
+      "size": 7472376,
+      "dstFileId": "195mWqS2zWZp9YmOzsHXLy3dDRizGTF8a",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:13.427Z"
+    },
+    "1kyI7vOFp03nmqkDKEiyE02zU7j-xuFMp": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG/Đ ÁN ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử chuyên lê quý đôn - đà nẵng/đ án đề thi thử chuyên lê quý đôn - đà nẵng.pdf",
+      "title": "UNI Đ ÁN ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG.pdf",
+      "size": 7590974,
+      "dstFileId": "13O2jhSjGKLf44X57FaMWCAebwGgdGmmb",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:33.608Z"
+    },
+    "136vVtut6X5aATZuX6wBjkNuhZAj64nl6": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH/Đ ÁN ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt lương tài 2 - bắc ninh/đ án đề thi thử trường thpt lương tài 2 - bắc ninh.pdf",
+      "title": "UNI Đ ÁN ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH.pdf",
+      "size": 6891258,
+      "dstFileId": "1CoOk5KWgtRK7fylsvq69n9oC7NvFkfHN",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:40.818Z"
+    },
+    "1PWO7U2cAVRHhjTEPTWRXZRn1AZZbGnAP": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ/Đ ÁN ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt nguyễn đình chiểu - huế/đ án đề thi thử trường thpt nguyễn đình chiểu - huế.pdf",
+      "title": "UNI Đ ÁN ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ.pdf",
+      "size": 7978640,
+      "dstFileId": "1oUpP_4eTmMx__RysB3JN3Ur6tbIS7dNL",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:48.914Z"
+    },
+    "1nzhaHcm6DWyPdfWyhQB-CJp1dw0kEAtl": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG/ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử chuyên lê quý đôn - đà nẵng/đề thi thử chuyên lê quý đôn - đà nẵng.pdf",
+      "title": "UNI ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG.pdf",
+      "size": 538573,
+      "dstFileId": "1HDbiwjMiBvuhJz-nKGgGH2L34d-uFFIQ",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:53.869Z"
+    },
+    "1jJiUMo5jXOnHxNP5FL8JSYyhXwrYYdl8": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH/ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt lương tài 2 - bắc ninh/đề thi thử trường thpt lương tài 2 - bắc ninh.pdf",
+      "title": "UNI ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH.pdf",
+      "size": 445385,
+      "dstFileId": "1k-NGxYgOTHkb-HibSHgH8xQTQp4VEnxE",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:58.439Z"
+    },
+    "1ps4727XZtl7ovFHSdLtBCGbVbNv01dyw": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ/ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt nguyễn đình chiểu - huế/đề thi thử trường thpt nguyễn đình chiểu - huế.pdf",
+      "title": "UNI ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ.pdf",
+      "size": 473235,
+      "dstFileId": "1h1Jjxi6wBqL63MjsYJltnckb2mAUshWY",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:28:02.907Z"
+    },
+    "1fDnlVEFqiyoHveFrgWPMxqTv9AJTpAQ2": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 7: NGUYÊN TỐ NHÓM IA, IIA/TÀI LIỆU CHƯƠNG 7 - LỚP VIP 2K9 CÔ LIÊN .pdf",
+      "normRelPath": "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia/tài liệu chương 7 - lớp vip 2k9 cô liên .pdf",
+      "title": "UNI TÀI LIỆU CHƯƠNG 7 - LỚP VIP 2K9 CÔ LIÊN .pdf",
+      "size": 2933934281,
+      "dstFileId": "1d9pHdj08CLJBvm9INR_w6t7GCn5p-OTO",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:30:58.554Z"
+    },
+    "1coFLTgCCHSrHWcwBVCjU7_rcM0Q5IEAC": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 6: ĐẠI CƯƠNG KIM LOẠI/Buổi 13. TỔNG ÔN CHƯƠNG 5/ÔN KIẾN THỨC CHƯƠNG 5 - PHẦN 1 -CÔ THÂN THỊ LIÊN.pdf",
+      "normRelPath": "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 6: đại cương kim loại/buổi 13. tổng ôn chương 5/ôn kiến thức chương 5 - phần 1 -cô thân thị liên.pdf",
+      "title": "UNI ÔN KIẾN THỨC CHƯƠNG 5 - PHẦN 1 -CÔ THÂN THỊ LIÊN.pdf",
+      "size": 9891939,
+      "dstFileId": "1hcb4w8TqL2WTNr626eQNygG03WSuPDOc",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:34:16.236Z"
+    },
+    "172M65ztFU20_MpfJ9jg23Z9kgxNr0sZv": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 5. Thí nghiệm TDC và chuyển hoá năng lượng ở thực vật/1791788038703-tdc-va-chnl-o-thuc-vat-pdf.pdf",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 5. thí nghiệm tdc và chuyển hoá năng lượng ở thực vật/1791788038703-tdc-va-chnl-o-thuc-vat-pdf.pdf",
+      "title": "UNI 1791788038703-tdc-va-chnl-o-thuc-vat-pdf.pdf",
+      "size": 18024878,
+      "dstFileId": "1ox6uqbDIokWqxKYwxQhAnCjCo5_-OEtX",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:35:16.368Z"
+    },
+    "1-8IxbQP84-kyb14TJ7ydbL9KXmhLgSd2": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 6. Dinh dưỡng và tiêu hóa ở động vật/1791865018907-bai-4-dinh-duong-va-tieu-hoa-o-dong-vat-pdf.pdf",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 6. dinh dưỡng và tiêu hóa ở động vật/1791865018907-bai-4-dinh-duong-va-tieu-hoa-o-dong-vat-pdf.pdf",
+      "title": "UNI 1791865018907-bai-4-dinh-duong-va-tieu-hoa-o-dong-vat-pdf.pdf",
+      "size": 14457721,
+      "dstFileId": "1y2khEgakr5xTD1Jogq25pFBHpanVvdPa",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:35:43.207Z"
+    },
+    "1KpWrkwpqomiB18j6cObIzzxQLqBRfEIz": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 6. Dinh dưỡng và tiêu hóa ở động vật/1792037607246-dinh-duong-va-tieu-hoa-o-dong-vat-pdf.pdf",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 6. dinh dưỡng và tiêu hóa ở động vật/1792037607246-dinh-duong-va-tieu-hoa-o-dong-vat-pdf.pdf",
+      "title": "UNI 1792037607246-dinh-duong-va-tieu-hoa-o-dong-vat-pdf.pdf",
+      "size": 20759653,
+      "dstFileId": "11wkCYOGWuepiR4Pk6ZrdWegl0RVD1sf-",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:36:07.866Z"
+    },
+    "1FBMar37P1KkMpUuLPbS4shviD43icVQs": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 7+8. Bài tập dinh dưỡng và hô hấp ở động vật/1792037674431-ho-hap-o-dong-vat-pdf.pdf",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 7+8. bài tập dinh dưỡng và hô hấp ở động vật/1792037674431-ho-hap-o-dong-vat-pdf.pdf",
+      "title": "UNI 1792037674431-ho-hap-o-dong-vat-pdf.pdf",
+      "size": 16548434,
+      "dstFileId": "1xZFpbQkJIFBo4BxdB3lh0EIBeTfIDji6",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:36:30.121Z"
+    },
+    "1fXd8CQlGd-9zzGc67FCWc3sddTU_hFFt": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 7+8. Bài tập dinh dưỡng và hô hấp ở động vật/1792037691225-bai-5-ho-hap-o-dong-vat-pdf.pdf",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 7+8. bài tập dinh dưỡng và hô hấp ở động vật/1792037691225-bai-5-ho-hap-o-dong-vat-pdf.pdf",
+      "title": "UNI 1792037691225-bai-5-ho-hap-o-dong-vat-pdf.pdf",
+      "size": 14827754,
+      "dstFileId": "1PbXP7zp89HyXSmXF8YRwZenFKzNSEaZn",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:36:48.654Z"
+    },
+    "1u_iANDPKHTcBiwG7UrQPjMweIfbQvFeF": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 5. Thí nghiệm TDC và chuyển hoá năng lượng ở thực vật/1793330725783-tong-on-tdc-va-chnl-o-dv-pdf.pdf",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 5. thí nghiệm tdc và chuyển hoá năng lượng ở thực vật/1793330725783-tong-on-tdc-va-chnl-o-dv-pdf.pdf",
+      "title": "UNI 1793330725783-tong-on-tdc-va-chnl-o-dv-pdf.pdf",
+      "size": 11033389,
+      "dstFileId": "1qRi-sbBNIQYYSy7gHs_ZH0dKxMOf1VD5",
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:37:07.449Z"
+    },
+    "1rwEzC9Gy9Dv1PwmtV46kSdXbnv4wzcK1": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 17. NGUYÊN HÀM TÍCH PHÂN HÀM ẨN/TÀI LIỆU/(29.11) - định lượng - Chuyên đề 17 nguyên hàm tích phân hàm ẩn buổi 1 - lý thuyết - thầy Đỗ Văn Đức.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 17. nguyên hàm tích phân hàm ẩn/tài liệu/(29.11) - định lượng - chuyên đề 17 nguyên hàm tích phân hàm ẩn buổi 1 - lý thuyết - thầy đỗ văn đức.pdf",
+      "title": "UNI (29.11) - định lượng - Chuyên đề 17 nguyên hàm tích phân hàm ẩn buổi 1 - lý thuyết - thầy Đỗ Văn Đức.pdf",
+      "size": 7775988,
+      "dstFileId": "1UaGFwfV1XpakJkuPS0auH_mhbXlGTMNq",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:04:14.437Z"
+    },
+    "19Dsh0gSghAgLVbM9sT7PqPTPZBGBJQE3": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/CHUYÊN ĐỀ 2 TIẾNG VIỆT MỞ RỘNG/TÀI LIỆU/(30.11) - tiếng việt - Chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ - cô phan thanh giang.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/chuyên đề 2 tiếng việt mở rộng/tài liệu/(30.11) - tiếng việt - chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ - cô phan thanh giang.pdf",
+      "title": "UNI (30.11) - tiếng việt - Chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ - cô phan thanh giang.pdf",
+      "size": 841887,
+      "dstFileId": "1YAAmsUAE6zq44XZrdQp39DmiSr74RriQ",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:08:54.074Z"
+    },
+    "18mPBSOt9Q6AhozaNWo1vezzLtL27LIay": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/CHUYÊN ĐỀ 2 TIẾNG VIỆT MỞ RỘNG/TÀI LIỆU/(30.11) - tiếng việt - Chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ (bổ sung) - cô phan thanh giang.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/chuyên đề 2 tiếng việt mở rộng/tài liệu/(30.11) - tiếng việt - chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ (bổ sung) - cô phan thanh giang.pdf",
+      "title": "UNI (30.11) - tiếng việt - Chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ (bổ sung) - cô phan thanh giang.pdf",
+      "size": 4636772,
+      "dstFileId": "1AG109H6mqb6x9GuImtj5l_pgwHbRIXyw",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:02.548Z"
+    },
+    "1rxPiGjp6MqXbS6ERxFUZ7so6Fg7LUpQM": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 1 LIFE STORIES WE ADMIRE/TÀI LIỆU/tiếng anh - Chủ đề 1 life stories we admire - Đáp án chi tiết 5 bài đọc.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 1 life stories we admire/tài liệu/tiếng anh - chủ đề 1 life stories we admire - đáp án chi tiết 5 bài đọc.pdf",
+      "title": "UNI tiếng anh - Chủ đề 1 life stories we admire - Đáp án chi tiết 5 bài đọc.pdf",
+      "size": 289694,
+      "dstFileId": "1EIXk6efhgdyh8irCpy1075vaHso5OP1l",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:07.714Z"
+    },
+    "1Nm4_3oct8ll2ezPlhmCtt2DwFbROYoUL": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 4. GIẢI BÀI TOÁN BẰNG CÁCH LẬP PHƯƠNG TRÌNH - HỆ PHƯƠNG TRÌNH/TÀI LIỆU/(18.11) - toán học - Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 1 - lý thuyết - cô huyền mỹ.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 4. giải bài toán bằng cách lập phương trình - hệ phương trình/tài liệu/(18.11) - toán học - chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 1 - lý thuyết - cô huyền mỹ.pdf",
+      "title": "UNI (18.11) - toán học - Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 1 - lý thuyết - cô huyền mỹ.pdf",
+      "size": 37000929,
+      "dstFileId": "19YI_trwFHw5ER6neK0Ptxo7qjKsZeA90",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:20.992Z"
+    },
+    "15cp3VNICzqPNCXwsmTV68POTUmdLu9YM": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 4. GIẢI BÀI TOÁN BẰNG CÁCH LẬP PHƯƠNG TRÌNH - HỆ PHƯƠNG TRÌNH/TÀI LIỆU/(19.11) - toán học - Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 2 - đề luyện tập số 1 - cô huyền mỹ.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 4. giải bài toán bằng cách lập phương trình - hệ phương trình/tài liệu/(19.11) - toán học - chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 2 - đề luyện tập số 1 - cô huyền mỹ.pdf",
+      "title": "UNI (19.11) - toán học - Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 2 - đề luyện tập số 1 - cô huyền mỹ.pdf",
+      "size": 32828979,
+      "dstFileId": "1Oj-aZFZo1NINxERLLuOWiYOGxkx9poWh",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:35.493Z"
+    },
+    "1bl2dJpBMkyzON07yTdwI-qSfv2JNKDZ9": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 5. GIẢI TAM GIÁC/TÀI LIỆU/(28.11) - toán học - Chuyên đề 5 giải tam giác buổi 2 - đề luyện tập số 1 - anh Hoàng Văn.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 5. giải tam giác/tài liệu/(28.11) - toán học - chuyên đề 5 giải tam giác buổi 2 - đề luyện tập số 1 - anh hoàng văn.pdf",
+      "title": "UNI (28.11) - toán học - Chuyên đề 5 giải tam giác buổi 2 - đề luyện tập số 1 - anh Hoàng Văn.pdf",
+      "size": 4321077,
+      "dstFileId": "1iYBqBGS_iBTpzFqNNDGLzKW0YPK36Dzh",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:42.154Z"
+    },
+    "12w83WuOUPsYMK5woGEK6dJxM26iRimtN": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 6. ĐƯỜNG THẲNG, ĐƯỜNG TRÒN TRONG HỆ TỌA ĐỘ OXY/TÀI LIỆU/(29.11) - toán học - Chuyên đề 6 đường thẳng, đường tròn trong hệ tọa độ Oxy buổi 1 - lý thuyết - anh Hoàng Văn.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 6. đường thẳng, đường tròn trong hệ tọa độ oxy/tài liệu/(29.11) - toán học - chuyên đề 6 đường thẳng, đường tròn trong hệ tọa độ oxy buổi 1 - lý thuyết - anh hoàng văn.pdf",
+      "title": "UNI (29.11) - toán học - Chuyên đề 6 đường thẳng, đường tròn trong hệ tọa độ Oxy buổi 1 - lý thuyết - anh Hoàng Văn.pdf",
+      "size": 4046252,
+      "dstFileId": "1Fjmqtz_y_H6DLz3aW-yA8TNqVHqLUpV9",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:52.035Z"
+    },
+    "1JjgtlSSivl-zVDRF4GB1nBsNYFRVHNOI": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 3 SƠ ĐỒ VENN VÀ QUY HOẠCH TUYẾN TÍNH/TÀI LIỆU/toán học - Chuyên đề 3 sơ đồ Venn và quy hoạch tuyến tính buổi 3 - đề luyện tập số 2 - anh Hoàng Văn.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 3 sơ đồ venn và quy hoạch tuyến tính/tài liệu/toán học - chuyên đề 3 sơ đồ venn và quy hoạch tuyến tính buổi 3 - đề luyện tập số 2 - anh hoàng văn.pdf",
+      "title": "UNI toán học - Chuyên đề 3 sơ đồ Venn và quy hoạch tuyến tính buổi 3 - đề luyện tập số 2 - anh Hoàng Văn.pdf",
+      "size": 16857527,
+      "dstFileId": "1nNg-EzexkEj-JQXFYZ_T8QIhYecc-DxD",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:10:03.086Z"
+    },
+    "1pmWhHxfgIcA6tXc3wvojDWUIpT5RtnF_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 4. GIẢI BÀI TOÁN BẰNG CÁCH LẬP PHƯƠNG TRÌNH - HỆ PHƯƠNG TRÌNH/TÀI LIỆU/toán học - Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 3 - đề luyện tập số 2 - anh Hoàng Văn.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 4. giải bài toán bằng cách lập phương trình - hệ phương trình/tài liệu/toán học - chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 3 - đề luyện tập số 2 - anh hoàng văn.pdf",
+      "title": "UNI toán học - Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 3 - đề luyện tập số 2 - anh Hoàng Văn.pdf",
+      "size": 22133281,
+      "dstFileId": "1fzfAROoU8qxyTuN1VmSSRs2Nu6KP4zhL",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:10:19.175Z"
+    },
+    "1ABtlymD3Pnn_yzwE3fL3hpRW3HNGoonQ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 5. GIẢI TAM GIÁC/TÀI LIỆU/toán học - Chuyên đề 5 giải tam giác buổi 3 - đề luyện tập số 2 - anh Hoàng Văn.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 5. giải tam giác/tài liệu/toán học - chuyên đề 5 giải tam giác buổi 3 - đề luyện tập số 2 - anh hoàng văn.pdf",
+      "title": "UNI toán học - Chuyên đề 5 giải tam giác buổi 3 - đề luyện tập số 2 - anh Hoàng Văn.pdf",
+      "size": 18839565,
+      "dstFileId": "18_nqgOHingr4jsEq8Jj06HWEOmcUnrLM",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:10:33.232Z"
+    },
+    "1iy19FxziM6DUSNnrxXaVHdpOLZOYuESq": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 8. DÃY SỐ, CẤP SỐ CỘNG, CẤP SỐ NHÂN/TÀI LIỆU/toán học - Chuyên đề 8 dãy số, cấp số cộng, cấp số nhân buổi 3 - đề luyện tập số 2.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 8. dãy số, cấp số cộng, cấp số nhân/tài liệu/toán học - chuyên đề 8 dãy số, cấp số cộng, cấp số nhân buổi 3 - đề luyện tập số 2.pdf",
+      "title": "UNI toán học - Chuyên đề 8 dãy số, cấp số cộng, cấp số nhân buổi 3 - đề luyện tập số 2.pdf",
+      "size": 13529795,
+      "dstFileId": "1WJ2e1veUco2pzacEYR73pYS8CY_MQU4O",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:10:43.847Z"
+    },
+    "1Flf_7k5B6lkhFcXBwRSTaQAoM611FO5e": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/5. SINH HỌC/5. TIẾN HOÁ HỌC - SINH THÁI HỌC/TÀI LIỆU/(27.11) - sinh học - Tiến hoá học - sinh thái học - cô tuyền.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học/tài liệu/(27.11) - sinh học - tiến hoá học - sinh thái học - cô tuyền.pdf",
+      "title": "UNI (27.11) - sinh học - Tiến hoá học - sinh thái học - cô tuyền.pdf",
+      "size": 15307710,
+      "dstFileId": "171cTkw3N9ebiLsvf8sMwZkdi2AeAiB3D",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:10:56.544Z"
+    },
+    "1HB-9jwLnkiTGTzR3G8Us2AZMvprZmAX3": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/5. SINH HỌC/5. TIẾN HOÁ HỌC - SINH THÁI HỌC/TÀI LIỆU/(27.11) - sinh học - Tiến hoá học - sinh thái học (bổ sung) - cô tuyền.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học/tài liệu/(27.11) - sinh học - tiến hoá học - sinh thái học (bổ sung) - cô tuyền.pdf",
+      "title": "UNI (27.11) - sinh học - Tiến hoá học - sinh thái học (bổ sung) - cô tuyền.pdf",
+      "size": 15814060,
+      "dstFileId": "1eAsOs-Np9xw-mpQjLv1HJdF0z3bB1xfK",
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:11:06.614Z"
     }
   },
   "syncedNormPaths": {
@@ -445496,6 +446027,486 @@
       "size": 14137115,
       "isUni": true,
       "syncedAt": "2026-12-01T00:22:41.643Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/(Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng/UNI (Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng.pdf",
+      "sourceFileId": "1_YtNzQdcC7XOlEphsCPF6S2n7ycnYt6S",
+      "dstFileId": "1__qNpKT-WUuQ4OuvMUY3h5AIcnm5QWi4",
+      "size": 8907164,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:03:00.941Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 2. tích phân - phiếu mới/bài 2. tích phân - phiếu mới.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 2. Tích Phân - Phiếu Mới/UNI Bài 2. Tích Phân - phiếu mới.pdf",
+      "sourceFileId": "1XKQ1bPs-PFI_ginLgzJvDWS4YK1Q9Cqi",
+      "dstFileId": "1SGMmMNyT4IgoPmmb5viSM48yf8U6kJ77",
+      "size": 4974614,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:04:04.240Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 2. tích phân - phiếu mới/bài 2. tích phân - phiếu mới[lời giải + đáp án].pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 2. Tích Phân - Phiếu Mới/UNI Bài 2. Tích Phân - phiếu mới[Lời giải + Đáp án].pdf",
+      "sourceFileId": "1ZRWDrLcCky8zrI66k78V1_aIed-SNkAG",
+      "dstFileId": "1Af4kYHpwQ4SvXUoBJ5_7MbtfGwaNcf8K",
+      "size": 20104458,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:04:27.087Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương iv. phương trình mặt phẳng, đường thẳng và mặt cầu/bài 3. công thức tính góc trong không gian/bài 3. công thức tính góc trong không gian.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG IV. PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG VÀ MẶT CẦU/Bài 3. Công Thức Tính Góc Trong Không Gian/UNI Bài 3. Công Thức Tính Góc Trong Không Gian.pdf",
+      "sourceFileId": "15fzdhmqthlYR0Vznc4_bRDYSs3NbP-Kh",
+      "dstFileId": "10wsLOOuTb_iPrvn-osIZsQgkuB2awNmq",
+      "size": 2215579,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:04:36.110Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương iv. phương trình mặt phẳng, đường thẳng và mặt cầu/bài 3. công thức tính góc trong không gian/bài 3. công thức tính góc trong không gian[lời giải + đáp án].pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG IV. PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG VÀ MẶT CẦU/Bài 3. Công Thức Tính Góc Trong Không Gian/UNI Bài 3. Công Thức Tính Góc Trong Không Gian[Lời giải + Đáp án].pdf",
+      "sourceFileId": "1asZxaX_fvJShce5DZmSMEQF9hyYrkVcO",
+      "dstFileId": "1vpSVYIUCxQmrLOAGAvcELc26y6pUHo5q",
+      "size": 13449120,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:04:49.110Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/bài 3.2 ứng dụng tích phân tính thể tích - phiếu mới.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/UNI Bài 3.2 Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới.pdf",
+      "sourceFileId": "18OGrLt535-uGzGBQWJBk4KMhAo10x2H3",
+      "dstFileId": "1P-Y199qcdiFumIAQe-EH-_Hy6RT3J3w2",
+      "size": 12980205,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:05:13.707Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/bài 3.2 ứng dụng tích phân tính thể tích - phiếu mới[lời giải + đáp án].pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/UNI Bài 3.2 Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới[Lời giải + Đáp án].pdf",
+      "sourceFileId": "1N0VWUfOnFdFQXgRBxiWs5imjMlK62lAG",
+      "dstFileId": "1kuQSFwMzXQf88ZUvi8TWRa--VI3kXl7-",
+      "size": 18715948,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:05:36.131Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng/test 6 - ôn tập nguyên hàm, tích phân & ứng dụng/test 6 - ôn tập nguyên hàm, tích phân & ứng dụng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/(Phiếu Mới) Ôn Tập Nguyên Hàm , Tích Phân & Ứng Dụng/Test 6 - Ôn tập Nguyên Hàm, Tích Phân & Ứng Dụng/UNI Test 6 - Ôn tập Nguyên Hàm, Tích Phân & Ứng Dụng.pdf",
+      "sourceFileId": "1EHOa5lzRRMfBD745Tf-cX--PpyBPSmCA",
+      "dstFileId": "1zGT9Iv-DpcpSD7eErEVCKYLpUjoWiymW",
+      "size": 5472950,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:07:04.769Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/test 4 - phần 1 - ứng dụng tích phân tính diện tích (là ví dụ trong sách)/[sách] test 4 - ứng dụng tích phân tính diện tích.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.1. Ứng Dụng Hình Học Của Tích Phân - Phần 1 - Phiếu Mới/Test 4 - Phần 1 - Ứng dụng Tích phân tính diện tích (là Ví Dụ trong sách)/UNI [Sách] Test 4 - Ứng dụng Tích phân tính diện tích.pdf",
+      "sourceFileId": "1vBQXGc1AinKUyCA1HXMg83ZhGQWr4ssn",
+      "dstFileId": "1nv9HEg4aLHU6UmEIdvHpBkW9x4jKh4WK",
+      "size": 4812032,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:07:09.034Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/test 4 - phần 2 - ứng dụng tích phân tính diện tích (là btvn 2 của phiếu mới)/test 4 - phần 2 - ứng dụng tích phân tính diện tích (là btvn 2 của phiếu mới).pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.1. Ứng Dụng Hình Học Của Tích Phân - Phần 1 - Phiếu Mới/Test 4 - Phần 2 - Ứng dụng Tích phân tính diện tích (là BTVN 2 của phiếu mới)/UNI Test 4 - Phần 2 - Ứng dụng Tích phân tính diện tích (là BTVN 2 của phiếu mới).pdf",
+      "sourceFileId": "1pycWCFzKY6TJGj6glHSDeYG-AtQYOiuy",
+      "dstFileId": "1kN6LAm92MbwMVWS7agdnqSyINuKHMf7-",
+      "size": 5440943,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:08:06.786Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/test 5 - phần 2. ứng dụng tp tính thể tích (là bttl 2 trong sách)/test 5 - phần 2 . ứng dụng tp tính thể tích (là bttl 2 trong sách).pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Test 5 - Phần 2. Ứng dụng TP tính thể tích (là BTTL 2 trong sách)/UNI Test 5 - Phần 2 . Ứng dụng TP tính thể tích (là BTTL 2 trong sách).pdf",
+      "sourceFileId": "194vPF0Zt56YSMyZ_F-Asgd13SJ6-qZ3R",
+      "dstFileId": "1mfoy-lKqoDejD3rfijG6lbhOYXmfDVQA",
+      "size": 4768735,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:09:41.034Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/test 5 - phần 1. ứng dụng tp tính thể tích (là bttl 1 trong sách)/test 5- phần 1. ứng dụng tp tính thể tích (là bttl 1 trong sách).pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Bài 3.2. Ứng Dụng Tích Phân Tính Thể Tích - phiếu mới/Test 5 - Phần 1. Ứng Dụng TP tính Thể Tích (là BTTL 1 trong sách)/UNI Test 5- Phần 1. Ứng Dụng TP tính Thể Tích (là BTTL 1 trong sách).pdf",
+      "sourceFileId": "1wq71yqL134Wn8e3XMdcEizrAc0f50AkR",
+      "dstFileId": "1gIdiT9gctniARfSe2Etrxr1BXjT_nmGu",
+      "size": 4556751,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:09:56.563Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/3. học phụ đạo cùng các anh chị trợ giảng/09. bảng hóa kiến thức - đọc hiểu văn bản nghị luận/1796008668128-bang-he-thong-hoa-kien-thuc-doc-hieu-van-ban-nghi-luan-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/3. HỌC PHỤ ĐẠO CÙNG CÁC ANH CHỊ TRỢ GIẢNG/09. BẢNG HÓA KIẾN THỨC - ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/UNI 1796008668128-bang-he-thong-hoa-kien-thuc-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "sourceFileId": "1Qxunl8uwTYE-ixAnbFKae1h613DeNnhr",
+      "dstFileId": "1iUQVaOWoiEZ1WQ5iTnlob7D5EFMMog1I",
+      "size": 19745868,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:12:26.427Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/02. kỹ năng đọc hiểu văn bản nghị luận/1795586063889-buoi-32-ki-nang-doc-hieu-van-ban-nghi-luan-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/05. CHUYÊN ĐỀ VĂN BẢN NGHỊ LUẬN/02. KỸ NĂNG ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/UNI 1795586063889-buoi-32-ki-nang-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "sourceFileId": "1Kh1ghmwrN18eNdZ3vUP62mc0JuwrkfHp",
+      "dstFileId": "1qwNjxsI5jdieCFHkIGpc6U9OxGPdVHy_",
+      "size": 11898214,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:14:28.558Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/03. luyện tập đọc hiểu văn bản nghị luận/1795759664925-bai-33-luyen-tap-doc-hieu-van-ban-nghi-luan-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/05. CHUYÊN ĐỀ VĂN BẢN NGHỊ LUẬN/03. LUYỆN TẬP ĐỌC HIỂU VĂN BẢN NGHỊ LUẬN/UNI 1795759664925-bai-33-luyen-tap-doc-hieu-van-ban-nghi-luan-pdf.pdf",
+      "sourceFileId": "1_Uu0cmX99W4oxgD-71smTScD_9rOpa9y",
+      "dstFileId": "1jqBDc3qHIFIPO5qXT4jOZtPtCrymGe90",
+      "size": 15863721,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:14:58.531Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/11. đề 11/1795491208136-de-11-huong-dan-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/11. ĐỀ 11/UNI 1795491208136-de-11-huong-dan-pdf.pdf",
+      "sourceFileId": "1B7UFxwe49Bn7nFOSF4eIUQg18-PI33ZQ",
+      "dstFileId": "1J8UvoIgz9YioJDC_PxBNvlzuvDdCOX99",
+      "size": 19858363,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:16:29.137Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1796009522800-de-14-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/UNI 1796009522800-de-14-pdf.pdf",
+      "sourceFileId": "1Om_REHknCSUZLB7mmRi8lykGLYOfzbNN",
+      "dstFileId": "1sZ7C07jFr1szIpFIMJhSyLT5LcvIUBuR",
+      "size": 4880422,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:16:41.738Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/11. đề 11/1796098058858-8-75-k2702419-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/11. ĐỀ 11/UNI 1796098058858-8-75-k2702419-pdf.pdf",
+      "sourceFileId": "1XaQl3aw6DvG6oXZ0BkZVjc6PIZUqOcSk",
+      "dstFileId": "1XO5FuAgoP0oPyxTavafcr5hIlKgv8V9h",
+      "size": 27912308,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:17:01.047Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/11. đề 11/1796098058858-8-75-k2704961-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/11. ĐỀ 11/UNI 1796098058858-8-75-k2704961-pdf.pdf",
+      "sourceFileId": "1Mki7hG9DTVUmDQrepn9eZn18RPcJH9wL",
+      "dstFileId": "1UwI9RfrZile1fQ8XCFb0YxSG-GgkjPlO",
+      "size": 23392789,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:17:21.840Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/11. đề 11/1796098058858-9-00-k2702451-2-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/11. ĐỀ 11/UNI 1796098058858-9-00-k2702451-2-pdf.pdf",
+      "sourceFileId": "1LGE2N6roI2-4a14O1a2L33oHKvflFzUZ",
+      "dstFileId": "14pjVQ0JQJj_owE0SRVOY7XQ2-IH35il9",
+      "size": 21750166,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:17:35.460Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/11. đề 11/1796098058858-9-00-k2703564-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/11. ĐỀ 11/UNI 1796098058858-9-00-k2703564-pdf.pdf",
+      "sourceFileId": "1UEt1rXfRbiApdZ9bR92k_yTIZcbsNRv-",
+      "dstFileId": "1qD8PEvOAoGHwE2WzWXE8jWjFXpmGF6I2",
+      "size": 13621618,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:17:49.563Z"
+    },
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/2. luyện đề chuyên sâu kiến thức/15. đề 15/🌿 𝐓𝐓𝐒 – 15 – đề luyện + đáp án lần 15 – tts-er 2k9 ❤.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/2. LUYỆN ĐỀ CHUYÊN SÂU KIẾN THỨC/15. ĐỀ 15/UNI 🌿 𝐓𝐓𝐒 – 15 – ĐỀ LUYỆN + ĐÁP ÁN LẦN 15 – TTS-ER 2K9 ❤.pdf",
+      "sourceFileId": "1N_7t1QK6ge74gQRcg_2ode8_Un0shSNS",
+      "dstFileId": "1fA6LLo_kgn5hVssYARSQWOc9hqj_RVST",
+      "size": 5131533,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:18:07.614Z"
+    },
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/36. 🌿𝐓𝐓𝐒 - buổi 36 - chuyên đề bài văn nghị luận xã hội 💚/🌿 𝐓𝐓𝐒 – buổi 36 – chuyên đề bài văn nghị luận xã hội ❤.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/36. 🌿𝐓𝐓𝐒 - BUỔI 36 - CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI 💚/UNI 🌿 𝐓𝐓𝐒 – BUỔI 36 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤.pdf",
+      "sourceFileId": "1jB8hBScIdRDAnDXr4234vfvUOOtXs5r4",
+      "dstFileId": "1HHHt2I4lj015gGmunb4LxGPPGF7lfsl0",
+      "size": 7440401,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:18:17.918Z"
+    },
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/37. 🌿 𝐓𝐓𝐒 – buổi 37 – chuyên đề bài văn nghị luận xã hội ❤/🌿 𝐓𝐓𝐒 – buổi 37 – chuyên đề bài văn nghị luận xã hội ❤.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/37. 🌿 𝐓𝐓𝐒 – BUỔI 37 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤/UNI 🌿 𝐓𝐓𝐒 – BUỔI 37 – CHUYÊN ĐỀ BÀI VĂN NGHỊ LUẬN XÃ HỘI ❤.pdf",
+      "sourceFileId": "1cq3qP1KcEk-8VJa-Nl3OAY5JnS_A-40m",
+      "dstFileId": "1JpWddwBggQN6I74AJbOnYKoWedYzWo17",
+      "size": 9910192,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:18:31.220Z"
+    },
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37/bài tập trên lớp buổi 36 zoom-h 2k9.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/37/UNI BÀI TẬP TRÊN LỚP BUỔI 36 ZOOM-H 2K9.pdf",
+      "sourceFileId": "1QDDu8OlFqt5Id2vyPARF86WLvywOuOSa",
+      "dstFileId": "1gMIZtyJv69KUQKwLBAKuvuM60jn3aZt8",
+      "size": 463509,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:23:19.820Z"
+    },
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37/btvn b37 zoom-h 2k9 2026-2027.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/37/UNI BTVN B37 ZOOM-H 2K9 2026-2027.pdf",
+      "sourceFileId": "1y3-KTTnjFBbkApbDMX8OS1ZZ2FIzwd3D",
+      "dstFileId": "1WfQ5srS8CItqQcHIPfqf89N_RBtXD1Jn",
+      "size": 501217,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:23:25.116Z"
+    },
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/36/đáp án btvn b36 zoom-h 2k9 2026-2027.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/36/UNI ĐÁP ÁN BTVN B36 ZOOM-H 2K9 2026-2027.pdf",
+      "sourceFileId": "15vOIqBYzojIOE8nlptRw2C_3sxwa6DB0",
+      "dstFileId": "1BqMVRv3xM4kl9_4Jquew2rGh7-Cx6CCL",
+      "size": 282695,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:23:29.917Z"
+    },
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/36/đề kiểm tra 36 zoom-h 2k9 2026-2027.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/36/UNI ĐỀ KIỂM TRA 36 ZOOM-H 2K9 2026-2027.pdf",
+      "sourceFileId": "1x7Gq5dMs5gYouf4niHLiciC5vZ4AeM4W",
+      "dstFileId": "1r2RSXRlYR5NR3b8AM7ph2AWyskaVfhbW",
+      "size": 402030,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:23:34.876Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 1 - lý thuyết kim loại chuyển tiếp/live 1 - lý thuyết kim loại chuyển tiếp.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 1 - LÝ THUYẾT KIM LOẠI CHUYỂN TIẾP/UNI LIVE 1 - LÝ THUYẾT KIM LOẠI CHUYỂN TIẾP.pdf",
+      "sourceFileId": "18FpaPa8Yo5ZCjnOGbJdoWqtk0pa-KsBE",
+      "dstFileId": "1TIT1nMKGGUGipuCJa66C0lN2LFFfqrUN",
+      "size": 2266377,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:26:38.612Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 2 - lý thuyết sơ lược về phức chất/live 2 - lý thuyết sơ lược về phức chất.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 2 - LÝ THUYẾT SƠ LƯỢC VỀ PHỨC CHẤT/UNI LIVE 2 - LÝ THUYẾT SƠ LƯỢC VỀ PHỨC CHẤT.pdf",
+      "sourceFileId": "1EDMLGX_55W9mM6gdeJVH77Mk9Di1Gl9b",
+      "dstFileId": "1S8BlI9pNlw_lZ1mtXscMUgS04F5abRDl",
+      "size": 3323719,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:26:45.305Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 3 - tính chất và ứng dụng của phức chất/live 3 - tính chất và ứng dụng của phức chất.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 3 - TÍNH CHẤT VÀ ỨNG DỤNG CỦA PHỨC CHẤT/UNI LIVE 3 - TÍNH CHẤT VÀ ỨNG DỤNG CỦA PHỨC CHẤT.pdf",
+      "sourceFileId": "1ss_dqHusuu617ZRyzaFG3ALzLBxoXJ0s",
+      "dstFileId": "192H5n6Quvrm_XnnxOTcSKDyXPkCK16Gn",
+      "size": 3581148,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:03.747Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 4 - bài toán thực tế chuẩn độ sắt/live 4 - bài toán thực tế chuẩn độ sắt.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 8 - [SÁCH] - 10 NGÀY CHINH PHỤC KIM LOẠI CHUYỂN TIẾP & PHỨC CHẤT/LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT/UNI LIVE 4 - BÀI TOÁN THỰC TẾ CHUẨN ĐỘ SẮT.pdf",
+      "sourceFileId": "1jxefpkUvI6J6MzXw8_LSPlO_wHPyFOlL",
+      "dstFileId": "195mWqS2zWZp9YmOzsHXLy3dDRizGTF8a",
+      "size": 7472376,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:13.427Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử chuyên lê quý đôn - đà nẵng/đ án đề thi thử chuyên lê quý đôn - đà nẵng.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG/UNI Đ ÁN ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG.pdf",
+      "sourceFileId": "1kyI7vOFp03nmqkDKEiyE02zU7j-xuFMp",
+      "dstFileId": "13O2jhSjGKLf44X57FaMWCAebwGgdGmmb",
+      "size": 7590974,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:33.608Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt lương tài 2 - bắc ninh/đ án đề thi thử trường thpt lương tài 2 - bắc ninh.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH/UNI Đ ÁN ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH.pdf",
+      "sourceFileId": "136vVtut6X5aATZuX6wBjkNuhZAj64nl6",
+      "dstFileId": "1CoOk5KWgtRK7fylsvq69n9oC7NvFkfHN",
+      "size": 6891258,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:40.818Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt nguyễn đình chiểu - huế/đ án đề thi thử trường thpt nguyễn đình chiểu - huế.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ/UNI Đ ÁN ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ.pdf",
+      "sourceFileId": "1PWO7U2cAVRHhjTEPTWRXZRn1AZZbGnAP",
+      "dstFileId": "1oUpP_4eTmMx__RysB3JN3Ur6tbIS7dNL",
+      "size": 7978640,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:48.915Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử chuyên lê quý đôn - đà nẵng/đề thi thử chuyên lê quý đôn - đà nẵng.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG/UNI ĐỀ THI THỬ CHUYÊN LÊ QUÝ ĐÔN - ĐÀ NẴNG.pdf",
+      "sourceFileId": "1nzhaHcm6DWyPdfWyhQB-CJp1dw0kEAtl",
+      "dstFileId": "1HDbiwjMiBvuhJz-nKGgGH2L34d-uFFIQ",
+      "size": 538573,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:53.869Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt lương tài 2 - bắc ninh/đề thi thử trường thpt lương tài 2 - bắc ninh.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH/UNI ĐỀ THI THỬ TRƯỜNG THPT LƯƠNG TÀI 2 - BẮC NINH.pdf",
+      "sourceFileId": "1jJiUMo5jXOnHxNP5FL8JSYyhXwrYYdl8",
+      "dstFileId": "1k-NGxYgOTHkb-HibSHgH8xQTQp4VEnxE",
+      "size": 445385,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:27:58.439Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt nguyễn đình chiểu - huế/đề thi thử trường thpt nguyễn đình chiểu - huế.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/3. KHÓA LIVE H - LUYỆN ĐỀ THỰC CHIẾN/TUYỂN TẬP ĐỀ THI THỬ SỞ TỈNH NĂM 2027 (MỚI NHẤT)/ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ/UNI ĐỀ THI THỬ TRƯỜNG THPT NGUYỄN ĐÌNH CHIỂU - HUẾ.pdf",
+      "sourceFileId": "1ps4727XZtl7ovFHSdLtBCGbVbNv01dyw",
+      "dstFileId": "1h1Jjxi6wBqL63MjsYJltnckb2mAUshWY",
+      "size": 473235,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:28:02.907Z"
+    },
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia/tài liệu chương 7 - lớp vip 2k9 cô liên .pdf": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 7: NGUYÊN TỐ NHÓM IA, IIA/UNI TÀI LIỆU CHƯƠNG 7 - LỚP VIP 2K9 CÔ LIÊN .pdf",
+      "sourceFileId": "1fDnlVEFqiyoHveFrgWPMxqTv9AJTpAQ2",
+      "dstFileId": "1d9pHdj08CLJBvm9INR_w6t7GCn5p-OTO",
+      "size": 2933934281,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:30:58.554Z"
+    },
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 6: đại cương kim loại/buổi 13. tổng ôn chương 5/ôn kiến thức chương 5 - phần 1 -cô thân thị liên.pdf": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 6: ĐẠI CƯƠNG KIM LOẠI/Buổi 13. TỔNG ÔN CHƯƠNG 5/UNI ÔN KIẾN THỨC CHƯƠNG 5 - PHẦN 1 -CÔ THÂN THỊ LIÊN.pdf",
+      "sourceFileId": "1coFLTgCCHSrHWcwBVCjU7_rcM0Q5IEAC",
+      "dstFileId": "1hcb4w8TqL2WTNr626eQNygG03WSuPDOc",
+      "size": 9891939,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:34:16.236Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 5. thí nghiệm tdc và chuyển hoá năng lượng ở thực vật/1791788038703-tdc-va-chnl-o-thuc-vat-pdf.pdf": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 5. Thí nghiệm TDC và chuyển hoá năng lượng ở thực vật/UNI 1791788038703-tdc-va-chnl-o-thuc-vat-pdf.pdf",
+      "sourceFileId": "172M65ztFU20_MpfJ9jg23Z9kgxNr0sZv",
+      "dstFileId": "1ox6uqbDIokWqxKYwxQhAnCjCo5_-OEtX",
+      "size": 18024878,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:35:16.368Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 6. dinh dưỡng và tiêu hóa ở động vật/1791865018907-bai-4-dinh-duong-va-tieu-hoa-o-dong-vat-pdf.pdf": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 6. Dinh dưỡng và tiêu hóa ở động vật/UNI 1791865018907-bai-4-dinh-duong-va-tieu-hoa-o-dong-vat-pdf.pdf",
+      "sourceFileId": "1-8IxbQP84-kyb14TJ7ydbL9KXmhLgSd2",
+      "dstFileId": "1y2khEgakr5xTD1Jogq25pFBHpanVvdPa",
+      "size": 14457721,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:35:43.208Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 6. dinh dưỡng và tiêu hóa ở động vật/1792037607246-dinh-duong-va-tieu-hoa-o-dong-vat-pdf.pdf": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 6. Dinh dưỡng và tiêu hóa ở động vật/UNI 1792037607246-dinh-duong-va-tieu-hoa-o-dong-vat-pdf.pdf",
+      "sourceFileId": "1KpWrkwpqomiB18j6cObIzzxQLqBRfEIz",
+      "dstFileId": "11wkCYOGWuepiR4Pk6ZrdWegl0RVD1sf-",
+      "size": 20759653,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:36:07.867Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 7+8. bài tập dinh dưỡng và hô hấp ở động vật/1792037674431-ho-hap-o-dong-vat-pdf.pdf": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 7+8. Bài tập dinh dưỡng và hô hấp ở động vật/UNI 1792037674431-ho-hap-o-dong-vat-pdf.pdf",
+      "sourceFileId": "1FBMar37P1KkMpUuLPbS4shviD43icVQs",
+      "dstFileId": "1xZFpbQkJIFBo4BxdB3lh0EIBeTfIDji6",
+      "size": 16548434,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:36:30.121Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 7+8. bài tập dinh dưỡng và hô hấp ở động vật/1792037691225-bai-5-ho-hap-o-dong-vat-pdf.pdf": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 7+8. Bài tập dinh dưỡng và hô hấp ở động vật/UNI 1792037691225-bai-5-ho-hap-o-dong-vat-pdf.pdf",
+      "sourceFileId": "1fXd8CQlGd-9zzGc67FCWc3sddTU_hFFt",
+      "dstFileId": "1PbXP7zp89HyXSmXF8YRwZenFKzNSEaZn",
+      "size": 14827754,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:36:48.654Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 5. thí nghiệm tdc và chuyển hoá năng lượng ở thực vật/1793330725783-tong-on-tdc-va-chnl-o-dv-pdf.pdf": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN SINH 11/Buổi 5. Thí nghiệm TDC và chuyển hoá năng lượng ở thực vật/UNI 1793330725783-tong-on-tdc-va-chnl-o-dv-pdf.pdf",
+      "sourceFileId": "1u_iANDPKHTcBiwG7UrQPjMweIfbQvFeF",
+      "dstFileId": "1qRi-sbBNIQYYSy7gHs_ZH0dKxMOf1VD5",
+      "size": 11033389,
+      "isUni": true,
+      "syncedAt": "2026-12-01T23:37:07.449Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 17. nguyên hàm tích phân hàm ẩn/tài liệu/(29.11) - định lượng - chuyên đề 17 nguyên hàm tích phân hàm ẩn buổi 1 - lý thuyết - thầy đỗ văn đức.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 17. NGUYÊN HÀM TÍCH PHÂN HÀM ẨN/TÀI LIỆU/UNI (29.11) - định lượng - Chuyên đề 17 nguyên hàm tích phân hàm ẩn buổi 1 - lý thuyết - thầy Đỗ Văn Đức.pdf",
+      "sourceFileId": "1rwEzC9Gy9Dv1PwmtV46kSdXbnv4wzcK1",
+      "dstFileId": "1UaGFwfV1XpakJkuPS0auH_mhbXlGTMNq",
+      "size": 7775988,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:04:14.437Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/chuyên đề 2 tiếng việt mở rộng/tài liệu/(30.11) - tiếng việt - chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ - cô phan thanh giang.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/CHUYÊN ĐỀ 2 TIẾNG VIỆT MỞ RỘNG/TÀI LIỆU/UNI (30.11) - tiếng việt - Chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ - cô phan thanh giang.pdf",
+      "sourceFileId": "19Dsh0gSghAgLVbM9sT7PqPTPZBGBJQE3",
+      "dstFileId": "1YAAmsUAE6zq44XZrdQp39DmiSr74RriQ",
+      "size": 841887,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:08:54.074Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/chuyên đề 2 tiếng việt mở rộng/tài liệu/(30.11) - tiếng việt - chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ (bổ sung) - cô phan thanh giang.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/CHUYÊN ĐỀ 2 TIẾNG VIỆT MỞ RỘNG/TÀI LIỆU/UNI (30.11) - tiếng việt - Chuyên đề 2 tiếng việt mở rộng - biện pháp tu từ (bổ sung) - cô phan thanh giang.pdf",
+      "sourceFileId": "18mPBSOt9Q6AhozaNWo1vezzLtL27LIay",
+      "dstFileId": "1AG109H6mqb6x9GuImtj5l_pgwHbRIXyw",
+      "size": 4636772,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:02.548Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 1 life stories we admire/tài liệu/tiếng anh - chủ đề 1 life stories we admire - đáp án chi tiết 5 bài đọc.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 1 LIFE STORIES WE ADMIRE/TÀI LIỆU/UNI tiếng anh - Chủ đề 1 life stories we admire - Đáp án chi tiết 5 bài đọc.pdf",
+      "sourceFileId": "1rxPiGjp6MqXbS6ERxFUZ7so6Fg7LUpQM",
+      "dstFileId": "1EIXk6efhgdyh8irCpy1075vaHso5OP1l",
+      "size": 289694,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:07.714Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 4. giải bài toán bằng cách lập phương trình - hệ phương trình/tài liệu/(18.11) - toán học - chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 1 - lý thuyết - cô huyền mỹ.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 4. GIẢI BÀI TOÁN BẰNG CÁCH LẬP PHƯƠNG TRÌNH - HỆ PHƯƠNG TRÌNH/TÀI LIỆU/UNI (18.11) - toán học - Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 1 - lý thuyết - cô huyền mỹ.pdf",
+      "sourceFileId": "1Nm4_3oct8ll2ezPlhmCtt2DwFbROYoUL",
+      "dstFileId": "19YI_trwFHw5ER6neK0Ptxo7qjKsZeA90",
+      "size": 37000929,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:20.992Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 4. giải bài toán bằng cách lập phương trình - hệ phương trình/tài liệu/(19.11) - toán học - chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 2 - đề luyện tập số 1 - cô huyền mỹ.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 4. GIẢI BÀI TOÁN BẰNG CÁCH LẬP PHƯƠNG TRÌNH - HỆ PHƯƠNG TRÌNH/TÀI LIỆU/UNI (19.11) - toán học - Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 2 - đề luyện tập số 1 - cô huyền mỹ.pdf",
+      "sourceFileId": "15cp3VNICzqPNCXwsmTV68POTUmdLu9YM",
+      "dstFileId": "1Oj-aZFZo1NINxERLLuOWiYOGxkx9poWh",
+      "size": 32828979,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:35.493Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 5. giải tam giác/tài liệu/(28.11) - toán học - chuyên đề 5 giải tam giác buổi 2 - đề luyện tập số 1 - anh hoàng văn.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 5. GIẢI TAM GIÁC/TÀI LIỆU/UNI (28.11) - toán học - Chuyên đề 5 giải tam giác buổi 2 - đề luyện tập số 1 - anh Hoàng Văn.pdf",
+      "sourceFileId": "1bl2dJpBMkyzON07yTdwI-qSfv2JNKDZ9",
+      "dstFileId": "1iYBqBGS_iBTpzFqNNDGLzKW0YPK36Dzh",
+      "size": 4321077,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:42.154Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 6. đường thẳng, đường tròn trong hệ tọa độ oxy/tài liệu/(29.11) - toán học - chuyên đề 6 đường thẳng, đường tròn trong hệ tọa độ oxy buổi 1 - lý thuyết - anh hoàng văn.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 6. ĐƯỜNG THẲNG, ĐƯỜNG TRÒN TRONG HỆ TỌA ĐỘ OXY/TÀI LIỆU/UNI (29.11) - toán học - Chuyên đề 6 đường thẳng, đường tròn trong hệ tọa độ Oxy buổi 1 - lý thuyết - anh Hoàng Văn.pdf",
+      "sourceFileId": "12w83WuOUPsYMK5woGEK6dJxM26iRimtN",
+      "dstFileId": "1Fjmqtz_y_H6DLz3aW-yA8TNqVHqLUpV9",
+      "size": 4046252,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:09:52.035Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 3 sơ đồ venn và quy hoạch tuyến tính/tài liệu/toán học - chuyên đề 3 sơ đồ venn và quy hoạch tuyến tính buổi 3 - đề luyện tập số 2 - anh hoàng văn.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 3 SƠ ĐỒ VENN VÀ QUY HOẠCH TUYẾN TÍNH/TÀI LIỆU/UNI toán học - Chuyên đề 3 sơ đồ Venn và quy hoạch tuyến tính buổi 3 - đề luyện tập số 2 - anh Hoàng Văn.pdf",
+      "sourceFileId": "1JjgtlSSivl-zVDRF4GB1nBsNYFRVHNOI",
+      "dstFileId": "1nNg-EzexkEj-JQXFYZ_T8QIhYecc-DxD",
+      "size": 16857527,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:10:03.086Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 4. giải bài toán bằng cách lập phương trình - hệ phương trình/tài liệu/toán học - chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 3 - đề luyện tập số 2 - anh hoàng văn.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 4. GIẢI BÀI TOÁN BẰNG CÁCH LẬP PHƯƠNG TRÌNH - HỆ PHƯƠNG TRÌNH/TÀI LIỆU/UNI toán học - Chuyên đề 4 giải bài toán bằng cách lập phương trình - hệ phương trình buổi 3 - đề luyện tập số 2 - anh Hoàng Văn.pdf",
+      "sourceFileId": "1pmWhHxfgIcA6tXc3wvojDWUIpT5RtnF_",
+      "dstFileId": "1fzfAROoU8qxyTuN1VmSSRs2Nu6KP4zhL",
+      "size": 22133281,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:10:19.175Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 5. giải tam giác/tài liệu/toán học - chuyên đề 5 giải tam giác buổi 3 - đề luyện tập số 2 - anh hoàng văn.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 5. GIẢI TAM GIÁC/TÀI LIỆU/UNI toán học - Chuyên đề 5 giải tam giác buổi 3 - đề luyện tập số 2 - anh Hoàng Văn.pdf",
+      "sourceFileId": "1ABtlymD3Pnn_yzwE3fL3hpRW3HNGoonQ",
+      "dstFileId": "18_nqgOHingr4jsEq8Jj06HWEOmcUnrLM",
+      "size": 18839565,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:10:33.232Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 8. dãy số, cấp số cộng, cấp số nhân/tài liệu/toán học - chuyên đề 8 dãy số, cấp số cộng, cấp số nhân buổi 3 - đề luyện tập số 2.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 8. DÃY SỐ, CẤP SỐ CỘNG, CẤP SỐ NHÂN/TÀI LIỆU/UNI toán học - Chuyên đề 8 dãy số, cấp số cộng, cấp số nhân buổi 3 - đề luyện tập số 2.pdf",
+      "sourceFileId": "1iy19FxziM6DUSNnrxXaVHdpOLZOYuESq",
+      "dstFileId": "1WJ2e1veUco2pzacEYR73pYS8CY_MQU4O",
+      "size": 13529795,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:10:43.848Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học/tài liệu/(27.11) - sinh học - tiến hoá học - sinh thái học - cô tuyền.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/5. SINH HỌC/5. TIẾN HOÁ HỌC - SINH THÁI HỌC/TÀI LIỆU/UNI (27.11) - sinh học - Tiến hoá học - sinh thái học - cô tuyền.pdf",
+      "sourceFileId": "1Flf_7k5B6lkhFcXBwRSTaQAoM611FO5e",
+      "dstFileId": "171cTkw3N9ebiLsvf8sMwZkdi2AeAiB3D",
+      "size": 15307710,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:10:56.545Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học/tài liệu/(27.11) - sinh học - tiến hoá học - sinh thái học (bổ sung) - cô tuyền.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/5. SINH HỌC/5. TIẾN HOÁ HỌC - SINH THÁI HỌC/TÀI LIỆU/UNI (27.11) - sinh học - Tiến hoá học - sinh thái học (bổ sung) - cô tuyền.pdf",
+      "sourceFileId": "1HB-9jwLnkiTGTzR3G8Us2AZMvprZmAX3",
+      "dstFileId": "1eAsOs-Np9xw-mpQjLv1HJdF0z3bB1xfK",
+      "size": 15814060,
+      "isUni": true,
+      "syncedAt": "2026-12-02T05:11:06.615Z"
     }
   },
   "dstFolderCache": {
@@ -461436,7 +462447,44 @@
     "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/17. lũy thừa, mũ và logarit/7. cách tiếp cận và xử lí bài toán đặc thù mũ - logarit (p2)": "1WLfuAzizQtbUe3po8DrCiVpmw7U7fkWc",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/17. lũy thừa, mũ và logarit/6. bài toán thực tế về mũ - logarit": "1f7fzKIahOCN89P-MqYUfekn6us1G6nZk",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/17. lũy thừa, mũ và logarit/8. live_chủ đề lũy thừa - mũ - logarit - mentor": "17Y4Au7Of0C19f0Vlpg1KMy-kGAF_IuuI",
-    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/17. lũy thừa, mũ và logarit/9. kiểm tra": "1Z0C9aRLMPNhI5XwEcz5iH-2R6B567_xy"
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/2. giai đoạn 2: topuni tổng ôn hsa/qda/1. tổng ôn hsa/qda - phần định lượng - v/17. lũy thừa, mũ và logarit/9. kiểm tra": "1Z0C9aRLMPNhI5XwEcz5iH-2R6B567_xy",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng": "11HyKjdBs2IybxgtBM6TjPjnDpD0gozXY",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới": "1Lx4oJg3Z8IgCapudGDysFFoqGDaQhf3u",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/(phiếu mới) ôn tập nguyên hàm , tích phân & ứng dụng/test 6 - ôn tập nguyên hàm, tích phân & ứng dụng": "10JGIyPY1sawebZI_R04juFuCYvuzsnUs",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/test 4 - phần 1 - ứng dụng tích phân tính diện tích (là ví dụ trong sách)": "1kNXgENkZdW8dcizGhweu7Es2Ps0ch2Pw",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.1. ứng dụng hình học của tích phân - phần 1 - phiếu mới/test 4 - phần 2 - ứng dụng tích phân tính diện tích (là btvn 2 của phiếu mới)": "1teNVF4Bf98aq9LaiWEK1Bg77kOc0We_p",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/test 5 - phần 1. ứng dụng tp tính thể tích (là bttl 1 trong sách)": "1nmu7YzOJidPjUz0q4fvKA6wbxZcUDyrT",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/bài 3.2. ứng dụng tích phân tính thể tích - phiếu mới/test 5 - phần 2. ứng dụng tp tính thể tích (là bttl 2 trong sách)": "1MxBdBAaLztjI4Q4wjCmLHeul1R3ViQbg",
+    "ngữ văn/văn cô sương mai qanda 2k9/3. học phụ đạo cùng các anh chị trợ giảng/09. bảng hóa kiến thức - đọc hiểu văn bản nghị luận": "1_PwgCHAQS8Yi1fbL1GFTiXy3TceYdCta",
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/02. kỹ năng đọc hiểu văn bản nghị luận": "17z5nXjz6Vya4zbRDjT9N3mWKqfm-K81o",
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/05. chuyên đề văn bản nghị luận/03. luyện tập đọc hiểu văn bản nghị luận": "1h-qj2e2hurJoX4i6AgXCQ4IWFk-t6iHN",
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14": "1ocHqsFLQQz0P7Sbu4Iw0zqKdxZBxoxQU",
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/2. luyện đề chuyên sâu kiến thức/15. đề 15": "1u_gElLivC8ZpRJBZRfz_DjRZ3YFLBmHf",
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/36. 🌿𝐓𝐓𝐒 - buổi 36 - chuyên đề bài văn nghị luận xã hội 💚": "1QOj85FauCfCZGNzP-AjMXgMUCFz7INEC",
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/37. 🌿 𝐓𝐓𝐒 – buổi 37 – chuyên đề bài văn nghị luận xã hội ❤": "1r1BTSU08gT-DuiNSiSBkXf3eb3FU7rO4",
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37": "1mlHmBP4S7ovBJr5PkCiZkoIza5vawYDg",
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất": "1VsTovN59tRVxrTSLnuOmkLUdTWSk6rwv",
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 1 - lý thuyết kim loại chuyển tiếp": "1DwXOLYI6Qqqn8qggThDeVaJJnA-tMcXi",
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 2 - lý thuyết sơ lược về phức chất": "1lQSbMDJY5pvQ6x0tBgujFJOTju3ni2nM",
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 3 - tính chất và ứng dụng của phức chất": "1gr1774wbn0TvS7Je32109LiB-OmERroT",
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 8 - [sách] - 10 ngày chinh phục kim loại chuyển tiếp & phức chất/live 4 - bài toán thực tế chuẩn độ sắt": "1HZ0Jeh6guE-3ObcJ7qIpjBPRpL2-3Ab-",
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử chuyên lê quý đôn - đà nẵng": "1_a7e0Cl7_Faz4iupUcvPcPr9_jHa6ZDK",
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt nguyễn đình chiểu - huế": "1DzwUcb9l9q-Ih2Fu_j8EqY4bMuNeX7fQ",
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/3. khóa live h - luyện đề thực chiến/tuyển tập đề thi thử sở tỉnh năm 2027 (mới nhất)/đề thi thử trường thpt lương tài 2 - bắc ninh": "1g2GHucdMI6oLJdhLfNhFGYQ14DHk--ml",
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia": "1A_1Hk3hFmwa7P4DUu1joarcGYPYuIPXq",
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia/buổi 1. lý thuyết kim loại nhóm ia": "1Mz-siZixq7i3KlJnFeOLBJB8XpiMgJHC",
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 6: đại cương kim loại/buổi 12. giải bt thực tế chương 6": "1ZeLFC3TUnFlTHwp5qanFRcLP7BXpwQ08",
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 6: đại cương kim loại/buổi 13. tổng ôn chương 5": "1k1ncFicJ35tHBe64O7KPaoIto7MLJmnw",
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 5. thí nghiệm tdc và chuyển hoá năng lượng ở thực vật": "1MWjPzAPu7mBZ-AXXuhMo5w17503rH2js",
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 6. dinh dưỡng và tiêu hóa ở động vật": "1b-NvagMfHBvdxDNbpRUldCGDuh7b6Vrf",
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn sinh 11/buổi 7+8. bài tập dinh dưỡng và hô hấp ở động vật": "1EnSS8MJw56Nj-dMobiLPPptynaOKq-3V",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 17. nguyên hàm tích phân hàm ẩn": "1Zp-8VXzVMNsrq6_X4B7jn_UbURapc4nh",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 17. nguyên hàm tích phân hàm ẩn/tài liệu": "1Gtm8w-YpzTWy8M_dpEbA9ep8l9P-AG1H",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 6. đường thẳng, đường tròn trong hệ tọa độ oxy": "1DqaZlcZHf28VCGnWNmeK4WdR4Z0cqxhG",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học": "1kEkyN30ouwYa5lNTEZpXy8NWNEGawlKQ",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 4. giải bài toán bằng cách lập phương trình - hệ phương trình/tài liệu": "1H0g0aig5eZd3OntJUMu_1rPUCcSD5H5m",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 6. đường thẳng, đường tròn trong hệ tọa độ oxy/tài liệu": "1BwsXkSf2jqqsKIU6tipSrwqrFePEAMd_",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/5. sinh học/5. tiến hoá học - sinh thái học/tài liệu": "1X9O8qDkLYLFlxRQmRVwHUITVU-ImDOII"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
