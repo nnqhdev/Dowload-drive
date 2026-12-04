@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T23:33:16.781Z",
+  "updatedAt": "2026-12-04T00:03:02.415Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -165147,13 +165147,13 @@
       "syncedAt": "2026-11-23T06:38:48.517Z"
     },
     "1Oo_X9fmdNZjqnxoHIkYTuYKtkymXmeIV": {
-      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/2. 0302 - Tương tác từ và Cảm ứng từ/[0302] – 3. [Tài liệu BTVN] Tương tác từ và Cảm ứng từ.pdf",
-      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/2. 0302 - tương tác từ và cảm ứng từ/[0302] – 3. [tài liệu btvn] tương tác từ và cảm ứng từ.pdf",
-      "title": "UNI [0302] – 3. [Tài liệu BTVN] Tương tác từ và Cảm ứng từ.pdf",
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/2. 0302 - Tương tác từ và Cảm ứng từ/[0302] – 6. [Bài tập] 0302 – Cảm ứng từ của một số dây dẫn có hình dạng đặc biệt.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/2. 0302 - tương tác từ và cảm ứng từ/[0302] – 6. [bài tập] 0302 – cảm ứng từ của một số dây dẫn có hình dạng đặc biệt.pdf",
+      "title": "UNI [0302] – 6. [Bài tập] 0302 – Cảm ứng từ của một số dây dẫn có hình dạng đặc biệt.pdf",
       "size": 1105122,
-      "dstFileId": "15uASnctKRebH3usdypgDPbNLuOK1m0A1",
+      "dstFileId": "1r0HHC3dLvb2UokBQ5IyV0XCCgKW5Az_p",
       "isUni": true,
-      "syncedAt": "2026-11-23T06:40:52.475Z"
+      "syncedAt": "2026-12-03T23:45:18.072Z"
     },
     "1ZmTBVGYsc_9STXXypR0useMs_wcqFbys": {
       "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 1/12. Luyện tập mô hình thực tế chương 3/[Luyện tập mô hình thực tế chương 3] – 2. [Tài liệu] 50 mô hình thực tế chương 3 Từ Trường.pdf",
@@ -175540,6 +175540,690 @@
       "dstFileId": "1V8AoDQwCxDqiga5t4T9pmC-yoBEK03_j",
       "isUni": true,
       "syncedAt": "2026-12-02T23:14:51.014Z"
+    },
+    "11frNPTpoRK374lIrDL_4JsxO1ijgm_It": {
+      "relPath": "TOÁN/TOÁN ANH GIÁO KID FLASHSTUDY 2K9/3. KHOÁ A TOÁN THỰC TẾ/Chủ đề 12: Bài toán vận tốc và thời gian trong hệ trục tọa độ Oxyz/[ĐỀ] CHỦ ĐỀ 12 - SÁCH THỰC TẾ - BÀI TẬP VỀ NHÀ.pdf",
+      "normRelPath": "toán/toán anh giáo kid flashstudy 2k9/3. khoá a toán thực tế/chủ đề 12: bài toán vận tốc và thời gian trong hệ trục tọa độ oxyz/[đề] chủ đề 12 - sách thực tế - bài tập về nhà.pdf",
+      "title": "UNI [ĐỀ] CHỦ ĐỀ 12 - SÁCH THỰC TẾ - BÀI TẬP VỀ NHÀ.pdf",
+      "size": 7108032,
+      "dstFileId": "1PiRJ0bZ67CnP7kaqLFSFibHEUU7Jlt66",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:03:25.605Z"
+    },
+    "1k2OtCyZw1orwWhwbNJv_4SJ-W3rIqguA": {
+      "relPath": "TOÁN/TOÁN ANH GIÁO KID FLASHSTUDY 2K9/3. KHOÁ A TOÁN THỰC TẾ/Chủ đề 12: Bài toán vận tốc và thời gian trong hệ trục tọa độ Oxyz/#1. Định hướng tư duy & Bài tập rèn luyện.pdf",
+      "normRelPath": "toán/toán anh giáo kid flashstudy 2k9/3. khoá a toán thực tế/chủ đề 12: bài toán vận tốc và thời gian trong hệ trục tọa độ oxyz/#1. định hướng tư duy & bài tập rèn luyện.pdf",
+      "title": "UNI #1. Định hướng tư duy & Bài tập rèn luyện.pdf",
+      "size": 16852991,
+      "dstFileId": "1ts5MWjAJ88K3bKHex_8hyASoglTv1rgr",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:03:53.402Z"
+    },
+    "191ve5ws6gn-_IgrWipLP5uSKVSLUtJ0Q": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/10. Dành trọn điểm câu hỏi Viết lại câu trong đề thi HSA (Buổi 2)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/10. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 2)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-pro-3m-2027.pdf",
+      "title": "UNI danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-pro-3m-2027.pdf",
+      "size": 14237465,
+      "dstFileId": "1BxNrICpUNspaVSRfEV1mWibWshTMjszU",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:07:54.803Z"
+    },
+    "1NuCNrvM2JVGgMz3JYe3hMFgwUr7_r9G9": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/11. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 01/DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 01.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/11. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 01/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 01.pdf",
+      "title": "UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 01.pdf",
+      "size": 21403940,
+      "dstFileId": "1WxEGkxx14KNx7QLDtBCc8XgSszSKdLLk",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:08:43.497Z"
+    },
+    "1dq9VymmQLEo1NhC2oJlWAKO1lVO9z4Pq": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/12. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 02/DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 02.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/12. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 02/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 02.pdf",
+      "title": "UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 02.pdf",
+      "size": 22722465,
+      "dstFileId": "1Kcl9VTzLkpc7M5RaofFxlYrodr3p0ClI",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:09:39.047Z"
+    },
+    "1DTGgwV-_0dGMcYXCu8n3R8fINKt2Z-ll": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/14. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 01/DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 01.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/14. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 01/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 01.pdf",
+      "title": "UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 01.pdf",
+      "size": 24282199,
+      "dstFileId": "1Zgza-QCRyksRB_sbClZMjQKBON2-HV-A",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:10:34.573Z"
+    },
+    "1lSzuCmkS8juv18NezGgH7dL6ejTG3rPs": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/15. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 02/DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 02.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/15. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 02/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 02.pdf",
+      "title": "UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 02.pdf",
+      "size": 22803141,
+      "dstFileId": "1fc4Y4zeTmpACh0fRE3n0BmsV_QNWX65R",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:11:22.043Z"
+    },
+    "1Xs_CrTieOV_8Mj6k55Z9xVEh9T-xiCCm": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/13. Dành trọn điểm câu hỏi Viết lại câu trong đề thi HSA (Buổi 3)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/13. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 3)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-pro-3m-2027.pdf",
+      "title": "UNI danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-pro-3m-2027.pdf",
+      "size": 10462860,
+      "dstFileId": "1Tar4a-3rYr2E9NcVQZGgonaBRnH7UUdh",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:11:34.899Z"
+    },
+    "1-UfFdaiNJ_czFeMxaEGZ3ehdGvR3baKa": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/11. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-de-so-01-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/11. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-de-so-01-pro-3m-2027.pdf",
+      "title": "UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-de-so-01-pro-3m-2027.pdf",
+      "size": 9272241,
+      "dstFileId": "19SoU21whzCglarQ54ITlTAkbE1rqZOAC",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:11:50.541Z"
+    },
+    "1qYbq_iaKFlD4-o4QJHKnd_rpSpL4Elub": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/12. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-de-so-02-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/12. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-de-so-02-pro-3m-2027.pdf",
+      "title": "UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-de-so-02-pro-3m-2027.pdf",
+      "size": 9857044,
+      "dstFileId": "1gHlqtsIehUDdQ6z4AZbcV5krN63Mnd6X",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:12:06.408Z"
+    },
+    "1Lm-ONTAZiWGTiFNmRAmmLNoYeBU9Wtlp": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/14. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-de-so-01-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/14. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-de-so-01-pro-3m-2027.pdf",
+      "title": "UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-de-so-01-pro-3m-2027.pdf",
+      "size": 9665151,
+      "dstFileId": "1fRDY8YKpSGxB_5GhbvebbYFz6jzmI9HK",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:12:23.061Z"
+    },
+    "1SX7fjx61iF9MEErTzcFtymQiJNslfH75": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/15. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-de-so-03-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/15. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-de-so-03-pro-3m-2027.pdf",
+      "title": "UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-de-so-03-pro-3m-2027.pdf",
+      "size": 9573347,
+      "dstFileId": "1vLzPnBpvHp-ZeQKNAPn9Wx-mKctS2G_k",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:12:39.192Z"
+    },
+    "1ll8tFLX8rtNL__GTi1ZhN7WIOVOBKDKz": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/17. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 01/DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 01.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/17. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 01/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 01.pdf",
+      "title": "UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 01.pdf",
+      "size": 23309521,
+      "dstFileId": "1DsMprTKGtZfCh-kKVXyuYhGtpNT92Dhd",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:13:27.873Z"
+    },
+    "1m19pbLnUmFLpfMDIjUfRYlQpH6ZxrXYN": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/18. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 02/DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 02.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/18. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 02/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 02.pdf",
+      "title": "UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 02.pdf",
+      "size": 23641622,
+      "dstFileId": "1gL0uB140zWAEuJKfRnb4iXvrrkOSLWxZ",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:14:20.458Z"
+    },
+    "1_bYE_jUN360FlGzhwWkPIw-iFTaASXcx": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/20. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 01/DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 01.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/20. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 01/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 01.pdf",
+      "title": "UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 01.pdf",
+      "size": 24216012,
+      "dstFileId": "1MX_gfgTO9OdwF8kLOcQTj_fQEStue_I3",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:15:11.662Z"
+    },
+    "11gFAwsZljKrRSk_wKaeWxAIIH8uNZm3e": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/21. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 02/DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 02.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/21. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 02/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 02.pdf",
+      "title": "UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 02.pdf",
+      "size": 21234699,
+      "dstFileId": "1reoyT5y4R5Hb6K88FMjx81JDC3kxw0zA",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:15:57.969Z"
+    },
+    "1NNGLi_B1m8mTx3UJZscAbDBQQklJQgRM": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/16. Dành trọn điểm câu hỏi Viết lại câu trong đề thi HSA (Buổi 4)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/16. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 4)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-pro-3m-2027.pdf",
+      "title": "UNI danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-pro-3m-2027.pdf",
+      "size": 9701851,
+      "dstFileId": "1ahqOzQLGZ1US04gVGj_15RRkj8T2cHSs",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:16:15.223Z"
+    },
+    "1BhKjbUE6lCX6Crw2eJpNzOSl_AraHJ-H": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/19. Dành trọn điểm câu hỏi Viết lại câu trong đề thi HSA (Buổi 5)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/19. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 5)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-pro-3m-2027.pdf",
+      "title": "UNI danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-pro-3m-2027.pdf",
+      "size": 9388176,
+      "dstFileId": "1heKcxpDsmEQ0vF4qkNHFh5m860-zYvhS",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:16:33.061Z"
+    },
+    "1omolUTYfj6_J5RNbWho-jyt1SZeps05u": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/17. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-de-so-01-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/17. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-de-so-01-pro-3m-2027.pdf",
+      "title": "UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-de-so-01-pro-3m-2027.pdf",
+      "size": 10232710,
+      "dstFileId": "1B_m-zmjkYesMZZa7l-XnjfFvNKpXki5K",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:16:49.453Z"
+    },
+    "1xbegcQcVyeivhOoK6adLWdP40LN7V7jR": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/18. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-de-so-02-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/18. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-de-so-02-pro-3m-2027.pdf",
+      "title": "UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-de-so-02-pro-3m-2027.pdf",
+      "size": 9907743,
+      "dstFileId": "19cO63PjY4oOdqNBbwFGpFDe7FaifBqex",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:17:05.835Z"
+    },
+    "1Nse8h14khC9DKgmbITSJSZ9tGW6gIMN5": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/20. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-de-so-01-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/20. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-de-so-01-pro-3m-2027.pdf",
+      "title": "UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-de-so-01-pro-3m-2027.pdf",
+      "size": 9537395,
+      "dstFileId": "1so7CN48fKJXmaCs5QFpgIoX-_KBQwN-A",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:17:20.771Z"
+    },
+    "1xaOkcWb6qYIq_5BZFDLtRm4H3Bk4l70k": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/21. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-de-so-02-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/21. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-de-so-02-pro-3m-2027.pdf",
+      "title": "UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-de-so-02-pro-3m-2027.pdf",
+      "size": 9600974,
+      "dstFileId": "1nMYDQCLmLH8ilnlo-0JmgHH66NgreUzw",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:17:38.025Z"
+    },
+    "1fbhL3ls9zuq3NfApwabPt229DQflruBH": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/03. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 03/DA_Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 03.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/03. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 03/da_đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 03.pdf",
+      "title": "UNI DA_Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 03.pdf",
+      "size": 35871294,
+      "dstFileId": "1TEoWxjq9FwiT_iwv4wBXOBpogzKVct8f",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:18:40.856Z"
+    },
+    "1WutO04044rsT8Bkb7gWoXC1tz11DRGGG": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/04. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04/DA_Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/04. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04/da_đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04.pdf",
+      "title": "UNI DA_Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04.pdf",
+      "size": 36199535,
+      "dstFileId": "1-tuIyZYBr3ehdvCxD4n1e6MkmK-pes1V",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:19:45.585Z"
+    },
+    "1H_0XMyrE0NRsZaJbT1Xg9aE2HwMp1CEW": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/05. Khảo sát chất lượng định kì tháng 82026/DA_Khảo sát chất lượng định kì tháng 82026.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/05. khảo sát chất lượng định kì tháng 82026/da_khảo sát chất lượng định kì tháng 82026.pdf",
+      "title": "UNI DA_Khảo sát chất lượng định kì tháng 82026.pdf",
+      "size": 33303689,
+      "dstFileId": "1_L8GGh_qi4hRIK_pPzPLasYYpSQu_wOT",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:20:46.218Z"
+    },
+    "1f_c1JJxlYM_mvKR70DsW_RN293YTM19S": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/05. Khảo sát chất lượng định kì tháng 82026/de-thi-khao-sat-chat-luong-dinh-ki-thang-8-pro3m-plus-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/05. khảo sát chất lượng định kì tháng 82026/de-thi-khao-sat-chat-luong-dinh-ki-thang-8-pro3m-plus-pro-3m-2027.pdf",
+      "title": "UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-8-pro3m-plus-pro-3m-2027.pdf",
+      "size": 11004548,
+      "dstFileId": "1Jwdg0TBXXOJGBxMrajz78qhsnwwN2ASk",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:21:05.863Z"
+    },
+    "1zkOs2wKISCQglFWZZJ8PuFQdkccxDoIK": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/03. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 03/to-chuc-thi-thu-va-chua-de-danh-gia-ket-qua-on-thi-thpt-2027-lan-3-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/03. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 03/to-chuc-thi-thu-va-chua-de-danh-gia-ket-qua-on-thi-thpt-2027-lan-3-pro-3m-2027.pdf",
+      "title": "UNI to-chuc-thi-thu-va-chua-de-danh-gia-ket-qua-on-thi-thpt-2027-lan-3-pro-3m-2027.pdf",
+      "size": 11408894,
+      "dstFileId": "1GqmywLEA_1Pet_RnymLMmcgkt97-DXKf",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:21:25.188Z"
+    },
+    "1Gawg8tFE8GXBx3CbIU93bQ1MiczkZdwA": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/04. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04/to-chuc-thi-thu-va-chua-de-danh-gia-ket-qua-on-thi-thpt-2027-lan-4-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/04. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04/to-chuc-thi-thu-va-chua-de-danh-gia-ket-qua-on-thi-thpt-2027-lan-4-pro-3m-2027.pdf",
+      "title": "UNI to-chuc-thi-thu-va-chua-de-danh-gia-ket-qua-on-thi-thpt-2027-lan-4-pro-3m-2027.pdf",
+      "size": 10849658,
+      "dstFileId": "1SBafaxsnYB0tsHPkIQuCuhPDf9Rgc3a3",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:21:41.978Z"
+    },
+    "1rC4TmUktr8_TiRY7JRTOjsx597m50ldG": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/07. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04/DA_Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/07. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04/da_đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04.pdf",
+      "title": "UNI DA_Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04.pdf",
+      "size": 36199535,
+      "dstFileId": "13hsKT8zQYx3nhSU1tp6kkALC_Cm5olv9",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:22:47.760Z"
+    },
+    "1tJvcaEfiJlNA4wJZwFeS5badLNfd1fZX": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/08. Đề Khảo sát chất lượng định kì tháng 92026 môn Tiếng Anh/DA_Đề Khảo sát chất lượng định kì tháng 92026 môn Tiếng Anh.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/08. đề khảo sát chất lượng định kì tháng 92026 môn tiếng anh/da_đề khảo sát chất lượng định kì tháng 92026 môn tiếng anh.pdf",
+      "title": "UNI DA_Đề Khảo sát chất lượng định kì tháng 92026 môn Tiếng Anh.pdf",
+      "size": 32125889,
+      "dstFileId": "1rBnZti21A2bJp8hlL4z2PPVKeb4gH1TA",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:23:46.150Z"
+    },
+    "1ASGG27ij3A6Pi-3lvhwhRdsanMVHlRhw": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/06. Khảo sát chất lượng định kì tháng 92026/DA_Khảo sát chất lượng định kì tháng 92026.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/06. khảo sát chất lượng định kì tháng 92026/da_khảo sát chất lượng định kì tháng 92026.pdf",
+      "title": "UNI DA_Khảo sát chất lượng định kì tháng 92026.pdf",
+      "size": 35133710,
+      "dstFileId": "1VwjUbkRA7tUyRtzqY8CBSn-JfeyfbNJf",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:24:50.292Z"
+    },
+    "1DcTy_cVTpZDv_PPOWxsJCDqiO4qh1Gke": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/07. Khảo sát chất lượng định kì tháng 102026/DA_Khảo sát chất lượng định kì tháng 102026.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/07. khảo sát chất lượng định kì tháng 102026/da_khảo sát chất lượng định kì tháng 102026.pdf",
+      "title": "UNI DA_Khảo sát chất lượng định kì tháng 102026.pdf",
+      "size": 41703889,
+      "dstFileId": "1dQJVv4QJLHU3WHpFvmMkhhJuMKftvR5I",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:25:59.734Z"
+    },
+    "12dLp1V8R7RiSjghRib3E3UbCkOMFGrbF": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/08. Đề Khảo sát chất lượng định kì tháng 92026 môn Tiếng Anh/de-thi-khao-sat-chat-luong-dinh-ki-thang-9-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/08. đề khảo sát chất lượng định kì tháng 92026 môn tiếng anh/de-thi-khao-sat-chat-luong-dinh-ki-thang-9-pro-3m-2027.pdf",
+      "title": "UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-9-pro-3m-2027.pdf",
+      "size": 10542186,
+      "dstFileId": "1NxaZ6cTBnlkg3OYVvirnYujWbuh9uMgj",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:26:16.860Z"
+    },
+    "1wVuMjnYezrhgaF5lZOoW31HUEVGpc21I": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/06. Khảo sát chất lượng định kì tháng 92026/de-thi-khao-sat-chat-luong-dinh-ki-thang-9-pro3m-plus-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/06. khảo sát chất lượng định kì tháng 92026/de-thi-khao-sat-chat-luong-dinh-ki-thang-9-pro3m-plus-pro-3m-2027.pdf",
+      "title": "UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-9-pro3m-plus-pro-3m-2027.pdf",
+      "size": 11056001,
+      "dstFileId": "1rduCbJ0iweFoyPkpkLxwp5zBHuHvhqSb",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:26:33.913Z"
+    },
+    "1YzDtIukFnw5H4wEs4AedexPJErqVddfd": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/07. Khảo sát chất lượng định kì tháng 102026/de-thi-khao-sat-chat-luong-dinh-ki-thang-10-pro3m-plus-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/07. khảo sát chất lượng định kì tháng 102026/de-thi-khao-sat-chat-luong-dinh-ki-thang-10-pro3m-plus-pro-3m-2027.pdf",
+      "title": "UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-10-pro3m-plus-pro-3m-2027.pdf",
+      "size": 11306140,
+      "dstFileId": "1HbpNkjRaIrsbZ-HcGHNN53i8TjoNsyGn",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:26:54.690Z"
+    },
+    "17mIa-V7rTLQysv5CZwqIg5MIF4vtAJDk": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/07. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04/Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/07. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04/đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04.pdf",
+      "title": "UNI Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04.pdf",
+      "size": 10849210,
+      "dstFileId": "1s9dCIO4f0IK4pzQtLdbA1SswMXTpjz3Q",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:27:12.713Z"
+    },
+    "1ChE2Vrtm0YItKmmZ8Kd3Y17-6ew_9KJT": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/09. Đề Khảo sát chất lượng định kì tháng 102026 môn Tiếng Anh/DA_Đề Khảo sát chất lượng định kì tháng 102026 môn Tiếng Anh.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/09. đề khảo sát chất lượng định kì tháng 102026 môn tiếng anh/da_đề khảo sát chất lượng định kì tháng 102026 môn tiếng anh.pdf",
+      "title": "UNI DA_Đề Khảo sát chất lượng định kì tháng 102026 môn Tiếng Anh.pdf",
+      "size": 33574441,
+      "dstFileId": "1MDiro3XwnJEN8aeOFWt18LbxqChzCuzh",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:28:16.059Z"
+    },
+    "1dSXC4oiSbSa_YzXKvaYlz2Sd8GfMpblP": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/10. Đề Khảo sát chất lượng định kì tháng 112026 môn Tiếng Anh/DA_Đề Khảo sát chất lượng định kì tháng 112026 môn Tiếng Anh.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/10. đề khảo sát chất lượng định kì tháng 112026 môn tiếng anh/da_đề khảo sát chất lượng định kì tháng 112026 môn tiếng anh.pdf",
+      "title": "UNI DA_Đề Khảo sát chất lượng định kì tháng 112026 môn Tiếng Anh.pdf",
+      "size": 46373744,
+      "dstFileId": "1JAhmHz6F5Adl2rGarNYpHJTW3FK--MUn",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:29:27.736Z"
+    },
+    "1o1VeObJbFPxA-TaE1J1B2r37pm76467r": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/09. Đề Khảo sát chất lượng định kì tháng 102026 môn Tiếng Anh/de-thi-khao-sat-chat-luong-dinh-ki-thang-10-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/09. đề khảo sát chất lượng định kì tháng 102026 môn tiếng anh/de-thi-khao-sat-chat-luong-dinh-ki-thang-10-pro-3m-2027.pdf",
+      "title": "UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-10-pro-3m-2027.pdf",
+      "size": 10676909,
+      "dstFileId": "1BhzGsbiLxxOkYDGK9rGtKKw4IrA46c7H",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:29:44.909Z"
+    },
+    "1XxD3kGYT4RKwBHyRboVuzX_uGpKzyDGq": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/10. Đề Khảo sát chất lượng định kì tháng 112026 môn Tiếng Anh/de-thi-khao-sat-chat-luong-dinh-ki-thang-11-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/10. đề khảo sát chất lượng định kì tháng 112026 môn tiếng anh/de-thi-khao-sat-chat-luong-dinh-ki-thang-11-pro-3m-2027.pdf",
+      "title": "UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-11-pro-3m-2027.pdf",
+      "size": 11369932,
+      "dstFileId": "14c_z-pT4ysfsBJTnXGMMd9ctvXUoiW7L",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:30:02.104Z"
+    },
+    "138ELMLhyoZZqdl4FeHDTEt-qW3dstPz2": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/03. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 03/bo-de-co-ban-chuan-cau-truc-de-so-03-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/03. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 03/bo-de-co-ban-chuan-cau-truc-de-so-03-pro-3m-2027.pdf",
+      "title": "UNI bo-de-co-ban-chuan-cau-truc-de-so-03-pro-3m-2027.pdf",
+      "size": 10598267,
+      "dstFileId": "1b7t9ZT7ehgX-Q-kxUSDpuFK1uAVMk0Qy",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:30:21.135Z"
+    },
+    "1ZjgRnOoqMzWn__zQvlH6ev9Cehi9aMCY": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/04. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 04/bo-de-co-ban-chuan-cau-truc-de-so-04-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/04. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 04/bo-de-co-ban-chuan-cau-truc-de-so-04-pro-3m-2027.pdf",
+      "title": "UNI bo-de-co-ban-chuan-cau-truc-de-so-04-pro-3m-2027.pdf",
+      "size": 10772415,
+      "dstFileId": "114wff5_Xtbie5A4yHQNt4WYT-rsTb6yF",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:30:42.800Z"
+    },
+    "1Nkvp3gzvOtw1IfXBTBpaCdIBBymYpd5X": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/03. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 03/DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 03.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/03. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 03/da_đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 03.pdf",
+      "title": "UNI DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 03.pdf",
+      "size": 33627608,
+      "dstFileId": "11bJ2UnMpbZNVfy2EgdXCkDgw7BqshRWy",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:31:44.966Z"
+    },
+    "1C0akDzyIYVivP1QX5eyhws0ZIvjkma5D": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/04. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 04/DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 04.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/04. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 04/da_đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 04.pdf",
+      "title": "UNI DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 04.pdf",
+      "size": 36411280,
+      "dstFileId": "1eqOFCnt15bgroStFBLcSeAFhlrVouPwx",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:32:48.447Z"
+    },
+    "1truacfNPlNkh6wHAjtxZ06DqB6twkGF2": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/05. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 05/bo-de-co-ban-chuan-cau-truc-de-so-05-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/05. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 05/bo-de-co-ban-chuan-cau-truc-de-so-05-pro-3m-2027.pdf",
+      "title": "UNI bo-de-co-ban-chuan-cau-truc-de-so-05-pro-3m-2027.pdf",
+      "size": 10565734,
+      "dstFileId": "1JKVhQ656756HUrFY5gn_qAKM0oBskfIY",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:33:07.184Z"
+    },
+    "15g-vkHrk-nc-FXNa3BGLi8nvdVTYDjZh": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/06. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 06/bo-de-co-ban-chuan-cau-truc-de-so-06-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/06. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 06/bo-de-co-ban-chuan-cau-truc-de-so-06-pro-3m-2027.pdf",
+      "title": "UNI bo-de-co-ban-chuan-cau-truc-de-so-06-pro-3m-2027.pdf",
+      "size": 11329657,
+      "dstFileId": "10iGjG0Xf6HvP1-NHKkdJ2ubVlnzGUEsL",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:33:28.384Z"
+    },
+    "1CymmVEv9HbwhxFY4RMm7sDIEHCAvBU0B": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/05. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 05/DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 05.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/05. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 05/da_đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 05.pdf",
+      "title": "UNI DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 05.pdf",
+      "size": 37630515,
+      "dstFileId": "1WoAA2jNqtN05yJI1qnZhJlXIPOV5P8YP",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:34:32.790Z"
+    },
+    "1x3VbnGzTgwk611-pQlnAc99MEdd74smo": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/06. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 06/DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 06.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/06. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 06/da_đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 06.pdf",
+      "title": "UNI DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 06.pdf",
+      "size": 35854691,
+      "dstFileId": "1KG5QahOncyoH64IUYoUR0AmtPBoqt2V-",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:35:36.115Z"
+    },
+    "1S2-KnmlSyu9R0KlNno-BmQek0KZjaNlv": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/13. Đề VIP PLUS 2027 - Đề số 13/DA_Đề VIP PLUS 2027 - Đề số 13.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/13. đề vip plus 2027 - đề số 13/da_đề vip plus 2027 - đề số 13.pdf",
+      "title": "UNI DA_Đề VIP PLUS 2027 - Đề số 13.pdf",
+      "size": 33417640,
+      "dstFileId": "1r-Vci7Iy7RaKmjIaA8JHaHjHHEZ_zwj4",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:36:38.200Z"
+    },
+    "1q7LWNzBM8fcA-i73WM3CGjJFdZqf8ReF": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/14. Đề VIP PLUS 2027 - Đề số 14/DA_Đề VIP PLUS 2027 - Đề số 14.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/14. đề vip plus 2027 - đề số 14/da_đề vip plus 2027 - đề số 14.pdf",
+      "title": "UNI DA_Đề VIP PLUS 2027 - Đề số 14.pdf",
+      "size": 32204482,
+      "dstFileId": "1al7cZQuCg2Jzxlidr-lsMYRjMdDJrVg2",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:37:45.923Z"
+    },
+    "1st4mvqs1pCnZl2k23GuGn4-r0xM3-JYJ": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/13. Đề VIP PLUS 2027 - Đề số 13/de-vip-plus-2027-de-so-13-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/13. đề vip plus 2027 - đề số 13/de-vip-plus-2027-de-so-13-pro-3m-2027.pdf",
+      "title": "UNI de-vip-plus-2027-de-so-13-pro-3m-2027.pdf",
+      "size": 467321,
+      "dstFileId": "1mShlKbpUeG6Wp_KXscVygOSaUovWaNVG",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:37:50.222Z"
+    },
+    "1XPbTlDfaHZu-ZhjD31hk3fJO3SuraGF7": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/14. Đề VIP PLUS 2027 - Đề số 14/de-vip-plus-2027-de-so-14-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/14. đề vip plus 2027 - đề số 14/de-vip-plus-2027-de-so-14-pro-3m-2027.pdf",
+      "title": "UNI de-vip-plus-2027-de-so-14-pro-3m-2027.pdf",
+      "size": 477320,
+      "dstFileId": "1FDthOCQsZNFeXXhhygS8fP071sBJe_L_",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:37:54.438Z"
+    },
+    "1nKx37RoMyP-pQ03ZmUxAmDGL4HCbbPQq": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/15. Đề VIP PLUS 2027 - Đề số 15/DA_Đề VIP PLUS 2027 - Đề số 15.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/15. đề vip plus 2027 - đề số 15/da_đề vip plus 2027 - đề số 15.pdf",
+      "title": "UNI DA_Đề VIP PLUS 2027 - Đề số 15.pdf",
+      "size": 33643244,
+      "dstFileId": "1J5HBmSqHToF2JYfoN2XxXvFNbFsVf-v6",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:38:58.128Z"
+    },
+    "1bndWUZew5cCMMfbdSU0ESHmPoAHqeGxM": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/15. Đề VIP PLUS 2027 - Đề số 15/de-vip-plus-2027-de-so-15-pro-3m-2027.pdf",
+      "normRelPath": "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/15. đề vip plus 2027 - đề số 15/de-vip-plus-2027-de-so-15-pro-3m-2027.pdf",
+      "title": "UNI de-vip-plus-2027-de-so-15-pro-3m-2027.pdf",
+      "size": 479557,
+      "dstFileId": "1LninAFrdtZYl6byJTcK6cYdwlkDcSjm7",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:39:02.382Z"
+    },
+    "1p5rTJWLm66D1aSoSaz1Sp67XKkMzTYwt": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/BẢN TIN TỪ VỰNG/2. Vietnamese Heritage Powers Contemporary Art/[2. Vietnamese Heritage Powers Contemporary Art] – 2. [Đáp án Thi Online] Vietnamese Heritage Powers Contemporary Art – Test mode – Giải chi tiết.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/bản tin từ vựng/2. vietnamese heritage powers contemporary art/[2. vietnamese heritage powers contemporary art] – 2. [đáp án thi online] vietnamese heritage powers contemporary art – test mode – giải chi tiết.pdf",
+      "title": "UNI [2. Vietnamese Heritage Powers Contemporary Art] – 2. [Đáp án Thi Online] Vietnamese Heritage Powers Contemporary Art – Test mode – Giải chi tiết.pdf",
+      "size": 4161333,
+      "dstFileId": "1cNcJIKac1G_DzHQjEo0PiI5TFZu3xNtS",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:39:33.339Z"
+    },
+    "1Iii0KJ3DxENdozWGmSg88-y7YE1o2vav": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/6. SÁCH MÔ HÌNH THÌ NGHIỆM/Bảng đáp án - Sách mô hình thí nghiệm vật lí 12.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bảng đáp án - sách mô hình thí nghiệm vật lí 12.pdf",
+      "title": "UNI Bảng đáp án - Sách mô hình thí nghiệm vật lí 12.pdf",
+      "size": 5315286,
+      "dstFileId": "1ZfQGuCFQW1WrlJLbP43W0j-5xjWf9ElI",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:41:49.515Z"
+    },
+    "1-x6b_AQyPMtaZzOp7jNFxgFtLOHEospj": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/2. 0302 - Tương tác từ và Cảm ứng từ/[0302] – 7. [Bài tập] 0302 – Lực từ tác dụng lên dòng điện thẳng dài đặt trong từ trường.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/2. 0302 - tương tác từ và cảm ứng từ/[0302] – 7. [bài tập] 0302 – lực từ tác dụng lên dòng điện thẳng dài đặt trong từ trường.pdf",
+      "title": "UNI [0302] – 7. [Bài tập] 0302 – Lực từ tác dụng lên dòng điện thẳng dài đặt trong từ trường.pdf",
+      "size": 667663,
+      "dstFileId": "1AZeazpUPzBx-dqxJIaTMMIYES3bKaK-D",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:45:23.079Z"
+    },
+    "1XAky1sveXQcNkiwqsuc8EqNZK3hA_hrL": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/5. 0305 - Tác dụng của dòng điện cảm ứng/[0305] – 1. [Giấy ghi bài] Tác dụng của dòng điện cảm ứng.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/5. 0305 - tác dụng của dòng điện cảm ứng/[0305] – 1. [giấy ghi bài] tác dụng của dòng điện cảm ứng.pdf",
+      "title": "UNI [0305] – 1. [Giấy ghi bài] Tác dụng của dòng điện cảm ứng.pdf",
+      "size": 5054512,
+      "dstFileId": "1Rs5s9QYEbM3rRAxOIioliI0jB-DVHY8M",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:45:34.520Z"
+    },
+    "1zNsLWYBbnYDRt7PaQljaNNnjVClkNl2I": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.1 ĐỀ TỔNG ÔN VÀ KIỂM TRA CÁC CHƯƠNG/65. Đề kiểm tra toàn diện chương 2 – Đề số 15/[Đề kiểm tra toàn diện chương 2 – Đề số 15] – 1. [Tài liệu] Đề kiểm tra toàn diện chương 2 – Đề số 15.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.1 đề tổng ôn và kiểm tra các chương/65. đề kiểm tra toàn diện chương 2 – đề số 15/[đề kiểm tra toàn diện chương 2 – đề số 15] – 1. [tài liệu] đề kiểm tra toàn diện chương 2 – đề số 15.pdf",
+      "title": "UNI [Đề kiểm tra toàn diện chương 2 – Đề số 15] – 1. [Tài liệu] Đề kiểm tra toàn diện chương 2 – Đề số 15.pdf",
+      "size": 979502,
+      "dstFileId": "1DCjXcZBc3I2tl_gEu-zukwywo39VcfqU",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:45:51.623Z"
+    },
+    "14rK3DwfjmIKQYBwUSmUEyIpJV5-M8IFh": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.1 ĐỀ TỔNG ÔN VÀ KIỂM TRA CÁC CHƯƠNG/66. Đề kiểm tra toàn diện chương 2 – Đề số 16/[Đề kiểm tra toàn diện chương 2 – Đề số 16] – 1. [Tài liệu] Đề kiểm tra toàn diện chương 2 – Đề số 16.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.1 đề tổng ôn và kiểm tra các chương/66. đề kiểm tra toàn diện chương 2 – đề số 16/[đề kiểm tra toàn diện chương 2 – đề số 16] – 1. [tài liệu] đề kiểm tra toàn diện chương 2 – đề số 16.pdf",
+      "title": "UNI [Đề kiểm tra toàn diện chương 2 – Đề số 16] – 1. [Tài liệu] Đề kiểm tra toàn diện chương 2 – Đề số 16.pdf",
+      "size": 1030050,
+      "dstFileId": "1A6EDY_N5iaeO0Kdq-GSOgDjTmsJmvgZR",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:46:00.341Z"
+    },
+    "1c5zx_wZYWuu3YUg97RVZ-43wzbURIY5D": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.2 ÔN TẬP HỌC KÌ 1/Bộ tài liệu ôn tập cuối học kì 1 - Vật lí 12/[Bộ tài liệu ôn tập cuối học kì 1] – 7. [Tài liệu] Bộ công thức và lí thuyết cuối học kì 1 – Vật lí 12.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.2 ôn tập học kì 1/bộ tài liệu ôn tập cuối học kì 1 - vật lí 12/[bộ tài liệu ôn tập cuối học kì 1] – 7. [tài liệu] bộ công thức và lí thuyết cuối học kì 1 – vật lí 12.pdf",
+      "title": "UNI [Bộ tài liệu ôn tập cuối học kì 1] – 7. [Tài liệu] Bộ công thức và lí thuyết cuối học kì 1 – Vật lí 12.pdf",
+      "size": 5717493,
+      "dstFileId": "1SREVp2vz8QxUPdRHO4RUT0hb1fRwJJ5Y",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:46:24.680Z"
+    },
+    "15RAi0HjQnp1bz7vUb9S4gKRHIskA566l": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.2 ÔN TẬP HỌC KÌ 1/Bộ tài liệu ôn tập cuối học kì 1 - Vật lí 12/[Bộ tài liệu ôn tập cuối học kì 1] – 8. [Tài liệu] Đề cương theo dạng bài – Vật lí 12.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.2 ôn tập học kì 1/bộ tài liệu ôn tập cuối học kì 1 - vật lí 12/[bộ tài liệu ôn tập cuối học kì 1] – 8. [tài liệu] đề cương theo dạng bài – vật lí 12.pdf",
+      "title": "UNI [Bộ tài liệu ôn tập cuối học kì 1] – 8. [Tài liệu] Đề cương theo dạng bài – Vật lí 12.pdf",
+      "size": 10584759,
+      "dstFileId": "1ucDc2cRk4AtzaWRrORaGcYRFmrVyeqXf",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:46:40.353Z"
+    },
+    "1RwU-i5d4CMaeyj9Wirb9gLvWwpuk2YQt": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.2 ÔN TẬP HỌC KÌ 1/Bộ tài liệu ôn tập cuối học kì 1 - Vật lí 12/[Bộ tài liệu ôn tập cuối học kì 1] – 9. [Tài liệu] Bộ 15 đề trúng tủ cuối học kì 1 – Vật lí 12.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.2 ôn tập học kì 1/bộ tài liệu ôn tập cuối học kì 1 - vật lí 12/[bộ tài liệu ôn tập cuối học kì 1] – 9. [tài liệu] bộ 15 đề trúng tủ cuối học kì 1 – vật lí 12.pdf",
+      "title": "UNI [Bộ tài liệu ôn tập cuối học kì 1] – 9. [Tài liệu] Bộ 15 đề trúng tủ cuối học kì 1 – Vật lí 12.pdf",
+      "size": 21834160,
+      "dstFileId": "1YLRrLDvoLRPzB_h4H5racSon0T0n7wNx",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:46:52.416Z"
+    },
+    "1_QiXN2aehi4zZmgBvgujmk8YVidVHJSG": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.2 ÔN TẬP HỌC KÌ 1/Bộ tài liệu ôn tập cuối học kì 1 - Vật lí 12/[Bộ tài liệu ôn tập cuối học kì 1] – 10. [Tài liệu] 200 câu ôn tập lí thuyết cuối học kì 1 – Vật lí 12.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.2 ôn tập học kì 1/bộ tài liệu ôn tập cuối học kì 1 - vật lí 12/[bộ tài liệu ôn tập cuối học kì 1] – 10. [tài liệu] 200 câu ôn tập lí thuyết cuối học kì 1 – vật lí 12.pdf",
+      "title": "UNI [Bộ tài liệu ôn tập cuối học kì 1] – 10. [Tài liệu] 200 câu ôn tập lí thuyết cuối học kì 1 – Vật lí 12.pdf",
+      "size": 1052400,
+      "dstFileId": "11fepIakYdFQHa2lbazaSn7WOx1Hi4FGi",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:46:57.746Z"
+    },
+    "1KJhhC-IhzhfqRD9UPBByLKPcLAzvuHsv": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/2. Buổi 41 – Ôn tập về quang hợp và hô hấp ở thực vật/[2. Buổi 41] – 6. [Tài liệu BTVN] Ôn tập về quang hợp và hô hấp ở thực vật.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/2. buổi 41 – ôn tập về quang hợp và hô hấp ở thực vật/[2. buổi 41] – 6. [tài liệu btvn] ôn tập về quang hợp và hô hấp ở thực vật.pdf",
+      "title": "UNI [2. Buổi 41] – 6. [Tài liệu BTVN] Ôn tập về quang hợp và hô hấp ở thực vật.pdf",
+      "size": 1211098,
+      "dstFileId": "1mjbUFgvfNpe-MrDYYQ-_YNnh9bWnbz2s",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:51:36.745Z"
+    },
+    "1jrqOp0NVCV2d08xPlJ9Sua5LH6EmKBL7": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/2. Buổi 41 – Ôn tập về quang hợp và hô hấp ở thực vật/[2. Buổi 41] – 7. [Đáp án BTVN] Ôn tập về quang hợp và hô hấp ở thực vật.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/2. buổi 41 – ôn tập về quang hợp và hô hấp ở thực vật/[2. buổi 41] – 7. [đáp án btvn] ôn tập về quang hợp và hô hấp ở thực vật.pdf",
+      "title": "UNI [2. Buổi 41] – 7. [Đáp án BTVN] Ôn tập về quang hợp và hô hấp ở thực vật.pdf",
+      "size": 3814334,
+      "dstFileId": "1AqBKmS1Dq9rCwi_RTFpiP-QFQZpC2ULV",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:51:43.158Z"
+    },
+    "1x7qe4fCZnZAuBkLi0qqf1S0-aUE_hOqW": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/3. Buổi 42 – Ôn tập về tiêu hóa, hô hấp, tuần hoàn/[3. Buổi 42] – 2. [Tài liệu Thi Online] Ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/3. buổi 42 – ôn tập về tiêu hóa, hô hấp, tuần hoàn/[3. buổi 42] – 2. [tài liệu thi online] ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "title": "UNI [3. Buổi 42] – 2. [Tài liệu Thi Online] Ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "size": 2301310,
+      "dstFileId": "1Z1kaURgQeDuF9E75HPQdj3G_LofGukQL",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:51:54.388Z"
+    },
+    "1kwmBN3AI4eLLO1nu3idLlMN2oMtS_lfo": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/3. Buổi 42 – Ôn tập về tiêu hóa, hô hấp, tuần hoàn/[3. Buổi 42] – 3. [Đáp án Thi Online] Ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/3. buổi 42 – ôn tập về tiêu hóa, hô hấp, tuần hoàn/[3. buổi 42] – 3. [đáp án thi online] ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "title": "UNI [3. Buổi 42] – 3. [Đáp án Thi Online] Ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "size": 6274882,
+      "dstFileId": "1ki93y5sWO5Ro8ZzSid1nqC0DFrW12uw9",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:52:01.002Z"
+    },
+    "1EPQJYBFDbv9KQoByjUZ8MQNGU3nUYL4G": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/3. Buổi 42 – Ôn tập về tiêu hóa, hô hấp, tuần hoàn/[3. Buổi 42] – 5. [Bản viết tay] Ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/3. buổi 42 – ôn tập về tiêu hóa, hô hấp, tuần hoàn/[3. buổi 42] – 5. [bản viết tay] ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "title": "UNI [3. Buổi 42] – 5. [Bản viết tay] Ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "size": 8760078,
+      "dstFileId": "1kiaH6T942l07TqY8LqOqZgm3PC7nZrUs",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:52:10.645Z"
+    },
+    "1yqP9xWGfF19qa4Mgh_cLwm_--3RUwFHY": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/8. TIẾN HÓA/1796303069957-ly-thuy-t-ti-n-hoa-file-sieu-x-n-pdf.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/8. tiến hóa/1796303069957-ly-thuy-t-ti-n-hoa-file-sieu-x-n-pdf.pdf",
+      "title": "UNI 1796303069957-ly-thuy-t-ti-n-hoa-file-sieu-x-n-pdf.pdf",
+      "size": 688763,
+      "dstFileId": "14rLVDdlhZLLWAV5jZUFw2oewnWMWM0Xx",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:52:40.099Z"
+    },
+    "1HpW1tXi-u0kEGgnpuyzRyyIIeqwNBhsz": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/3df678f5-ba96-4408-8b82-eab31bfdc6cf_Hsa.Toán Đại 12.B34 - LT (ĐA) - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/3df678f5-ba96-4408-8b82-eab31bfdc6cf_hsa.toán đại 12.b34 - lt (đa) - mũ - logarit chứa tham số.pdf",
+      "title": "UNI 3df678f5-ba96-4408-8b82-eab31bfdc6cf_Hsa.Toán Đại 12.B34 - LT (ĐA) - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "size": 503762,
+      "dstFileId": "1cOSF9pJYRDttB3Z6IvvVKBIGPjA_x036",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:04.209Z"
+    },
+    "1fQrvRknXThj6SDrjSCgMy0NZWS7L4UnC": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/62ece009-b395-4fe5-8a52-43f46aec6d09_Hsa.Toán Đại 12.B34 - BT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/62ece009-b395-4fe5-8a52-43f46aec6d09_hsa.toán đại 12.b34 - bt - mũ - logarit chứa tham số.pdf",
+      "title": "UNI 62ece009-b395-4fe5-8a52-43f46aec6d09_Hsa.Toán Đại 12.B34 - BT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "size": 486999,
+      "dstFileId": "1JAA1G20dLRPpJj233I1FI-6XyUARxQv3",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:08.737Z"
+    },
+    "1ySepy9MrklPCtHhvncbEYiDL7lkDdz0I": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/43819c2c-33a6-4111-b54b-9f6b2984999f_File cách Hsa.Toán Đại 12.B34 - LT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/43819c2c-33a6-4111-b54b-9f6b2984999f_file cách hsa.toán đại 12.b34 - lt - mũ - logarit chứa tham số.pdf",
+      "title": "UNI 43819c2c-33a6-4111-b54b-9f6b2984999f_File cách Hsa.Toán Đại 12.B34 - LT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "size": 380505,
+      "dstFileId": "1ZhwHPX_EvxXQcQMMSA-5gKHLeB09CkrM",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:13.406Z"
+    },
+    "1ILLvTzGTF1yIbqXS358vHsA2R6-Pig5n": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/dabb99aa-d7e2-432f-b12b-ea16a7a7ad79_Hsa.Toán Đại 12.B34 - LT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/dabb99aa-d7e2-432f-b12b-ea16a7a7ad79_hsa.toán đại 12.b34 - lt - mũ - logarit chứa tham số.pdf",
+      "title": "UNI dabb99aa-d7e2-432f-b12b-ea16a7a7ad79_Hsa.Toán Đại 12.B34 - LT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "size": 371773,
+      "dstFileId": "1lZmnwxsDUt1-5WZ7KcZr-JZwMswnt-5t",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:18.455Z"
+    },
+    "1Q7Mrovh7_lkomU2DdFNhbCbZNSM8G1cZ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/f8b90167-ebec-42e8-8a3a-65d6ab5654de_Hsa.Toán Đại 12.B34 - BT (ĐA) - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/f8b90167-ebec-42e8-8a3a-65d6ab5654de_hsa.toán đại 12.b34 - bt (đa) - mũ - logarit chứa tham số.pdf",
+      "title": "UNI f8b90167-ebec-42e8-8a3a-65d6ab5654de_Hsa.Toán Đại 12.B34 - BT (ĐA) - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "size": 837568,
+      "dstFileId": "1c-EqsQ0M_VECJK5dGTLiqAKJ88bHBs1N",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:23.884Z"
+    },
+    "1LSmsd7wZc8Ijt38Y3bTsweNvWvjOtlnQ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/f82b95d7-9128-4856-8eec-25eff03e058f_Viết tay Hsa.Toán Đại 12.B34 - LT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/f82b95d7-9128-4856-8eec-25eff03e058f_viết tay hsa.toán đại 12.b34 - lt - mũ - logarit chứa tham số.pdf",
+      "title": "UNI f82b95d7-9128-4856-8eec-25eff03e058f_Viết tay Hsa.Toán Đại 12.B34 - LT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "size": 1990385,
+      "dstFileId": "1T8NQP34ZLcQ-HEVN0-Lk09mYifyNWvF3",
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:29.509Z"
     }
   },
   "syncedNormPaths": {
@@ -446575,6 +447259,622 @@
       "size": 674540,
       "isUni": true,
       "syncedAt": "2026-12-02T23:14:51.014Z"
+    },
+    "toán/toán anh giáo kid flashstudy 2k9/3. khoá a toán thực tế/chủ đề 12: bài toán vận tốc và thời gian trong hệ trục tọa độ oxyz/[đề] chủ đề 12 - sách thực tế - bài tập về nhà.pdf": {
+      "relPath": "TOÁN/TOÁN ANH GIÁO KID FLASHSTUDY 2K9/3. KHOÁ A TOÁN THỰC TẾ/Chủ đề 12: Bài toán vận tốc và thời gian trong hệ trục tọa độ Oxyz/UNI [ĐỀ] CHỦ ĐỀ 12 - SÁCH THỰC TẾ - BÀI TẬP VỀ NHÀ.pdf",
+      "sourceFileId": "11frNPTpoRK374lIrDL_4JsxO1ijgm_It",
+      "dstFileId": "1PiRJ0bZ67CnP7kaqLFSFibHEUU7Jlt66",
+      "size": 7108032,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:03:25.606Z"
+    },
+    "toán/toán anh giáo kid flashstudy 2k9/3. khoá a toán thực tế/chủ đề 12: bài toán vận tốc và thời gian trong hệ trục tọa độ oxyz/#1. định hướng tư duy & bài tập rèn luyện.pdf": {
+      "relPath": "TOÁN/TOÁN ANH GIÁO KID FLASHSTUDY 2K9/3. KHOÁ A TOÁN THỰC TẾ/Chủ đề 12: Bài toán vận tốc và thời gian trong hệ trục tọa độ Oxyz/UNI #1. Định hướng tư duy & Bài tập rèn luyện.pdf",
+      "sourceFileId": "1k2OtCyZw1orwWhwbNJv_4SJ-W3rIqguA",
+      "dstFileId": "1ts5MWjAJ88K3bKHex_8hyASoglTv1rgr",
+      "size": 16852991,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:03:53.402Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/10. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 2)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/10. Dành trọn điểm câu hỏi Viết lại câu trong đề thi HSA (Buổi 2)/UNI danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-pro-3m-2027.pdf",
+      "sourceFileId": "191ve5ws6gn-_IgrWipLP5uSKVSLUtJ0Q",
+      "dstFileId": "1BxNrICpUNspaVSRfEV1mWibWshTMjszU",
+      "size": 14237465,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:07:54.803Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/11. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 01/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 01.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/11. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 01/UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 01.pdf",
+      "sourceFileId": "1NuCNrvM2JVGgMz3JYe3hMFgwUr7_r9G9",
+      "dstFileId": "1WxEGkxx14KNx7QLDtBCc8XgSszSKdLLk",
+      "size": 21403940,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:08:43.497Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/12. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 02/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 02.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/12. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 02/UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 02.pdf",
+      "sourceFileId": "1dq9VymmQLEo1NhC2oJlWAKO1lVO9z4Pq",
+      "dstFileId": "1Kcl9VTzLkpc7M5RaofFxlYrodr3p0ClI",
+      "size": 22722465,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:09:39.047Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/14. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 01/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 01.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/14. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 01/UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 01.pdf",
+      "sourceFileId": "1DTGgwV-_0dGMcYXCu8n3R8fINKt2Z-ll",
+      "dstFileId": "1Zgza-QCRyksRB_sbClZMjQKBON2-HV-A",
+      "size": 24282199,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:10:34.573Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/15. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 02/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 02.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/15. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 02/UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 02.pdf",
+      "sourceFileId": "1lSzuCmkS8juv18NezGgH7dL6ejTG3rPs",
+      "dstFileId": "1fc4Y4zeTmpACh0fRE3n0BmsV_QNWX65R",
+      "size": 22803141,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:11:22.043Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/13. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 3)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/13. Dành trọn điểm câu hỏi Viết lại câu trong đề thi HSA (Buổi 3)/UNI danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-pro-3m-2027.pdf",
+      "sourceFileId": "1Xs_CrTieOV_8Mj6k55Z9xVEh9T-xiCCm",
+      "dstFileId": "1Tar4a-3rYr2E9NcVQZGgonaBRnH7UUdh",
+      "size": 10462860,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:11:34.899Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/11. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-de-so-01-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/11. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 01/UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-de-so-01-pro-3m-2027.pdf",
+      "sourceFileId": "1-UfFdaiNJ_czFeMxaEGZ3ehdGvR3baKa",
+      "dstFileId": "19SoU21whzCglarQ54ITlTAkbE1rqZOAC",
+      "size": 9272241,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:11:50.541Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/12. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-de-so-02-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/12. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 2) - Đề số 02/UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-2-de-so-02-pro-3m-2027.pdf",
+      "sourceFileId": "1qYbq_iaKFlD4-o4QJHKnd_rpSpL4Elub",
+      "dstFileId": "1gHlqtsIehUDdQ6z4AZbcV5krN63Mnd6X",
+      "size": 9857044,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:12:06.408Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/14. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-de-so-01-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/14. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 01/UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-de-so-01-pro-3m-2027.pdf",
+      "sourceFileId": "1Lm-ONTAZiWGTiFNmRAmmLNoYeBU9Wtlp",
+      "dstFileId": "1fRDY8YKpSGxB_5GhbvebbYFz6jzmI9HK",
+      "size": 9665151,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:12:23.061Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/15. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-de-so-03-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/15. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 3) - Đề số 02/UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-3-de-so-03-pro-3m-2027.pdf",
+      "sourceFileId": "1SX7fjx61iF9MEErTzcFtymQiJNslfH75",
+      "dstFileId": "1vLzPnBpvHp-ZeQKNAPn9Wx-mKctS2G_k",
+      "size": 9573347,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:12:39.192Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/17. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 01/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 01.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/17. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 01/UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 01.pdf",
+      "sourceFileId": "1ll8tFLX8rtNL__GTi1ZhN7WIOVOBKDKz",
+      "dstFileId": "1DsMprTKGtZfCh-kKVXyuYhGtpNT92Dhd",
+      "size": 23309521,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:13:27.873Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/18. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 02/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 02.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/18. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 02/UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 02.pdf",
+      "sourceFileId": "1m19pbLnUmFLpfMDIjUfRYlQpH6ZxrXYN",
+      "dstFileId": "1gL0uB140zWAEuJKfRnb4iXvrrkOSLWxZ",
+      "size": 23641622,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:14:20.458Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/20. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 01/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 01.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/20. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 01/UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 01.pdf",
+      "sourceFileId": "1_bYE_jUN360FlGzhwWkPIw-iFTaASXcx",
+      "dstFileId": "1MX_gfgTO9OdwF8kLOcQTj_fQEStue_I3",
+      "size": 24216012,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:15:11.662Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/21. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 02/da_thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 02.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/21. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 02/UNI DA_Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 02.pdf",
+      "sourceFileId": "11gFAwsZljKrRSk_wKaeWxAIIH8uNZm3e",
+      "dstFileId": "1reoyT5y4R5Hb6K88FMjx81JDC3kxw0zA",
+      "size": 21234699,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:15:57.969Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/16. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 4)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/16. Dành trọn điểm câu hỏi Viết lại câu trong đề thi HSA (Buổi 4)/UNI danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-pro-3m-2027.pdf",
+      "sourceFileId": "1NNGLi_B1m8mTx3UJZscAbDBQQklJQgRM",
+      "dstFileId": "1ahqOzQLGZ1US04gVGj_15RRkj8T2cHSs",
+      "size": 9701851,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:16:15.223Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/19. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 5)/danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/19. Dành trọn điểm câu hỏi Viết lại câu trong đề thi HSA (Buổi 5)/UNI danh-tron-diem-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-pro-3m-2027.pdf",
+      "sourceFileId": "1BhKjbUE6lCX6Crw2eJpNzOSl_AraHJ-H",
+      "dstFileId": "1heKcxpDsmEQ0vF4qkNHFh5m860-zYvhS",
+      "size": 9388176,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:16:33.062Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/17. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-de-so-01-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/17. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 01/UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-de-so-01-pro-3m-2027.pdf",
+      "sourceFileId": "1omolUTYfj6_J5RNbWho-jyt1SZeps05u",
+      "dstFileId": "1B_m-zmjkYesMZZa7l-XnjfFvNKpXki5K",
+      "size": 10232710,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:16:49.453Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/18. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-de-so-02-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/18. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 4) - Đề số 02/UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-4-de-so-02-pro-3m-2027.pdf",
+      "sourceFileId": "1xbegcQcVyeivhOoK6adLWdP40LN7V7jR",
+      "dstFileId": "19cO63PjY4oOdqNBbwFGpFDe7FaifBqex",
+      "size": 9907743,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:17:05.835Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/20. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 01/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-de-so-01-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/20. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 01/UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-de-so-01-pro-3m-2027.pdf",
+      "sourceFileId": "1Nse8h14khC9DKgmbITSJSZ9tGW6gIMN5",
+      "dstFileId": "1so7CN48fKJXmaCs5QFpgIoX-_KBQwN-A",
+      "size": 9537395,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:17:20.771Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/21. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 02/thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-de-so-02-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/LUYỆN THI ĐÁNH GIÁ NĂNG LỰC MÔN TIẾNG ANH (2027)/01. KỲ THI ĐÁNH GIÁ NĂNG LỰC - ĐẠI HỌC QUỐC GIA HÀ NỘI (HSA)/21. Thi Online Luyện tập câu hỏi Viết lại câu trong đề thi HSA (Buổi 5) - Đề số 02/UNI thi-online-luyen-tap-cau-hoi-viet-lai-cau-trong-de-thi-hsa-buoi-5-de-so-02-pro-3m-2027.pdf",
+      "sourceFileId": "1xaOkcWb6qYIq_5BZFDLtRm4H3Bk4l70k",
+      "dstFileId": "1nMYDQCLmLH8ilnlo-0JmgHH66NgreUzw",
+      "size": 9600974,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:17:38.025Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/03. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 03/da_đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 03.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/03. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 03/UNI DA_Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 03.pdf",
+      "sourceFileId": "1fbhL3ls9zuq3NfApwabPt229DQflruBH",
+      "dstFileId": "1TEoWxjq9FwiT_iwv4wBXOBpogzKVct8f",
+      "size": 35871294,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:18:40.856Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/04. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04/da_đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/04. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04/UNI DA_Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04.pdf",
+      "sourceFileId": "1WutO04044rsT8Bkb7gWoXC1tz11DRGGG",
+      "dstFileId": "1-tuIyZYBr3ehdvCxD4n1e6MkmK-pes1V",
+      "size": 36199535,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:19:45.585Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/05. khảo sát chất lượng định kì tháng 82026/da_khảo sát chất lượng định kì tháng 82026.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/05. Khảo sát chất lượng định kì tháng 82026/UNI DA_Khảo sát chất lượng định kì tháng 82026.pdf",
+      "sourceFileId": "1H_0XMyrE0NRsZaJbT1Xg9aE2HwMp1CEW",
+      "dstFileId": "1_L8GGh_qi4hRIK_pPzPLasYYpSQu_wOT",
+      "size": 33303689,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:20:46.219Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/05. khảo sát chất lượng định kì tháng 82026/de-thi-khao-sat-chat-luong-dinh-ki-thang-8-pro3m-plus-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/05. Khảo sát chất lượng định kì tháng 82026/UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-8-pro3m-plus-pro-3m-2027.pdf",
+      "sourceFileId": "1f_c1JJxlYM_mvKR70DsW_RN293YTM19S",
+      "dstFileId": "1Jwdg0TBXXOJGBxMrajz78qhsnwwN2ASk",
+      "size": 11004548,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:21:05.863Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/03. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 03/to-chuc-thi-thu-va-chua-de-danh-gia-ket-qua-on-thi-thpt-2027-lan-3-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/03. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 03/UNI to-chuc-thi-thu-va-chua-de-danh-gia-ket-qua-on-thi-thpt-2027-lan-3-pro-3m-2027.pdf",
+      "sourceFileId": "1zkOs2wKISCQglFWZZJ8PuFQdkccxDoIK",
+      "dstFileId": "1GqmywLEA_1Pet_RnymLMmcgkt97-DXKf",
+      "size": 11408894,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:21:25.189Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/04. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04/to-chuc-thi-thu-va-chua-de-danh-gia-ket-qua-on-thi-thpt-2027-lan-4-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/04. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04/UNI to-chuc-thi-thu-va-chua-de-danh-gia-ket-qua-on-thi-thpt-2027-lan-4-pro-3m-2027.pdf",
+      "sourceFileId": "1Gawg8tFE8GXBx3CbIU93bQ1MiczkZdwA",
+      "dstFileId": "1SBafaxsnYB0tsHPkIQuCuhPDf9Rgc3a3",
+      "size": 10849658,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:21:41.978Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/07. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04/da_đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/07. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04/UNI DA_Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04.pdf",
+      "sourceFileId": "1rC4TmUktr8_TiRY7JRTOjsx597m50ldG",
+      "dstFileId": "13hsKT8zQYx3nhSU1tp6kkALC_Cm5olv9",
+      "size": 36199535,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:22:47.761Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/08. đề khảo sát chất lượng định kì tháng 92026 môn tiếng anh/da_đề khảo sát chất lượng định kì tháng 92026 môn tiếng anh.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/08. Đề Khảo sát chất lượng định kì tháng 92026 môn Tiếng Anh/UNI DA_Đề Khảo sát chất lượng định kì tháng 92026 môn Tiếng Anh.pdf",
+      "sourceFileId": "1tJvcaEfiJlNA4wJZwFeS5badLNfd1fZX",
+      "dstFileId": "1rBnZti21A2bJp8hlL4z2PPVKeb4gH1TA",
+      "size": 32125889,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:23:46.150Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/06. khảo sát chất lượng định kì tháng 92026/da_khảo sát chất lượng định kì tháng 92026.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/06. Khảo sát chất lượng định kì tháng 92026/UNI DA_Khảo sát chất lượng định kì tháng 92026.pdf",
+      "sourceFileId": "1ASGG27ij3A6Pi-3lvhwhRdsanMVHlRhw",
+      "dstFileId": "1VwjUbkRA7tUyRtzqY8CBSn-JfeyfbNJf",
+      "size": 35133710,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:24:50.292Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/07. khảo sát chất lượng định kì tháng 102026/da_khảo sát chất lượng định kì tháng 102026.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/07. Khảo sát chất lượng định kì tháng 102026/UNI DA_Khảo sát chất lượng định kì tháng 102026.pdf",
+      "sourceFileId": "1DcTy_cVTpZDv_PPOWxsJCDqiO4qh1Gke",
+      "dstFileId": "1dQJVv4QJLHU3WHpFvmMkhhJuMKftvR5I",
+      "size": 41703889,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:25:59.734Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/08. đề khảo sát chất lượng định kì tháng 92026 môn tiếng anh/de-thi-khao-sat-chat-luong-dinh-ki-thang-9-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/08. Đề Khảo sát chất lượng định kì tháng 92026 môn Tiếng Anh/UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-9-pro-3m-2027.pdf",
+      "sourceFileId": "12dLp1V8R7RiSjghRib3E3UbCkOMFGrbF",
+      "dstFileId": "1NxaZ6cTBnlkg3OYVvirnYujWbuh9uMgj",
+      "size": 10542186,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:26:16.860Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/06. khảo sát chất lượng định kì tháng 92026/de-thi-khao-sat-chat-luong-dinh-ki-thang-9-pro3m-plus-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/06. Khảo sát chất lượng định kì tháng 92026/UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-9-pro3m-plus-pro-3m-2027.pdf",
+      "sourceFileId": "1wVuMjnYezrhgaF5lZOoW31HUEVGpc21I",
+      "dstFileId": "1rduCbJ0iweFoyPkpkLxwp5zBHuHvhqSb",
+      "size": 11056001,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:26:33.913Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/07. khảo sát chất lượng định kì tháng 102026/de-thi-khao-sat-chat-luong-dinh-ki-thang-10-pro3m-plus-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KÌ/07. Khảo sát chất lượng định kì tháng 102026/UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-10-pro3m-plus-pro-3m-2027.pdf",
+      "sourceFileId": "1YzDtIukFnw5H4wEs4AedexPJErqVddfd",
+      "dstFileId": "1HbpNkjRaIrsbZ-HcGHNN53i8TjoNsyGn",
+      "size": 11306140,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:26:54.690Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/07. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04/đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/07. Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04/UNI Đề Đánh giá kết quả Ôn thi tốt nghiệp THPT Đề số 04.pdf",
+      "sourceFileId": "17mIa-V7rTLQysv5CZwqIg5MIF4vtAJDk",
+      "dstFileId": "1s9dCIO4f0IK4pzQtLdbA1SswMXTpjz3Q",
+      "size": 10849210,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:27:12.713Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/09. đề khảo sát chất lượng định kì tháng 102026 môn tiếng anh/da_đề khảo sát chất lượng định kì tháng 102026 môn tiếng anh.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/09. Đề Khảo sát chất lượng định kì tháng 102026 môn Tiếng Anh/UNI DA_Đề Khảo sát chất lượng định kì tháng 102026 môn Tiếng Anh.pdf",
+      "sourceFileId": "1ChE2Vrtm0YItKmmZ8Kd3Y17-6ew_9KJT",
+      "dstFileId": "1MDiro3XwnJEN8aeOFWt18LbxqChzCuzh",
+      "size": 33574441,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:28:16.059Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/10. đề khảo sát chất lượng định kì tháng 112026 môn tiếng anh/da_đề khảo sát chất lượng định kì tháng 112026 môn tiếng anh.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/10. Đề Khảo sát chất lượng định kì tháng 112026 môn Tiếng Anh/UNI DA_Đề Khảo sát chất lượng định kì tháng 112026 môn Tiếng Anh.pdf",
+      "sourceFileId": "1dSXC4oiSbSa_YzXKvaYlz2Sd8GfMpblP",
+      "dstFileId": "1JAhmHz6F5Adl2rGarNYpHJTW3FK--MUn",
+      "size": 46373744,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:29:27.736Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/09. đề khảo sát chất lượng định kì tháng 102026 môn tiếng anh/de-thi-khao-sat-chat-luong-dinh-ki-thang-10-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/09. Đề Khảo sát chất lượng định kì tháng 102026 môn Tiếng Anh/UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-10-pro-3m-2027.pdf",
+      "sourceFileId": "1o1VeObJbFPxA-TaE1J1B2r37pm76467r",
+      "dstFileId": "1BhzGsbiLxxOkYDGK9rGtKKw4IrA46c7H",
+      "size": 10676909,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:29:44.909Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/10. đề khảo sát chất lượng định kì tháng 112026 môn tiếng anh/de-thi-khao-sat-chat-luong-dinh-ki-thang-11-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/02. BỘ ĐỀ KHẢO SÁT CHẤT LƯỢNG ĐỊNH KỲ HÀNG THÁNG/10. Đề Khảo sát chất lượng định kì tháng 112026 môn Tiếng Anh/UNI de-thi-khao-sat-chat-luong-dinh-ki-thang-11-pro-3m-2027.pdf",
+      "sourceFileId": "1XxD3kGYT4RKwBHyRboVuzX_uGpKzyDGq",
+      "dstFileId": "14c_z-pT4ysfsBJTnXGMMd9ctvXUoiW7L",
+      "size": 11369932,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:30:02.104Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/03. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 03/bo-de-co-ban-chuan-cau-truc-de-so-03-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/03. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 03/UNI bo-de-co-ban-chuan-cau-truc-de-so-03-pro-3m-2027.pdf",
+      "sourceFileId": "138ELMLhyoZZqdl4FeHDTEt-qW3dstPz2",
+      "dstFileId": "1b7t9ZT7ehgX-Q-kxUSDpuFK1uAVMk0Qy",
+      "size": 10598267,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:30:21.135Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/04. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 04/bo-de-co-ban-chuan-cau-truc-de-so-04-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/04. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 04/UNI bo-de-co-ban-chuan-cau-truc-de-so-04-pro-3m-2027.pdf",
+      "sourceFileId": "1ZjgRnOoqMzWn__zQvlH6ev9Cehi9aMCY",
+      "dstFileId": "114wff5_Xtbie5A4yHQNt4WYT-rsTb6yF",
+      "size": 10772415,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:30:42.800Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/03. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 03/da_đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 03.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/03. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 03/UNI DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 03.pdf",
+      "sourceFileId": "1Nkvp3gzvOtw1IfXBTBpaCdIBBymYpd5X",
+      "dstFileId": "11bJ2UnMpbZNVfy2EgdXCkDgw7BqshRWy",
+      "size": 33627608,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:31:44.967Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/04. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 04/da_đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 04.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/04. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 04/UNI DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 04.pdf",
+      "sourceFileId": "1C0akDzyIYVivP1QX5eyhws0ZIvjkma5D",
+      "dstFileId": "1eqOFCnt15bgroStFBLcSeAFhlrVouPwx",
+      "size": 36411280,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:32:48.447Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/05. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 05/bo-de-co-ban-chuan-cau-truc-de-so-05-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/05. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 05/UNI bo-de-co-ban-chuan-cau-truc-de-so-05-pro-3m-2027.pdf",
+      "sourceFileId": "1truacfNPlNkh6wHAjtxZ06DqB6twkGF2",
+      "dstFileId": "1JKVhQ656756HUrFY5gn_qAKM0oBskfIY",
+      "size": 10565734,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:33:07.184Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/06. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 06/bo-de-co-ban-chuan-cau-truc-de-so-06-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/06. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 06/UNI bo-de-co-ban-chuan-cau-truc-de-so-06-pro-3m-2027.pdf",
+      "sourceFileId": "15g-vkHrk-nc-FXNa3BGLi8nvdVTYDjZh",
+      "dstFileId": "10iGjG0Xf6HvP1-NHKkdJ2ubVlnzGUEsL",
+      "size": 11329657,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:33:28.384Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/05. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 05/da_đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 05.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/05. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 05/UNI DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 05.pdf",
+      "sourceFileId": "1CymmVEv9HbwhxFY4RMm7sDIEHCAvBU0B",
+      "dstFileId": "1WoAA2jNqtN05yJI1qnZhJlXIPOV5P8YP",
+      "size": 37630515,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:34:32.790Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/06. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 06/da_đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 06.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/1. COMBO PRO3M 2027 CƠ BẢN MỤC TIÊU 7-8+/4. LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 8+)/03. BỘ ĐỀ LÀM QUEN MỨC ĐỘ CƠ BẢN/06. Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 06/UNI DA_Đề làm quen mức độ cơ bản chuẩn cấu trúc Đề số 06.pdf",
+      "sourceFileId": "1x3VbnGzTgwk611-pQlnAc99MEdd74smo",
+      "dstFileId": "1KG5QahOncyoH64IUYoUR0AmtPBoqt2V-",
+      "size": 35854691,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:35:36.115Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/13. đề vip plus 2027 - đề số 13/da_đề vip plus 2027 - đề số 13.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/13. Đề VIP PLUS 2027 - Đề số 13/UNI DA_Đề VIP PLUS 2027 - Đề số 13.pdf",
+      "sourceFileId": "1S2-KnmlSyu9R0KlNno-BmQek0KZjaNlv",
+      "dstFileId": "1r-Vci7Iy7RaKmjIaA8JHaHjHHEZ_zwj4",
+      "size": 33417640,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:36:38.200Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/14. đề vip plus 2027 - đề số 14/da_đề vip plus 2027 - đề số 14.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/14. Đề VIP PLUS 2027 - Đề số 14/UNI DA_Đề VIP PLUS 2027 - Đề số 14.pdf",
+      "sourceFileId": "1q7LWNzBM8fcA-i73WM3CGjJFdZqf8ReF",
+      "dstFileId": "1al7cZQuCg2Jzxlidr-lsMYRjMdDJrVg2",
+      "size": 32204482,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:37:45.923Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/13. đề vip plus 2027 - đề số 13/de-vip-plus-2027-de-so-13-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/13. Đề VIP PLUS 2027 - Đề số 13/UNI de-vip-plus-2027-de-so-13-pro-3m-2027.pdf",
+      "sourceFileId": "1st4mvqs1pCnZl2k23GuGn4-r0xM3-JYJ",
+      "dstFileId": "1mShlKbpUeG6Wp_KXscVygOSaUovWaNVG",
+      "size": 467321,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:37:50.223Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/14. đề vip plus 2027 - đề số 14/de-vip-plus-2027-de-so-14-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/14. Đề VIP PLUS 2027 - Đề số 14/UNI de-vip-plus-2027-de-so-14-pro-3m-2027.pdf",
+      "sourceFileId": "1XPbTlDfaHZu-ZhjD31hk3fJO3SuraGF7",
+      "dstFileId": "1FDthOCQsZNFeXXhhygS8fP071sBJe_L_",
+      "size": 477320,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:37:54.438Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/15. đề vip plus 2027 - đề số 15/da_đề vip plus 2027 - đề số 15.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/15. Đề VIP PLUS 2027 - Đề số 15/UNI DA_Đề VIP PLUS 2027 - Đề số 15.pdf",
+      "sourceFileId": "1nKx37RoMyP-pQ03ZmUxAmDGL4HCbbPQq",
+      "dstFileId": "1J5HBmSqHToF2JYfoN2XxXvFNbFsVf-v6",
+      "size": 33643244,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:38:58.128Z"
+    },
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/15. đề vip plus 2027 - đề số 15/de-vip-plus-2027-de-so-15-pro-3m-2027.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ VŨ MAI PHƯƠNG NGOAINGU24H 2027/2. COMBO PRO3M PLUS 2027 NÂNG CAO MỤC TIÊU 9+/3. PLUS 3: LUYỆN GIẢI ĐỀ THI THPT 2027 (MỨC ĐỘ 9+)/03. VIP PLUS 2027 BỘ ĐỀ NÂNG ĐỘ KHÓ HƠN ĐỀ CHÍNH THỨC/15. Đề VIP PLUS 2027 - Đề số 15/UNI de-vip-plus-2027-de-so-15-pro-3m-2027.pdf",
+      "sourceFileId": "1bndWUZew5cCMMfbdSU0ESHmPoAHqeGxM",
+      "dstFileId": "1LninAFrdtZYl6byJTcK6cYdwlkDcSjm7",
+      "size": 479557,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:39:02.382Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/bản tin từ vựng/2. vietnamese heritage powers contemporary art/[2. vietnamese heritage powers contemporary art] – 2. [đáp án thi online] vietnamese heritage powers contemporary art – test mode – giải chi tiết.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/BẢN TIN TỪ VỰNG/2. Vietnamese Heritage Powers Contemporary Art/UNI [2. Vietnamese Heritage Powers Contemporary Art] – 2. [Đáp án Thi Online] Vietnamese Heritage Powers Contemporary Art – Test mode – Giải chi tiết.pdf",
+      "sourceFileId": "1p5rTJWLm66D1aSoSaz1Sp67XKkMzTYwt",
+      "dstFileId": "1cNcJIKac1G_DzHQjEo0PiI5TFZu3xNtS",
+      "size": 4161333,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:39:33.339Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bảng đáp án - sách mô hình thí nghiệm vật lí 12.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/6. SÁCH MÔ HÌNH THÌ NGHIỆM/UNI Bảng đáp án - Sách mô hình thí nghiệm vật lí 12.pdf",
+      "sourceFileId": "1Iii0KJ3DxENdozWGmSg88-y7YE1o2vav",
+      "dstFileId": "1ZfQGuCFQW1WrlJLbP43W0j-5xjWf9ElI",
+      "size": 5315286,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:41:49.515Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/2. 0302 - tương tác từ và cảm ứng từ/[0302] – 6. [bài tập] 0302 – cảm ứng từ của một số dây dẫn có hình dạng đặc biệt.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/2. 0302 - Tương tác từ và Cảm ứng từ/UNI [0302] – 6. [Bài tập] 0302 – Cảm ứng từ của một số dây dẫn có hình dạng đặc biệt.pdf",
+      "sourceFileId": "1Oo_X9fmdNZjqnxoHIkYTuYKtkymXmeIV",
+      "dstFileId": "1r0HHC3dLvb2UokBQ5IyV0XCCgKW5Az_p",
+      "size": 1105122,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:45:18.072Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/2. 0302 - tương tác từ và cảm ứng từ/[0302] – 7. [bài tập] 0302 – lực từ tác dụng lên dòng điện thẳng dài đặt trong từ trường.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/2. 0302 - Tương tác từ và Cảm ứng từ/UNI [0302] – 7. [Bài tập] 0302 – Lực từ tác dụng lên dòng điện thẳng dài đặt trong từ trường.pdf",
+      "sourceFileId": "1-x6b_AQyPMtaZzOp7jNFxgFtLOHEospj",
+      "dstFileId": "1AZeazpUPzBx-dqxJIaTMMIYES3bKaK-D",
+      "size": 667663,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:45:23.079Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/5. 0305 - tác dụng của dòng điện cảm ứng/[0305] – 1. [giấy ghi bài] tác dụng của dòng điện cảm ứng.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/5. 0305 - Tác dụng của dòng điện cảm ứng/UNI [0305] – 1. [Giấy ghi bài] Tác dụng của dòng điện cảm ứng.pdf",
+      "sourceFileId": "1XAky1sveXQcNkiwqsuc8EqNZK3hA_hrL",
+      "dstFileId": "1Rs5s9QYEbM3rRAxOIioliI0jB-DVHY8M",
+      "size": 5054512,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:45:34.520Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.1 đề tổng ôn và kiểm tra các chương/65. đề kiểm tra toàn diện chương 2 – đề số 15/[đề kiểm tra toàn diện chương 2 – đề số 15] – 1. [tài liệu] đề kiểm tra toàn diện chương 2 – đề số 15.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.1 ĐỀ TỔNG ÔN VÀ KIỂM TRA CÁC CHƯƠNG/65. Đề kiểm tra toàn diện chương 2 – Đề số 15/UNI [Đề kiểm tra toàn diện chương 2 – Đề số 15] – 1. [Tài liệu] Đề kiểm tra toàn diện chương 2 – Đề số 15.pdf",
+      "sourceFileId": "1zNsLWYBbnYDRt7PaQljaNNnjVClkNl2I",
+      "dstFileId": "1DCjXcZBc3I2tl_gEu-zukwywo39VcfqU",
+      "size": 979502,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:45:51.624Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.1 đề tổng ôn và kiểm tra các chương/66. đề kiểm tra toàn diện chương 2 – đề số 16/[đề kiểm tra toàn diện chương 2 – đề số 16] – 1. [tài liệu] đề kiểm tra toàn diện chương 2 – đề số 16.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.1 ĐỀ TỔNG ÔN VÀ KIỂM TRA CÁC CHƯƠNG/66. Đề kiểm tra toàn diện chương 2 – Đề số 16/UNI [Đề kiểm tra toàn diện chương 2 – Đề số 16] – 1. [Tài liệu] Đề kiểm tra toàn diện chương 2 – Đề số 16.pdf",
+      "sourceFileId": "14rK3DwfjmIKQYBwUSmUEyIpJV5-M8IFh",
+      "dstFileId": "1A6EDY_N5iaeO0Kdq-GSOgDjTmsJmvgZR",
+      "size": 1030050,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:46:00.341Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.2 ôn tập học kì 1/bộ tài liệu ôn tập cuối học kì 1 - vật lí 12/[bộ tài liệu ôn tập cuối học kì 1] – 7. [tài liệu] bộ công thức và lí thuyết cuối học kì 1 – vật lí 12.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.2 ÔN TẬP HỌC KÌ 1/Bộ tài liệu ôn tập cuối học kì 1 - Vật lí 12/UNI [Bộ tài liệu ôn tập cuối học kì 1] – 7. [Tài liệu] Bộ công thức và lí thuyết cuối học kì 1 – Vật lí 12.pdf",
+      "sourceFileId": "1c5zx_wZYWuu3YUg97RVZ-43wzbURIY5D",
+      "dstFileId": "1SREVp2vz8QxUPdRHO4RUT0hb1fRwJJ5Y",
+      "size": 5717493,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:46:24.680Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.2 ôn tập học kì 1/bộ tài liệu ôn tập cuối học kì 1 - vật lí 12/[bộ tài liệu ôn tập cuối học kì 1] – 8. [tài liệu] đề cương theo dạng bài – vật lí 12.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.2 ÔN TẬP HỌC KÌ 1/Bộ tài liệu ôn tập cuối học kì 1 - Vật lí 12/UNI [Bộ tài liệu ôn tập cuối học kì 1] – 8. [Tài liệu] Đề cương theo dạng bài – Vật lí 12.pdf",
+      "sourceFileId": "15RAi0HjQnp1bz7vUb9S4gKRHIskA566l",
+      "dstFileId": "1ucDc2cRk4AtzaWRrORaGcYRFmrVyeqXf",
+      "size": 10584759,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:46:40.353Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.2 ôn tập học kì 1/bộ tài liệu ôn tập cuối học kì 1 - vật lí 12/[bộ tài liệu ôn tập cuối học kì 1] – 9. [tài liệu] bộ 15 đề trúng tủ cuối học kì 1 – vật lí 12.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.2 ÔN TẬP HỌC KÌ 1/Bộ tài liệu ôn tập cuối học kì 1 - Vật lí 12/UNI [Bộ tài liệu ôn tập cuối học kì 1] – 9. [Tài liệu] Bộ 15 đề trúng tủ cuối học kì 1 – Vật lí 12.pdf",
+      "sourceFileId": "1RwU-i5d4CMaeyj9Wirb9gLvWwpuk2YQt",
+      "dstFileId": "1YLRrLDvoLRPzB_h4H5racSon0T0n7wNx",
+      "size": 21834160,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:46:52.416Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.2 ôn tập học kì 1/bộ tài liệu ôn tập cuối học kì 1 - vật lí 12/[bộ tài liệu ôn tập cuối học kì 1] – 10. [tài liệu] 200 câu ôn tập lí thuyết cuối học kì 1 – vật lí 12.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/z.2 ÔN TẬP HỌC KÌ 1/Bộ tài liệu ôn tập cuối học kì 1 - Vật lí 12/UNI [Bộ tài liệu ôn tập cuối học kì 1] – 10. [Tài liệu] 200 câu ôn tập lí thuyết cuối học kì 1 – Vật lí 12.pdf",
+      "sourceFileId": "1_QiXN2aehi4zZmgBvgujmk8YVidVHJSG",
+      "dstFileId": "11fepIakYdFQHa2lbazaSn7WOx1Hi4FGi",
+      "size": 1052400,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:46:57.746Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/2. buổi 41 – ôn tập về quang hợp và hô hấp ở thực vật/[2. buổi 41] – 6. [tài liệu btvn] ôn tập về quang hợp và hô hấp ở thực vật.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/2. Buổi 41 – Ôn tập về quang hợp và hô hấp ở thực vật/UNI [2. Buổi 41] – 6. [Tài liệu BTVN] Ôn tập về quang hợp và hô hấp ở thực vật.pdf",
+      "sourceFileId": "1KJhhC-IhzhfqRD9UPBByLKPcLAzvuHsv",
+      "dstFileId": "1mjbUFgvfNpe-MrDYYQ-_YNnh9bWnbz2s",
+      "size": 1211098,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:51:36.745Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/2. buổi 41 – ôn tập về quang hợp và hô hấp ở thực vật/[2. buổi 41] – 7. [đáp án btvn] ôn tập về quang hợp và hô hấp ở thực vật.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/2. Buổi 41 – Ôn tập về quang hợp và hô hấp ở thực vật/UNI [2. Buổi 41] – 7. [Đáp án BTVN] Ôn tập về quang hợp và hô hấp ở thực vật.pdf",
+      "sourceFileId": "1jrqOp0NVCV2d08xPlJ9Sua5LH6EmKBL7",
+      "dstFileId": "1AqBKmS1Dq9rCwi_RTFpiP-QFQZpC2ULV",
+      "size": 3814334,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:51:43.159Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/3. buổi 42 – ôn tập về tiêu hóa, hô hấp, tuần hoàn/[3. buổi 42] – 2. [tài liệu thi online] ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/3. Buổi 42 – Ôn tập về tiêu hóa, hô hấp, tuần hoàn/UNI [3. Buổi 42] – 2. [Tài liệu Thi Online] Ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "sourceFileId": "1x7qe4fCZnZAuBkLi0qqf1S0-aUE_hOqW",
+      "dstFileId": "1Z1kaURgQeDuF9E75HPQdj3G_LofGukQL",
+      "size": 2301310,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:51:54.388Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/3. buổi 42 – ôn tập về tiêu hóa, hô hấp, tuần hoàn/[3. buổi 42] – 3. [đáp án thi online] ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/3. Buổi 42 – Ôn tập về tiêu hóa, hô hấp, tuần hoàn/UNI [3. Buổi 42] – 3. [Đáp án Thi Online] Ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "sourceFileId": "1kwmBN3AI4eLLO1nu3idLlMN2oMtS_lfo",
+      "dstFileId": "1ki93y5sWO5Ro8ZzSid1nqC0DFrW12uw9",
+      "size": 6274882,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:52:01.002Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/3. buổi 42 – ôn tập về tiêu hóa, hô hấp, tuần hoàn/[3. buổi 42] – 5. [bản viết tay] ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/3. Buổi 42 – Ôn tập về tiêu hóa, hô hấp, tuần hoàn/UNI [3. Buổi 42] – 5. [Bản viết tay] Ôn tập về tiêu hóa, hô hấp, tuần hoàn.pdf",
+      "sourceFileId": "1EPQJYBFDbv9KQoByjUZ8MQNGU3nUYL4G",
+      "dstFileId": "1kiaH6T942l07TqY8LqOqZgm3PC7nZrUs",
+      "size": 8760078,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:52:10.645Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/8. tiến hóa/1796303069957-ly-thuy-t-ti-n-hoa-file-sieu-x-n-pdf.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/8. TIẾN HÓA/UNI 1796303069957-ly-thuy-t-ti-n-hoa-file-sieu-x-n-pdf.pdf",
+      "sourceFileId": "1yqP9xWGfF19qa4Mgh_cLwm_--3RUwFHY",
+      "dstFileId": "14rLVDdlhZLLWAV5jZUFw2oewnWMWM0Xx",
+      "size": 688763,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:52:40.099Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/3df678f5-ba96-4408-8b82-eab31bfdc6cf_hsa.toán đại 12.b34 - lt (đa) - mũ - logarit chứa tham số.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/UNI 3df678f5-ba96-4408-8b82-eab31bfdc6cf_Hsa.Toán Đại 12.B34 - LT (ĐA) - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "sourceFileId": "1HpW1tXi-u0kEGgnpuyzRyyIIeqwNBhsz",
+      "dstFileId": "1cOSF9pJYRDttB3Z6IvvVKBIGPjA_x036",
+      "size": 503762,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:04.209Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/62ece009-b395-4fe5-8a52-43f46aec6d09_hsa.toán đại 12.b34 - bt - mũ - logarit chứa tham số.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/UNI 62ece009-b395-4fe5-8a52-43f46aec6d09_Hsa.Toán Đại 12.B34 - BT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "sourceFileId": "1fQrvRknXThj6SDrjSCgMy0NZWS7L4UnC",
+      "dstFileId": "1JAA1G20dLRPpJj233I1FI-6XyUARxQv3",
+      "size": 486999,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:08.737Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/43819c2c-33a6-4111-b54b-9f6b2984999f_file cách hsa.toán đại 12.b34 - lt - mũ - logarit chứa tham số.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/UNI 43819c2c-33a6-4111-b54b-9f6b2984999f_File cách Hsa.Toán Đại 12.B34 - LT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "sourceFileId": "1ySepy9MrklPCtHhvncbEYiDL7lkDdz0I",
+      "dstFileId": "1ZhwHPX_EvxXQcQMMSA-5gKHLeB09CkrM",
+      "size": 380505,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:13.406Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/dabb99aa-d7e2-432f-b12b-ea16a7a7ad79_hsa.toán đại 12.b34 - lt - mũ - logarit chứa tham số.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/UNI dabb99aa-d7e2-432f-b12b-ea16a7a7ad79_Hsa.Toán Đại 12.B34 - LT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "sourceFileId": "1ILLvTzGTF1yIbqXS358vHsA2R6-Pig5n",
+      "dstFileId": "1lZmnwxsDUt1-5WZ7KcZr-JZwMswnt-5t",
+      "size": 371773,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:18.455Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/f8b90167-ebec-42e8-8a3a-65d6ab5654de_hsa.toán đại 12.b34 - bt (đa) - mũ - logarit chứa tham số.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/UNI f8b90167-ebec-42e8-8a3a-65d6ab5654de_Hsa.Toán Đại 12.B34 - BT (ĐA) - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "sourceFileId": "1Q7Mrovh7_lkomU2DdFNhbCbZNSM8G1cZ",
+      "dstFileId": "1c-EqsQ0M_VECJK5dGTLiqAKJ88bHBs1N",
+      "size": 837568,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:23.884Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số/f82b95d7-9128-4856-8eec-25eff03e058f_viết tay hsa.toán đại 12.b34 - lt - mũ - logarit chứa tham số.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/PHẦN I. TOÁN HỌC - XỬ LÝ SỐ LIỆU/1.4 TOÁN ĐẠI LỚP 12_HỌC ZOOM/B34.HSA.2K9. Toán đại (Thầy Thắng) - MŨ & LOGARIT CHỨA THAM SỐ/UNI f82b95d7-9128-4856-8eec-25eff03e058f_Viết tay Hsa.Toán Đại 12.B34 - LT - MŨ - LOGARIT CHỨA THAM SỐ.pdf",
+      "sourceFileId": "1LSmsd7wZc8Ijt38Y3bTsweNvWvjOtlnQ",
+      "dstFileId": "1T8NQP34ZLcQ-HEVN0-Lk09mYifyNWvF3",
+      "size": 1990385,
+      "isUni": true,
+      "syncedAt": "2026-12-03T23:57:29.509Z"
     }
   },
   "dstFolderCache": {
@@ -462557,7 +463857,58 @@
     "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 71. phát triển tư duy bàn luận": "1g1O-TESzM6RcdycovTBh6KPSD5hIPess",
     "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/1. cuộc chiến số 1 ( đề số 1 sách 50 đề thi thử )": "1q4tGkaleAGWXt6bVi9z4qC9ow1VHaXBl",
     "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/2. live c - luyện thi chuyên đề - văn 2k9 - pmn/61. nâng tầm diễn đạt b3": "12GmHF5rDaC2R8ZYMrqzeEJcBh-EaW5Es",
-    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/bài 2. năng lượng liên kết": "10RaFlZJdJFL6rsLSDL92MPJ0PCtR62QO"
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/bài 2. năng lượng liên kết": "10RaFlZJdJFL6rsLSDL92MPJ0PCtR62QO",
+    "toán/toán anh giáo kid flashstudy 2k9/3. khoá a toán thực tế/chủ đề 12: bài toán vận tốc và thời gian trong hệ trục tọa độ oxyz": "10gOVQfHYvKD0RvRXmUE3xFUeCFWLJxTQ",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/10. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 2)": "1vMjuC9_W7hB5PcbAqqeKYHrd4ngdqFNR",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/11. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 01": "1_k1Ymfd-DqiO1Bl2OSMFgadmw-8zNSVG",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/12. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 2) - đề số 02": "1SjgN2j-_2mrbBOpAKI_254htVrUTqX73",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/14. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 01": "111p89nTcXdQpLELMqgz7zwCcp85wPclF",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/15. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 3) - đề số 02": "1Xn8SC_pvxFjs3ykbu9FEIq_pPDVJAbzC",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/13. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 3)": "1q9TcUId0zmd6DuEE-HySvj9bH_okb3Qb",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/17. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 01": "1k8J1g9q_uJojLEmn2uPqM25L5GJN0JNM",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/18. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 4) - đề số 02": "1yogzcm4Rc7nTz9H41d1rCirxBeaXixSD",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/20. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 01": "1dFhjFa3R2Shneanqdf5vyn0IKr-L0vk-",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/21. thi online luyện tập câu hỏi viết lại câu trong đề thi hsa (buổi 5) - đề số 02": "1d4wFq2p-dtP7DX6pEOqnFk285ZNz0wwz",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/16. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 4)": "1Re2GlOmnkCrJjzsR8eHqRmrdFO7ot0e7",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/luyện thi đánh giá năng lực môn tiếng anh (2027)/01. kỳ thi đánh giá năng lực - đại học quốc gia hà nội (hsa)/19. dành trọn điểm câu hỏi viết lại câu trong đề thi hsa (buổi 5)": "1wN4VkJeY1PL4fF9feOqsEYMux2LFlj5d",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/03. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 03": "1Liwf_KsBygUXYvEmXvvl47MKnwByC9mY",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/04. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04": "1O6gRBtuvs7zC29nCYuprmL-rDaErJ-Sx",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/05. khảo sát chất lượng định kì tháng 82026": "12HB_dqaVosysoMiWsDzyLta5GND39291",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/07. đề đánh giá kết quả ôn thi tốt nghiệp thpt đề số 04": "1vTehrgpPRKWrRbvGjhgKZgmCxMm4CFOo",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/08. đề khảo sát chất lượng định kì tháng 92026 môn tiếng anh": "1ASyHFx4IdPoN_bIgh9yEPppjKkXagMnq",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/06. khảo sát chất lượng định kì tháng 92026": "1rObVTisXadWB1pm7jzr2ssFAS8hF3vX1",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/02. bộ đề khảo sát chất lượng định kì/07. khảo sát chất lượng định kì tháng 102026": "1CVJpKuJGkHom7zpQ0t0WuhDltiuMrgaf",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/09. đề khảo sát chất lượng định kì tháng 102026 môn tiếng anh": "1tNu7Sj8PMj_R93JjvN3ZN-r6iGL_mS6Z",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/02. bộ đề khảo sát chất lượng định kỳ hàng tháng/10. đề khảo sát chất lượng định kì tháng 112026 môn tiếng anh": "1w9-TtlCWC2_UI7tkFd7heDNDfcmDj_Th",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/03. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 03": "12w8TnVEIpRDK_SR31LbyI2wpjU2bpfng",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/04. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 04": "15zeKU-evNYDjLk6E9SRAcR0WATkHsL1h",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/05. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 05": "1WUDzvsEZU6AUDpJFTLqoJsLOk6ebB_Jz",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/1. combo pro3m 2027 cơ bản mục tiêu 7-8+/4. luyện giải đề thi thpt 2027 (mức độ 8+)/03. bộ đề làm quen mức độ cơ bản/06. đề làm quen mức độ cơ bản chuẩn cấu trúc đề số 06": "1Vtpw7LKv4SFkmudU7wMlzNGqOM4qapIS",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/13. đề vip plus 2027 - đề số 13": "1RAJYZ8KnrVaPNp2FYFAiU5cXfC9NwMI9",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/14. đề vip plus 2027 - đề số 14": "1J61eAgs28hzXWBAO4N2FBnu_c1KjrUSH",
+    "tiếng anh/anh cô vũ mai phương ngoaingu24h 2027/2. combo pro3m plus 2027 nâng cao mục tiêu 9+/3. plus 3: luyện giải đề thi thpt 2027 (mức độ 9+)/03. vip plus 2027 bộ đề nâng độ khó hơn đề chính thức/15. đề vip plus 2027 - đề số 15": "1Xgh2gr15Ag3l1UYEZGnJ8sKSmbZZCvCB",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bài 3 – thí nghiệm brown": "1HASFOKZri0qCwCj3NjWLpNcFlWfjNXNy",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bài 12 – thí nghiệm về tương tác từ của orsted": "1Htn4eP_SZvGrJviqNMFx0xCCzU5ki6iC",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bài 13 – thí nghiệm quan sát từ phổ": "1uuVpvhcBFPHEbTpRdY7TNafPzqfpS5pP",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bài 14. thí nghiệm về lực từ tác dụng lên đoạn dây dẫn mang dòng điện": "13QCOcSj-UCps6Hk10rI30FyLyvzbXtRH",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bài 15 – thí nghiệm khảo sát lực từ giữa hai dòng điện của ampere": "1I9mI0tzk1mH-cIrndb4SXwyqzst6XTgD",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bài 16 – thí nghiệm nghiên cứu chuyển động của các hạt điện tích trong từ trường đều": "1GGAzZ9FXMCRumiI2Toro6mDB83YsKWKT",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bài 17 – thí nghiệm hiện tượng cảm ứng điện từ": "13a0ZIu4UvThxO_6IFUf1olMaGWmvRVWG",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bài 18 – thí nghiệm tán xạ alpha": "1A-0UA2yFU8TOQlYXDfzhqdsCgIfvIO7C",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bài 19 – thí nghiệm phân hạch hạt nhân": "1l2F7MhndV6ceTYuAI6_0V4QISSuzcBDk",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/6. sách mô hình thì nghiệm/bài 20 – thí nghiệm phóng xạ hạt nhân": "1p6Prulfx55wSU5QmT147CovkDy878LRh",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/5. sách tinh hoa lí thuyết/bài giảng lí thuyết cơ bản khí lí tưởng": "1NjouPVQt06gBIXmGgbHCFt6CuZCXWpe3",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/5. sách tinh hoa lí thuyết/bài giảng lí thuyết cơ bản từ trường": "1AZlwGkJfiB8a1VkNQKQyG-vip_rxDhOG",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/8. sách cày lí thuyết 360 độ/bài giảng lí thuyết cơ bản từ trường": "1pHF6MiNr_UB2Vo9rw_ZlRyxkUcK3KiJG",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/5. sách tinh hoa lí thuyết/bài giảng lí thuyết cơ bản vật lí nhiệt": "1aMtU4XtYk49EaghR9Xps6irOM78DckM0",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/5. sách tinh hoa lí thuyết/tổng ôn từ trường (đề 41 – 50)": "11MM0zW15fQXCBJrsTAtGDWqCxsMILYGU",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/5. 0305 - tác dụng của dòng điện cảm ứng": "1qBtqocFcpcq2eqd2a7KKpdL73dAfgetk",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.1 đề tổng ôn và kiểm tra các chương/65. đề kiểm tra toàn diện chương 2 – đề số 15": "1hG-zpLiUtReHl7JTlGCaWhyezSXmqXOi",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.1 đề tổng ôn và kiểm tra các chương/66. đề kiểm tra toàn diện chương 2 – đề số 16": "11jVOvHNWT3V-YeLbGW8eLl02owBV61m3",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.2 ôn tập học kì 1/bộ tài liệu ôn tập cuối học kì 1 - vật lí 12": "1Ppp-lvj4cvBduDhiHIxcl3-Jr7uV0jm5",
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/8. tiến hóa": "114Ebn8JFoIMt3YfOyYXlK-e96TRpSECe",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/megalive mẹo xử lí nhanh kiến thức về địa lí ngành kinh tế và vùng kinh tế": "1zlF2Eh4d_IHeU33W8kAoeJLhjo6i9ZYe",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số": "1Avd1E1gf0WmMZaj6ahCly9fEDM51_IxM"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
