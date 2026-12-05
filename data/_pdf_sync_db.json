@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-04T00:03:02.415Z",
+  "updatedAt": "2026-12-05T00:03:33.900Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -64774,12 +64774,13 @@
       "syncedAt": "2026-10-14T18:09:16.057Z"
     },
     "1R8l9gKbuohDQ8ICfVubvlK2YRCy6XNMp": {
-      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/Z. EBOOK SÁCH KÈM KHOÁ HỌC/EBOOK ĐỊA 12 K9 THẦY TRẦN VĂN TÀI/THƯ GỬI CHÀO MỪNG HỌC SINH TEAM ĐỊA LÝ THẦY TÀI.pdf",
-      "normRelPath": "địa lý/địa lý thầy tài qanda 2k9/z. ebook sách kèm khoá học/ebook địa 12 k9 thầy trần văn tài/thư gửi chào mừng học sinh team địa lý thầy tài.pdf",
-      "title": "THƯ GỬI CHÀO MỪNG HỌC SINH TEAM ĐỊA LÝ THẦY TÀI.pdf",
-      "size": 740190,
-      "dstFileId": null,
-      "syncedAt": "2026-10-14T18:09:16.057Z"
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/0. SÁCH TÀI LIỆU KHOÁ HỌC LUYỆN THI DOÀN DIỆN ĐỊA LÝ TỔNG ÔN CHUYÊN SÂU/THƯ GỬI CHÀO MỪNG HỌC SINH TEAM ĐỊA LÝ THẦY TÀI.pdf",
+      "normRelPath": "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/0. sách tài liệu khoá học luyện thi doàn diện địa lý tổng ôn chuyên sâu/thư gửi chào mừng học sinh team địa lý thầy tài.pdf",
+      "title": "UNI THƯ GỬI CHÀO MỪNG HỌC SINH TEAM ĐỊA LÝ THẦY TÀI.pdf",
+      "size": 789783,
+      "dstFileId": "1fbT4aWoehm-VgyO4HUmW3SceHpToLGOS",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:57:07.162Z"
     },
     "1JELcGe-EyWL5UptxPRG9AAx3k3n2-Xwo": {
       "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/1. VOD - Địa lí 12 - Khóa 2K9 Xuất phát sớm 2027 - Thầy Trần Văn Tài/4 .KHẢO SÁT CHẤT LƯỢNG ĐẦU NĂM CHO 2K9/1781783672680-dia-li-thay-tai-khao-sat-dau-nam-cho-2k9-ngay-18-6-2026-pdf.pdf",
@@ -176224,6 +176225,717 @@
       "dstFileId": "1T8NQP34ZLcQ-HEVN0-Lk09mYifyNWvF3",
       "isUni": true,
       "syncedAt": "2026-12-03T23:57:29.509Z"
+    },
+    "1pGyoNn2rl9g3TB4O_y2zZXRbznURe7v2": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/handover - T3$9 - Ứng dụng tích phân quỹ tích điểm.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/handover - t3$9 - ứng dụng tích phân quỹ tích điểm.pdf",
+      "title": "UNI handover - T3$9 - Ứng dụng tích phân quỹ tích điểm.pdf",
+      "size": 26733748,
+      "dstFileId": "1DApHXpwpcpM6d5dKIJBrXRkXiL_sKpAG",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:01:26.588Z"
+    },
+    "1Yk5oGXPKNK6UgD6V-PcNCu0Fw_CDTn53": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm - Bản cách dòng.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm - bản cách dòng.pdf",
+      "title": "UNI T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm - Bản cách dòng.pdf",
+      "size": 1005626,
+      "dstFileId": "1lyueZJQGMeJGzm-cy1Kw9gBqfqA-VaIw",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:01:36.872Z"
+    },
+    "10hMgbCbhuq5vsBzORtXQUXWWeY3e8q_C": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm - Bản thường.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm - bản thường.pdf",
+      "title": "UNI T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm - Bản thường.pdf",
+      "size": 965313,
+      "dstFileId": "1r7wRzfCKO8V76rOL_dfnzPJve8o4YWhw",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:01:43.157Z"
+    },
+    "1q17l9DNWQ6WOXEG-UQSWWxS8MR-wnFHZ": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/T3$9 (test) - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/t3$9 (test) - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm.pdf",
+      "title": "UNI T3$9 (test) - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm.pdf",
+      "size": 593750,
+      "dstFileId": "14U8HTecJDo7p3h7LRPaD-XNkhd1IMPmR",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:01:48.598Z"
+    },
+    "1rAwk-FOFcfCa3_Uao1g-OYRmqPc_CYlJ": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS1 - 9 CHUYÊN ĐỀ TRỌNG TÂM KÌ THI TN THPT/NS1A.2 - Toán thực tế tối ưu hàm số/handover - NS1A.2 - Toán thực tế tối ưu hàm số.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns1 - 9 chuyên đề trọng tâm kì thi tn thpt/ns1a.2 - toán thực tế tối ưu hàm số/handover - ns1a.2 - toán thực tế tối ưu hàm số.pdf",
+      "title": "UNI handover - NS1A.2 - Toán thực tế tối ưu hàm số.pdf",
+      "size": 7749635,
+      "dstFileId": "1wbmZNB9AHcPl96m0TK36ssYuKRWk2K1D",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:02:14.212Z"
+    },
+    "1H-af6wRpb_8mEGu0BjjTbjSwBI1Rbkt2": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS1 - 9 CHUYÊN ĐỀ TRỌNG TÂM KÌ THI TN THPT/NS1A.2 - Toán thực tế tối ưu hàm số/NS1A.2 - Toán thực tế tối ưu hàm số.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns1 - 9 chuyên đề trọng tâm kì thi tn thpt/ns1a.2 - toán thực tế tối ưu hàm số/ns1a.2 - toán thực tế tối ưu hàm số.pdf",
+      "title": "UNI NS1A.2 - Toán thực tế tối ưu hàm số.pdf",
+      "size": 331567,
+      "dstFileId": "1qEcX62a9f0h6yJPZZXncH_Enz0Mnzt19",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:02:19.466Z"
+    },
+    "1qLuvwir3du31NLatLJJW1NT8EOttPpWg": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4A - BỔ TRỢ LUYỆN ĐỀ KSCL MÔN TOÁN/NS4A.6 - Đề thi thử TN THPT Lê Thánh Tông HCM/handover - NS4A.6 - Đề thi thử TN THPT Lê Thánh Tông HCM.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4a - bổ trợ luyện đề kscl môn toán/ns4a.6 - đề thi thử tn thpt lê thánh tông hcm/handover - ns4a.6 - đề thi thử tn thpt lê thánh tông hcm.pdf",
+      "title": "UNI handover - NS4A.6 - Đề thi thử TN THPT Lê Thánh Tông HCM.pdf",
+      "size": 9744582,
+      "dstFileId": "1IQKo_P2oyY_s8cESmfIM4oUjyKPVpvXM",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:02:42.872Z"
+    },
+    "170TK0GIIxPwoSOoo0W665etOD9kuspeb": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4A - BỔ TRỢ LUYỆN ĐỀ KSCL MÔN TOÁN/NS4A.6 - Đề thi thử TN THPT Lê Thánh Tông HCM/NS4A.6 - Đề thi thử TN THPT Lê Thánh Tông HCM.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4a - bổ trợ luyện đề kscl môn toán/ns4a.6 - đề thi thử tn thpt lê thánh tông hcm/ns4a.6 - đề thi thử tn thpt lê thánh tông hcm.pdf",
+      "title": "UNI NS4A.6 - Đề thi thử TN THPT Lê Thánh Tông HCM.pdf",
+      "size": 203090,
+      "dstFileId": "1B2kLzX0vAELz6h5oHrCKF6S9dIvsqv8t",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:02:51.954Z"
+    },
+    "1FxYIjahOGWyZliuwsUHpyBmP5lIGaoqr": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/23. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 1/[Ghi chép] STEP 2-Theme 17.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/23. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 1/[ghi chép] step 2-theme 17.pdf",
+      "title": "UNI [Ghi chép] STEP 2-Theme 17.pdf",
+      "size": 42656679,
+      "dstFileId": "1vd1xdEYVuXS62cYvyRkIWKmPEb39ompj",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:04:24.860Z"
+    },
+    "1dFXvmtAmj4r6nFa2wt4IYK0IP0olquqs": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/24. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 2/[Ghi chép] STEP 2-Theme 17.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/24. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 2/[ghi chép] step 2-theme 17.pdf",
+      "title": "UNI [Ghi chép] STEP 2-Theme 17.pdf",
+      "size": 42656677,
+      "dstFileId": "1i_xq11A_nikHsym9FypMMy2CZrJpHZAA",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:05:40.316Z"
+    },
+    "1Kg83s8NiYc1pNRJP8V3FEGDX_4HCDbag": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/24. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 2/[Handout] STEP 2-BTRL Theme 17.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/24. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 2/[handout] step 2-btrl theme 17.pdf",
+      "title": "UNI [Handout] STEP 2-BTRL Theme 17.pdf",
+      "size": 70523000,
+      "dstFileId": "1-racClnzct6gJuiDh01dz1mq6JEeKgHA",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:06:57.799Z"
+    },
+    "1z2AfBupBWf19BCo1iZQzRCbc1YIsijC3": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/23. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 1/[Handout] STEP 2-VD Theme 17.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/23. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 1/[handout] step 2-vd theme 17.pdf",
+      "title": "UNI [Handout] STEP 2-VD Theme 17.pdf",
+      "size": 86024472,
+      "dstFileId": "1i5cl-5bFt9O_F3OHacY4IkSU42V35OkF",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:08:19.280Z"
+    },
+    "1I_ahEJuYElB8ZSjdXR_z-m34VEjzmqX7": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/23. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 1/[Tài liệu] STEP 2-Theme 17.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/23. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 1/[tài liệu] step 2-theme 17.pdf",
+      "title": "UNI [Tài liệu] STEP 2-Theme 17.pdf",
+      "size": 23843276,
+      "dstFileId": "1EzdQ0cxjHMZg03CRzoZa7M8fz9yCq5ey",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:17:17.394Z"
+    },
+    "1yia2LuIEESJCZjJntbc4zxyxLxY-GJUx": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/24. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 2/[Tài liệu] STEP 2-Theme 17.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/24. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 2/[tài liệu] step 2-theme 17.pdf",
+      "title": "UNI [Tài liệu] STEP 2-Theme 17.pdf",
+      "size": 23843276,
+      "dstFileId": "1Vq-BTZrawEcd9BzJ3GAOWa1LwecywDk8",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:17:58.114Z"
+    },
+    "1vJLYpGcjDtvGJJdraBlfrUdtFpvLaVqn": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/5.1 - VIP2 - Học lại Chuyên đề 4: Nguyên hàm tích phân/#3. Bài 3 - Định nghĩa tích phân cơ bản/1. File Lý thuyết.pdf",
+      "normRelPath": "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#3. bài 3 - định nghĩa tích phân cơ bản/1. file lý thuyết.pdf",
+      "title": "UNI 1. File Lý thuyết.pdf",
+      "size": 4755720,
+      "dstFileId": "1zMPP6i3bdAjgKW4qCD-sCuV5w-bqXKf9",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:19:06.487Z"
+    },
+    "1rG-qoBHqGmJgDNzriHqds_nSKHHipTtP": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/5.1 - VIP2 - Học lại Chuyên đề 4: Nguyên hàm tích phân/#3. Bài 3 - Định nghĩa tích phân cơ bản/2. File đề Bài tập tự luyện.pdf",
+      "normRelPath": "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#3. bài 3 - định nghĩa tích phân cơ bản/2. file đề bài tập tự luyện.pdf",
+      "title": "UNI 2. File đề Bài tập tự luyện.pdf",
+      "size": 806951,
+      "dstFileId": "1sr3ixVJxn--fPiGfEZ6DakCLu6WqnmVe",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:20:18.470Z"
+    },
+    "1GZvgznap-Qojicmc3tYiAoa7Frx1x09T": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/5.1 - VIP2 - Học lại Chuyên đề 4: Nguyên hàm tích phân/#3. Bài 3 - Định nghĩa tích phân cơ bản/3. File cách dòng Bài tập tự luyện.pdf",
+      "normRelPath": "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#3. bài 3 - định nghĩa tích phân cơ bản/3. file cách dòng bài tập tự luyện.pdf",
+      "title": "UNI 3. File cách dòng Bài tập tự luyện.pdf",
+      "size": 785191,
+      "dstFileId": "1ySoekTVj2xFBL_k8PuogmQVPDDNXl0Dj",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:21:12.426Z"
+    },
+    "1_EMskcEl452viyc9-mTgumymiSfR3tlI": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/5.1 - VIP2 - Học lại Chuyên đề 4: Nguyên hàm tích phân/#4. Bài 4: Ứng dụng tích phân tính diện tích hình phẳng/1. File viết tay Lý thuyết.pdf",
+      "normRelPath": "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#4. bài 4: ứng dụng tích phân tính diện tích hình phẳng/1. file viết tay lý thuyết.pdf",
+      "title": "UNI 1. File viết tay Lý thuyết.pdf",
+      "size": 7498797,
+      "dstFileId": "1iPod_svR0I2_cFFB48LUYyF4gQldS_hw",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:21:22.497Z"
+    },
+    "1ZkrR2Vvfp6fSr9a2hcPjWn-AQrkzjQxt": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/5.1 - VIP2 - Học lại Chuyên đề 4: Nguyên hàm tích phân/#4. Bài 4: Ứng dụng tích phân tính diện tích hình phẳng/2. File đề Bài tập tự luyện.pdf",
+      "normRelPath": "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#4. bài 4: ứng dụng tích phân tính diện tích hình phẳng/2. file đề bài tập tự luyện.pdf",
+      "title": "UNI 2. File đề Bài tập tự luyện.pdf",
+      "size": 1060444,
+      "dstFileId": "1zWPFicJSEM_X6xYH3DYEjPIEGsQ1gw81",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:22:19.301Z"
+    },
+    "1CMiID0ODKWA11XO_XUYehwHIH1qok0kL": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT 3.2/[IPCLASS - 2K9 ] Bổ trợ 3.2 (HS).pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.2/[ipclass - 2k9 ] bổ trợ 3.2 (hs).pdf",
+      "title": "UNI [IPCLASS - 2K9 ] Bổ trợ 3.2 (HS).pdf",
+      "size": 5366382,
+      "dstFileId": "1kuaz4mAGsYTNyoiBzom0Zi59zR_EmwBv",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:28:54.994Z"
+    },
+    "1wHQzahCzbwg6cOhiNZlJSzFfQ9rpuFe1": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT3.5/[IPclass] BT3.5 NẮM CHẮC 8+ CHƯƠNG 3 - TỪ TRƯỜNG.pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt3.5/[ipclass] bt3.5 nắm chắc 8+ chương 3 - từ trường.pdf",
+      "title": "UNI [IPclass] BT3.5 NẮM CHẮC 8+ CHƯƠNG 3 - TỪ TRƯỜNG.pdf",
+      "size": 11513523,
+      "dstFileId": "1i2pJ5h8kYVHGPGcLo78NSODuPEi_UQVZ",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:30:55.009Z"
+    },
+    "1ttG0vOBckGcjUtxQ0qBpK9cRyWA6gCin": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT 3.4/2k9_BỔ TRỢ 3.4 ỨNG DỤNG VTLG TRONG BÀI TOÁN ĐIỆN XOAY CHIỀU.pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.4/2k9_bổ trợ 3.4 ứng dụng vtlg trong bài toán điện xoay chiều.pdf",
+      "title": "UNI 2k9_BỔ TRỢ 3.4 ỨNG DỤNG VTLG TRONG BÀI TOÁN ĐIỆN XOAY CHIỀU.pdf",
+      "size": 892941,
+      "dstFileId": "1Bl0WDVZSfqcblCLHQgZtjZC87g3MgD-I",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:31:06.852Z"
+    },
+    "1kydDfR4R4kSSVVrBux8ReyQjtWLJvhCm": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT3.1/BỔ TRỢ 3.1 - XÁC ĐỊNH CHIỀU CẢM ỨNG TỪ, LỰC TỪ BẰNG QUY TẮC BÀN TAY PHẢI, BÀN TAY TRÁI.pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt3.1/bổ trợ 3.1 - xác định chiều cảm ứng từ, lực từ bằng quy tắc bàn tay phải, bàn tay trái.pdf",
+      "title": "UNI BỔ TRỢ 3.1 - XÁC ĐỊNH CHIỀU CẢM ỨNG TỪ, LỰC TỪ BẰNG QUY TẮC BÀN TAY PHẢI, BÀN TAY TRÁI.pdf",
+      "size": 13294338,
+      "dstFileId": "1TNKSNmK-s1A40eP5Rcfwqo5ZNWKmHM1e",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:31:24.700Z"
+    },
+    "1ZSVQYfp_-SWLL_milJtIoXcUHFnslLpJ": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/IPTEST KIỂM TRA ĐỊNH KÌ/Đề kiểm tra định kì hằng tuần IPtest 21/41 - Tài liệu đề IPtest_21.pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/iptest kiểm tra định kì/đề kiểm tra định kì hằng tuần iptest 21/41 - tài liệu đề iptest_21.pdf",
+      "title": "UNI 41 - Tài liệu đề IPtest_21.pdf",
+      "size": 554644,
+      "dstFileId": "1Q97zSNbgVcWMg3d5TE3maPcTh0ySrYYj",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:31:52.660Z"
+    },
+    "1yGg7rgtvztuxAa7HBtAvf_CsM75F7hs-": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT 3.3/bt/[IPCLASS] 2K9 XPS - BT3.3. ĐỊNH LUẬT LENZ VÀ FARADAY.pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.3/bt/[ipclass] 2k9 xps - bt3.3. định luật lenz và faraday.pdf",
+      "title": "UNI [IPCLASS] 2K9 XPS - BT3.3. ĐỊNH LUẬT LENZ VÀ FARADAY.pdf",
+      "size": 969566,
+      "dstFileId": "1XseRQdbUx9_wzv1hSWfMLpZ4fhhKNWWo",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:32:06.337Z"
+    },
+    "1xzfOOJc64TnwlhwqZI87V2TLeI3KpUII": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT 3.3/bt/[IPCLASS] 2K9 XPS - BT3.3. ĐỊNH LUẬT LENZ VÀ FARADAY(CÁCH DÒNG).pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.3/bt/[ipclass] 2k9 xps - bt3.3. định luật lenz và faraday(cách dòng).pdf",
+      "title": "UNI [IPCLASS] 2K9 XPS - BT3.3. ĐỊNH LUẬT LENZ VÀ FARADAY(CÁCH DÒNG).pdf",
+      "size": 978771,
+      "dstFileId": "1nDmPKbjOSwQlzm8AiqU9SrZzIyDpQyMS",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:32:12.376Z"
+    },
+    "1lxVm1S3q9Fk52CI6juUEPnNcmT39PaBx": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT 3.3/bt/[IPCLASS] 2K9 XPS - BT3.3. ĐỊNH LUẬT LENZ VÀ FARADAY(Viết tay Phần 1).pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.3/bt/[ipclass] 2k9 xps - bt3.3. định luật lenz và faraday(viết tay phần 1).pdf",
+      "title": "UNI [IPCLASS] 2K9 XPS - BT3.3. ĐỊNH LUẬT LENZ VÀ FARADAY(Viết tay Phần 1).pdf",
+      "size": 16272771,
+      "dstFileId": "1SU43xz4c0FCg6RrHysXNGfkRhmzXUs4d",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:32:26.198Z"
+    },
+    "1W7f10rPRS1wNUcTW2F0zDxSww1gUcodh": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/1. KHOÁ IP01 CHUYÊN ĐỀ TOÀN DIỆN 12/CHƯƠNG 4 - VẬT LÍ HẠT NHÂN/Ôn tập cuối chương/đề chương 4.pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/1. khoá ip01 chuyên đề toàn diện 12/chương 4 - vật lí hạt nhân/ôn tập cuối chương/đề chương 4.pdf",
+      "title": "UNI đề chương 4.pdf",
+      "size": 924724,
+      "dstFileId": "1eT-k6gEYFrjQxwyuw9a413gIpdJ3Lhwv",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:32:39.354Z"
+    },
+    "1yIV6mTnfbzdf6OLKrt5KQFmCBrt0sCNX": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/ÔN THI GIỮA KỲ/TỔNG HỢP ĐỀ TRƯỜNG SỞ/Đề KSCL lần 1 - Sở Hà Tĩnh/55 - [Tài liệu] Đề KSCL lần 1 - sở Hà Tĩnh.pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/ôn thi giữa kỳ/tổng hợp đề trường sở/đề kscl lần 1 - sở hà tĩnh/55 - [tài liệu] đề kscl lần 1 - sở hà tĩnh.pdf",
+      "title": "UNI 55 - [Tài liệu] Đề KSCL lần 1 - sở Hà Tĩnh.pdf",
+      "size": 1228963,
+      "dstFileId": "1lyJyyICy0Ylu_MuzozxQZXY68W_cU_TZ",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:32:54.199Z"
+    },
+    "1bZ07dlXbayum-3EXFrS5zAzEIOU4RR1w": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/ÔN THI GIỮA KỲ/TỔNG HỢP ĐỀ TRƯỜNG SỞ/Đề KSCL lần 1 - Sở Hà Tĩnh/57 - [Viết tay] Đề KSCL lần 1 - sở Hà Tĩnh.pdf",
+      "normRelPath": "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/ôn thi giữa kỳ/tổng hợp đề trường sở/đề kscl lần 1 - sở hà tĩnh/57 - [viết tay] đề kscl lần 1 - sở hà tĩnh.pdf",
+      "title": "UNI 57 - [Viết tay] Đề KSCL lần 1 - sở Hà Tĩnh.pdf",
+      "size": 6258209,
+      "dstFileId": "1Kp-MQDzV07DA1iBT0v-4x00wQC6Rwuu_",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:33:07.094Z"
+    },
+    "1gZe-JHwGQBosS8df3J9zQBYOlA7oToFa": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/38/BÀI TẬP TRÊN LỚP BUỔI 38 ZOOM-H 2K9.pdf",
+      "normRelPath": "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/38/bài tập trên lớp buổi 38 zoom-h 2k9.pdf",
+      "title": "UNI BÀI TẬP TRÊN LỚP BUỔI 38 ZOOM-H 2K9.pdf",
+      "size": 308819,
+      "dstFileId": "1kwG-lN-zd-kUGbUCfHkjKzw5glSuSH0M",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:33:22.996Z"
+    },
+    "1TLxJ2sx-dzBB0_v2pWXsAyuVkKnSyG6B": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/38/BTVN B38 ZOOM-H 2K9 2026-2027.pdf",
+      "normRelPath": "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/38/btvn b38 zoom-h 2k9 2026-2027.pdf",
+      "title": "UNI BTVN B38 ZOOM-H 2K9 2026-2027.pdf",
+      "size": 391495,
+      "dstFileId": "1rFQTPOGpnm5CpsB4H-MyRBeh2mCw9Zgi",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:33:29.669Z"
+    },
+    "1_gdNCKy9ja6iyGNxbd2PAx4UdIFFrW0Y": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/37/ĐÁP ÁN BTVN B37 ZOOM-H 2K9 2026-2027.pdf",
+      "normRelPath": "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37/đáp án btvn b37 zoom-h 2k9 2026-2027.pdf",
+      "title": "UNI ĐÁP ÁN BTVN B37 ZOOM-H 2K9 2026-2027.pdf",
+      "size": 604925,
+      "dstFileId": "1WLww35Xeuqal-DjTKKBX5yq_1emEofl6",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:33:40.169Z"
+    },
+    "1q0pfaX1y6-1wZf4WSdSovv_vrdrA0rSS": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/37/ĐỀ KIỂM TRA 37 ZOOM-H 2K9 2026-2027.pdf",
+      "normRelPath": "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37/đề kiểm tra 37 zoom-h 2k9 2026-2027.pdf",
+      "title": "UNI ĐỀ KIỂM TRA 37 ZOOM-H 2K9 2026-2027.pdf",
+      "size": 454582,
+      "dstFileId": "1_NUiRPOB1QPdefTDbyvM1xLUy6B8ahHO",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:33:45.745Z"
+    },
+    "1IRS_6eUwejhc96uP5PzKnCSyI0tn5t-8": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1005. THÍ NGHIỆM XÁC ĐỊNH NHIỆT NÓNG CHẢY RIÊNG/0105. Thí nghiệm xác định nhiệt nóng chảy riêng-chua.pdf",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1005. thí nghiệm xác định nhiệt nóng chảy riêng/0105. thí nghiệm xác định nhiệt nóng chảy riêng-chua.pdf",
+      "title": "UNI 0105. Thí nghiệm xác định nhiệt nóng chảy riêng-chua.pdf",
+      "size": 1038498,
+      "dstFileId": "1JbDz51r5A1s4cDgP1ZeOb2tiS1V2BGS3",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:34:03.305Z"
+    },
+    "1rYByidktWzHuBgfYGiN9ZnWIJKJFLit6": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1005. THÍ NGHIỆM XÁC ĐỊNH NHIỆT NÓNG CHẢY RIÊNG/0105. Thí nghiệm xác định nhiệt nóng chảy riêng.pdf",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1005. thí nghiệm xác định nhiệt nóng chảy riêng/0105. thí nghiệm xác định nhiệt nóng chảy riêng.pdf",
+      "title": "UNI 0105. Thí nghiệm xác định nhiệt nóng chảy riêng.pdf",
+      "size": 980789,
+      "dstFileId": "1xiQV1EM4sqrZ8jsv_RTmibXR8RP401iB",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:34:13.114Z"
+    },
+    "1oAQ5LjuIa3xRtjyPunb746QAl2QPrpjl": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1003. CÁC THÍ NGHIỆM VỀ NỘI NĂNG/E1003. Các thí nghiệm về nội năng - chép tay.pdf",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1003. các thí nghiệm về nội năng/e1003. các thí nghiệm về nội năng - chép tay.pdf",
+      "title": "UNI E1003. Các thí nghiệm về nội năng - chép tay.pdf",
+      "size": 18971451,
+      "dstFileId": "15_A3R9m-J_FtJCxTaSwUX8Wv5_H_SJnH",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:34:35.383Z"
+    },
+    "1N3ElTq8E0xDnS2G5E48BOMV5MM9EF9BG": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1004. THÍ NGHIỆM XÁC ĐỊNH NHIỆT DUNG RIÊNG/E1004. THÍ NGHIỆM DO NHIỆT DUNG RIÊNG CỦA NƯỚC - CHÉP TAY.pdf",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1004. thí nghiệm xác định nhiệt dung riêng/e1004. thí nghiệm do nhiệt dung riêng của nước - chép tay.pdf",
+      "title": "UNI E1004. THÍ NGHIỆM DO NHIỆT DUNG RIÊNG CỦA NƯỚC - CHÉP TAY.pdf",
+      "size": 22558016,
+      "dstFileId": "1Yp_NTy1yvSFTOjUjrB2kE1UtoAChGKFu",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:35:05.125Z"
+    },
+    "1a08-s8HtJv2XZmHqqKPOJeELR4h8vOJi": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 1]. Bài giảng Lý thuyết của Chuyên đề 15./[TÀI LIỆU] BÀI GIẢNG BUỔI HỌC 15.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 1]. bài giảng lý thuyết của chuyên đề 15./[tài liệu] bài giảng buổi học 15.pdf",
+      "title": "UNI [TÀI LIỆU] BÀI GIẢNG BUỔI HỌC 15.pdf",
+      "size": 674141,
+      "dstFileId": "13zcx2MgnetMyDQfEQjMqDdOBXYnCO5Tb",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:37:07.876Z"
+    },
+    "1bL8PqoejBlbNW8cHuGXEEujdmBlZ_ySZ": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 1]. Bài giảng Lý thuyết của Chuyên đề 15./[VIẾT TAY] BÀI GIẢNG - BUỔI 15 - BÀI GIẢNG- KIM LOẠI.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 1]. bài giảng lý thuyết của chuyên đề 15./[viết tay] bài giảng - buổi 15 - bài giảng- kim loại.pdf",
+      "title": "UNI [VIẾT TAY] BÀI GIẢNG - BUỔI 15 - BÀI GIẢNG- KIM LOẠI.pdf",
+      "size": 6860293,
+      "dstFileId": "1sezOzjofZyp2nzgqIYuwKH-cOIkolD3r",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:37:24.643Z"
+    },
+    "1Y3RBUxZamoLYTejbzkjocrSdXj_fgATg": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 3]. Bài tập rèn luyện - Cơ bản của Chuyên đề 15./[TÀI LIỆU] BUỔI HỌC 15 - BTRL CƠ BẢN.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 3]. bài tập rèn luyện - cơ bản của chuyên đề 15./[tài liệu] buổi học 15 - btrl cơ bản.pdf",
+      "title": "UNI [TÀI LIỆU] BUỔI HỌC 15 - BTRL CƠ BẢN.pdf",
+      "size": 791910,
+      "dstFileId": "16h0j9eismdxOtuInXcScaYQQHwTLwTHf",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:37:35.105Z"
+    },
+    "11IkUHCi0aViZFSfdCsdLu6RnBmffo23Q": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 3]. Bài tập rèn luyện - Cơ bản của Chuyên đề 15./[VIẾT TAY] - BTRL - SỐ 1 - BUỔI 15.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 3]. bài tập rèn luyện - cơ bản của chuyên đề 15./[viết tay] - btrl - số 1 - buổi 15.pdf",
+      "title": "UNI [VIẾT TAY] - BTRL - SỐ 1 - BUỔI 15.pdf",
+      "size": 7466387,
+      "dstFileId": "1uV_D0zDIgXaKTXvDj6F8OW_9Z6u2BtkI",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:37:45.727Z"
+    },
+    "1TKaQFG70IDF6Yb9fH1y-LWQGmq0sOzZO": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 4]. Luyện tập tinh hoa - Phần 1 - Cơ bản - Chuyên đề 15./[Napschool.vn - Bài 4] LUYỆN TẬP TINH HOA - CHUYÊN ĐỀ 15 - TINH THỂ KIM LOẠI. TÍNH CHẤT CỦA KIM LOẠI - PHẦN 1.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 4]. luyện tập tinh hoa - phần 1 - cơ bản - chuyên đề 15./[napschool.vn - bài 4] luyện tập tinh hoa - chuyên đề 15 - tinh thể kim loại. tính chất của kim loại - phần 1.pdf",
+      "title": "UNI [Napschool.vn - Bài 4] LUYỆN TẬP TINH HOA - CHUYÊN ĐỀ 15 - TINH THỂ KIM LOẠI. TÍNH CHẤT CỦA KIM LOẠI - PHẦN 1.pdf",
+      "size": 755463,
+      "dstFileId": "1ObiTUXRNdmXvyYA-STR2zHwjAAPMWhw0",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:37:54.862Z"
+    },
+    "1Snre7RN9YA-3VO9lG37cGPfOPatxQ55j": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 5]. Bài tập rèn luyện - Nâng cao của Chuyên đề 15./[TÀI LIỆU] BUỔI HỌC 15 - BTRL NÂNG CAO.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 5]. bài tập rèn luyện - nâng cao của chuyên đề 15./[tài liệu] buổi học 15 - btrl nâng cao.pdf",
+      "title": "UNI [TÀI LIỆU] BUỔI HỌC 15 - BTRL NÂNG CAO.pdf",
+      "size": 1368715,
+      "dstFileId": "1VloqlAZlPHG8EM_P_SgrHQLJuUcWQvjt",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:38:02.431Z"
+    },
+    "1qZSCbsJ1n3bbxpvqtfLrLdX-ueFajKN6": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 4]. Luyện tập tinh hoa - Phần 1 - Cơ bản - Chuyên đề 15./VIẾT TAY- [Bài 4]. Luyện tập tinh hoa - Chuyên đề 15 - Phần 1 - Cơ bản.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 4]. luyện tập tinh hoa - phần 1 - cơ bản - chuyên đề 15./viết tay- [bài 4]. luyện tập tinh hoa - chuyên đề 15 - phần 1 - cơ bản.pdf",
+      "title": "UNI VIẾT TAY- [Bài 4]. Luyện tập tinh hoa - Chuyên đề 15 - Phần 1 - Cơ bản.pdf",
+      "size": 10452866,
+      "dstFileId": "1PARk2DNPamHbuc6JhAWNlH5qlQHN24Oq",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:38:13.849Z"
+    },
+    "1zIdwYxrjH9xbbwkHkg6J2aVd8ZYLdqpC": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 2]. Bài TEST ghi nhớ & khắc sâu Lý thuyết của Chuyên đề 15./FILE/[TÀI LIỆU] ② Bài TEST - Ghi nhớ và Khắc sâu kiến thức - Chuyên đề 15.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 15./file/[tài liệu] ② bài test - ghi nhớ và khắc sâu kiến thức - chuyên đề 15.pdf",
+      "title": "UNI [TÀI LIỆU] ② Bài TEST - Ghi nhớ và Khắc sâu kiến thức - Chuyên đề 15.pdf",
+      "size": 895336,
+      "dstFileId": "1-X7FOcskPeB4xEJpdNk8vnlsGi8CYLym",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:38:22.832Z"
+    },
+    "18VzDo3LiFUwp7QeZaHROCqG7OvkWBmsK": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 2]. Bài TEST ghi nhớ & khắc sâu Lý thuyết của Chuyên đề 15./FILE/ĐÁP ÁN.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 15./file/đáp án.pdf",
+      "title": "UNI ĐÁP ÁN.pdf",
+      "size": 833476,
+      "dstFileId": "1Qgv05mrAQSWfHpZYD9vPquIaziAP3AqJ",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:38:28.391Z"
+    },
+    "1C_MGMkqxcF2js9adpjeYFvHy1qYjJhbM": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/7. CHƯƠNG 7- KIM LOẠI NHÓM IA VÀ IIA/15. TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 7/TỔNG ÔN LÝ THUYẾT CƠ BẢN HÓA 12-CHƯƠNG 7-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/7. chương 7- kim loại nhóm ia và iia/15. tổng ôn lý thuyết cơ bản chương 7/tổng ôn lý thuyết cơ bản hóa 12-chương 7-đề.pdf",
+      "title": "UNI TỔNG ÔN LÝ THUYẾT CƠ BẢN HÓA 12-CHƯƠNG 7-ĐỀ.pdf",
+      "size": 611773,
+      "dstFileId": "1b_J7NfsH-b7wkJnFMBvCkXNS5NhhQGs6",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:41:37.498Z"
+    },
+    "1PZIoCneKi2GqAufDCTfvxUSb3ZlYv8H6": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/7. CHƯƠNG 7- KIM LOẠI NHÓM IA VÀ IIA/15. TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 7/TỔNG ÔN LÝ THUYẾT CƠ BẢN HÓA 12-CHƯƠNG 7-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/7. chương 7- kim loại nhóm ia và iia/15. tổng ôn lý thuyết cơ bản chương 7/tổng ôn lý thuyết cơ bản hóa 12-chương 7-viết tay.pdf",
+      "title": "UNI TỔNG ÔN LÝ THUYẾT CƠ BẢN HÓA 12-CHƯƠNG 7-VIẾT TAY.pdf",
+      "size": 8496563,
+      "dstFileId": "1_UeKjhssAFTAeZoM1xYLHeAybSi120OG",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:41:49.976Z"
+    },
+    "1CCnPkjGizhLA2HIDg7acG498DxToAuX5": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/23. ĐỀ THI THỬ THPT HỒNG BÀNG HẢI PHÒNG 2026-2027 - NGÔ QUYỀN HẢI PHÒNG/[MEGA LIVE] ĐỀ THI THỬ THPT HỒNG BÀNG VÀ THPT NGÔ QUYỀN HẢI PHÒNG 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/23. đề thi thử thpt hồng bàng hải phòng 2026-2027 - ngô quyền hải phòng/[mega live] đề thi thử thpt hồng bàng và thpt ngô quyền hải phòng 2026-2027-đề.pdf",
+      "title": "UNI [MEGA LIVE] ĐỀ THI THỬ THPT HỒNG BÀNG VÀ THPT NGÔ QUYỀN HẢI PHÒNG 2026-2027-ĐỀ.pdf",
+      "size": 821197,
+      "dstFileId": "1YoGJwSM0S4EIDARMZg8ikRJyNF2KFzts",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:41:57.287Z"
+    },
+    "1wtAqA_ZntiPCtGcJGM_4-SjQJki5rSH5": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/23. ĐỀ THI THỬ THPT HỒNG BÀNG HẢI PHÒNG 2026-2027 - NGÔ QUYỀN HẢI PHÒNG/[MEGA LIVE] ĐỀ THI THỬ THPT HỒNG BÀNG VÀ THPT NGÔ QUYỀN HẢI PHÒNG 2026-2027-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/23. đề thi thử thpt hồng bàng hải phòng 2026-2027 - ngô quyền hải phòng/[mega live] đề thi thử thpt hồng bàng và thpt ngô quyền hải phòng 2026-2027-viết tay.pdf",
+      "title": "UNI [MEGA LIVE] ĐỀ THI THỬ THPT HỒNG BÀNG VÀ THPT NGÔ QUYỀN HẢI PHÒNG 2026-2027-VIẾT TAY.pdf",
+      "size": 15902330,
+      "dstFileId": "1i6v5WWEOgh18GjArjBitQ_MZnPOggoZv",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:42:12.106Z"
+    },
+    "1eyH24hbXGnB-mjQ1FpnU6HkOGioEdAm1": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/5. CHƯƠNG 5-PIN ĐIỆN VÀ ĐIỆN PHÂN/23. 100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN 02/100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN SỐ 02-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/5. chương 5-pin điện và điện phân/23. 100 câu hỏi chuyên biệt về pin điện-điện phân 02/100 câu hỏi chuyên biệt về pin điện-điện phân số 02-đề.pdf",
+      "title": "UNI 100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN SỐ 02-ĐỀ.pdf",
+      "size": 592927,
+      "dstFileId": "1EyCEyNywE9eMmrmQn8iv12XDXYPvHVEG",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:42:23.041Z"
+    },
+    "15R0lBrg4ThH0E3OtESgm9YYEzFrnQoxR": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/5. CHƯƠNG 5-PIN ĐIỆN VÀ ĐIỆN PHÂN/23. 100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN 02/100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN SỐ 02-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/5. chương 5-pin điện và điện phân/23. 100 câu hỏi chuyên biệt về pin điện-điện phân 02/100 câu hỏi chuyên biệt về pin điện-điện phân số 02-viết tay.pdf",
+      "title": "UNI 100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN SỐ 02-VIẾT TAY.pdf",
+      "size": 16159546,
+      "dstFileId": "1F4XoLzk5V6Z5C77vNh7fQWlA4tJ6x5Uk",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:42:48.171Z"
+    },
+    "1gBMDo9FTyrlziBZb9ZaoChFg5n4sCojj": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/24. ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LAK LẦN 1/ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 01 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/24. đề thi thử tnthpt thpt quang trung đăk lak lần 1/đề thi thử tnthpt thpt quang trung đăk lăk lần 01 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 01 2026-2027-ĐỀ.pdf",
+      "size": 593649,
+      "dstFileId": "1cYAUHqnQNRmtUnrPlN8IbOtyxssAmm0P",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:42:59.701Z"
+    },
+    "1P1YKLo5Pg3uoPm3pCV6pzUP-jIn8bAy0": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/24. ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LAK LẦN 1/ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 01 2026-2027-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/24. đề thi thử tnthpt thpt quang trung đăk lak lần 1/đề thi thử tnthpt thpt quang trung đăk lăk lần 01 2026-2027-viết tay.pdf",
+      "title": "UNI ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 01 2026-2027-VIẾT TAY.pdf",
+      "size": 6144450,
+      "dstFileId": "1o9ybfxinEj1tUEZdtct93kurIkRWEwX0",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:43:10.532Z"
+    },
+    "1Vct76O9R7Oz87_gnLUueAb0itftSb0P5": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/25. ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LAK LẦN 2/ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 02 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/25. đề thi thử tnthpt thpt quang trung đăk lak lần 2/đề thi thử tnthpt thpt quang trung đăk lăk lần 02 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 02 2026-2027-ĐỀ.pdf",
+      "size": 515640,
+      "dstFileId": "1v-IuWQ78Q90CKw-cEr64-_umInY47g1g",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:43:18.154Z"
+    },
+    "14-bXbYenon3S5dceArhvu55ouL6K_iCj": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/25. ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LAK LẦN 2/ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 02 2026-2027-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/25. đề thi thử tnthpt thpt quang trung đăk lak lần 2/đề thi thử tnthpt thpt quang trung đăk lăk lần 02 2026-2027-viết tay.pdf",
+      "title": "UNI ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 02 2026-2027-VIẾT TAY.pdf",
+      "size": 5475090,
+      "dstFileId": "1nNZlGpnqIuovR7JTjarF2c6i2LvFIr2c",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:43:27.252Z"
+    },
+    "1uo8DUjeyH5EsAK6Fue13ZBv74N65uiVV": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/33. ĐỀ HSG MÔN HÓA-THPT LẠC THUỶ B-LẦN 1-NĂM HỌC 2026-2027/ĐỀ HSG MÔN HÓA-THPT LẠC THUỶ B-LẦN 1-NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/33. đề hsg môn hóa-thpt lạc thuỷ b-lần 1-năm học 2026-2027/đề hsg môn hóa-thpt lạc thuỷ b-lần 1-năm học 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA-THPT LẠC THUỶ B-LẦN 1-NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "size": 902747,
+      "dstFileId": "1Gz-XlpoU_TNPuRgXdQ7fb71Z4VqL95Zf",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:43:46.306Z"
+    },
+    "1k3OLDjq5haUSryJAJ84VXeIs1XsjC78p": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/33. ĐỀ HSG MÔN HÓA-THPT LẠC THUỶ B-LẦN 1-NĂM HỌC 2026-2027/ĐỀ HSG MÔN HÓA-THPT LẠC THUỶ B-LẦN 1-NĂM HỌC 2026-2027-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/33. đề hsg môn hóa-thpt lạc thuỷ b-lần 1-năm học 2026-2027/đề hsg môn hóa-thpt lạc thuỷ b-lần 1-năm học 2026-2027-viết tay.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA-THPT LẠC THUỶ B-LẦN 1-NĂM HỌC 2026-2027-VIẾT TAY.pdf",
+      "size": 19531731,
+      "dstFileId": "1O0AIEMnttvRSVGnot67a2qBbaACO19IW",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:44:16.094Z"
+    },
+    "1ZxQdBW6tx3j-WSiVVtwJnFYfd0hqDOpK": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/32. ĐỀ HSG THPT HƯNG HÓA TỈNH PHÚ THỌ NĂM HỌC 2026-2027/ĐỀ HSG TRƯỜNG THPT HƯNG HÓA-PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/32. đề hsg thpt hưng hóa tỉnh phú thọ năm học 2026-2027/đề hsg trường thpt hưng hóa-phú thọ 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ HSG TRƯỜNG THPT HƯNG HÓA-PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "size": 955647,
+      "dstFileId": "1yBwe_te1Ail0Bkv6uWUUkjWaYDnj2I9S",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:44:21.852Z"
+    },
+    "1gVofGh2sbAo-NbkN4z7TVg44XXfs5NeX": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/32. ĐỀ HSG THPT HƯNG HÓA TỈNH PHÚ THỌ NĂM HỌC 2026-2027/ĐỀ HSG TRƯỜNG THPT HƯNG HÓA-PHÚ THỌ 2026-2027-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/32. đề hsg thpt hưng hóa tỉnh phú thọ năm học 2026-2027/đề hsg trường thpt hưng hóa-phú thọ 2026-2027-viết tay.pdf",
+      "title": "UNI ĐỀ HSG TRƯỜNG THPT HƯNG HÓA-PHÚ THỌ 2026-2027-VIẾT TAY.pdf",
+      "size": 17272134,
+      "dstFileId": "1jynbhCedHNVwmB6hSS8yoOfLX0wrZqhO",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:47:45.910Z"
+    },
+    "1WgBVe29Gv43qnLUUqOkpA_3CWYJVtuiG": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 7-8 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 01-BỘ ĐỀ 7-8 ĐIỂM 2026-2027 - ĐỀ 02/BỘ 15 ĐỀ 7-8 ĐIỂM-ÔN TẬP KIẾN THỨC CƠ BẢN SỐ 01-15-ĐỀ 1+2 VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 01-bộ đề 7-8 điểm 2026-2027 - đề 02/bộ 15 đề 7-8 điểm-ôn tập kiến thức cơ bản số 01-15-đề 1+2 viết tay.pdf",
+      "title": "UNI BỘ 15 ĐỀ 7-8 ĐIỂM-ÔN TẬP KIẾN THỨC CƠ BẢN SỐ 01-15-ĐỀ 1+2 VIẾT TAY.pdf",
+      "size": 9894776,
+      "dstFileId": "1g6U3ry56eIovq93-OTkMrYjnSad3kkzA",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:48:22.994Z"
+    },
+    "1U1O1nBaymHtkX8A4tMaCdTzIm5XmzR2w": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 7-8 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 01-BỘ ĐỀ 7-8 ĐIỂM 2026-2027 - ĐỀ 02/BỘ 15 ĐỀ 7-8 ĐIỂM-ÔN TẬP KIẾN THỨC CƠ BẢN SỐ 01-15-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 01-bộ đề 7-8 điểm 2026-2027 - đề 02/bộ 15 đề 7-8 điểm-ôn tập kiến thức cơ bản số 01-15-đề.pdf",
+      "title": "UNI BỘ 15 ĐỀ 7-8 ĐIỂM-ÔN TẬP KIẾN THỨC CƠ BẢN SỐ 01-15-ĐỀ.pdf",
+      "size": 5549844,
+      "dstFileId": "13tBRI27YE4iXalI7mFXYlDnBOt95tUZh",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:48:37.440Z"
+    },
+    "10eKbjrQW0pk1QYqr2ON10eVbZ7MtOn3_": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/37. ĐỀ HSG MÔN HÓA CỤM TRƯỜNG THPT PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027/ĐỀ HSG CỤM TRƯỜNG PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/37. đề hsg môn hóa cụm trường thpt phú thọ lần 1 năm học 2026-2027/đề hsg cụm trường phú thọ lần 1 năm học 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ HSG CỤM TRƯỜNG PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "size": 875309,
+      "dstFileId": "1sm68EBftRS9K4rKqlJyS_8urAnVexRR9",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:48:44.904Z"
+    },
+    "1g-RKEn25JW5rw3JA3mDv7xd-98aOhNF8": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/37. ĐỀ HSG MÔN HÓA CỤM TRƯỜNG THPT PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027/ĐỀ HSG CỤM TRƯỜNG PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/37. đề hsg môn hóa cụm trường thpt phú thọ lần 1 năm học 2026-2027/đề hsg cụm trường phú thọ lần 1 năm học 2026-2027-viết tay.pdf",
+      "title": "UNI ĐỀ HSG CỤM TRƯỜNG PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027-VIẾT TAY.pdf",
+      "size": 22746309,
+      "dstFileId": "1ZloXHZipWll8bFvBe61OKM18vo7elHYm",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:49:13.474Z"
+    },
+    "1y8InUwxJ5bL6L_jny3ai3qqhs2ebiZKG": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/35. ĐỀ HSG MÔN HÓA CỤM 4 TRƯỜNG THPT SỞ HẢI PHÒNG/ĐỀ HSG MÔN HÓA CỤM 4 TRƯỜNG THPT SỞ HẢI PHÒNG-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/35. đề hsg môn hóa cụm 4 trường thpt sở hải phòng/đề hsg môn hóa cụm 4 trường thpt sở hải phòng-đề.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA CỤM 4 TRƯỜNG THPT SỞ HẢI PHÒNG-ĐỀ.pdf",
+      "size": 621995,
+      "dstFileId": "1jwFPCTYbIEEVlZvoW_ahR0u72T6CNgyO",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:49:30.300Z"
+    },
+    "1OAMBgUn09JLrYgzB8WkEQxn8ZtWoNDY3": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/35. ĐỀ HSG MÔN HÓA CỤM 4 TRƯỜNG THPT SỞ HẢI PHÒNG/ĐỀ HSG MÔN HÓA CỤM 4 TRƯỜNG THPT SỞ HẢI PHÒNG-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/35. đề hsg môn hóa cụm 4 trường thpt sở hải phòng/đề hsg môn hóa cụm 4 trường thpt sở hải phòng-viết tay.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA CỤM 4 TRƯỜNG THPT SỞ HẢI PHÒNG-VIẾT TAY.pdf",
+      "size": 15871697,
+      "dstFileId": "18mPLGMOLLqOWVDj1WttAmHWXpILifjbL",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:49:54.753Z"
+    },
+    "1PefOeOntIhJQ07bkM1Vr7LBINvKX4dHF": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/34. ĐỀ HSG MÔN HÓA KHỐI THI ĐUA SỐ 1-TỈNH PHÚ THỌ 2026-2027/ĐỀ HSG MÔN HÓA KHỐI THI ĐUA SỐ 1-TỈNH PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/34. đề hsg môn hóa khối thi đua số 1-tỉnh phú thọ 2026-2027/đề hsg môn hóa khối thi đua số 1-tỉnh phú thọ 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA KHỐI THI ĐUA SỐ 1-TỈNH PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "size": 1427762,
+      "dstFileId": "1136lY29LxdTHP4WgaL0XWBQQ7XOtb9H4",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:50:02.807Z"
+    },
+    "1mT5jplr9H8IbOIlkqy00wqk97vTfKNcI": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/34. ĐỀ HSG MÔN HÓA KHỐI THI ĐUA SỐ 1-TỈNH PHÚ THỌ 2026-2027/ĐỀ HSG MÔN HÓA KHỐI THI ĐUA SỐ 1-TỈNH PHÚ THỌ 2026-2027-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/34. đề hsg môn hóa khối thi đua số 1-tỉnh phú thọ 2026-2027/đề hsg môn hóa khối thi đua số 1-tỉnh phú thọ 2026-2027-viết tay.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA KHỐI THI ĐUA SỐ 1-TỈNH PHÚ THỌ 2026-2027-VIẾT TAY.pdf",
+      "size": 25247625,
+      "dstFileId": "1L8ydgkI_4breCXlg6b3FL8qtkmC3NCZv",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:50:34.389Z"
+    },
+    "1QjNYXxbV64x1gra4DH_qJfTMJtjSpyXd": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/38. ĐỀ HSG LỚP 12 MÔN HÓA SỞ QUẢNG TRỊ 2026-2027/ĐỀ HSG MÔN HÓA LỚP 12 TỈNH QUẢNG TRỊ 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/38. đề hsg lớp 12 môn hóa sở quảng trị 2026-2027/đề hsg môn hóa lớp 12 tỉnh quảng trị 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA LỚP 12 TỈNH QUẢNG TRỊ 2026-2027-ĐỀ.pdf",
+      "size": 516273,
+      "dstFileId": "1hLXYXQvp8d2UCDyf9VpdsZPNydcC8AkQ",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:50:40.860Z"
+    },
+    "1JCmspFso3GaRCSi847UGDZhSTxopTMg6": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/38. ĐỀ HSG LỚP 12 MÔN HÓA SỞ QUẢNG TRỊ 2026-2027/ĐỀ HSG MÔN HÓA LỚP 12 TỈNH QUẢNG TRỊ 2026-2027-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/38. đề hsg lớp 12 môn hóa sở quảng trị 2026-2027/đề hsg môn hóa lớp 12 tỉnh quảng trị 2026-2027-viết tay.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA LỚP 12 TỈNH QUẢNG TRỊ 2026-2027-VIẾT TAY.pdf",
+      "size": 7150188,
+      "dstFileId": "1jYlGlUayXbZRcq6G6oKthUxTlye5HfgW",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:50:49.728Z"
+    },
+    "1JWU35FmDdFknT2zbUwXms-3hSN_TRRLU": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/39. ĐỀ HSG LỚP 12 MÔN HÓA SỞ QUẢNG NINH 2026-2027/ĐỀ HSG MÔN HÓA SỞ QUẢNG NINH 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/39. đề hsg lớp 12 môn hóa sở quảng ninh 2026-2027/đề hsg môn hóa sở quảng ninh 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA SỞ QUẢNG NINH 2026-2027-ĐỀ.pdf",
+      "size": 808391,
+      "dstFileId": "1JekmdXGdFLaFG1_INPS68MNa6IR2Y-Z-",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:51:02.756Z"
+    },
+    "1SMaxJrj38SFAZFdYro8z90mowOA7ekIw": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/39. ĐỀ HSG LỚP 12 MÔN HÓA SỞ QUẢNG NINH 2026-2027/ĐỀ HSG MÔN HÓA SỞ QUẢNG NINH 2026-2027-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/39. đề hsg lớp 12 môn hóa sở quảng ninh 2026-2027/đề hsg môn hóa sở quảng ninh 2026-2027-viết tay.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA SỞ QUẢNG NINH 2026-2027-VIẾT TAY.pdf",
+      "size": 12030178,
+      "dstFileId": "1je8gB-6c91eua--TVJkeCk7yXcHTTU-_",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:51:23.504Z"
+    },
+    "1O7A9uc1v8nfJnIdmSlR0O5j6esYAqFV-": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/36. ĐỀ HSG MÔN HÓA THPT VĨNH BẢO-HẢI PHÒNG 2026-2027/ĐỀ HSG MÔN HÓA THPT VĨNH BẢO-HẢI PHÒNG 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/36. đề hsg môn hóa thpt vĩnh bảo-hải phòng 2026-2027/đề hsg môn hóa thpt vĩnh bảo-hải phòng 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA THPT VĨNH BẢO-HẢI PHÒNG 2026-2027-ĐỀ.pdf",
+      "size": 928509,
+      "dstFileId": "1mRe9NAHrd0KoHTTQCIpej89owZ7RGcYT",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:51:29.441Z"
+    },
+    "1baXdn0toIGVUHxFMMzoxd6ZUboFhbQgZ": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/36. ĐỀ HSG MÔN HÓA THPT VĨNH BẢO-HẢI PHÒNG 2026-2027/ĐỀ HSG MÔN HÓA THPT VĨNH BẢO-HẢI PHÒNG 2026-2027-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/36. đề hsg môn hóa thpt vĩnh bảo-hải phòng 2026-2027/đề hsg môn hóa thpt vĩnh bảo-hải phòng 2026-2027-viết tay.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA THPT VĨNH BẢO-HẢI PHÒNG 2026-2027-VIẾT TAY.pdf",
+      "size": 15997712,
+      "dstFileId": "1NKLGYN7XoWab_0ZyOkREoMk0cLE-a-CF",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:54:13.012Z"
+    },
+    "1KrX_J1h3y8B9p84-adJHyPvLrrGOxJKs": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/8. BỘ ĐỀ ÔN THI HỌC KỲ 1-HÓA 12/ĐỀ 6,7-BỘ ĐỀ ÔN THI HỌC KỲ 1 NĂM HỌC 2026-2027/ĐỀ SỐ 06-07-TUYỂN TẬP 18 ĐỀ THI HỌC KỲ 1 NĂM HỌC 2025-2026-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/8. bộ đề ôn thi học kỳ 1-hóa 12/đề 6,7-bộ đề ôn thi học kỳ 1 năm học 2026-2027/đề số 06-07-tuyển tập 18 đề thi học kỳ 1 năm học 2025-2026-đề.pdf",
+      "title": "UNI ĐỀ SỐ 06-07-TUYỂN TẬP 18 ĐỀ THI HỌC KỲ 1 NĂM HỌC 2025-2026-ĐỀ.pdf",
+      "size": 595352,
+      "dstFileId": "1NSMxUhfnM6YH0dHDw1CXdFR569zgi32a",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:54:24.098Z"
+    },
+    "1sV8FHbKmh4hhe_NbWYOy80HtmfaTVhxy": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/8. BỘ ĐỀ ÔN THI HỌC KỲ 1-HÓA 12/ĐỀ 6,7-BỘ ĐỀ ÔN THI HỌC KỲ 1 NĂM HỌC 2026-2027/ĐỀ SỐ 06-07-TUYỂN TẬP 18 ĐỀ THI HỌC KỲ 1 NĂM HỌC 2025-2026-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/8. bộ đề ôn thi học kỳ 1-hóa 12/đề 6,7-bộ đề ôn thi học kỳ 1 năm học 2026-2027/đề số 06-07-tuyển tập 18 đề thi học kỳ 1 năm học 2025-2026-viết tay.pdf",
+      "title": "UNI ĐỀ SỐ 06-07-TUYỂN TẬP 18 ĐỀ THI HỌC KỲ 1 NĂM HỌC 2025-2026-VIẾT TAY.pdf",
+      "size": 9448202,
+      "dstFileId": "18v85pC-yjiMQdcSty7_91-MWQYrfGJEv",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:54:35.272Z"
+    },
+    "1ExD9PKnbBtA9A3tXP5bSme7OJb1OJAtm": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ TINH HOA 2026-2027 (30 ĐỀ)/ĐỀ 02-BỘ ĐỀ TINH HOA 2026-2027/ĐỀ TINH HOA-PHẠM VĂN TRỌNG 2026-2027 SỐ 02-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề tinh hoa 2026-2027 (30 đề)/đề 02-bộ đề tinh hoa 2026-2027/đề tinh hoa-phạm văn trọng 2026-2027 số 02-đề.pdf",
+      "title": "UNI ĐỀ TINH HOA-PHẠM VĂN TRỌNG 2026-2027 SỐ 02-ĐỀ.pdf",
+      "size": 566589,
+      "dstFileId": "1zdO94NK7BIdpcybcoQgYWgQ03ARSgiFq",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:54:47.575Z"
+    },
+    "1-tRlMPpc-cbLOocqMIzdR0jl1LGsuAKw": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ TINH HOA 2026-2027 (30 ĐỀ)/ĐỀ 02-BỘ ĐỀ TINH HOA 2026-2027/ĐỀ TINH HOA-PHẠM VĂN TRỌNG 2026-2027 SỐ 02-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề tinh hoa 2026-2027 (30 đề)/đề 02-bộ đề tinh hoa 2026-2027/đề tinh hoa-phạm văn trọng 2026-2027 số 02-viết tay.pdf",
+      "title": "UNI ĐỀ TINH HOA-PHẠM VĂN TRỌNG 2026-2027 SỐ 02-VIẾT TAY.pdf",
+      "size": 9290871,
+      "dstFileId": "1VrNEWcFTMMMz1ffeDesGq83E1Cgecrn8",
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:55:08.448Z"
     }
   },
   "syncedNormPaths": {
@@ -447875,6 +448587,646 @@
       "size": 1990385,
       "isUni": true,
       "syncedAt": "2026-12-03T23:57:29.509Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/handover - t3$9 - ứng dụng tích phân quỹ tích điểm.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/UNI handover - T3$9 - Ứng dụng tích phân quỹ tích điểm.pdf",
+      "sourceFileId": "1pGyoNn2rl9g3TB4O_y2zZXRbznURe7v2",
+      "dstFileId": "1DApHXpwpcpM6d5dKIJBrXRkXiL_sKpAG",
+      "size": 26733748,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:01:26.588Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm - bản cách dòng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/UNI T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm - Bản cách dòng.pdf",
+      "sourceFileId": "1Yk5oGXPKNK6UgD6V-PcNCu0Fw_CDTn53",
+      "dstFileId": "1lyueZJQGMeJGzm-cy1Kw9gBqfqA-VaIw",
+      "size": 1005626,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:01:36.872Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm - bản thường.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/UNI T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm - Bản thường.pdf",
+      "sourceFileId": "10hMgbCbhuq5vsBzORtXQUXWWeY3e8q_C",
+      "dstFileId": "1r7wRzfCKO8V76rOL_dfnzPJve8o4YWhw",
+      "size": 965313,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:01:43.157Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/t3$9 (test) - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$9 - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm/UNI T3$9 (test) - Ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm.pdf",
+      "sourceFileId": "1q17l9DNWQ6WOXEG-UQSWWxS8MR-wnFHZ",
+      "dstFileId": "14U8HTecJDo7p3h7LRPaD-XNkhd1IMPmR",
+      "size": 593750,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:01:48.599Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns1 - 9 chuyên đề trọng tâm kì thi tn thpt/ns1a.2 - toán thực tế tối ưu hàm số/handover - ns1a.2 - toán thực tế tối ưu hàm số.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS1 - 9 CHUYÊN ĐỀ TRỌNG TÂM KÌ THI TN THPT/NS1A.2 - Toán thực tế tối ưu hàm số/UNI handover - NS1A.2 - Toán thực tế tối ưu hàm số.pdf",
+      "sourceFileId": "1rAwk-FOFcfCa3_Uao1g-OYRmqPc_CYlJ",
+      "dstFileId": "1wbmZNB9AHcPl96m0TK36ssYuKRWk2K1D",
+      "size": 7749635,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:02:14.212Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns1 - 9 chuyên đề trọng tâm kì thi tn thpt/ns1a.2 - toán thực tế tối ưu hàm số/ns1a.2 - toán thực tế tối ưu hàm số.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS1 - 9 CHUYÊN ĐỀ TRỌNG TÂM KÌ THI TN THPT/NS1A.2 - Toán thực tế tối ưu hàm số/UNI NS1A.2 - Toán thực tế tối ưu hàm số.pdf",
+      "sourceFileId": "1H-af6wRpb_8mEGu0BjjTbjSwBI1Rbkt2",
+      "dstFileId": "1qEcX62a9f0h6yJPZZXncH_Enz0Mnzt19",
+      "size": 331567,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:02:19.466Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4a - bổ trợ luyện đề kscl môn toán/ns4a.6 - đề thi thử tn thpt lê thánh tông hcm/handover - ns4a.6 - đề thi thử tn thpt lê thánh tông hcm.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4A - BỔ TRỢ LUYỆN ĐỀ KSCL MÔN TOÁN/NS4A.6 - Đề thi thử TN THPT Lê Thánh Tông HCM/UNI handover - NS4A.6 - Đề thi thử TN THPT Lê Thánh Tông HCM.pdf",
+      "sourceFileId": "1qLuvwir3du31NLatLJJW1NT8EOttPpWg",
+      "dstFileId": "1IQKo_P2oyY_s8cESmfIM4oUjyKPVpvXM",
+      "size": 9744582,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:02:42.872Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4a - bổ trợ luyện đề kscl môn toán/ns4a.6 - đề thi thử tn thpt lê thánh tông hcm/ns4a.6 - đề thi thử tn thpt lê thánh tông hcm.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4A - BỔ TRỢ LUYỆN ĐỀ KSCL MÔN TOÁN/NS4A.6 - Đề thi thử TN THPT Lê Thánh Tông HCM/UNI NS4A.6 - Đề thi thử TN THPT Lê Thánh Tông HCM.pdf",
+      "sourceFileId": "170TK0GIIxPwoSOoo0W665etOD9kuspeb",
+      "dstFileId": "1B2kLzX0vAELz6h5oHrCKF6S9dIvsqv8t",
+      "size": 203090,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:02:51.954Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/23. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 1/[ghi chép] step 2-theme 17.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/23. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 1/UNI [Ghi chép] STEP 2-Theme 17.pdf",
+      "sourceFileId": "1FxYIjahOGWyZliuwsUHpyBmP5lIGaoqr",
+      "dstFileId": "1vd1xdEYVuXS62cYvyRkIWKmPEb39ompj",
+      "size": 42656679,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:04:24.860Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/24. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 2/[ghi chép] step 2-theme 17.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/24. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 2/UNI [Ghi chép] STEP 2-Theme 17.pdf",
+      "sourceFileId": "1dFXvmtAmj4r6nFa2wt4IYK0IP0olquqs",
+      "dstFileId": "1i_xq11A_nikHsym9FypMMy2CZrJpHZAA",
+      "size": 42656677,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:05:40.316Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/24. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 2/[handout] step 2-btrl theme 17.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/24. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 2/UNI [Handout] STEP 2-BTRL Theme 17.pdf",
+      "sourceFileId": "1Kg83s8NiYc1pNRJP8V3FEGDX_4HCDbag",
+      "dstFileId": "1-racClnzct6gJuiDh01dz1mq6JEeKgHA",
+      "size": 70523000,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:06:57.799Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/23. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 1/[handout] step 2-vd theme 17.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/23. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 1/UNI [Handout] STEP 2-VD Theme 17.pdf",
+      "sourceFileId": "1z2AfBupBWf19BCo1iZQzRCbc1YIsijC3",
+      "dstFileId": "1i5cl-5bFt9O_F3OHacY4IkSU42V35OkF",
+      "size": 86024472,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:08:19.281Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/23. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 1/[tài liệu] step 2-theme 17.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/23. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 1/UNI [Tài liệu] STEP 2-Theme 17.pdf",
+      "sourceFileId": "1I_ahEJuYElB8ZSjdXR_z-m34VEjzmqX7",
+      "dstFileId": "1EzdQ0cxjHMZg03CRzoZa7M8fz9yCq5ey",
+      "size": 23843276,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:17:17.394Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/24. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 2/[tài liệu] step 2-theme 17.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/24. Theme 17. Ứng dụng thực tế của phương trình mặt phẳng trong không gian - Buổi 2/UNI [Tài liệu] STEP 2-Theme 17.pdf",
+      "sourceFileId": "1yia2LuIEESJCZjJntbc4zxyxLxY-GJUx",
+      "dstFileId": "1Vq-BTZrawEcd9BzJ3GAOWa1LwecywDk8",
+      "size": 23843276,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:17:58.114Z"
+    },
+    "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#3. bài 3 - định nghĩa tích phân cơ bản/1. file lý thuyết.pdf": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/5.1 - VIP2 - Học lại Chuyên đề 4: Nguyên hàm tích phân/#3. Bài 3 - Định nghĩa tích phân cơ bản/UNI 1. File Lý thuyết.pdf",
+      "sourceFileId": "1vJLYpGcjDtvGJJdraBlfrUdtFpvLaVqn",
+      "dstFileId": "1zMPP6i3bdAjgKW4qCD-sCuV5w-bqXKf9",
+      "size": 4755720,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:19:06.488Z"
+    },
+    "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#3. bài 3 - định nghĩa tích phân cơ bản/2. file đề bài tập tự luyện.pdf": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/5.1 - VIP2 - Học lại Chuyên đề 4: Nguyên hàm tích phân/#3. Bài 3 - Định nghĩa tích phân cơ bản/UNI 2. File đề Bài tập tự luyện.pdf",
+      "sourceFileId": "1rG-qoBHqGmJgDNzriHqds_nSKHHipTtP",
+      "dstFileId": "1sr3ixVJxn--fPiGfEZ6DakCLu6WqnmVe",
+      "size": 806951,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:20:18.470Z"
+    },
+    "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#3. bài 3 - định nghĩa tích phân cơ bản/3. file cách dòng bài tập tự luyện.pdf": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/5.1 - VIP2 - Học lại Chuyên đề 4: Nguyên hàm tích phân/#3. Bài 3 - Định nghĩa tích phân cơ bản/UNI 3. File cách dòng Bài tập tự luyện.pdf",
+      "sourceFileId": "1GZvgznap-Qojicmc3tYiAoa7Frx1x09T",
+      "dstFileId": "1ySoekTVj2xFBL_k8PuogmQVPDDNXl0Dj",
+      "size": 785191,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:21:12.426Z"
+    },
+    "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#4. bài 4: ứng dụng tích phân tính diện tích hình phẳng/1. file viết tay lý thuyết.pdf": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/5.1 - VIP2 - Học lại Chuyên đề 4: Nguyên hàm tích phân/#4. Bài 4: Ứng dụng tích phân tính diện tích hình phẳng/UNI 1. File viết tay Lý thuyết.pdf",
+      "sourceFileId": "1_EMskcEl452viyc9-mTgumymiSfR3tlI",
+      "dstFileId": "1iPod_svR0I2_cFFB48LUYyF4gQldS_hw",
+      "size": 7498797,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:21:22.497Z"
+    },
+    "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#4. bài 4: ứng dụng tích phân tính diện tích hình phẳng/2. file đề bài tập tự luyện.pdf": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/5.1 - VIP2 - Học lại Chuyên đề 4: Nguyên hàm tích phân/#4. Bài 4: Ứng dụng tích phân tính diện tích hình phẳng/UNI 2. File đề Bài tập tự luyện.pdf",
+      "sourceFileId": "1ZkrR2Vvfp6fSr9a2hcPjWn-AQrkzjQxt",
+      "dstFileId": "1zWPFicJSEM_X6xYH3DYEjPIEGsQ1gw81",
+      "size": 1060444,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:22:19.301Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.2/[ipclass - 2k9 ] bổ trợ 3.2 (hs).pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT 3.2/UNI [IPCLASS - 2K9 ] Bổ trợ 3.2 (HS).pdf",
+      "sourceFileId": "1CMiID0ODKWA11XO_XUYehwHIH1qok0kL",
+      "dstFileId": "1kuaz4mAGsYTNyoiBzom0Zi59zR_EmwBv",
+      "size": 5366382,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:28:54.994Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt3.5/[ipclass] bt3.5 nắm chắc 8+ chương 3 - từ trường.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT3.5/UNI [IPclass] BT3.5 NẮM CHẮC 8+ CHƯƠNG 3 - TỪ TRƯỜNG.pdf",
+      "sourceFileId": "1wHQzahCzbwg6cOhiNZlJSzFfQ9rpuFe1",
+      "dstFileId": "1i2pJ5h8kYVHGPGcLo78NSODuPEi_UQVZ",
+      "size": 11513523,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:30:55.009Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.4/2k9_bổ trợ 3.4 ứng dụng vtlg trong bài toán điện xoay chiều.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT 3.4/UNI 2k9_BỔ TRỢ 3.4 ỨNG DỤNG VTLG TRONG BÀI TOÁN ĐIỆN XOAY CHIỀU.pdf",
+      "sourceFileId": "1ttG0vOBckGcjUtxQ0qBpK9cRyWA6gCin",
+      "dstFileId": "1Bl0WDVZSfqcblCLHQgZtjZC87g3MgD-I",
+      "size": 892941,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:31:06.852Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt3.1/bổ trợ 3.1 - xác định chiều cảm ứng từ, lực từ bằng quy tắc bàn tay phải, bàn tay trái.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT3.1/UNI BỔ TRỢ 3.1 - XÁC ĐỊNH CHIỀU CẢM ỨNG TỪ, LỰC TỪ BẰNG QUY TẮC BÀN TAY PHẢI, BÀN TAY TRÁI.pdf",
+      "sourceFileId": "1kydDfR4R4kSSVVrBux8ReyQjtWLJvhCm",
+      "dstFileId": "1TNKSNmK-s1A40eP5Rcfwqo5ZNWKmHM1e",
+      "size": 13294338,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:31:24.700Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/iptest kiểm tra định kì/đề kiểm tra định kì hằng tuần iptest 21/41 - tài liệu đề iptest_21.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/IPTEST KIỂM TRA ĐỊNH KÌ/Đề kiểm tra định kì hằng tuần IPtest 21/UNI 41 - Tài liệu đề IPtest_21.pdf",
+      "sourceFileId": "1ZSVQYfp_-SWLL_milJtIoXcUHFnslLpJ",
+      "dstFileId": "1Q97zSNbgVcWMg3d5TE3maPcTh0ySrYYj",
+      "size": 554644,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:31:52.660Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.3/bt/[ipclass] 2k9 xps - bt3.3. định luật lenz và faraday.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT 3.3/bt/UNI [IPCLASS] 2K9 XPS - BT3.3. ĐỊNH LUẬT LENZ VÀ FARADAY.pdf",
+      "sourceFileId": "1yGg7rgtvztuxAa7HBtAvf_CsM75F7hs-",
+      "dstFileId": "1XseRQdbUx9_wzv1hSWfMLpZ4fhhKNWWo",
+      "size": 969566,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:32:06.337Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.3/bt/[ipclass] 2k9 xps - bt3.3. định luật lenz và faraday(cách dòng).pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT 3.3/bt/UNI [IPCLASS] 2K9 XPS - BT3.3. ĐỊNH LUẬT LENZ VÀ FARADAY(CÁCH DÒNG).pdf",
+      "sourceFileId": "1xzfOOJc64TnwlhwqZI87V2TLeI3KpUII",
+      "dstFileId": "1nDmPKbjOSwQlzm8AiqU9SrZzIyDpQyMS",
+      "size": 978771,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:32:12.376Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.3/bt/[ipclass] 2k9 xps - bt3.3. định luật lenz và faraday(viết tay phần 1).pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/BỔ TRỢ/BT 3.3/bt/UNI [IPCLASS] 2K9 XPS - BT3.3. ĐỊNH LUẬT LENZ VÀ FARADAY(Viết tay Phần 1).pdf",
+      "sourceFileId": "1lxVm1S3q9Fk52CI6juUEPnNcmT39PaBx",
+      "dstFileId": "1SU43xz4c0FCg6RrHysXNGfkRhmzXUs4d",
+      "size": 16272771,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:32:26.200Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/1. khoá ip01 chuyên đề toàn diện 12/chương 4 - vật lí hạt nhân/ôn tập cuối chương/đề chương 4.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/1. KHOÁ IP01 CHUYÊN ĐỀ TOÀN DIỆN 12/CHƯƠNG 4 - VẬT LÍ HẠT NHÂN/Ôn tập cuối chương/UNI đề chương 4.pdf",
+      "sourceFileId": "1W7f10rPRS1wNUcTW2F0zDxSww1gUcodh",
+      "dstFileId": "1eT-k6gEYFrjQxwyuw9a413gIpdJ3Lhwv",
+      "size": 924724,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:32:39.354Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/ôn thi giữa kỳ/tổng hợp đề trường sở/đề kscl lần 1 - sở hà tĩnh/55 - [tài liệu] đề kscl lần 1 - sở hà tĩnh.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/ÔN THI GIỮA KỲ/TỔNG HỢP ĐỀ TRƯỜNG SỞ/Đề KSCL lần 1 - Sở Hà Tĩnh/UNI 55 - [Tài liệu] Đề KSCL lần 1 - sở Hà Tĩnh.pdf",
+      "sourceFileId": "1yIV6mTnfbzdf6OLKrt5KQFmCBrt0sCNX",
+      "dstFileId": "1lyJyyICy0Ylu_MuzozxQZXY68W_cU_TZ",
+      "size": 1228963,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:32:54.199Z"
+    },
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/ôn thi giữa kỳ/tổng hợp đề trường sở/đề kscl lần 1 - sở hà tĩnh/57 - [viết tay] đề kscl lần 1 - sở hà tĩnh.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY THẮNG, THẦY TIẾN IPCLASS 2K9/ÔN THI GIỮA KỲ/TỔNG HỢP ĐỀ TRƯỜNG SỞ/Đề KSCL lần 1 - Sở Hà Tĩnh/UNI 57 - [Viết tay] Đề KSCL lần 1 - sở Hà Tĩnh.pdf",
+      "sourceFileId": "1bZ07dlXbayum-3EXFrS5zAzEIOU4RR1w",
+      "dstFileId": "1Kp-MQDzV07DA1iBT0v-4x00wQC6Rwuu_",
+      "size": 6258209,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:33:07.094Z"
+    },
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/38/bài tập trên lớp buổi 38 zoom-h 2k9.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/38/UNI BÀI TẬP TRÊN LỚP BUỔI 38 ZOOM-H 2K9.pdf",
+      "sourceFileId": "1gZe-JHwGQBosS8df3J9zQBYOlA7oToFa",
+      "dstFileId": "1kwG-lN-zd-kUGbUCfHkjKzw5glSuSH0M",
+      "size": 308819,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:33:22.996Z"
+    },
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/38/btvn b38 zoom-h 2k9 2026-2027.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/38/UNI BTVN B38 ZOOM-H 2K9 2026-2027.pdf",
+      "sourceFileId": "1TLxJ2sx-dzBB0_v2pWXsAyuVkKnSyG6B",
+      "dstFileId": "1rFQTPOGpnm5CpsB4H-MyRBeh2mCw9Zgi",
+      "size": 391495,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:33:29.669Z"
+    },
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37/đáp án btvn b37 zoom-h 2k9 2026-2027.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/37/UNI ĐÁP ÁN BTVN B37 ZOOM-H 2K9 2026-2027.pdf",
+      "sourceFileId": "1_gdNCKy9ja6iyGNxbd2PAx4UdIFFrW0Y",
+      "dstFileId": "1WLww35Xeuqal-DjTKKBX5yq_1emEofl6",
+      "size": 604925,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:33:40.169Z"
+    },
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/37/đề kiểm tra 37 zoom-h 2k9 2026-2027.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY ĐỖ NGỌC HÀ 2K9/1. ZOOM-H CHUYÊN ĐỀ TRANG BỊ KIẾN THỨC/37/UNI ĐỀ KIỂM TRA 37 ZOOM-H 2K9 2026-2027.pdf",
+      "sourceFileId": "1q0pfaX1y6-1wZf4WSdSovv_vrdrA0rSS",
+      "dstFileId": "1_NUiRPOB1QPdefTDbyvM1xLUy6B8ahHO",
+      "size": 454582,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:33:45.745Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1005. thí nghiệm xác định nhiệt nóng chảy riêng/0105. thí nghiệm xác định nhiệt nóng chảy riêng-chua.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1005. THÍ NGHIỆM XÁC ĐỊNH NHIỆT NÓNG CHẢY RIÊNG/UNI 0105. Thí nghiệm xác định nhiệt nóng chảy riêng-chua.pdf",
+      "sourceFileId": "1IRS_6eUwejhc96uP5PzKnCSyI0tn5t-8",
+      "dstFileId": "1JbDz51r5A1s4cDgP1ZeOb2tiS1V2BGS3",
+      "size": 1038498,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:34:03.305Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1005. thí nghiệm xác định nhiệt nóng chảy riêng/0105. thí nghiệm xác định nhiệt nóng chảy riêng.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1005. THÍ NGHIỆM XÁC ĐỊNH NHIỆT NÓNG CHẢY RIÊNG/UNI 0105. Thí nghiệm xác định nhiệt nóng chảy riêng.pdf",
+      "sourceFileId": "1rYByidktWzHuBgfYGiN9ZnWIJKJFLit6",
+      "dstFileId": "1xiQV1EM4sqrZ8jsv_RTmibXR8RP401iB",
+      "size": 980789,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:34:13.114Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1003. các thí nghiệm về nội năng/e1003. các thí nghiệm về nội năng - chép tay.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1003. CÁC THÍ NGHIỆM VỀ NỘI NĂNG/UNI E1003. Các thí nghiệm về nội năng - chép tay.pdf",
+      "sourceFileId": "1oAQ5LjuIa3xRtjyPunb746QAl2QPrpjl",
+      "dstFileId": "15_A3R9m-J_FtJCxTaSwUX8Wv5_H_SJnH",
+      "size": 18971451,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:34:35.383Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1004. thí nghiệm xác định nhiệt dung riêng/e1004. thí nghiệm do nhiệt dung riêng của nước - chép tay.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1004. THÍ NGHIỆM XÁC ĐỊNH NHIỆT DUNG RIÊNG/UNI E1004. THÍ NGHIỆM DO NHIỆT DUNG RIÊNG CỦA NƯỚC - CHÉP TAY.pdf",
+      "sourceFileId": "1N3ElTq8E0xDnS2G5E48BOMV5MM9EF9BG",
+      "dstFileId": "1Yp_NTy1yvSFTOjUjrB2kE1UtoAChGKFu",
+      "size": 22558016,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:35:05.125Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 1]. bài giảng lý thuyết của chuyên đề 15./[tài liệu] bài giảng buổi học 15.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 1]. Bài giảng Lý thuyết của Chuyên đề 15./UNI [TÀI LIỆU] BÀI GIẢNG BUỔI HỌC 15.pdf",
+      "sourceFileId": "1a08-s8HtJv2XZmHqqKPOJeELR4h8vOJi",
+      "dstFileId": "13zcx2MgnetMyDQfEQjMqDdOBXYnCO5Tb",
+      "size": 674141,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:37:07.876Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 1]. bài giảng lý thuyết của chuyên đề 15./[viết tay] bài giảng - buổi 15 - bài giảng- kim loại.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 1]. Bài giảng Lý thuyết của Chuyên đề 15./UNI [VIẾT TAY] BÀI GIẢNG - BUỔI 15 - BÀI GIẢNG- KIM LOẠI.pdf",
+      "sourceFileId": "1bL8PqoejBlbNW8cHuGXEEujdmBlZ_ySZ",
+      "dstFileId": "1sezOzjofZyp2nzgqIYuwKH-cOIkolD3r",
+      "size": 6860293,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:37:24.643Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 3]. bài tập rèn luyện - cơ bản của chuyên đề 15./[tài liệu] buổi học 15 - btrl cơ bản.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 3]. Bài tập rèn luyện - Cơ bản của Chuyên đề 15./UNI [TÀI LIỆU] BUỔI HỌC 15 - BTRL CƠ BẢN.pdf",
+      "sourceFileId": "1Y3RBUxZamoLYTejbzkjocrSdXj_fgATg",
+      "dstFileId": "16h0j9eismdxOtuInXcScaYQQHwTLwTHf",
+      "size": 791910,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:37:35.105Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 3]. bài tập rèn luyện - cơ bản của chuyên đề 15./[viết tay] - btrl - số 1 - buổi 15.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 3]. Bài tập rèn luyện - Cơ bản của Chuyên đề 15./UNI [VIẾT TAY] - BTRL - SỐ 1 - BUỔI 15.pdf",
+      "sourceFileId": "11IkUHCi0aViZFSfdCsdLu6RnBmffo23Q",
+      "dstFileId": "1uV_D0zDIgXaKTXvDj6F8OW_9Z6u2BtkI",
+      "size": 7466387,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:37:45.727Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 4]. luyện tập tinh hoa - phần 1 - cơ bản - chuyên đề 15./[napschool.vn - bài 4] luyện tập tinh hoa - chuyên đề 15 - tinh thể kim loại. tính chất của kim loại - phần 1.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 4]. Luyện tập tinh hoa - Phần 1 - Cơ bản - Chuyên đề 15./UNI [Napschool.vn - Bài 4] LUYỆN TẬP TINH HOA - CHUYÊN ĐỀ 15 - TINH THỂ KIM LOẠI. TÍNH CHẤT CỦA KIM LOẠI - PHẦN 1.pdf",
+      "sourceFileId": "1TKaQFG70IDF6Yb9fH1y-LWQGmq0sOzZO",
+      "dstFileId": "1ObiTUXRNdmXvyYA-STR2zHwjAAPMWhw0",
+      "size": 755463,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:37:54.862Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 5]. bài tập rèn luyện - nâng cao của chuyên đề 15./[tài liệu] buổi học 15 - btrl nâng cao.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 5]. Bài tập rèn luyện - Nâng cao của Chuyên đề 15./UNI [TÀI LIỆU] BUỔI HỌC 15 - BTRL NÂNG CAO.pdf",
+      "sourceFileId": "1Snre7RN9YA-3VO9lG37cGPfOPatxQ55j",
+      "dstFileId": "1VloqlAZlPHG8EM_P_SgrHQLJuUcWQvjt",
+      "size": 1368715,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:38:02.431Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 4]. luyện tập tinh hoa - phần 1 - cơ bản - chuyên đề 15./viết tay- [bài 4]. luyện tập tinh hoa - chuyên đề 15 - phần 1 - cơ bản.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 4]. Luyện tập tinh hoa - Phần 1 - Cơ bản - Chuyên đề 15./UNI VIẾT TAY- [Bài 4]. Luyện tập tinh hoa - Chuyên đề 15 - Phần 1 - Cơ bản.pdf",
+      "sourceFileId": "1qZSCbsJ1n3bbxpvqtfLrLdX-ueFajKN6",
+      "dstFileId": "1PARk2DNPamHbuc6JhAWNlH5qlQHN24Oq",
+      "size": 10452866,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:38:13.849Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 15./file/[tài liệu] ② bài test - ghi nhớ và khắc sâu kiến thức - chuyên đề 15.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 2]. Bài TEST ghi nhớ & khắc sâu Lý thuyết của Chuyên đề 15./FILE/UNI [TÀI LIỆU] ② Bài TEST - Ghi nhớ và Khắc sâu kiến thức - Chuyên đề 15.pdf",
+      "sourceFileId": "1zIdwYxrjH9xbbwkHkg6J2aVd8ZYLdqpC",
+      "dstFileId": "1-X7FOcskPeB4xEJpdNk8vnlsGi8CYLym",
+      "size": 895336,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:38:22.832Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 15./file/đáp án.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 15/[Bài 2]. Bài TEST ghi nhớ & khắc sâu Lý thuyết của Chuyên đề 15./FILE/UNI ĐÁP ÁN.pdf",
+      "sourceFileId": "18VzDo3LiFUwp7QeZaHROCqG7OvkWBmsK",
+      "dstFileId": "1Qgv05mrAQSWfHpZYD9vPquIaziAP3AqJ",
+      "size": 833476,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:38:28.391Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/7. chương 7- kim loại nhóm ia và iia/15. tổng ôn lý thuyết cơ bản chương 7/tổng ôn lý thuyết cơ bản hóa 12-chương 7-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/7. CHƯƠNG 7- KIM LOẠI NHÓM IA VÀ IIA/15. TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 7/UNI TỔNG ÔN LÝ THUYẾT CƠ BẢN HÓA 12-CHƯƠNG 7-ĐỀ.pdf",
+      "sourceFileId": "1C_MGMkqxcF2js9adpjeYFvHy1qYjJhbM",
+      "dstFileId": "1b_J7NfsH-b7wkJnFMBvCkXNS5NhhQGs6",
+      "size": 611773,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:41:37.498Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/7. chương 7- kim loại nhóm ia và iia/15. tổng ôn lý thuyết cơ bản chương 7/tổng ôn lý thuyết cơ bản hóa 12-chương 7-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/7. CHƯƠNG 7- KIM LOẠI NHÓM IA VÀ IIA/15. TỔNG ÔN LÝ THUYẾT CƠ BẢN CHƯƠNG 7/UNI TỔNG ÔN LÝ THUYẾT CƠ BẢN HÓA 12-CHƯƠNG 7-VIẾT TAY.pdf",
+      "sourceFileId": "1PZIoCneKi2GqAufDCTfvxUSb3ZlYv8H6",
+      "dstFileId": "1_UeKjhssAFTAeZoM1xYLHeAybSi120OG",
+      "size": 8496563,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:41:49.976Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/23. đề thi thử thpt hồng bàng hải phòng 2026-2027 - ngô quyền hải phòng/[mega live] đề thi thử thpt hồng bàng và thpt ngô quyền hải phòng 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/23. ĐỀ THI THỬ THPT HỒNG BÀNG HẢI PHÒNG 2026-2027 - NGÔ QUYỀN HẢI PHÒNG/UNI [MEGA LIVE] ĐỀ THI THỬ THPT HỒNG BÀNG VÀ THPT NGÔ QUYỀN HẢI PHÒNG 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1CCnPkjGizhLA2HIDg7acG498DxToAuX5",
+      "dstFileId": "1YoGJwSM0S4EIDARMZg8ikRJyNF2KFzts",
+      "size": 821197,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:41:57.287Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/23. đề thi thử thpt hồng bàng hải phòng 2026-2027 - ngô quyền hải phòng/[mega live] đề thi thử thpt hồng bàng và thpt ngô quyền hải phòng 2026-2027-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/23. ĐỀ THI THỬ THPT HỒNG BÀNG HẢI PHÒNG 2026-2027 - NGÔ QUYỀN HẢI PHÒNG/UNI [MEGA LIVE] ĐỀ THI THỬ THPT HỒNG BÀNG VÀ THPT NGÔ QUYỀN HẢI PHÒNG 2026-2027-VIẾT TAY.pdf",
+      "sourceFileId": "1wtAqA_ZntiPCtGcJGM_4-SjQJki5rSH5",
+      "dstFileId": "1i6v5WWEOgh18GjArjBitQ_MZnPOggoZv",
+      "size": 15902330,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:42:12.106Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/5. chương 5-pin điện và điện phân/23. 100 câu hỏi chuyên biệt về pin điện-điện phân 02/100 câu hỏi chuyên biệt về pin điện-điện phân số 02-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/5. CHƯƠNG 5-PIN ĐIỆN VÀ ĐIỆN PHÂN/23. 100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN 02/UNI 100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN SỐ 02-ĐỀ.pdf",
+      "sourceFileId": "1eyH24hbXGnB-mjQ1FpnU6HkOGioEdAm1",
+      "dstFileId": "1EyCEyNywE9eMmrmQn8iv12XDXYPvHVEG",
+      "size": 592927,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:42:23.041Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/5. chương 5-pin điện và điện phân/23. 100 câu hỏi chuyên biệt về pin điện-điện phân 02/100 câu hỏi chuyên biệt về pin điện-điện phân số 02-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/5. CHƯƠNG 5-PIN ĐIỆN VÀ ĐIỆN PHÂN/23. 100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN 02/UNI 100 CÂU HỎI CHUYÊN BIỆT VỀ PIN ĐIỆN-ĐIỆN PHÂN SỐ 02-VIẾT TAY.pdf",
+      "sourceFileId": "15R0lBrg4ThH0E3OtESgm9YYEzFrnQoxR",
+      "dstFileId": "1F4XoLzk5V6Z5C77vNh7fQWlA4tJ6x5Uk",
+      "size": 16159546,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:42:48.171Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/24. đề thi thử tnthpt thpt quang trung đăk lak lần 1/đề thi thử tnthpt thpt quang trung đăk lăk lần 01 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/24. ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LAK LẦN 1/UNI ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 01 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1gBMDo9FTyrlziBZb9ZaoChFg5n4sCojj",
+      "dstFileId": "1cYAUHqnQNRmtUnrPlN8IbOtyxssAmm0P",
+      "size": 593649,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:42:59.701Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/24. đề thi thử tnthpt thpt quang trung đăk lak lần 1/đề thi thử tnthpt thpt quang trung đăk lăk lần 01 2026-2027-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/24. ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LAK LẦN 1/UNI ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 01 2026-2027-VIẾT TAY.pdf",
+      "sourceFileId": "1P1YKLo5Pg3uoPm3pCV6pzUP-jIn8bAy0",
+      "dstFileId": "1o9ybfxinEj1tUEZdtct93kurIkRWEwX0",
+      "size": 6144450,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:43:10.532Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/25. đề thi thử tnthpt thpt quang trung đăk lak lần 2/đề thi thử tnthpt thpt quang trung đăk lăk lần 02 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/25. ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LAK LẦN 2/UNI ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 02 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1Vct76O9R7Oz87_gnLUueAb0itftSb0P5",
+      "dstFileId": "1v-IuWQ78Q90CKw-cEr64-_umInY47g1g",
+      "size": 515640,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:43:18.154Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/25. đề thi thử tnthpt thpt quang trung đăk lak lần 2/đề thi thử tnthpt thpt quang trung đăk lăk lần 02 2026-2027-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/25. ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LAK LẦN 2/UNI ĐỀ THI THỬ TNTHPT THPT QUANG TRUNG ĐĂK LĂK LẦN 02 2026-2027-VIẾT TAY.pdf",
+      "sourceFileId": "14-bXbYenon3S5dceArhvu55ouL6K_iCj",
+      "dstFileId": "1nNZlGpnqIuovR7JTjarF2c6i2LvFIr2c",
+      "size": 5475090,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:43:27.252Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/33. đề hsg môn hóa-thpt lạc thuỷ b-lần 1-năm học 2026-2027/đề hsg môn hóa-thpt lạc thuỷ b-lần 1-năm học 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/33. ĐỀ HSG MÔN HÓA-THPT LẠC THUỶ B-LẦN 1-NĂM HỌC 2026-2027/UNI ĐỀ HSG MÔN HÓA-THPT LẠC THUỶ B-LẦN 1-NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1uo8DUjeyH5EsAK6Fue13ZBv74N65uiVV",
+      "dstFileId": "1Gz-XlpoU_TNPuRgXdQ7fb71Z4VqL95Zf",
+      "size": 902747,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:43:46.306Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/33. đề hsg môn hóa-thpt lạc thuỷ b-lần 1-năm học 2026-2027/đề hsg môn hóa-thpt lạc thuỷ b-lần 1-năm học 2026-2027-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/33. ĐỀ HSG MÔN HÓA-THPT LẠC THUỶ B-LẦN 1-NĂM HỌC 2026-2027/UNI ĐỀ HSG MÔN HÓA-THPT LẠC THUỶ B-LẦN 1-NĂM HỌC 2026-2027-VIẾT TAY.pdf",
+      "sourceFileId": "1k3OLDjq5haUSryJAJ84VXeIs1XsjC78p",
+      "dstFileId": "1O0AIEMnttvRSVGnot67a2qBbaACO19IW",
+      "size": 19531731,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:44:16.094Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/32. đề hsg thpt hưng hóa tỉnh phú thọ năm học 2026-2027/đề hsg trường thpt hưng hóa-phú thọ 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/32. ĐỀ HSG THPT HƯNG HÓA TỈNH PHÚ THỌ NĂM HỌC 2026-2027/UNI ĐỀ HSG TRƯỜNG THPT HƯNG HÓA-PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1ZxQdBW6tx3j-WSiVVtwJnFYfd0hqDOpK",
+      "dstFileId": "1yBwe_te1Ail0Bkv6uWUUkjWaYDnj2I9S",
+      "size": 955647,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:44:21.852Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/32. đề hsg thpt hưng hóa tỉnh phú thọ năm học 2026-2027/đề hsg trường thpt hưng hóa-phú thọ 2026-2027-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/32. ĐỀ HSG THPT HƯNG HÓA TỈNH PHÚ THỌ NĂM HỌC 2026-2027/UNI ĐỀ HSG TRƯỜNG THPT HƯNG HÓA-PHÚ THỌ 2026-2027-VIẾT TAY.pdf",
+      "sourceFileId": "1gVofGh2sbAo-NbkN4z7TVg44XXfs5NeX",
+      "dstFileId": "1jynbhCedHNVwmB6hSS8yoOfLX0wrZqhO",
+      "size": 17272134,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:47:45.911Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 01-bộ đề 7-8 điểm 2026-2027 - đề 02/bộ 15 đề 7-8 điểm-ôn tập kiến thức cơ bản số 01-15-đề 1+2 viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 7-8 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 01-BỘ ĐỀ 7-8 ĐIỂM 2026-2027 - ĐỀ 02/UNI BỘ 15 ĐỀ 7-8 ĐIỂM-ÔN TẬP KIẾN THỨC CƠ BẢN SỐ 01-15-ĐỀ 1+2 VIẾT TAY.pdf",
+      "sourceFileId": "1WgBVe29Gv43qnLUUqOkpA_3CWYJVtuiG",
+      "dstFileId": "1g6U3ry56eIovq93-OTkMrYjnSad3kkzA",
+      "size": 9894776,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:48:22.994Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 01-bộ đề 7-8 điểm 2026-2027 - đề 02/bộ 15 đề 7-8 điểm-ôn tập kiến thức cơ bản số 01-15-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 7-8 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 01-BỘ ĐỀ 7-8 ĐIỂM 2026-2027 - ĐỀ 02/UNI BỘ 15 ĐỀ 7-8 ĐIỂM-ÔN TẬP KIẾN THỨC CƠ BẢN SỐ 01-15-ĐỀ.pdf",
+      "sourceFileId": "1U1O1nBaymHtkX8A4tMaCdTzIm5XmzR2w",
+      "dstFileId": "13tBRI27YE4iXalI7mFXYlDnBOt95tUZh",
+      "size": 5549844,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:48:37.440Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/37. đề hsg môn hóa cụm trường thpt phú thọ lần 1 năm học 2026-2027/đề hsg cụm trường phú thọ lần 1 năm học 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/37. ĐỀ HSG MÔN HÓA CỤM TRƯỜNG THPT PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027/UNI ĐỀ HSG CỤM TRƯỜNG PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "10eKbjrQW0pk1QYqr2ON10eVbZ7MtOn3_",
+      "dstFileId": "1sm68EBftRS9K4rKqlJyS_8urAnVexRR9",
+      "size": 875309,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:48:44.904Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/37. đề hsg môn hóa cụm trường thpt phú thọ lần 1 năm học 2026-2027/đề hsg cụm trường phú thọ lần 1 năm học 2026-2027-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/37. ĐỀ HSG MÔN HÓA CỤM TRƯỜNG THPT PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027/UNI ĐỀ HSG CỤM TRƯỜNG PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027-VIẾT TAY.pdf",
+      "sourceFileId": "1g-RKEn25JW5rw3JA3mDv7xd-98aOhNF8",
+      "dstFileId": "1ZloXHZipWll8bFvBe61OKM18vo7elHYm",
+      "size": 22746309,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:49:13.474Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/35. đề hsg môn hóa cụm 4 trường thpt sở hải phòng/đề hsg môn hóa cụm 4 trường thpt sở hải phòng-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/35. ĐỀ HSG MÔN HÓA CỤM 4 TRƯỜNG THPT SỞ HẢI PHÒNG/UNI ĐỀ HSG MÔN HÓA CỤM 4 TRƯỜNG THPT SỞ HẢI PHÒNG-ĐỀ.pdf",
+      "sourceFileId": "1y8InUwxJ5bL6L_jny3ai3qqhs2ebiZKG",
+      "dstFileId": "1jwFPCTYbIEEVlZvoW_ahR0u72T6CNgyO",
+      "size": 621995,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:49:30.300Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/35. đề hsg môn hóa cụm 4 trường thpt sở hải phòng/đề hsg môn hóa cụm 4 trường thpt sở hải phòng-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/35. ĐỀ HSG MÔN HÓA CỤM 4 TRƯỜNG THPT SỞ HẢI PHÒNG/UNI ĐỀ HSG MÔN HÓA CỤM 4 TRƯỜNG THPT SỞ HẢI PHÒNG-VIẾT TAY.pdf",
+      "sourceFileId": "1OAMBgUn09JLrYgzB8WkEQxn8ZtWoNDY3",
+      "dstFileId": "18mPLGMOLLqOWVDj1WttAmHWXpILifjbL",
+      "size": 15871697,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:49:54.753Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/34. đề hsg môn hóa khối thi đua số 1-tỉnh phú thọ 2026-2027/đề hsg môn hóa khối thi đua số 1-tỉnh phú thọ 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/34. ĐỀ HSG MÔN HÓA KHỐI THI ĐUA SỐ 1-TỈNH PHÚ THỌ 2026-2027/UNI ĐỀ HSG MÔN HÓA KHỐI THI ĐUA SỐ 1-TỈNH PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1PefOeOntIhJQ07bkM1Vr7LBINvKX4dHF",
+      "dstFileId": "1136lY29LxdTHP4WgaL0XWBQQ7XOtb9H4",
+      "size": 1427762,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:50:02.807Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/34. đề hsg môn hóa khối thi đua số 1-tỉnh phú thọ 2026-2027/đề hsg môn hóa khối thi đua số 1-tỉnh phú thọ 2026-2027-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/34. ĐỀ HSG MÔN HÓA KHỐI THI ĐUA SỐ 1-TỈNH PHÚ THỌ 2026-2027/UNI ĐỀ HSG MÔN HÓA KHỐI THI ĐUA SỐ 1-TỈNH PHÚ THỌ 2026-2027-VIẾT TAY.pdf",
+      "sourceFileId": "1mT5jplr9H8IbOIlkqy00wqk97vTfKNcI",
+      "dstFileId": "1L8ydgkI_4breCXlg6b3FL8qtkmC3NCZv",
+      "size": 25247625,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:50:34.389Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/38. đề hsg lớp 12 môn hóa sở quảng trị 2026-2027/đề hsg môn hóa lớp 12 tỉnh quảng trị 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/38. ĐỀ HSG LỚP 12 MÔN HÓA SỞ QUẢNG TRỊ 2026-2027/UNI ĐỀ HSG MÔN HÓA LỚP 12 TỈNH QUẢNG TRỊ 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1QjNYXxbV64x1gra4DH_qJfTMJtjSpyXd",
+      "dstFileId": "1hLXYXQvp8d2UCDyf9VpdsZPNydcC8AkQ",
+      "size": 516273,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:50:40.860Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/38. đề hsg lớp 12 môn hóa sở quảng trị 2026-2027/đề hsg môn hóa lớp 12 tỉnh quảng trị 2026-2027-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/38. ĐỀ HSG LỚP 12 MÔN HÓA SỞ QUẢNG TRỊ 2026-2027/UNI ĐỀ HSG MÔN HÓA LỚP 12 TỈNH QUẢNG TRỊ 2026-2027-VIẾT TAY.pdf",
+      "sourceFileId": "1JCmspFso3GaRCSi847UGDZhSTxopTMg6",
+      "dstFileId": "1jYlGlUayXbZRcq6G6oKthUxTlye5HfgW",
+      "size": 7150188,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:50:49.729Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/39. đề hsg lớp 12 môn hóa sở quảng ninh 2026-2027/đề hsg môn hóa sở quảng ninh 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/39. ĐỀ HSG LỚP 12 MÔN HÓA SỞ QUẢNG NINH 2026-2027/UNI ĐỀ HSG MÔN HÓA SỞ QUẢNG NINH 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1JWU35FmDdFknT2zbUwXms-3hSN_TRRLU",
+      "dstFileId": "1JekmdXGdFLaFG1_INPS68MNa6IR2Y-Z-",
+      "size": 808391,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:51:02.756Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/39. đề hsg lớp 12 môn hóa sở quảng ninh 2026-2027/đề hsg môn hóa sở quảng ninh 2026-2027-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/39. ĐỀ HSG LỚP 12 MÔN HÓA SỞ QUẢNG NINH 2026-2027/UNI ĐỀ HSG MÔN HÓA SỞ QUẢNG NINH 2026-2027-VIẾT TAY.pdf",
+      "sourceFileId": "1SMaxJrj38SFAZFdYro8z90mowOA7ekIw",
+      "dstFileId": "1je8gB-6c91eua--TVJkeCk7yXcHTTU-_",
+      "size": 12030178,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:51:23.504Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/36. đề hsg môn hóa thpt vĩnh bảo-hải phòng 2026-2027/đề hsg môn hóa thpt vĩnh bảo-hải phòng 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/36. ĐỀ HSG MÔN HÓA THPT VĨNH BẢO-HẢI PHÒNG 2026-2027/UNI ĐỀ HSG MÔN HÓA THPT VĨNH BẢO-HẢI PHÒNG 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1O7A9uc1v8nfJnIdmSlR0O5j6esYAqFV-",
+      "dstFileId": "1mRe9NAHrd0KoHTTQCIpej89owZ7RGcYT",
+      "size": 928509,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:51:29.441Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/36. đề hsg môn hóa thpt vĩnh bảo-hải phòng 2026-2027/đề hsg môn hóa thpt vĩnh bảo-hải phòng 2026-2027-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/36. ĐỀ HSG MÔN HÓA THPT VĨNH BẢO-HẢI PHÒNG 2026-2027/UNI ĐỀ HSG MÔN HÓA THPT VĨNH BẢO-HẢI PHÒNG 2026-2027-VIẾT TAY.pdf",
+      "sourceFileId": "1baXdn0toIGVUHxFMMzoxd6ZUboFhbQgZ",
+      "dstFileId": "1NKLGYN7XoWab_0ZyOkREoMk0cLE-a-CF",
+      "size": 15997712,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:54:13.012Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/8. bộ đề ôn thi học kỳ 1-hóa 12/đề 6,7-bộ đề ôn thi học kỳ 1 năm học 2026-2027/đề số 06-07-tuyển tập 18 đề thi học kỳ 1 năm học 2025-2026-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/8. BỘ ĐỀ ÔN THI HỌC KỲ 1-HÓA 12/ĐỀ 6,7-BỘ ĐỀ ÔN THI HỌC KỲ 1 NĂM HỌC 2026-2027/UNI ĐỀ SỐ 06-07-TUYỂN TẬP 18 ĐỀ THI HỌC KỲ 1 NĂM HỌC 2025-2026-ĐỀ.pdf",
+      "sourceFileId": "1KrX_J1h3y8B9p84-adJHyPvLrrGOxJKs",
+      "dstFileId": "1NSMxUhfnM6YH0dHDw1CXdFR569zgi32a",
+      "size": 595352,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:54:24.098Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/8. bộ đề ôn thi học kỳ 1-hóa 12/đề 6,7-bộ đề ôn thi học kỳ 1 năm học 2026-2027/đề số 06-07-tuyển tập 18 đề thi học kỳ 1 năm học 2025-2026-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/8. BỘ ĐỀ ÔN THI HỌC KỲ 1-HÓA 12/ĐỀ 6,7-BỘ ĐỀ ÔN THI HỌC KỲ 1 NĂM HỌC 2026-2027/UNI ĐỀ SỐ 06-07-TUYỂN TẬP 18 ĐỀ THI HỌC KỲ 1 NĂM HỌC 2025-2026-VIẾT TAY.pdf",
+      "sourceFileId": "1sV8FHbKmh4hhe_NbWYOy80HtmfaTVhxy",
+      "dstFileId": "18v85pC-yjiMQdcSty7_91-MWQYrfGJEv",
+      "size": 9448202,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:54:35.272Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề tinh hoa 2026-2027 (30 đề)/đề 02-bộ đề tinh hoa 2026-2027/đề tinh hoa-phạm văn trọng 2026-2027 số 02-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ TINH HOA 2026-2027 (30 ĐỀ)/ĐỀ 02-BỘ ĐỀ TINH HOA 2026-2027/UNI ĐỀ TINH HOA-PHẠM VĂN TRỌNG 2026-2027 SỐ 02-ĐỀ.pdf",
+      "sourceFileId": "1ExD9PKnbBtA9A3tXP5bSme7OJb1OJAtm",
+      "dstFileId": "1zdO94NK7BIdpcybcoQgYWgQ03ARSgiFq",
+      "size": 566589,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:54:47.575Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề tinh hoa 2026-2027 (30 đề)/đề 02-bộ đề tinh hoa 2026-2027/đề tinh hoa-phạm văn trọng 2026-2027 số 02-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ TINH HOA 2026-2027 (30 ĐỀ)/ĐỀ 02-BỘ ĐỀ TINH HOA 2026-2027/UNI ĐỀ TINH HOA-PHẠM VĂN TRỌNG 2026-2027 SỐ 02-VIẾT TAY.pdf",
+      "sourceFileId": "1-tRlMPpc-cbLOocqMIzdR0jl1LGsuAKw",
+      "dstFileId": "1VrNEWcFTMMMz1ffeDesGq83E1Cgecrn8",
+      "size": 9290871,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:55:08.448Z"
+    },
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/0. sách tài liệu khoá học luyện thi doàn diện địa lý tổng ôn chuyên sâu/thư gửi chào mừng học sinh team địa lý thầy tài.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/0. SÁCH TÀI LIỆU KHOÁ HỌC LUYỆN THI DOÀN DIỆN ĐỊA LÝ TỔNG ÔN CHUYÊN SÂU/UNI THƯ GỬI CHÀO MỪNG HỌC SINH TEAM ĐỊA LÝ THẦY TÀI.pdf",
+      "sourceFileId": "1R8l9gKbuohDQ8ICfVubvlK2YRCy6XNMp",
+      "dstFileId": "1fbT4aWoehm-VgyO4HUmW3SceHpToLGOS",
+      "size": 789783,
+      "isUni": true,
+      "syncedAt": "2026-12-04T23:57:07.162Z"
     }
   },
   "dstFolderCache": {
@@ -463908,7 +465260,53 @@
     "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/z.2 ôn tập học kì 1/bộ tài liệu ôn tập cuối học kì 1 - vật lí 12": "1Ppp-lvj4cvBduDhiHIxcl3-Jr7uV0jm5",
     "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/8. tiến hóa": "114Ebn8JFoIMt3YfOyYXlK-e96TRpSECe",
     "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/megalive mẹo xử lí nhanh kiến thức về địa lí ngành kinh tế và vùng kinh tế": "1zlF2Eh4d_IHeU33W8kAoeJLhjo6i9ZYe",
-    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số": "1Avd1E1gf0WmMZaj6ahCly9fEDM51_IxM"
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/phần i. toán học - xử lý số liệu/1.4 toán đại lớp 12_học zoom/b34.hsa.2k9. toán đại (thầy thắng) - mũ & logarit chứa tham số": "1Avd1E1gf0WmMZaj6ahCly9fEDM51_IxM",
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$9 - ứng dụng tích phân tính diện tích trong bài toán quỹ tích điểm": "1sOz3k7ewNCOVvX57S1GUJVh-7c6TGlB-",
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns1 - 9 chuyên đề trọng tâm kì thi tn thpt/ns1a.2 - toán thực tế tối ưu hàm số": "1i0A21iAWZKo2-og78b8LIvhakG6HEWd8",
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4a - bổ trợ luyện đề kscl môn toán": "1bR124yiG00a2Tz2orr5ROlgJRS_IBdgy",
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4a - bổ trợ luyện đề kscl môn toán/ns4a.6 - đề thi thử tn thpt lê thánh tông hcm": "1MTp_vcr70FAd1nqnIHCSZtzaTx_Oc77R",
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/23. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 1": "1niEOgA8og6sAAMZrLXOkhU1BjiZqnZlq",
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/24. theme 17. ứng dụng thực tế của phương trình mặt phẳng trong không gian - buổi 2": "1nIuq7fpdC_MVwCd20T0G1DkuQQZ1AEw8",
+    "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#3. bài 3 - định nghĩa tích phân cơ bản": "14DNuNVRt3_rrB4CXSXAgM9S_5bBBNKxs",
+    "toán/toán tổ toán mapstudy 2k9/1. live i chuyên đề cơ bản/5.1 - vip2 - học lại chuyên đề 4: nguyên hàm tích phân/#4. bài 4: ứng dụng tích phân tính diện tích hình phẳng": "1HKHh9MaQY6hsSSsld11G0lidHTL9ExE7",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.2": "1JPX6eRabGf5mGzGoHRGwuX2GBzbzgVcS",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt3.5": "1U60hiyuLgAgM8WP2umo7S68aa4SeKkQK",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.4": "1qWnzkdgWYxeD13I2G9eg-uAh4jGzD4Vo",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt3.1": "1dECsYVr447aJ-PkDcsGzjtMSewi95df4",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.3": "1GKsBK1WdYz4rU6bDotZXrHJz6d7_R5IU",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/iptest kiểm tra định kì/đề kiểm tra định kì hằng tuần iptest 21": "1qGGbbWLgH6Q4KI4xOt5oJXW9qZh_aBdg",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 3.3/bt": "1iO62HsgmHmKbCFt5PJxdaECfKvGpVkpb",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/1. khoá ip01 chuyên đề toàn diện 12/chương 4 - vật lí hạt nhân/ôn tập cuối chương": "1hseANFqHI08XccRVyOg3DwGL67vN7Ps2",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/ôn thi giữa kỳ/tổng hợp đề trường sở/đề kscl lần 1 - sở hà tĩnh": "1tHppRqF3VZFjFHeS9XAid1Q72ruy1fVI",
+    "vật lý/lý thầy đỗ ngọc hà 2k9/1. zoom-h chuyên đề trang bị kiến thức/38": "18y8mfdKGrGEtqgsNxMuKO6j1qG3JFk13",
+    "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1005. thí nghiệm xác định nhiệt nóng chảy riêng": "1ZHA7g1Mi8ijWt4Ko20ERxD8s1Z60HeZB",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15": "1yRWYsAH914Ksf1uv4sDwFaxIapQPAgvR",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 1]. bài giảng lý thuyết của chuyên đề 15.": "1gY7O5Vgr_HlxlcBEGJ5dgnAWxvHNaGsS",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 3]. bài tập rèn luyện - cơ bản của chuyên đề 15.": "1iwX-ASD8TTIi1ucgynkBz5qUUab256Av",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 4]. luyện tập tinh hoa - phần 1 - cơ bản - chuyên đề 15.": "1ln2bRS7VyfqfxavqqVryS2HRp8Y0AaEk",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 5]. bài tập rèn luyện - nâng cao của chuyên đề 15.": "14XFlmwFUcGUzOTJZ2fP-VdzSim6tZihA",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 15.": "153PXCrOOuNtoR7_-iQL03hayJAQzYePT",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 15./file": "19tAdaL-rTutW5KkS1gJk-ZXy7V1b0dka",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 15/[bài 5]. bài tập rèn luyện - nâng cao của chuyên đề 15./video": "12uDaPeRuL2IYZb53__lGM-vDk_QHAepA",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 14 điện phân/[bài 6]. luyện tập tinh hoa - phần 2 - nâng cao - chuyên đề 14./video": "1_7brO_wpgCA_j5nP9UQHyW17jooCBKhI",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/7. chương 7- kim loại nhóm ia và iia/15. tổng ôn lý thuyết cơ bản chương 7": "1NqlEwqEt9Df_w2aKsXUPP7uWsoOvoYiG",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/23. đề thi thử thpt hồng bàng hải phòng 2026-2027 - ngô quyền hải phòng": "1IcRbsyh-QmimxuDvMbblyK1NFGxIXL6M",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/5. chương 5-pin điện và điện phân/23. 100 câu hỏi chuyên biệt về pin điện-điện phân 02": "1bofsgriRG73NT9R6O7ww0AuGydn4v_A1",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/24. đề thi thử tnthpt thpt quang trung đăk lak lần 1": "18H0Za4KT5HoYVE8k0OI3NKdzIZIeDA-2",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/25. đề thi thử tnthpt thpt quang trung đăk lak lần 2": "1vQ41lOk7YcVjWvgOvfe8iozrIAQ31asX",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/32. đề hsg thpt hưng hóa tỉnh phú thọ năm học 2026-2027": "1qoYwAqwvrLE5_INkM8nxuwl0TF5_1CMX",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/33. đề hsg môn hóa-thpt lạc thuỷ b-lần 1-năm học 2026-2027": "1wS_lE9L--rwRnTRnTEHLipLz_yXZ_Cmw",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/34. đề hsg môn hóa khối thi đua số 1-tỉnh phú thọ 2026-2027": "14FsDrazzBMmHpT0MFNMaOTuKNgO3KB9t",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/35. đề hsg môn hóa cụm 4 trường thpt sở hải phòng": "1VqkS37XKlq-bxS48sRy7SkvKVGk7CbW0",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/36. đề hsg môn hóa thpt vĩnh bảo-hải phòng 2026-2027": "1vRqY8WDrrHFg1bQP5DMYLQXuqAJ887Kh",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/37. đề hsg môn hóa cụm trường thpt phú thọ lần 1 năm học 2026-2027": "1MScxrtYrFvyo-2hzMs2TAGLhCJS0YG82",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)": "1Rpno4oB6oR-7KML0zYnf_ttGs3mLWDjL",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 01-bộ đề 7-8 điểm 2026-2027 - đề 02": "1i5aCFt2vDBwe6-KbFBPRXfzBQMZP-Uox",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/38. đề hsg lớp 12 môn hóa sở quảng trị 2026-2027": "158ERkBjldvb5LrGe6xp6_l1gjhZlKKIV",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/39. đề hsg lớp 12 môn hóa sở quảng ninh 2026-2027": "12zKRQGHIo_PhDXSEIyPanB0aOknCXwfl",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/8. bộ đề ôn thi học kỳ 1-hóa 12/đề 6,7-bộ đề ôn thi học kỳ 1 năm học 2026-2027": "1BgjBU2mjzDwKTxvjC_c004WcAa11gQ6C",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề tinh hoa 2026-2027 (30 đề)/đề 02-bộ đề tinh hoa 2026-2027": "1Avug8ljVrksQMqO9v4_B40NZ-D4Lc7T3",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/0. sách tài liệu khoá học luyện thi doàn diện địa lý tổng ôn chuyên sâu": "1-bpJRjFzjHcctsIwvz39niz5Ht3bTkG3"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
