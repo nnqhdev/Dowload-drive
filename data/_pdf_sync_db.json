@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-05T23:18:55.831Z",
+  "updatedAt": "2026-12-06T23:56:06.673Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -176972,6 +176972,897 @@
       "dstFileId": "1O-Ib8wOm43HuryFhcXCJnhfjEWLSvct1",
       "isUni": true,
       "syncedAt": "2026-12-05T23:11:02.201Z"
+    },
+    "1jIG7QZ4FfJPU1rxdu4UShLSoPvgJwOtm": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS01/BVT_LIVE_TDMZS202701_SƯU TẦM TOÁN THÁNG 11A 2.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs01/bvt_live_tdmzs202701_sưu tầm toán tháng 11a 2.pdf",
+      "title": "UNI BVT_LIVE_TDMZS202701_SƯU TẦM TOÁN THÁNG 11A 2.pdf",
+      "size": 16309561,
+      "dstFileId": "1szgi3T5rEmziwkHIBkAoZDfS_5KDwORV",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:02:46.385Z"
+    },
+    "1asP7hr3zyH7uQabnyvjRvo4mAzyJeP41": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS05/BVT_LIVE_TDMZS202705_SƯU TẦM TOÁN THÁNG 11E.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs05/bvt_live_tdmzs202705_sưu tầm toán tháng 11e.pdf",
+      "title": "UNI BVT_LIVE_TDMZS202705_SƯU TẦM TOÁN THÁNG 11E.pdf",
+      "size": 12374510,
+      "dstFileId": "14YzePSwsCGY5uivwmz3V9e--hWUEvrWu",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:03:05.399Z"
+    },
+    "1raJiZBonhpslImDe3JDuBIjA0y7vKcCn": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS07/BVT_LIVE_TDMZS202707_SƯU TẦM TOÁN THÁNG 11G.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs07/bvt_live_tdmzs202707_sưu tầm toán tháng 11g.pdf",
+      "title": "UNI BVT_LIVE_TDMZS202707_SƯU TẦM TOÁN THÁNG 11G.pdf",
+      "size": 12573912,
+      "dstFileId": "1kFw9fa9xPa5jjAYmjYyLvhpvAlUOTub4",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:03:25.387Z"
+    },
+    "1t-YGZzcyKyYtsZIefRyKRin45giXrxmj": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS03/BVT_LVH_TDMZS03 - ĐỀ CHỌN LỌC THÁNG 11C - VIẾT TAY.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs03/bvt_lvh_tdmzs03 - đề chọn lọc tháng 11c - viết tay.pdf",
+      "title": "UNI BVT_LVH_TDMZS03 - ĐỀ CHỌN LỌC THÁNG 11C - VIẾT TAY.pdf",
+      "size": 40837046,
+      "dstFileId": "1DCzKGOggG_gTRlp9de8TwbF3nfs6Mghn",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:03:56.122Z"
+    },
+    "1lxaf029eN19luYBEcMzKz5GPz0sCRuA8": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS02/BVT_VVT_TDMZS02.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs02/bvt_vvt_tdmzs02.pdf",
+      "title": "UNI BVT_VVT_TDMZS02.pdf",
+      "size": 37395080,
+      "dstFileId": "1T5nTHHeqDiRQKgRijyXxYhz533XH1iVO",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:04:24.542Z"
+    },
+    "15dX4WoT1yAlPtCIgKugwH8I1PU054xhM": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS04/BVT_VVT_TDMZS04.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs04/bvt_vvt_tdmzs04.pdf",
+      "title": "UNI BVT_VVT_TDMZS04.pdf",
+      "size": 40872303,
+      "dstFileId": "1O_DnWQdo4XT6ljKGt_OrlEoz_bWwrZSX",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:04:49.633Z"
+    },
+    "1nZAVuToHVUP9TiTItI-MHgdhvNtZH0lD": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS06/BVT_VVT_TDMZS06.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs06/bvt_vvt_tdmzs06.pdf",
+      "title": "UNI BVT_VVT_TDMZS06.pdf",
+      "size": 31213684,
+      "dstFileId": "1-eZ7YJbvVEjFmtEPMM30S5zPX5vnlLT2",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:05:13.562Z"
+    },
+    "1ZyxbwXVRhS3hAHmJv80_HNHxooATDMcS": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS01/ĐỀ TDMZS01_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11B.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs01/đề tdmzs01_đề sưu tầm chọn lọc tháng 11b.pdf",
+      "title": "UNI ĐỀ TDMZS01_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11B.pdf",
+      "size": 4537523,
+      "dstFileId": "1vmNLur00nYotp0A8q43EtrggKpVq0uys",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:10:32.456Z"
+    },
+    "1NrvINSJHbTNbrGpbQIegQq-J26XVsmmT": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS02/ĐỀ TDMZS02_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11B.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs02/đề tdmzs02_đề sưu tầm chọn lọc tháng 11b.pdf",
+      "title": "UNI ĐỀ TDMZS02_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11B.pdf",
+      "size": 5596289,
+      "dstFileId": "1W1INO9KM3QfxA2j-3l9ttEwfd2iAGqjP",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:10:44.005Z"
+    },
+    "1XCLN3sNFR1sE50lUUxU9_9hCpJ7YcIca": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS03/ĐỀ TDMZS03_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11C.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs03/đề tdmzs03_đề sưu tầm chọn lọc tháng 11c.pdf",
+      "title": "UNI ĐỀ TDMZS03_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11C.pdf",
+      "size": 3203700,
+      "dstFileId": "1S1iQ_zNiFt9msFgruSm4orGu1QWM0uOB",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:10:53.125Z"
+    },
+    "1dxDoBmN_BMBCIkBLwcEARTNvZgUqi40n": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS04/ĐỀ TDMZS04_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11D.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs04/đề tdmzs04_đề sưu tầm chọn lọc tháng 11d.pdf",
+      "title": "UNI ĐỀ TDMZS04_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11D.pdf",
+      "size": 4618496,
+      "dstFileId": "1q-OBOnFmIbyHkO-87Ftk9kkm7wkgv57y",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:03.847Z"
+    },
+    "1MPLTq4OqFmwrENVYkuftIx2fUIZZXDiO": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS05/ĐỀ TDMZS05_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11E.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs05/đề tdmzs05_đề sưu tầm chọn lọc tháng 11e.pdf",
+      "title": "UNI ĐỀ TDMZS05_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11E.pdf",
+      "size": 3797771,
+      "dstFileId": "105qBjTdXNvFw5KgXowLxIdMrDQZ-g-JC",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:13.579Z"
+    },
+    "1gvUS1QlhGnHPzMmZJkausREqHH4C4QRf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS06/ĐỀ TDMZS06_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11F.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs06/đề tdmzs06_đề sưu tầm chọn lọc tháng 11f.pdf",
+      "title": "UNI ĐỀ TDMZS06_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11F.pdf",
+      "size": 3457461,
+      "dstFileId": "1ubcOuv1bJwUjRtAJSdUp67ShrjBX7_SG",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:23.842Z"
+    },
+    "1g-RqPIFOWjZ7sbfUWX6Jmmb5Vo-o9UCJ": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS07/ĐỀ TDMZS07_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11G.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs07/đề tdmzs07_đề sưu tầm chọn lọc tháng 11g.pdf",
+      "title": "UNI ĐỀ TDMZS07_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11G.pdf",
+      "size": 3768796,
+      "dstFileId": "1Xl0qGfMYz5c2hy27QIMbKON_4NFRcLR0",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:34.179Z"
+    },
+    "1jO4krAQZjRw3C77UJeMh8RzpT5oo9v7B": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS01/KEY ĐỀ TDMZS01_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs01/key đề tdmzs01_đề sưu tầm chọn lọc tháng 11a.pdf",
+      "title": "UNI KEY ĐỀ TDMZS01_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11A.pdf",
+      "size": 419622,
+      "dstFileId": "1RkY8AWHjBgpL1SNcYS67Dxtnek23FZ3H",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:38.897Z"
+    },
+    "18nehlkD2aGqvRWD9_Q-KGsdAS7Myp9D6": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS02/KEY ĐỀ TDMZS02_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11B.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs02/key đề tdmzs02_đề sưu tầm chọn lọc tháng 11b.pdf",
+      "title": "UNI KEY ĐỀ TDMZS02_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11B.pdf",
+      "size": 422251,
+      "dstFileId": "1BNuMcT-NIrx7x_4Q9NG2nWczeEA6Mnyi",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:43.546Z"
+    },
+    "1ku1vY953izNssSNfa84xv17pUdXmQ6KN": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS03/KEY ĐỀ TDMZS03_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11C.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs03/key đề tdmzs03_đề sưu tầm chọn lọc tháng 11c.pdf",
+      "title": "UNI KEY ĐỀ TDMZS03_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11C.pdf",
+      "size": 414092,
+      "dstFileId": "1tPr2iRZm_AbiFYc66sjsMBjrgePsVOmD",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:48.197Z"
+    },
+    "1Nd6l336mdBhZ80leX-TBFyt5_FHc1xF4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS04/KEY ĐỀ TDMZS04_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11D.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs04/key đề tdmzs04_đề sưu tầm chọn lọc tháng 11d.pdf",
+      "title": "UNI KEY ĐỀ TDMZS04_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11D.pdf",
+      "size": 420730,
+      "dstFileId": "13GljDOSc2a4YTYi9FVLu7Rym27ymneuT",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:52.996Z"
+    },
+    "1-bqj0gj188_SKIEgcQGTq8NWdE0GQeMV": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS06/KEY ĐỀ TDMZS06_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11F.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs06/key đề tdmzs06_đề sưu tầm chọn lọc tháng 11f.pdf",
+      "title": "UNI KEY ĐỀ TDMZS06_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11F.pdf",
+      "size": 423013,
+      "dstFileId": "1cGeCdFcBfVdWlJPwNdUFvUiNn7AN3adm",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:57.900Z"
+    },
+    "19cPDM6gRUG2jIlEUT8jqptzAtAXa7BPI": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS07/KEY ĐỀ TDMZS07_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11G.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs07/key đề tdmzs07_đề sưu tầm chọn lọc tháng 11g.pdf",
+      "title": "UNI KEY ĐỀ TDMZS07_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11G.pdf",
+      "size": 421145,
+      "dstFileId": "18QAkrBnwBN4SdNwL5i1J7hsPc3KORfCV",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:12:02.483Z"
+    },
+    "1IaVGSHFxnUtxOeT2O12VkGsmPSjCk-7d": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS05/KEY TDMZS05_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11E.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs05/key tdmzs05_đề sưu tầm chọn lọc tháng 11e.pdf",
+      "title": "UNI KEY TDMZS05_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11E.pdf",
+      "size": 420073,
+      "dstFileId": "1b4HWQbYRU-mMfq7JNNf0mShOl4nzxUFQ",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:12:06.951Z"
+    },
+    "17xp4HuG4NU8RXV3RZsL-vTnIdunlz5Jx": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS08/BVT_LVH_ĐỀ TDMZS08 - ĐỀ CHỌN LỌC THÁNG 12A - VIẾT TAY.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs08/bvt_lvh_đề tdmzs08 - đề chọn lọc tháng 12a - viết tay.pdf",
+      "title": "UNI BVT_LVH_ĐỀ TDMZS08 - ĐỀ CHỌN LỌC THÁNG 12A - VIẾT TAY.pdf",
+      "size": 33229509,
+      "dstFileId": "1WYUUxS-PQ09uKbZdn3VClIEYozH_EgMT",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:12:40.333Z"
+    },
+    "1O8atI86hdLHzgspKGa3DWmXz80Gh5AvY": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS09/BVT_NM_VIẾT TAY TDMZ SƯU TẦM THÁNG 12.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs09/bvt_nm_viết tay tdmz sưu tầm tháng 12.pdf",
+      "title": "UNI BVT_NM_VIẾT TAY TDMZ SƯU TẦM THÁNG 12.pdf",
+      "size": 49208810,
+      "dstFileId": "1yEcnXLG4I4MVEYWB8G-b314m5_b8_xh0",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:13:17.174Z"
+    },
+    "1MgAuHnSy_DBjZsiEojaUVuJDS-sbfQdB": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS08/ĐỀ TDMZS08_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs08/đề tdmzs08_đề sưu tầm chọn lọc tháng 12a.pdf",
+      "title": "UNI ĐỀ TDMZS08_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12A.pdf",
+      "size": 2972263,
+      "dstFileId": "1EvaFMRTDCGP2VGrb8tJb4kaJsovhXzsZ",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:13:26.315Z"
+    },
+    "1DkGg74WrRNijnjJ6dN9DQbwV4OBtTqoD": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS09/ĐỀ TDMZS09_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12B.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs09/đề tdmzs09_đề sưu tầm chọn lọc tháng 12b.pdf",
+      "title": "UNI ĐỀ TDMZS09_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12B.pdf",
+      "size": 6055567,
+      "dstFileId": "1ODxTvmqMnDZKNBX4MwOdTsflK3cqeta2",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:13:36.963Z"
+    },
+    "1qdH2JlTGRlfwfwNWzvkZwJs8g8TKqYyz": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS08/KEY ĐỀ TDMZS08_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs08/key đề tdmzs08_đề sưu tầm chọn lọc tháng 12a.pdf",
+      "title": "UNI KEY ĐỀ TDMZS08_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12A.pdf",
+      "size": 417547,
+      "dstFileId": "1NVeE-Nat1DRqLLJcStsaKkBFIVJLUPlS",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:13:42.082Z"
+    },
+    "1Kr-T8ueEtvBY43Np-SZB3ChHIfw8rfi5": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS09/KEY ĐỀ TDMZS09_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12B.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs09/key đề tdmzs09_đề sưu tầm chọn lọc tháng 12b.pdf",
+      "title": "UNI KEY ĐỀ TDMZS09_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12B.pdf",
+      "size": 422161,
+      "dstFileId": "1CHBTiB_pVZh3G3HOAxU3qcKCFqAXtP-X",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:13:46.998Z"
+    },
+    "1HRKNFIMWpggHBNb4FcE0QW2rYRWuRymZ": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV26_NL bao hàm loại trừ 03/BVT_TDMYV26_FGC_NGUYÊN LÝ BAO HÀM LOẠI TRỪ 03_PIE03_2027A 2.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv26_nl bao hàm loại trừ 03/bvt_tdmyv26_fgc_nguyên lý bao hàm loại trừ 03_pie03_2027a 2.pdf",
+      "title": "UNI BVT_TDMYV26_FGC_NGUYÊN LÝ BAO HÀM LOẠI TRỪ 03_PIE03_2027A 2.pdf",
+      "size": 7218757,
+      "dstFileId": "1CItFBPzNBT3iH6Tb7cyaHz7rngyiVT-1",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:14:32.485Z"
+    },
+    "1MJZdDXZoTUUjXpMPRXvtG8cla1m038up": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV26_NL bao hàm loại trừ 03/ĐỀ TDMYV26_ĐTL_NL BAO HÀM LOẠI TRỪ SỐ 03_2027A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv26_nl bao hàm loại trừ 03/đề tdmyv26_đtl_nl bao hàm loại trừ số 03_2027a.pdf",
+      "title": "UNI ĐỀ TDMYV26_ĐTL_NL BAO HÀM LOẠI TRỪ SỐ 03_2027A.pdf",
+      "size": 558301,
+      "dstFileId": "1egMK54SFJ4JlCDU1J3Kz8f85aOYA5w2r",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:15:41.255Z"
+    },
+    "1vOD6t5XxonCHSsagV5mIJ3K3-uB_Ycjy": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV26_NL bao hàm loại trừ 03/TDMYV26_FGC_NGUYÊN LÝ BAO HÀM LOẠI TRỪ 03_PIE03_2027A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv26_nl bao hàm loại trừ 03/tdmyv26_fgc_nguyên lý bao hàm loại trừ 03_pie03_2027a.pdf",
+      "title": "UNI TDMYV26_FGC_NGUYÊN LÝ BAO HÀM LOẠI TRỪ 03_PIE03_2027A.pdf",
+      "size": 4668735,
+      "dstFileId": "1k7GcQ0jWpHCPalED_AMXoggkmibAymM5",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:15:50.799Z"
+    },
+    "187EcIyxpkq-OKiPlUKfV_v72dzrqgFCn": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Bài tập làm thêm tuân 3/[ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 01.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_bài tập làm thêm tuân 3/[đgnl]_bài tập làm thêm tuân 3 - đề số 01.pdf",
+      "title": "UNI [ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 01.pdf",
+      "size": 679043,
+      "dstFileId": "1czUK7uuP77xX1tvGlcimAEFodHi-SgjS",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:24.796Z"
+    },
+    "16bhL2M0zo0UhVW0wA-SAotLqNP4x3K8L": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Bài tập làm thêm tuân 3/[ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 02 - Phần tự luận.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_bài tập làm thêm tuân 3/[đgnl]_bài tập làm thêm tuân 3 - đề số 02 - phần tự luận.pdf",
+      "title": "UNI [ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 02 - Phần tự luận.pdf",
+      "size": 767704,
+      "dstFileId": "17BcrF-rEzzqJRgC6C0N5UTIAYA3Knw98",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:29.883Z"
+    },
+    "10COMiRQoTT_kgnhnmTsIbeTx5Q7c6FhJ": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Bài tập làm thêm tuân 3/[ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 02 .pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_bài tập làm thêm tuân 3/[đgnl]_bài tập làm thêm tuân 3 - đề số 02 .pdf",
+      "title": "UNI [ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 02 .pdf",
+      "size": 484761,
+      "dstFileId": "1lLs1n5Aak2iDMzUq62J-pbmh5Ir6n9yS",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:34.039Z"
+    },
+    "1mfwXiPPbj1l-td9EJ_n7tth4DC-MKhkw": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Bài tập làm thêm tuân 3/[ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 03.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_bài tập làm thêm tuân 3/[đgnl]_bài tập làm thêm tuân 3 - đề số 03.pdf",
+      "title": "UNI [ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 03.pdf",
+      "size": 979377,
+      "dstFileId": "19f8uAmEpk8yVqi9X_mQgd0ZtmJpzh4UA",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:39.048Z"
+    },
+    "1y0Lx9hC8ZU5zI4KWHciWAnBUeZAdsMNS": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/0. TÀI LIỆU/[ĐGNL]_Bài tập làm thêm tuần 3.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/0. tài liệu/[đgnl]_bài tập làm thêm tuần 3.pdf",
+      "title": "UNI [ĐGNL]_Bài tập làm thêm tuần 3.pdf",
+      "size": 1152073,
+      "dstFileId": "1M0MwSa6lsiJTZL_EuR15-FB6fh0k0Xgf",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:46.323Z"
+    },
+    "1rd1v8VoRPQorEVoDkmEi_Zz8l80Lvm7Z": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 15/6/[ĐGNL]_Bài tập ngày 15-6.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 15/6/[đgnl]_bài tập ngày 15-6.pdf",
+      "title": "UNI [ĐGNL]_Bài tập ngày 15-6.pdf",
+      "size": 486911,
+      "dstFileId": "11hb9yVhLBRjYypuqu-wSpEpdnvbE1PYe",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:52.802Z"
+    },
+    "1bhd-Ez5tLwTHnxunb1SFaUuJOmz20PQH": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 16/6/[ĐGNL]_Bài tập ngày 16-6.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 16/6/[đgnl]_bài tập ngày 16-6.pdf",
+      "title": "UNI [ĐGNL]_Bài tập ngày 16-6.pdf",
+      "size": 690217,
+      "dstFileId": "1WlvK5sFBRLFkdcUsM69FqXXgE7MDRIqV",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:59.047Z"
+    },
+    "11aUOEUp8BWkNCpIVxzqPUe68DTTOC5Qq": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 17/6/[ĐGNL]_Bài tập ngày 17-6.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 17/6/[đgnl]_bài tập ngày 17-6.pdf",
+      "title": "UNI [ĐGNL]_Bài tập ngày 17-6.pdf",
+      "size": 267472,
+      "dstFileId": "1-i7Z-rXXhxGeOogtj5ki-QTanLXTE0Cv",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:05.402Z"
+    },
+    "1E99B0-z2JbmGBSj3Ef9-SPhkUXPjrFZI": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 18/6/[ĐGNL]_Bài tập ngày 18-6 - Phần trắc nghiệm.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 18/6/[đgnl]_bài tập ngày 18-6 - phần trắc nghiệm.pdf",
+      "title": "UNI [ĐGNL]_Bài tập ngày 18-6 - Phần trắc nghiệm.pdf",
+      "size": 373828,
+      "dstFileId": "1EFzc8iBZrinAXemF_WeJo4Dk4dcigOol",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:11.366Z"
+    },
+    "1uWe__1RzPRKSKYDoI0Fr8uHGDTdrsFbt": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 18/6/[ĐGNL]_Bài tập ngày 18-6 - Phần tự luận.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 18/6/[đgnl]_bài tập ngày 18-6 - phần tự luận.pdf",
+      "title": "UNI [ĐGNL]_Bài tập ngày 18-6 - Phần tự luận.pdf",
+      "size": 828211,
+      "dstFileId": "1uxW-ud7HsLPAdezJDl_edMzFA9TcBSI7",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:15.818Z"
+    },
+    "1SXpzKGi1AJ4ULf2GVB0bblnXhunxdFZu": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 19/6/[ĐGNL]_Bài tập ngày 19-6.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 19/6/[đgnl]_bài tập ngày 19-6.pdf",
+      "title": "UNI [ĐGNL]_Bài tập ngày 19-6.pdf",
+      "size": 623794,
+      "dstFileId": "12VARFOeYyRLyph2CO1AY1nTc6PeotM36",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:21.785Z"
+    },
+    "1OGwXExdkMP_62qFeJnGOYRKCf7sKea1e": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 20/6/[ĐGNL]_Bài tập ngày 20-6.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 20/6/[đgnl]_bài tập ngày 20-6.pdf",
+      "title": "UNI [ĐGNL]_Bài tập ngày 20-6.pdf",
+      "size": 463345,
+      "dstFileId": "1lFfan8NhNXim6JwSHxOwn0zMI0efsW8D",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:27.936Z"
+    },
+    "1Onf1P6BlCAWV8GioEZHCOYHBoPLPaEzN": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/0. TÀI LIỆU/[ĐGNL]_Bài tập tuần 3.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/0. tài liệu/[đgnl]_bài tập tuần 3.pdf",
+      "title": "UNI [ĐGNL]_Bài tập tuần 3.pdf",
+      "size": 1765790,
+      "dstFileId": "1x9bHufmQc7DJjjrELjuQmGolS30swdYR",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:33.256Z"
+    },
+    "1cwNmk_0B0OY2wIoeGK6uY7o7Y2MNyS8F": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/0. TÀI LIỆU/[ĐGNL]_Bảng từ tuần 3.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/0. tài liệu/[đgnl]_bảng từ tuần 3.pdf",
+      "title": "UNI [ĐGNL]_Bảng từ tuần 3.pdf",
+      "size": 1245340,
+      "dstFileId": "1NQo4qHZscagAzDWOI7a8rvPSvkox1kW1",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:39.539Z"
+    },
+    "1mzqnnxzXh61J6NVvLII6vbnXFS1KMx1w": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/32. TUẦN 32 (TỪ NGÀY 23/11/2026 - 29/11/2026)/[NP 2027]_Bài tập làm thêm tuần 32/[NP 2027]_Bài tập làm thêm tuần 32.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/32. tuần 32 (từ ngày 23/11/2026 - 29/11/2026)/[np 2027]_bài tập làm thêm tuần 32/[np 2027]_bài tập làm thêm tuần 32.pdf",
+      "title": "UNI [NP 2027]_Bài tập làm thêm tuần 32.pdf",
+      "size": 627618,
+      "dstFileId": "1ltAdb9bYCf5pBp2c5fhF5GGaiD1C4R8i",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:27:54.297Z"
+    },
+    "1TevGZXEYReimqJbc045CfzeIdZ72Wrpn": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 1/12/[NP 2027]_Bài tập ngày 1-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 1/12/[np 2027]_bài tập ngày 1-12.pdf",
+      "title": "UNI [NP 2027]_Bài tập ngày 1-12.pdf",
+      "size": 527312,
+      "dstFileId": "1BG09mxsU7DKNSE5-FWcmr2_WFOQDa4EE",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:02.494Z"
+    },
+    "1LyjN4Cs3uiRbM2-ifC5-eetQeXsB1ShP": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 2/12/[NP 2027]_Bài tập ngày 2-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 2/12/[np 2027]_bài tập ngày 2-12.pdf",
+      "title": "UNI [NP 2027]_Bài tập ngày 2-12.pdf",
+      "size": 507032,
+      "dstFileId": "1iuFD5cBb_oKcJBxuiKXLop_UxpbEinwf",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:09.065Z"
+    },
+    "17qIZhMgZ4gDDfgwQFijHASqp0Sz9DIie": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 3/12/[NP 2027]_Bài tập ngày 3-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 3/12/[np 2027]_bài tập ngày 3-12.pdf",
+      "title": "UNI [NP 2027]_Bài tập ngày 3-12.pdf",
+      "size": 539075,
+      "dstFileId": "1HMBqypFX2n4JQNQuVsiLcdTxiX-Ie-7l",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:15.513Z"
+    },
+    "17gBlU2QhTlU1kBMn97hAvKDPqXFjdN4K": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 4/12/[NP 2027]_Bài tập ngày 4-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 4/12/[np 2027]_bài tập ngày 4-12.pdf",
+      "title": "UNI [NP 2027]_Bài tập ngày 4-12.pdf",
+      "size": 536540,
+      "dstFileId": "1FpGABnASFJ2AniUFbHar_1FRycIt2sQF",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:21.857Z"
+    },
+    "1WEi7VITR8cOQXSSb0mxWetidyTJxPm1k": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 5/12/[NP 2027]_Bài tập ngày 5-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 5/12/[np 2027]_bài tập ngày 5-12.pdf",
+      "title": "UNI [NP 2027]_Bài tập ngày 5-12.pdf",
+      "size": 518302,
+      "dstFileId": "13fAnnAnTy4WSQpqwYu_SaDWshp1i1pBV",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:27.692Z"
+    },
+    "1nxVRIZrPfrNouikmv6gn977x7aRU1TDi": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 30/11/[NP 2027]_Bài tập ngày 30-11.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 30/11/[np 2027]_bài tập ngày 30-11.pdf",
+      "title": "UNI [NP 2027]_Bài tập ngày 30-11.pdf",
+      "size": 557161,
+      "dstFileId": "1M6LRLZwxsEfqG-1C7GdjbdesbVIqJ3R5",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:34.135Z"
+    },
+    "1eYhZOVQYpAVtgsQgTknxHgAgYnX-yuOP": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/32. TUẦN 32 (TỪ NGÀY 23/11/2026 - 29/11/2026)/[NP2027]_Chữa thi thử tuần 32/[NP2027] Thi thử tuần 32.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/32. tuần 32 (từ ngày 23/11/2026 - 29/11/2026)/[np2027]_chữa thi thử tuần 32/[np2027] thi thử tuần 32.pdf",
+      "title": "UNI [NP2027] Thi thử tuần 32.pdf",
+      "size": 386649,
+      "dstFileId": "1KKrHTuZHePpk3UeFNV64d3OOQeELiHxP",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:11.860Z"
+    },
+    "1jIrjJr-YnsPky7gXnuc3Z6uIHpJyVTMW": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/32. TUẦN 32 (TỪ NGÀY 23/11/2026 - 29/11/2026)/[NP2027]_Chữa thi thử tuần 32/[NP2027]_Thi thử tuần 32.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/32. tuần 32 (từ ngày 23/11/2026 - 29/11/2026)/[np2027]_chữa thi thử tuần 32/[np2027]_thi thử tuần 32.pdf",
+      "title": "UNI [NP2027]_Thi thử tuần 32.pdf",
+      "size": 614586,
+      "dstFileId": "1a9HXKC2XSvKJFlwwmmbbajO6CCf7OdZf",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:31.609Z"
+    },
+    "1Z3x8h9mYMDTX6zXDrFdSbHPtCq7gOH-i": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Bài tập làm thêm tuần 25/[TV-ĐHNT]_Bài tập làm thêm tuần 25 - p1.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_bài tập làm thêm tuần 25/[tv-đhnt]_bài tập làm thêm tuần 25 - p1.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập làm thêm tuần 25 - p1.pdf",
+      "size": 477065,
+      "dstFileId": "1Fc6iulIgcdsDA-E-XyLgj5c6WBOlLJZy",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:39.039Z"
+    },
+    "1bfJpsL-8YfnOd2y9iXYpG-qDHBGoPZ0m": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Bài tập làm thêm tuần 25/[TV-ĐHNT]_Bài tập làm thêm tuần 25 - p2.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_bài tập làm thêm tuần 25/[tv-đhnt]_bài tập làm thêm tuần 25 - p2.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập làm thêm tuần 25 - p2.pdf",
+      "size": 478275,
+      "dstFileId": "1DFv3Rx4dyo6ajxDmCI9hvTOAqS4y4DoQ",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:43.097Z"
+    },
+    "1DFMCS83SzE8orqPtnHcNH0RcVWHTfz82": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 9/11/[TV-ĐHNT]_Bài tập ngày 9-11 - Phần luyện nghe.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 9/11/[tv-đhnt]_bài tập ngày 9-11 - phần luyện nghe.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 9-11 - Phần luyện nghe.pdf",
+      "size": 122699,
+      "dstFileId": "1rEXgJPPNx9xKacXjNF7gflzf8LC1xioE",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:49.313Z"
+    },
+    "1AFRgdtHiB1619m7r5mWcJpZKpuf6g6Dx": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 9/11/[TV-ĐHNT]_Bài tập ngày 9-11.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 9/11/[tv-đhnt]_bài tập ngày 9-11.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 9-11.pdf",
+      "size": 657458,
+      "dstFileId": "1HVfMfAFW5-j2HkgaAJj3w4xgpZi0VhaS",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:54.230Z"
+    },
+    "1jlOXR_SYoZC19uY1SYlt96H-UZjIt2yP": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 10/11/[TV-ĐHNT]_Bài tập ngày 10-11 - phần luyện nghe.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 10/11/[tv-đhnt]_bài tập ngày 10-11 - phần luyện nghe.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 10-11 - phần luyện nghe.pdf",
+      "size": 280737,
+      "dstFileId": "18wBzMlEwF6Wa1UF4AseEJUH2FvWZ71gf",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:32:00.392Z"
+    },
+    "1ujZfVuaczlc7XJAaF9YkFVIv4andqdLo": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 10/11/[TV-ĐHNT]_Bài tập ngày 10-11.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 10/11/[tv-đhnt]_bài tập ngày 10-11.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 10-11.pdf",
+      "size": 396804,
+      "dstFileId": "1eGGO7vRAX-NmP3jbbHmBI7ZvO935l-cE",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:32:04.981Z"
+    },
+    "1ae1N5hr7AAW4b__Swk8If3_B_TdbBidO": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 11/11/[TV-ĐHNT]_Bài tập ngày 11-11 - phần luyện nghe.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 11/11/[tv-đhnt]_bài tập ngày 11-11 - phần luyện nghe.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 11-11 - phần luyện nghe.pdf",
+      "size": 164222,
+      "dstFileId": "1Wf0-smvaBouP5LxwJJWYvWNVf-L9N8RR",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:32:11.062Z"
+    },
+    "1rbHYyOuVtGkG_Z4B6omhixOTxGmwWC1J": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 11/11/[TV-ĐHNT]_Bài tập ngày 11-11.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 11/11/[tv-đhnt]_bài tập ngày 11-11.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 11-11.pdf",
+      "size": 680382,
+      "dstFileId": "1gRITrmL2Ta7lQpwxCgGTNSPDBuf0DSaT",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:32:16.482Z"
+    },
+    "1py-wZZRbCK6BCOq07mjF2u5ee80c2Z0o": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/0. TÀI LIỆU/[NP 2027]_Bài tập tuần 33.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/0. tài liệu/[np 2027]_bài tập tuần 33.pdf",
+      "title": "UNI [NP 2027]_Bài tập tuần 33.pdf",
+      "size": 4099372,
+      "dstFileId": "1l6TeN3ZqrhSAVuN3l6xUNUDuHRKO9NZE",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:34:49.207Z"
+    },
+    "1q-zYLvVngQIDTxCRj2mtg-qJFHaPW7fS": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/0. TÀI LIỆU/[NP 2027]_Bảng từ vựng tuần 33.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/0. tài liệu/[np 2027]_bảng từ vựng tuần 33.pdf",
+      "title": "UNI [NP 2027]_Bảng từ vựng tuần 33.pdf",
+      "size": 547254,
+      "dstFileId": "18FQM8W9mTLuMuA2PUaFgV68RnlHhvKdN",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:34:53.745Z"
+    },
+    "1gvywsf2Y_x-sfXX3wEHzkk9MK31nVWjs": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/0. TÀI LIỆU/[NP2027]_Ngữ pháp nâng cao tuần 33.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/0. tài liệu/[np2027]_ngữ pháp nâng cao tuần 33.pdf",
+      "title": "UNI [NP2027]_Ngữ pháp nâng cao tuần 33.pdf",
+      "size": 426586,
+      "dstFileId": "1okxd3bz9_IG0AJFeycbQj9cF64-XyhpG",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:34:57.933Z"
+    },
+    "1NzmvjZWl843iMowxwOwOX0DKgn3z5yN7": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/0. TÀI LIỆU/[NP2027]_Ngữ pháp ứng dụng tuần 33.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/0. tài liệu/[np2027]_ngữ pháp ứng dụng tuần 33.pdf",
+      "title": "UNI [NP2027]_Ngữ pháp ứng dụng tuần 33.pdf",
+      "size": 811692,
+      "dstFileId": "1i0V0Po158ut8-7bjHUm_OgdcUD8HdCD4",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:02.251Z"
+    },
+    "1zO1wPoQgOsH33uZaJUgiIsO03d0ZchoG": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/0. TÀI LIỆU/[TV-ĐHNT]_Bài tập áp dụng kho từ vựng tuần 25 - INVENTIONS.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu/[tv-đhnt]_bài tập áp dụng kho từ vựng tuần 25 - inventions.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập áp dụng kho từ vựng tuần 25 - INVENTIONS.pdf",
+      "size": 621194,
+      "dstFileId": "19-Bp7tR1hG7wnnNaqoKXlggD-fHzg5zC",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:08.451Z"
+    },
+    "18lneKjUEWioP3CQWaT6ZecTP2WVQcdHK": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 12/11/[TV-ĐHNT]_Bài tập ngày 12-11 - phần luyện nghe.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 12/11/[tv-đhnt]_bài tập ngày 12-11 - phần luyện nghe.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 12-11 - phần luyện nghe.pdf",
+      "size": 181636,
+      "dstFileId": "1FoX3sVPjhsfX7eYJTypJiTI4VtfRV_IA",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:14.558Z"
+    },
+    "1a37JtOE_HgSSt1QHW-W8IwQeC90leVQW": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 12/11/[TV-ĐHNT]_Bài tập ngày 12-11.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 12/11/[tv-đhnt]_bài tập ngày 12-11.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 12-11.pdf",
+      "size": 286353,
+      "dstFileId": "14nwOmYXJy2T3fNHNAwFR6-n-3mzC1D73",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:18.356Z"
+    },
+    "14Btdgdcc-Yz_l6Nar8rNMwWfKbD0Wnty": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 13/11/[TV-ĐHNT]_Bài tập ngày 13-11 - phần luyện nghe.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 13/11/[tv-đhnt]_bài tập ngày 13-11 - phần luyện nghe.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 13-11 - phần luyện nghe.pdf",
+      "size": 160966,
+      "dstFileId": "1T3qJ6mTHTF5u8AxSyJ-6hENFv74xWgQf",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:24.167Z"
+    },
+    "1sXsWxIh0lPc7T7XCSH32EIvXMbicrmNC": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 13/11/[TV-ĐHNT]_Bài tập ngày 13-11.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 13/11/[tv-đhnt]_bài tập ngày 13-11.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 13-11.pdf",
+      "size": 351433,
+      "dstFileId": "1ZxT2mxITc5ul7mmoqVoyiap6-VVetBsr",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:27.982Z"
+    },
+    "1eUAvYJH-_ytBsfdrAKl-W2nhwz2c39lZ": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 14/11/[TV-ĐHNT]_Bài tập ngày 14-11.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 14/11/[tv-đhnt]_bài tập ngày 14-11.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập ngày 14-11.pdf",
+      "size": 534672,
+      "dstFileId": "1kU-me7b-unCXAbiCCF-8E-NO0eRf_uEx",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:33.788Z"
+    },
+    "1SpYslzay6BWDtLcjKW_Kyd9dWJKK8Y5w": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/0. TÀI LIỆU/[TV-ĐHNT]_Bài tập tuần 25.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu/[tv-đhnt]_bài tập tuần 25.pdf",
+      "title": "UNI [TV-ĐHNT]_Bài tập tuần 25.pdf",
+      "size": 1405397,
+      "dstFileId": "1pL82KwD3mwyS8aFtdZcIjokSuk9XTec4",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:38.671Z"
+    },
+    "16csxfDdt8D7tMLhFTQgQdHK06dqfYkcs": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/0. TÀI LIỆU/[TV-ĐHNT]_Bảng từ mở rộng tuần 25.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu/[tv-đhnt]_bảng từ mở rộng tuần 25.pdf",
+      "title": "UNI [TV-ĐHNT]_Bảng từ mở rộng tuần 25.pdf",
+      "size": 1017537,
+      "dstFileId": "1HyQVP7gOFm0aZt1P--6e3VzpO02YV5HV",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:43.375Z"
+    },
+    "1rHBAGMTjIVMXFcok8Fh0oycSJRrDxKCR": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/0. TÀI LIỆU/[TV-ĐHNT]_Bảng từ tuần 25.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu/[tv-đhnt]_bảng từ tuần 25.pdf",
+      "title": "UNI [TV-ĐHNT]_Bảng từ tuần 25.pdf",
+      "size": 4587132,
+      "dstFileId": "1I3PcLSmrNxEOKBcEkDO2uzSPHz9M7hMy",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:49.072Z"
+    },
+    "1-KsP4RO518iP8gGPODn-VGPHryfdaHIc": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/0. TÀI LIỆU/[TV-ĐHNT]_Kho từ vựng tuần 25 - INVENTIONS.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu/[tv-đhnt]_kho từ vựng tuần 25 - inventions.pdf",
+      "title": "UNI [TV-ĐHNT]_Kho từ vựng tuần 25 - INVENTIONS.pdf",
+      "size": 5178763,
+      "dstFileId": "1x9MtQnLdvQvuQkCoHuL9z4alYy4VtFSt",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:38:42.842Z"
+    },
+    "1ETN_blV14Ke7GJJ_hzIbnntC6z3oZlMq": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Thi thử tuần 25/[TV-ĐHNT]_Thi thử tuần 25.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_thi thử tuần 25/[tv-đhnt]_thi thử tuần 25.pdf",
+      "title": "UNI [TV-ĐHNT]_Thi thử tuần 25.pdf",
+      "size": 500872,
+      "dstFileId": "16z7vw3BQGTR5r5JFb0zfx5oyFNINbnsh",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:39:21.624Z"
+    },
+    "1zNnIQ_q6Grv5XiBqNSxVZfaGzIXHpTly": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Thi thử tuần 25/[TV-ĐHNT]Thi thử tuần 25.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_thi thử tuần 25/[tv-đhnt]thi thử tuần 25.pdf",
+      "title": "UNI [TV-ĐHNT]Thi thử tuần 25.pdf",
+      "size": 267151,
+      "dstFileId": "1pXzQwZ--HWjmmG4qjREmwZCyljR90gJR",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:39:25.516Z"
+    },
+    "1OdDYF3KCYqGcYButMo8HlfKgK_iPq2-4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ HSG (Cập nhật)/BỘ ĐỀ HSG MỚI NHẤT 2026-2027/ĐỀ HSG CỤM TRƯỜNG PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/0. bộ đề hsg (cập nhật)/bộ đề hsg mới nhất 2026-2027/đề hsg cụm trường phú thọ lần 1 năm học 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ HSG CỤM TRƯỜNG PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "size": 843320,
+      "dstFileId": "1M22ZhomKl3EFEo7xisg_zWYC4OUjIUlS",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:43:13.981Z"
+    },
+    "1iL3jORfYgMm7YKMJJ7wcUtrbG0C6Neqs": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ HSG (Cập nhật)/BỘ ĐỀ HSG MỚI NHẤT 2026-2027/ĐỀ HSG MÔN HÓA LỚP 12 SỞ TUYÊN QUANG 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/0. bộ đề hsg (cập nhật)/bộ đề hsg mới nhất 2026-2027/đề hsg môn hóa lớp 12 sở tuyên quang 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA LỚP 12 SỞ TUYÊN QUANG 2026-2027-ĐỀ.pdf",
+      "size": 904908,
+      "dstFileId": "1ySogGhx0oTm-bkK7IHzEXm-lWDMeDFHw",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:43:18.885Z"
+    },
+    "1rcbw0k1nuPv78FIgSBM5tj8VsWALkcjx": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ HSG (Cập nhật)/BỘ ĐỀ HSG MỚI NHẤT 2026-2027/ĐỀ HSG MÔN HÓA SỞ QUẢNG NINH 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/0. bộ đề hsg (cập nhật)/bộ đề hsg mới nhất 2026-2027/đề hsg môn hóa sở quảng ninh 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ HSG MÔN HÓA SỞ QUẢNG NINH 2026-2027-ĐỀ.pdf",
+      "size": 779132,
+      "dstFileId": "1mrrgMXYetYiRbM5H_xEOD6MO7IUa56cy",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:43:23.931Z"
+    },
+    "1YlqltHrRI4qnyLCPJ-ESiqQd3G9zSkJS": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ THI THỬ THPT BÌNH GIANG HẢI PHÒNG 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử thpt bình giang hải phòng 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ THPT BÌNH GIANG HẢI PHÒNG 2026-2027-ĐỀ.pdf",
+      "size": 590202,
+      "dstFileId": "1DZjVOHfCFw2w3u3h2ftAiuW4ttbDxpMO",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:43:28.610Z"
+    },
+    "1-H11Uyyv1dU36ssSVgq02AlMcQY-Q72l": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ THI THỬ THPT HIỆP HÒA BẮC GIANG 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử thpt hiệp hòa bắc giang 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ THPT HIỆP HÒA BẮC GIANG 2026-2027-ĐỀ.pdf",
+      "size": 371185,
+      "dstFileId": "18FQjfP1spSqzRVI90SvFf7ST50d0u9R4",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:43:32.796Z"
+    },
+    "1Tk5ABVHFGjX3OqJa_lmJ6mYxhGlNFEup": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/THI THỬ ĐỊNH KỲ LẦN 3 CHỦ ĐỀ: ĐỊA LÍ CÁC NGÀNH KINH TẾ + CÁC VÙNG KINH TẾTHI THỬ ĐỊNH KỲ LẦN 3 CHỦ ĐỀ: ĐỊA LÍ CÁC NGÀNH KINH TẾ + CÁC VÙNG KINH TẾ/1796226951358-thi-thu-lan-3-nganh-va-vung-kinh-te-nam-2027-pdf.pdf",
+      "normRelPath": "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/thi thử định kỳ lần 3 chủ đề: địa lí các ngành kinh tế + các vùng kinh tếthi thử định kỳ lần 3 chủ đề: địa lí các ngành kinh tế + các vùng kinh tế/1796226951358-thi-thu-lan-3-nganh-va-vung-kinh-te-nam-2027-pdf.pdf",
+      "title": "UNI 1796226951358-thi-thu-lan-3-nganh-va-vung-kinh-te-nam-2027-pdf.pdf",
+      "size": 6427259,
+      "dstFileId": "1GrAQeKYnhFjdmcgDaxXu9_cHE2wRs60i",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:45:26.689Z"
+    },
+    "1BCMW-rRO3Wxi_14jm4FEDYBL2FkAD7Qj": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/3. ANH XPS ĐGNL SP K9/Buổi 36 - Vocabulary Unit 7/1. Tiếng Anh - Lý thuyết - Buổi 31 + 32 + 33 + 34 + 35 - Vocabulary Unit 7.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7/1. tiếng anh - lý thuyết - buổi 31 + 32 + 33 + 34 + 35 - vocabulary unit 7.pdf",
+      "title": "UNI 1. Tiếng Anh - Lý thuyết - Buổi 31 + 32 + 33 + 34 + 35 - Vocabulary Unit 7.pdf",
+      "size": 344932,
+      "dstFileId": "1p3y5KOTIHVZzEPJyVyZ-bhc5gXa68ukl",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:34.071Z"
+    },
+    "1HTwsHPndtlrKIyBG8RqDLT9tJKAvHRP6": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/3. ANH XPS ĐGNL SP K9/Buổi 36 - Vocabulary Unit 7/2. Tiếng Anh - File viết tay - Buổi 36 - Vocabulary Unit 7.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7/2. tiếng anh - file viết tay - buổi 36 - vocabulary unit 7.pdf",
+      "title": "UNI 2. Tiếng Anh - File viết tay - Buổi 36 - Vocabulary Unit 7.pdf",
+      "size": 288305,
+      "dstFileId": "1ipmdu7ccAmNc_kVj1Coi8DUaAtLohYAp",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:36.072Z"
+    },
+    "1Rxlqo-18q65T1KR3KHYnMfsJfWL8oGip": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/3. ANH XPS ĐGNL SP K9/Buổi 36 - Vocabulary Unit 7/3. Tiếng Anh - Bài tập - Buổi 36 - Vocabulary Unit 7.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7/3. tiếng anh - bài tập - buổi 36 - vocabulary unit 7.pdf",
+      "title": "UNI 3. Tiếng Anh - Bài tập - Buổi 36 - Vocabulary Unit 7.pdf",
+      "size": 269099,
+      "dstFileId": "1NbKjIKjb68kVcqArRCmf3WeKoIVld3Pg",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:37.827Z"
+    },
+    "1VzmIFh-2tifaIEri3QTAzTTlvX5jvfBW": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/4. LÝ XPS ĐGNL SP K9/Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng/4. Vật lý - Đáp án - Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/4. lý xps đgnl sp k9/buổi 30 - năng lượng, động lượng, bảo toàn năng lượng/4. vật lý - đáp án - buổi 30 - năng lượng, động lượng, bảo toàn năng lượng.pdf",
+      "title": "UNI 4. Vật lý - Đáp án - Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng.pdf",
+      "size": 489090,
+      "dstFileId": "1lEu5NDj4joRIptgpR5H8M-1rqm9rMf9e",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:39.704Z"
+    },
+    "1sfUt81BuBWVzVa6AOvhiZ8YfWaokQVMr": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/4. LÝ XPS ĐGNL SP K9/Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng/5. Vật lý - Viết tay - Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/4. lý xps đgnl sp k9/buổi 30 - năng lượng, động lượng, bảo toàn năng lượng/5. vật lý - viết tay - buổi 30 - năng lượng, động lượng, bảo toàn năng lượng.pdf",
+      "title": "UNI 5. Vật lý - Viết tay - Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng.pdf",
+      "size": 4689241,
+      "dstFileId": "1Ti4_oY1ZoQahiqwsZEEcYDq_Q5gNQwu_",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:41.649Z"
+    },
+    "1L_7aPtDlIXwkjjBxl5AzEL7KGrDi9gyI": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/Bài tập hệ thống ôn tập lớp 10.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/bài tập hệ thống ôn tập lớp 10.pdf",
+      "title": "UNI Bài tập hệ thống ôn tập lớp 10.pdf",
+      "size": 957237,
+      "dstFileId": "1i7NcU2hvgBfl4d3iBLSCVKAkCW-hHTtj",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:51.121Z"
+    },
+    "1-zpki3zzwR7XCOC31VBTyzJWOvmZ4u4q": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/Bài tập hệ thống ôn tập lớp 11.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/bài tập hệ thống ôn tập lớp 11.pdf",
+      "title": "UNI Bài tập hệ thống ôn tập lớp 11.pdf",
+      "size": 574913,
+      "dstFileId": "15OAC8cuxwNMofKyKFtGRFZlP9h19IZWV",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:52.905Z"
+    },
+    "1OnZVUhgkGNzZCdV3U8tbmE-0dhc_xMpC": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/TỔNG ÔN ĐỊA LÍ LỚP 10.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/tổng ôn địa lí lớp 10.pdf",
+      "title": "UNI TỔNG ÔN ĐỊA LÍ LỚP 10.pdf",
+      "size": 5481707,
+      "dstFileId": "1VR0rdhI34AA19UzW3_8Zog97vMj87Cic",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:00.012Z"
+    },
+    "1yGJqSjjTXpfGQdFeSDkRtE1zGsgtxdTt": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/TỔNG ÔN ĐỊA LÍ LỚP 11.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/tổng ôn địa lí lớp 11.pdf",
+      "title": "UNI TỔNG ÔN ĐỊA LÍ LỚP 11.pdf",
+      "size": 1058853,
+      "dstFileId": "1gQ-Hmpdyle3U_TPUYjkVXDzNRhIN-qkz",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:01.669Z"
+    },
+    "12bFaBxOiXOeCNsf5Oz8FS5JG1nsiE8nl": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/CHUYÊN ĐỀ KIẾN THỨC TRỌNG TÂM/Buổi 37 - Tổng ôn xác suất điều kiện/5. Đáp án - Buổi 37 - Tổng ôn xác suất điều kiện.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/chuyên đề kiến thức trọng tâm/buổi 37 - tổng ôn xác suất điều kiện/5. đáp án - buổi 37 - tổng ôn xác suất điều kiện.pdf",
+      "title": "UNI 5. Đáp án - Buổi 37 - Tổng ôn xác suất điều kiện.pdf",
+      "size": 5627772,
+      "dstFileId": "1KsjZ7NAutJu5AsmAeac6jG2pW5bn_Egt",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:03.390Z"
+    },
+    "1B89F4Fgt8C53DnZUOa4xyZdP24K1KETP": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/CHUYÊN ĐỀ KIẾN THỨC TRỌNG TÂM/Buổi 37 - Tổng ôn xác suất điều kiện/6. File viết tay - Buổi 37 - Tổng ôn xác suất điều kiện.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/chuyên đề kiến thức trọng tâm/buổi 37 - tổng ôn xác suất điều kiện/6. file viết tay - buổi 37 - tổng ôn xác suất điều kiện.pdf",
+      "title": "UNI 6. File viết tay - Buổi 37 - Tổng ôn xác suất điều kiện.pdf",
+      "size": 4673988,
+      "dstFileId": "1mBYyFQqTLrIsLpAOVaioA-XjOSKZxfJ5",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:05.097Z"
+    },
+    "1NOLWDK9C5xe7-K6h9iuVONcKzS-S5IOK": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 26 - Cảm ứng ở sinh vật/SP- VSAT- Sinh học- Buổi 26- BT kèm đáp án- Cảm ứng ở sinh vật.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 26 - cảm ứng ở sinh vật/sp- vsat- sinh học- buổi 26- bt kèm đáp án- cảm ứng ở sinh vật.pdf",
+      "title": "UNI SP- VSAT- Sinh học- Buổi 26- BT kèm đáp án- Cảm ứng ở sinh vật.pdf",
+      "size": 297612,
+      "dstFileId": "1nFt0bYendsHWwIx80paD4WHzXBhCk0Q7",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:10.368Z"
+    },
+    "19azdCEJtlpa5GdVPOkLB4KA60EMl8Ozv": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 26 - Cảm ứng ở sinh vật/SP- VSAT- Sinh học- Buổi 26- BT- Cảm ứng ở sinh vậtt.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 26 - cảm ứng ở sinh vật/sp- vsat- sinh học- buổi 26- bt- cảm ứng ở sinh vậtt.pdf",
+      "title": "UNI SP- VSAT- Sinh học- Buổi 26- BT- Cảm ứng ở sinh vậtt.pdf",
+      "size": 235589,
+      "dstFileId": "1BgLHVHFM8iRtpVFFcYuoM_K7xtHh497y",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:12.034Z"
+    },
+    "1r9ZWjULN8Ars3L5XytpPD16hn7pnVD1f": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 28 - SH Cơ thể- Sinh sản ở SV/SP-VSAT- Sinh học- Buổi 28- BT- SH Cơ thể- Sinh sản ở SV.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 28 - sh cơ thể- sinh sản ở sv/sp-vsat- sinh học- buổi 28- bt- sh cơ thể- sinh sản ở sv.pdf",
+      "title": "UNI SP-VSAT- Sinh học- Buổi 28- BT- SH Cơ thể- Sinh sản ở SV.pdf",
+      "size": 213584,
+      "dstFileId": "1l2WIlCoErSs1CJKCkuLGDHy85sLjo0G3",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:13.889Z"
+    },
+    "1xYBAvAyOsReZcpCeHcSuuqpgtn78wcmS": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 27 - Sinh trưởng và phát triển ở sinh vật/SPT- VSAT- Sinh học- Buổi 27- BT kèm đáp án- Sinh trưởng và phát triển ở sinh vật.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 27 - sinh trưởng và phát triển ở sinh vật/spt- vsat- sinh học- buổi 27- bt kèm đáp án- sinh trưởng và phát triển ở sinh vật.pdf",
+      "title": "UNI SPT- VSAT- Sinh học- Buổi 27- BT kèm đáp án- Sinh trưởng và phát triển ở sinh vật.pdf",
+      "size": 278374,
+      "dstFileId": "1GJjEiCDike400VkooCbWSAbFSmU0i53R",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:15.586Z"
+    },
+    "130uQK0sArsghZnT8nNuYcZcD2ZC5DG5A": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 27 - Sinh trưởng và phát triển ở sinh vật/SPT- VSAT- Sinh học- Buổi 27- BT- Sinh trưởng và phát triển ở sinh vật.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 27 - sinh trưởng và phát triển ở sinh vật/spt- vsat- sinh học- buổi 27- bt- sinh trưởng và phát triển ở sinh vật.pdf",
+      "title": "UNI SPT- VSAT- Sinh học- Buổi 27- BT- Sinh trưởng và phát triển ở sinh vật.pdf",
+      "size": 223680,
+      "dstFileId": "166ttpPxDT54DGzbjT44wFPTIjSiu8wq3",
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:17.229Z"
     }
   },
   "syncedNormPaths": {
@@ -449295,6 +450186,926 @@
       "size": 489398,
       "isUni": true,
       "syncedAt": "2026-12-05T23:11:02.201Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs01/bvt_live_tdmzs202701_sưu tầm toán tháng 11a 2.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS01/UNI BVT_LIVE_TDMZS202701_SƯU TẦM TOÁN THÁNG 11A 2.pdf",
+      "sourceFileId": "1jIG7QZ4FfJPU1rxdu4UShLSoPvgJwOtm",
+      "dstFileId": "1szgi3T5rEmziwkHIBkAoZDfS_5KDwORV",
+      "size": 16309561,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:02:46.385Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs05/bvt_live_tdmzs202705_sưu tầm toán tháng 11e.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS05/UNI BVT_LIVE_TDMZS202705_SƯU TẦM TOÁN THÁNG 11E.pdf",
+      "sourceFileId": "1asP7hr3zyH7uQabnyvjRvo4mAzyJeP41",
+      "dstFileId": "14YzePSwsCGY5uivwmz3V9e--hWUEvrWu",
+      "size": 12374510,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:03:05.399Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs07/bvt_live_tdmzs202707_sưu tầm toán tháng 11g.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS07/UNI BVT_LIVE_TDMZS202707_SƯU TẦM TOÁN THÁNG 11G.pdf",
+      "sourceFileId": "1raJiZBonhpslImDe3JDuBIjA0y7vKcCn",
+      "dstFileId": "1kFw9fa9xPa5jjAYmjYyLvhpvAlUOTub4",
+      "size": 12573912,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:03:25.387Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs03/bvt_lvh_tdmzs03 - đề chọn lọc tháng 11c - viết tay.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS03/UNI BVT_LVH_TDMZS03 - ĐỀ CHỌN LỌC THÁNG 11C - VIẾT TAY.pdf",
+      "sourceFileId": "1t-YGZzcyKyYtsZIefRyKRin45giXrxmj",
+      "dstFileId": "1DCzKGOggG_gTRlp9de8TwbF3nfs6Mghn",
+      "size": 40837046,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:03:56.122Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs02/bvt_vvt_tdmzs02.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS02/UNI BVT_VVT_TDMZS02.pdf",
+      "sourceFileId": "1lxaf029eN19luYBEcMzKz5GPz0sCRuA8",
+      "dstFileId": "1T5nTHHeqDiRQKgRijyXxYhz533XH1iVO",
+      "size": 37395080,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:04:24.543Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs04/bvt_vvt_tdmzs04.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS04/UNI BVT_VVT_TDMZS04.pdf",
+      "sourceFileId": "15dX4WoT1yAlPtCIgKugwH8I1PU054xhM",
+      "dstFileId": "1O_DnWQdo4XT6ljKGt_OrlEoz_bWwrZSX",
+      "size": 40872303,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:04:49.633Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs06/bvt_vvt_tdmzs06.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS06/UNI BVT_VVT_TDMZS06.pdf",
+      "sourceFileId": "1nZAVuToHVUP9TiTItI-MHgdhvNtZH0lD",
+      "dstFileId": "1-eZ7YJbvVEjFmtEPMM30S5zPX5vnlLT2",
+      "size": 31213684,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:05:13.562Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs01/đề tdmzs01_đề sưu tầm chọn lọc tháng 11b.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS01/UNI ĐỀ TDMZS01_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11B.pdf",
+      "sourceFileId": "1ZyxbwXVRhS3hAHmJv80_HNHxooATDMcS",
+      "dstFileId": "1vmNLur00nYotp0A8q43EtrggKpVq0uys",
+      "size": 4537523,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:10:32.456Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs02/đề tdmzs02_đề sưu tầm chọn lọc tháng 11b.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS02/UNI ĐỀ TDMZS02_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11B.pdf",
+      "sourceFileId": "1NrvINSJHbTNbrGpbQIegQq-J26XVsmmT",
+      "dstFileId": "1W1INO9KM3QfxA2j-3l9ttEwfd2iAGqjP",
+      "size": 5596289,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:10:44.005Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs03/đề tdmzs03_đề sưu tầm chọn lọc tháng 11c.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS03/UNI ĐỀ TDMZS03_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11C.pdf",
+      "sourceFileId": "1XCLN3sNFR1sE50lUUxU9_9hCpJ7YcIca",
+      "dstFileId": "1S1iQ_zNiFt9msFgruSm4orGu1QWM0uOB",
+      "size": 3203700,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:10:53.125Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs04/đề tdmzs04_đề sưu tầm chọn lọc tháng 11d.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS04/UNI ĐỀ TDMZS04_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11D.pdf",
+      "sourceFileId": "1dxDoBmN_BMBCIkBLwcEARTNvZgUqi40n",
+      "dstFileId": "1q-OBOnFmIbyHkO-87Ftk9kkm7wkgv57y",
+      "size": 4618496,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:03.847Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs05/đề tdmzs05_đề sưu tầm chọn lọc tháng 11e.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS05/UNI ĐỀ TDMZS05_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11E.pdf",
+      "sourceFileId": "1MPLTq4OqFmwrENVYkuftIx2fUIZZXDiO",
+      "dstFileId": "105qBjTdXNvFw5KgXowLxIdMrDQZ-g-JC",
+      "size": 3797771,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:13.579Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs06/đề tdmzs06_đề sưu tầm chọn lọc tháng 11f.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS06/UNI ĐỀ TDMZS06_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11F.pdf",
+      "sourceFileId": "1gvUS1QlhGnHPzMmZJkausREqHH4C4QRf",
+      "dstFileId": "1ubcOuv1bJwUjRtAJSdUp67ShrjBX7_SG",
+      "size": 3457461,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:23.842Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs07/đề tdmzs07_đề sưu tầm chọn lọc tháng 11g.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS07/UNI ĐỀ TDMZS07_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11G.pdf",
+      "sourceFileId": "1g-RqPIFOWjZ7sbfUWX6Jmmb5Vo-o9UCJ",
+      "dstFileId": "1Xl0qGfMYz5c2hy27QIMbKON_4NFRcLR0",
+      "size": 3768796,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:34.179Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs01/key đề tdmzs01_đề sưu tầm chọn lọc tháng 11a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS01/UNI KEY ĐỀ TDMZS01_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11A.pdf",
+      "sourceFileId": "1jO4krAQZjRw3C77UJeMh8RzpT5oo9v7B",
+      "dstFileId": "1RkY8AWHjBgpL1SNcYS67Dxtnek23FZ3H",
+      "size": 419622,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:38.897Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs02/key đề tdmzs02_đề sưu tầm chọn lọc tháng 11b.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS02/UNI KEY ĐỀ TDMZS02_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11B.pdf",
+      "sourceFileId": "18nehlkD2aGqvRWD9_Q-KGsdAS7Myp9D6",
+      "dstFileId": "1BNuMcT-NIrx7x_4Q9NG2nWczeEA6Mnyi",
+      "size": 422251,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:43.546Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs03/key đề tdmzs03_đề sưu tầm chọn lọc tháng 11c.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS03/UNI KEY ĐỀ TDMZS03_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11C.pdf",
+      "sourceFileId": "1ku1vY953izNssSNfa84xv17pUdXmQ6KN",
+      "dstFileId": "1tPr2iRZm_AbiFYc66sjsMBjrgePsVOmD",
+      "size": 414092,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:48.197Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs04/key đề tdmzs04_đề sưu tầm chọn lọc tháng 11d.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS04/UNI KEY ĐỀ TDMZS04_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11D.pdf",
+      "sourceFileId": "1Nd6l336mdBhZ80leX-TBFyt5_FHc1xF4",
+      "dstFileId": "13GljDOSc2a4YTYi9FVLu7Rym27ymneuT",
+      "size": 420730,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:52.996Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs06/key đề tdmzs06_đề sưu tầm chọn lọc tháng 11f.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS06/UNI KEY ĐỀ TDMZS06_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11F.pdf",
+      "sourceFileId": "1-bqj0gj188_SKIEgcQGTq8NWdE0GQeMV",
+      "dstFileId": "1cGeCdFcBfVdWlJPwNdUFvUiNn7AN3adm",
+      "size": 423013,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:11:57.900Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs07/key đề tdmzs07_đề sưu tầm chọn lọc tháng 11g.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS07/UNI KEY ĐỀ TDMZS07_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11G.pdf",
+      "sourceFileId": "19cPDM6gRUG2jIlEUT8jqptzAtAXa7BPI",
+      "dstFileId": "18QAkrBnwBN4SdNwL5i1J7hsPc3KORfCV",
+      "size": 421145,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:12:02.483Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs05/key tdmzs05_đề sưu tầm chọn lọc tháng 11e.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS05/UNI KEY TDMZS05_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 11E.pdf",
+      "sourceFileId": "1IaVGSHFxnUtxOeT2O12VkGsmPSjCk-7d",
+      "dstFileId": "1b4HWQbYRU-mMfq7JNNf0mShOl4nzxUFQ",
+      "size": 420073,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:12:06.951Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs08/bvt_lvh_đề tdmzs08 - đề chọn lọc tháng 12a - viết tay.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS08/UNI BVT_LVH_ĐỀ TDMZS08 - ĐỀ CHỌN LỌC THÁNG 12A - VIẾT TAY.pdf",
+      "sourceFileId": "17xp4HuG4NU8RXV3RZsL-vTnIdunlz5Jx",
+      "dstFileId": "1WYUUxS-PQ09uKbZdn3VClIEYozH_EgMT",
+      "size": 33229509,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:12:40.333Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs09/bvt_nm_viết tay tdmz sưu tầm tháng 12.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS09/UNI BVT_NM_VIẾT TAY TDMZ SƯU TẦM THÁNG 12.pdf",
+      "sourceFileId": "1O8atI86hdLHzgspKGa3DWmXz80Gh5AvY",
+      "dstFileId": "1yEcnXLG4I4MVEYWB8G-b314m5_b8_xh0",
+      "size": 49208810,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:13:17.174Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs08/đề tdmzs08_đề sưu tầm chọn lọc tháng 12a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS08/UNI ĐỀ TDMZS08_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12A.pdf",
+      "sourceFileId": "1MgAuHnSy_DBjZsiEojaUVuJDS-sbfQdB",
+      "dstFileId": "1EvaFMRTDCGP2VGrb8tJb4kaJsovhXzsZ",
+      "size": 2972263,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:13:26.315Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs09/đề tdmzs09_đề sưu tầm chọn lọc tháng 12b.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS09/UNI ĐỀ TDMZS09_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12B.pdf",
+      "sourceFileId": "1DkGg74WrRNijnjJ6dN9DQbwV4OBtTqoD",
+      "dstFileId": "1ODxTvmqMnDZKNBX4MwOdTsflK3cqeta2",
+      "size": 6055567,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:13:36.963Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs08/key đề tdmzs08_đề sưu tầm chọn lọc tháng 12a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS08/UNI KEY ĐỀ TDMZS08_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12A.pdf",
+      "sourceFileId": "1qdH2JlTGRlfwfwNWzvkZwJs8g8TKqYyz",
+      "dstFileId": "1NVeE-Nat1DRqLLJcStsaKkBFIVJLUPlS",
+      "size": 417547,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:13:42.082Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs09/key đề tdmzs09_đề sưu tầm chọn lọc tháng 12b.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS09/UNI KEY ĐỀ TDMZS09_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12B.pdf",
+      "sourceFileId": "1Kr-T8ueEtvBY43Np-SZB3ChHIfw8rfi5",
+      "dstFileId": "1CHBTiB_pVZh3G3HOAxU3qcKCFqAXtP-X",
+      "size": 422161,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:13:46.998Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv26_nl bao hàm loại trừ 03/bvt_tdmyv26_fgc_nguyên lý bao hàm loại trừ 03_pie03_2027a 2.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV26_NL bao hàm loại trừ 03/UNI BVT_TDMYV26_FGC_NGUYÊN LÝ BAO HÀM LOẠI TRỪ 03_PIE03_2027A 2.pdf",
+      "sourceFileId": "1HRKNFIMWpggHBNb4FcE0QW2rYRWuRymZ",
+      "dstFileId": "1CItFBPzNBT3iH6Tb7cyaHz7rngyiVT-1",
+      "size": 7218757,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:14:32.485Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv26_nl bao hàm loại trừ 03/đề tdmyv26_đtl_nl bao hàm loại trừ số 03_2027a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV26_NL bao hàm loại trừ 03/UNI ĐỀ TDMYV26_ĐTL_NL BAO HÀM LOẠI TRỪ SỐ 03_2027A.pdf",
+      "sourceFileId": "1MJZdDXZoTUUjXpMPRXvtG8cla1m038up",
+      "dstFileId": "1egMK54SFJ4JlCDU1J3Kz8f85aOYA5w2r",
+      "size": 558301,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:15:41.255Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv26_nl bao hàm loại trừ 03/tdmyv26_fgc_nguyên lý bao hàm loại trừ 03_pie03_2027a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV26_NL bao hàm loại trừ 03/UNI TDMYV26_FGC_NGUYÊN LÝ BAO HÀM LOẠI TRỪ 03_PIE03_2027A.pdf",
+      "sourceFileId": "1vOD6t5XxonCHSsagV5mIJ3K3-uB_Ycjy",
+      "dstFileId": "1k7GcQ0jWpHCPalED_AMXoggkmibAymM5",
+      "size": 4668735,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:15:50.799Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_bài tập làm thêm tuân 3/[đgnl]_bài tập làm thêm tuân 3 - đề số 01.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Bài tập làm thêm tuân 3/UNI [ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 01.pdf",
+      "sourceFileId": "187EcIyxpkq-OKiPlUKfV_v72dzrqgFCn",
+      "dstFileId": "1czUK7uuP77xX1tvGlcimAEFodHi-SgjS",
+      "size": 679043,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:24.796Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_bài tập làm thêm tuân 3/[đgnl]_bài tập làm thêm tuân 3 - đề số 02 - phần tự luận.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Bài tập làm thêm tuân 3/UNI [ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 02 - Phần tự luận.pdf",
+      "sourceFileId": "16bhL2M0zo0UhVW0wA-SAotLqNP4x3K8L",
+      "dstFileId": "17BcrF-rEzzqJRgC6C0N5UTIAYA3Knw98",
+      "size": 767704,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:29.883Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_bài tập làm thêm tuân 3/[đgnl]_bài tập làm thêm tuân 3 - đề số 02 .pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Bài tập làm thêm tuân 3/UNI [ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 02 .pdf",
+      "sourceFileId": "10COMiRQoTT_kgnhnmTsIbeTx5Q7c6FhJ",
+      "dstFileId": "1lLs1n5Aak2iDMzUq62J-pbmh5Ir6n9yS",
+      "size": 484761,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:34.039Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_bài tập làm thêm tuân 3/[đgnl]_bài tập làm thêm tuân 3 - đề số 03.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Bài tập làm thêm tuân 3/UNI [ĐGNL]_Bài tập làm thêm tuân 3 - Đề số 03.pdf",
+      "sourceFileId": "1mfwXiPPbj1l-td9EJ_n7tth4DC-MKhkw",
+      "dstFileId": "19f8uAmEpk8yVqi9X_mQgd0ZtmJpzh4UA",
+      "size": 979377,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:39.048Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/0. tài liệu/[đgnl]_bài tập làm thêm tuần 3.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/0. TÀI LIỆU/UNI [ĐGNL]_Bài tập làm thêm tuần 3.pdf",
+      "sourceFileId": "1y0Lx9hC8ZU5zI4KWHciWAnBUeZAdsMNS",
+      "dstFileId": "1M0MwSa6lsiJTZL_EuR15-FB6fh0k0Xgf",
+      "size": 1152073,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:46.324Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 15/6/[đgnl]_bài tập ngày 15-6.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 15/6/UNI [ĐGNL]_Bài tập ngày 15-6.pdf",
+      "sourceFileId": "1rd1v8VoRPQorEVoDkmEi_Zz8l80Lvm7Z",
+      "dstFileId": "11hb9yVhLBRjYypuqu-wSpEpdnvbE1PYe",
+      "size": 486911,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:52.802Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 16/6/[đgnl]_bài tập ngày 16-6.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 16/6/UNI [ĐGNL]_Bài tập ngày 16-6.pdf",
+      "sourceFileId": "1bhd-Ez5tLwTHnxunb1SFaUuJOmz20PQH",
+      "dstFileId": "1WlvK5sFBRLFkdcUsM69FqXXgE7MDRIqV",
+      "size": 690217,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:21:59.048Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 17/6/[đgnl]_bài tập ngày 17-6.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 17/6/UNI [ĐGNL]_Bài tập ngày 17-6.pdf",
+      "sourceFileId": "11aUOEUp8BWkNCpIVxzqPUe68DTTOC5Qq",
+      "dstFileId": "1-i7Z-rXXhxGeOogtj5ki-QTanLXTE0Cv",
+      "size": 267472,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:05.402Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 18/6/[đgnl]_bài tập ngày 18-6 - phần trắc nghiệm.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 18/6/UNI [ĐGNL]_Bài tập ngày 18-6 - Phần trắc nghiệm.pdf",
+      "sourceFileId": "1E99B0-z2JbmGBSj3Ef9-SPhkUXPjrFZI",
+      "dstFileId": "1EFzc8iBZrinAXemF_WeJo4Dk4dcigOol",
+      "size": 373828,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:11.366Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 18/6/[đgnl]_bài tập ngày 18-6 - phần tự luận.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 18/6/UNI [ĐGNL]_Bài tập ngày 18-6 - Phần tự luận.pdf",
+      "sourceFileId": "1uWe__1RzPRKSKYDoI0Fr8uHGDTdrsFbt",
+      "dstFileId": "1uxW-ud7HsLPAdezJDl_edMzFA9TcBSI7",
+      "size": 828211,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:15.818Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 19/6/[đgnl]_bài tập ngày 19-6.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 19/6/UNI [ĐGNL]_Bài tập ngày 19-6.pdf",
+      "sourceFileId": "1SXpzKGi1AJ4ULf2GVB0bblnXhunxdFZu",
+      "dstFileId": "12VARFOeYyRLyph2CO1AY1nTc6PeotM36",
+      "size": 623794,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:21.785Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 20/6/[đgnl]_bài tập ngày 20-6.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/[ĐGNL]_Chữa bài ngày 20/6/UNI [ĐGNL]_Bài tập ngày 20-6.pdf",
+      "sourceFileId": "1OGwXExdkMP_62qFeJnGOYRKCf7sKea1e",
+      "dstFileId": "1lFfan8NhNXim6JwSHxOwn0zMI0efsW8D",
+      "size": 463345,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:27.936Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/0. tài liệu/[đgnl]_bài tập tuần 3.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/0. TÀI LIỆU/UNI [ĐGNL]_Bài tập tuần 3.pdf",
+      "sourceFileId": "1Onf1P6BlCAWV8GioEZHCOYHBoPLPaEzN",
+      "dstFileId": "1x9bHufmQc7DJjjrELjuQmGolS30swdYR",
+      "size": 1765790,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:33.256Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/0. tài liệu/[đgnl]_bảng từ tuần 3.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/5. LUYỆN GIẢI ĐỀ VIP ĐGNL/3. Tuần 3 (Từ ngày 15/6/2026 - 21/6/2026)/0. TÀI LIỆU/UNI [ĐGNL]_Bảng từ tuần 3.pdf",
+      "sourceFileId": "1cwNmk_0B0OY2wIoeGK6uY7o7Y2MNyS8F",
+      "dstFileId": "1NQo4qHZscagAzDWOI7a8rvPSvkox1kW1",
+      "size": 1245340,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:22:39.540Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/32. tuần 32 (từ ngày 23/11/2026 - 29/11/2026)/[np 2027]_bài tập làm thêm tuần 32/[np 2027]_bài tập làm thêm tuần 32.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/32. TUẦN 32 (TỪ NGÀY 23/11/2026 - 29/11/2026)/[NP 2027]_Bài tập làm thêm tuần 32/UNI [NP 2027]_Bài tập làm thêm tuần 32.pdf",
+      "sourceFileId": "1mzqnnxzXh61J6NVvLII6vbnXFS1KMx1w",
+      "dstFileId": "1ltAdb9bYCf5pBp2c5fhF5GGaiD1C4R8i",
+      "size": 627618,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:27:54.297Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 1/12/[np 2027]_bài tập ngày 1-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 1/12/UNI [NP 2027]_Bài tập ngày 1-12.pdf",
+      "sourceFileId": "1TevGZXEYReimqJbc045CfzeIdZ72Wrpn",
+      "dstFileId": "1BG09mxsU7DKNSE5-FWcmr2_WFOQDa4EE",
+      "size": 527312,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:02.494Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 2/12/[np 2027]_bài tập ngày 2-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 2/12/UNI [NP 2027]_Bài tập ngày 2-12.pdf",
+      "sourceFileId": "1LyjN4Cs3uiRbM2-ifC5-eetQeXsB1ShP",
+      "dstFileId": "1iuFD5cBb_oKcJBxuiKXLop_UxpbEinwf",
+      "size": 507032,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:09.065Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 3/12/[np 2027]_bài tập ngày 3-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 3/12/UNI [NP 2027]_Bài tập ngày 3-12.pdf",
+      "sourceFileId": "17qIZhMgZ4gDDfgwQFijHASqp0Sz9DIie",
+      "dstFileId": "1HMBqypFX2n4JQNQuVsiLcdTxiX-Ie-7l",
+      "size": 539075,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:15.514Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 4/12/[np 2027]_bài tập ngày 4-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 4/12/UNI [NP 2027]_Bài tập ngày 4-12.pdf",
+      "sourceFileId": "17gBlU2QhTlU1kBMn97hAvKDPqXFjdN4K",
+      "dstFileId": "1FpGABnASFJ2AniUFbHar_1FRycIt2sQF",
+      "size": 536540,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:21.857Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 5/12/[np 2027]_bài tập ngày 5-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 5/12/UNI [NP 2027]_Bài tập ngày 5-12.pdf",
+      "sourceFileId": "1WEi7VITR8cOQXSSb0mxWetidyTJxPm1k",
+      "dstFileId": "13fAnnAnTy4WSQpqwYu_SaDWshp1i1pBV",
+      "size": 518302,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:27.692Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 30/11/[np 2027]_bài tập ngày 30-11.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/[NP 2027]_Chữa bài ngày 30/11/UNI [NP 2027]_Bài tập ngày 30-11.pdf",
+      "sourceFileId": "1nxVRIZrPfrNouikmv6gn977x7aRU1TDi",
+      "dstFileId": "1M6LRLZwxsEfqG-1C7GdjbdesbVIqJ3R5",
+      "size": 557161,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:28:34.135Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/32. tuần 32 (từ ngày 23/11/2026 - 29/11/2026)/[np2027]_chữa thi thử tuần 32/[np2027] thi thử tuần 32.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/32. TUẦN 32 (TỪ NGÀY 23/11/2026 - 29/11/2026)/[NP2027]_Chữa thi thử tuần 32/UNI [NP2027] Thi thử tuần 32.pdf",
+      "sourceFileId": "1eYhZOVQYpAVtgsQgTknxHgAgYnX-yuOP",
+      "dstFileId": "1KKrHTuZHePpk3UeFNV64d3OOQeELiHxP",
+      "size": 386649,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:11.860Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/32. tuần 32 (từ ngày 23/11/2026 - 29/11/2026)/[np2027]_chữa thi thử tuần 32/[np2027]_thi thử tuần 32.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/32. TUẦN 32 (TỪ NGÀY 23/11/2026 - 29/11/2026)/[NP2027]_Chữa thi thử tuần 32/UNI [NP2027]_Thi thử tuần 32.pdf",
+      "sourceFileId": "1jIrjJr-YnsPky7gXnuc3Z6uIHpJyVTMW",
+      "dstFileId": "1a9HXKC2XSvKJFlwwmmbbajO6CCf7OdZf",
+      "size": 614586,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:31.609Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_bài tập làm thêm tuần 25/[tv-đhnt]_bài tập làm thêm tuần 25 - p1.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Bài tập làm thêm tuần 25/UNI [TV-ĐHNT]_Bài tập làm thêm tuần 25 - p1.pdf",
+      "sourceFileId": "1Z3x8h9mYMDTX6zXDrFdSbHPtCq7gOH-i",
+      "dstFileId": "1Fc6iulIgcdsDA-E-XyLgj5c6WBOlLJZy",
+      "size": 477065,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:39.039Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_bài tập làm thêm tuần 25/[tv-đhnt]_bài tập làm thêm tuần 25 - p2.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Bài tập làm thêm tuần 25/UNI [TV-ĐHNT]_Bài tập làm thêm tuần 25 - p2.pdf",
+      "sourceFileId": "1bfJpsL-8YfnOd2y9iXYpG-qDHBGoPZ0m",
+      "dstFileId": "1DFv3Rx4dyo6ajxDmCI9hvTOAqS4y4DoQ",
+      "size": 478275,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:43.098Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 9/11/[tv-đhnt]_bài tập ngày 9-11 - phần luyện nghe.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 9/11/UNI [TV-ĐHNT]_Bài tập ngày 9-11 - Phần luyện nghe.pdf",
+      "sourceFileId": "1DFMCS83SzE8orqPtnHcNH0RcVWHTfz82",
+      "dstFileId": "1rEXgJPPNx9xKacXjNF7gflzf8LC1xioE",
+      "size": 122699,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:49.313Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 9/11/[tv-đhnt]_bài tập ngày 9-11.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 9/11/UNI [TV-ĐHNT]_Bài tập ngày 9-11.pdf",
+      "sourceFileId": "1AFRgdtHiB1619m7r5mWcJpZKpuf6g6Dx",
+      "dstFileId": "1HVfMfAFW5-j2HkgaAJj3w4xgpZi0VhaS",
+      "size": 657458,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:31:54.230Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 10/11/[tv-đhnt]_bài tập ngày 10-11 - phần luyện nghe.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 10/11/UNI [TV-ĐHNT]_Bài tập ngày 10-11 - phần luyện nghe.pdf",
+      "sourceFileId": "1jlOXR_SYoZC19uY1SYlt96H-UZjIt2yP",
+      "dstFileId": "18wBzMlEwF6Wa1UF4AseEJUH2FvWZ71gf",
+      "size": 280737,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:32:00.392Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 10/11/[tv-đhnt]_bài tập ngày 10-11.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 10/11/UNI [TV-ĐHNT]_Bài tập ngày 10-11.pdf",
+      "sourceFileId": "1ujZfVuaczlc7XJAaF9YkFVIv4andqdLo",
+      "dstFileId": "1eGGO7vRAX-NmP3jbbHmBI7ZvO935l-cE",
+      "size": 396804,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:32:04.981Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 11/11/[tv-đhnt]_bài tập ngày 11-11 - phần luyện nghe.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 11/11/UNI [TV-ĐHNT]_Bài tập ngày 11-11 - phần luyện nghe.pdf",
+      "sourceFileId": "1ae1N5hr7AAW4b__Swk8If3_B_TdbBidO",
+      "dstFileId": "1Wf0-smvaBouP5LxwJJWYvWNVf-L9N8RR",
+      "size": 164222,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:32:11.062Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 11/11/[tv-đhnt]_bài tập ngày 11-11.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 11/11/UNI [TV-ĐHNT]_Bài tập ngày 11-11.pdf",
+      "sourceFileId": "1rbHYyOuVtGkG_Z4B6omhixOTxGmwWC1J",
+      "dstFileId": "1gRITrmL2Ta7lQpwxCgGTNSPDBuf0DSaT",
+      "size": 680382,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:32:16.482Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/0. tài liệu/[np 2027]_bài tập tuần 33.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/0. TÀI LIỆU/UNI [NP 2027]_Bài tập tuần 33.pdf",
+      "sourceFileId": "1py-wZZRbCK6BCOq07mjF2u5ee80c2Z0o",
+      "dstFileId": "1l6TeN3ZqrhSAVuN3l6xUNUDuHRKO9NZE",
+      "size": 4099372,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:34:49.207Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/0. tài liệu/[np 2027]_bảng từ vựng tuần 33.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/0. TÀI LIỆU/UNI [NP 2027]_Bảng từ vựng tuần 33.pdf",
+      "sourceFileId": "1q-zYLvVngQIDTxCRj2mtg-qJFHaPW7fS",
+      "dstFileId": "18FQM8W9mTLuMuA2PUaFgV68RnlHhvKdN",
+      "size": 547254,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:34:53.745Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/0. tài liệu/[np2027]_ngữ pháp nâng cao tuần 33.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/0. TÀI LIỆU/UNI [NP2027]_Ngữ pháp nâng cao tuần 33.pdf",
+      "sourceFileId": "1gvywsf2Y_x-sfXX3wEHzkk9MK31nVWjs",
+      "dstFileId": "1okxd3bz9_IG0AJFeycbQj9cF64-XyhpG",
+      "size": 426586,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:34:57.933Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/0. tài liệu/[np2027]_ngữ pháp ứng dụng tuần 33.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/33. TUẦN 33 (TỪ NGÀY 30/11/2026 - 6/12/2026)/0. TÀI LIỆU/UNI [NP2027]_Ngữ pháp ứng dụng tuần 33.pdf",
+      "sourceFileId": "1NzmvjZWl843iMowxwOwOX0DKgn3z5yN7",
+      "dstFileId": "1i0V0Po158ut8-7bjHUm_OgdcUD8HdCD4",
+      "size": 811692,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:02.251Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu/[tv-đhnt]_bài tập áp dụng kho từ vựng tuần 25 - inventions.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/0. TÀI LIỆU/UNI [TV-ĐHNT]_Bài tập áp dụng kho từ vựng tuần 25 - INVENTIONS.pdf",
+      "sourceFileId": "1zO1wPoQgOsH33uZaJUgiIsO03d0ZchoG",
+      "dstFileId": "19-Bp7tR1hG7wnnNaqoKXlggD-fHzg5zC",
+      "size": 621194,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:08.451Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 12/11/[tv-đhnt]_bài tập ngày 12-11 - phần luyện nghe.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 12/11/UNI [TV-ĐHNT]_Bài tập ngày 12-11 - phần luyện nghe.pdf",
+      "sourceFileId": "18lneKjUEWioP3CQWaT6ZecTP2WVQcdHK",
+      "dstFileId": "1FoX3sVPjhsfX7eYJTypJiTI4VtfRV_IA",
+      "size": 181636,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:14.558Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 12/11/[tv-đhnt]_bài tập ngày 12-11.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 12/11/UNI [TV-ĐHNT]_Bài tập ngày 12-11.pdf",
+      "sourceFileId": "1a37JtOE_HgSSt1QHW-W8IwQeC90leVQW",
+      "dstFileId": "14nwOmYXJy2T3fNHNAwFR6-n-3mzC1D73",
+      "size": 286353,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:18.356Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 13/11/[tv-đhnt]_bài tập ngày 13-11 - phần luyện nghe.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 13/11/UNI [TV-ĐHNT]_Bài tập ngày 13-11 - phần luyện nghe.pdf",
+      "sourceFileId": "14Btdgdcc-Yz_l6Nar8rNMwWfKbD0Wnty",
+      "dstFileId": "1T3qJ6mTHTF5u8AxSyJ-6hENFv74xWgQf",
+      "size": 160966,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:24.167Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 13/11/[tv-đhnt]_bài tập ngày 13-11.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 13/11/UNI [TV-ĐHNT]_Bài tập ngày 13-11.pdf",
+      "sourceFileId": "1sXsWxIh0lPc7T7XCSH32EIvXMbicrmNC",
+      "dstFileId": "1ZxT2mxITc5ul7mmoqVoyiap6-VVetBsr",
+      "size": 351433,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:27.982Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 14/11/[tv-đhnt]_bài tập ngày 14-11.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Chữa bài tập ngày 14/11/UNI [TV-ĐHNT]_Bài tập ngày 14-11.pdf",
+      "sourceFileId": "1eUAvYJH-_ytBsfdrAKl-W2nhwz2c39lZ",
+      "dstFileId": "1kU-me7b-unCXAbiCCF-8E-NO0eRf_uEx",
+      "size": 534672,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:33.788Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu/[tv-đhnt]_bài tập tuần 25.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/0. TÀI LIỆU/UNI [TV-ĐHNT]_Bài tập tuần 25.pdf",
+      "sourceFileId": "1SpYslzay6BWDtLcjKW_Kyd9dWJKK8Y5w",
+      "dstFileId": "1pL82KwD3mwyS8aFtdZcIjokSuk9XTec4",
+      "size": 1405397,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:38.671Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu/[tv-đhnt]_bảng từ mở rộng tuần 25.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/0. TÀI LIỆU/UNI [TV-ĐHNT]_Bảng từ mở rộng tuần 25.pdf",
+      "sourceFileId": "16csxfDdt8D7tMLhFTQgQdHK06dqfYkcs",
+      "dstFileId": "1HyQVP7gOFm0aZt1P--6e3VzpO02YV5HV",
+      "size": 1017537,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:43.375Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu/[tv-đhnt]_bảng từ tuần 25.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/0. TÀI LIỆU/UNI [TV-ĐHNT]_Bảng từ tuần 25.pdf",
+      "sourceFileId": "1rHBAGMTjIVMXFcok8Fh0oycSJRrDxKCR",
+      "dstFileId": "1I3PcLSmrNxEOKBcEkDO2uzSPHz9M7hMy",
+      "size": 4587132,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:35:49.072Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu/[tv-đhnt]_kho từ vựng tuần 25 - inventions.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/0. TÀI LIỆU/UNI [TV-ĐHNT]_Kho từ vựng tuần 25 - INVENTIONS.pdf",
+      "sourceFileId": "1-KsP4RO518iP8gGPODn-VGPHryfdaHIc",
+      "dstFileId": "1x9MtQnLdvQvuQkCoHuL9z4alYy4VtFSt",
+      "size": 5178763,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:38:42.842Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_thi thử tuần 25/[tv-đhnt]_thi thử tuần 25.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Thi thử tuần 25/UNI [TV-ĐHNT]_Thi thử tuần 25.pdf",
+      "sourceFileId": "1ETN_blV14Ke7GJJ_hzIbnntC6z3oZlMq",
+      "dstFileId": "16z7vw3BQGTR5r5JFb0zfx5oyFNINbnsh",
+      "size": 500872,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:39:21.624Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_thi thử tuần 25/[tv-đhnt]thi thử tuần 25.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/2. TỪ VỰNG ĐỌC HIỂU NỀN TẢNG/25. Tuần 25 (Từ ngày 9/11/2026 - 15/11/2026)/[TV-ĐHNT]_Thi thử tuần 25/UNI [TV-ĐHNT]Thi thử tuần 25.pdf",
+      "sourceFileId": "1zNnIQ_q6Grv5XiBqNSxVZfaGzIXHpTly",
+      "dstFileId": "1pXzQwZ--HWjmmG4qjREmwZCyljR90gJR",
+      "size": 267151,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:39:25.516Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/0. bộ đề hsg (cập nhật)/bộ đề hsg mới nhất 2026-2027/đề hsg cụm trường phú thọ lần 1 năm học 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ HSG (Cập nhật)/BỘ ĐỀ HSG MỚI NHẤT 2026-2027/UNI ĐỀ HSG CỤM TRƯỜNG PHÚ THỌ LẦN 1 NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1OdDYF3KCYqGcYButMo8HlfKgK_iPq2-4",
+      "dstFileId": "1M22ZhomKl3EFEo7xisg_zWYC4OUjIUlS",
+      "size": 843320,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:43:13.981Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/0. bộ đề hsg (cập nhật)/bộ đề hsg mới nhất 2026-2027/đề hsg môn hóa lớp 12 sở tuyên quang 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ HSG (Cập nhật)/BỘ ĐỀ HSG MỚI NHẤT 2026-2027/UNI ĐỀ HSG MÔN HÓA LỚP 12 SỞ TUYÊN QUANG 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1iL3jORfYgMm7YKMJJ7wcUtrbG0C6Neqs",
+      "dstFileId": "1ySogGhx0oTm-bkK7IHzEXm-lWDMeDFHw",
+      "size": 904908,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:43:18.885Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/0. bộ đề hsg (cập nhật)/bộ đề hsg mới nhất 2026-2027/đề hsg môn hóa sở quảng ninh 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ HSG (Cập nhật)/BỘ ĐỀ HSG MỚI NHẤT 2026-2027/UNI ĐỀ HSG MÔN HÓA SỞ QUẢNG NINH 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1rcbw0k1nuPv78FIgSBM5tj8VsWALkcjx",
+      "dstFileId": "1mrrgMXYetYiRbM5H_xEOD6MO7IUa56cy",
+      "size": 779132,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:43:23.931Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử thpt bình giang hải phòng 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ THI THỬ THPT BÌNH GIANG HẢI PHÒNG 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1YlqltHrRI4qnyLCPJ-ESiqQd3G9zSkJS",
+      "dstFileId": "1DZjVOHfCFw2w3u3h2ftAiuW4ttbDxpMO",
+      "size": 590202,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:43:28.610Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử thpt hiệp hòa bắc giang 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ THI THỬ THPT HIỆP HÒA BẮC GIANG 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1-H11Uyyv1dU36ssSVgq02AlMcQY-Q72l",
+      "dstFileId": "18FQjfP1spSqzRVI90SvFf7ST50d0u9R4",
+      "size": 371185,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:43:32.796Z"
+    },
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/thi thử định kỳ lần 3 chủ đề: địa lí các ngành kinh tế + các vùng kinh tếthi thử định kỳ lần 3 chủ đề: địa lí các ngành kinh tế + các vùng kinh tế/1796226951358-thi-thu-lan-3-nganh-va-vung-kinh-te-nam-2027-pdf.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/THI THỬ ĐỊNH KỲ LẦN 3 CHỦ ĐỀ: ĐỊA LÍ CÁC NGÀNH KINH TẾ + CÁC VÙNG KINH TẾTHI THỬ ĐỊNH KỲ LẦN 3 CHỦ ĐỀ: ĐỊA LÍ CÁC NGÀNH KINH TẾ + CÁC VÙNG KINH TẾ/UNI 1796226951358-thi-thu-lan-3-nganh-va-vung-kinh-te-nam-2027-pdf.pdf",
+      "sourceFileId": "1Tk5ABVHFGjX3OqJa_lmJ6mYxhGlNFEup",
+      "dstFileId": "1GrAQeKYnhFjdmcgDaxXu9_cHE2wRs60i",
+      "size": 6427259,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:45:26.689Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7/1. tiếng anh - lý thuyết - buổi 31 + 32 + 33 + 34 + 35 - vocabulary unit 7.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/3. ANH XPS ĐGNL SP K9/Buổi 36 - Vocabulary Unit 7/UNI 1. Tiếng Anh - Lý thuyết - Buổi 31 + 32 + 33 + 34 + 35 - Vocabulary Unit 7.pdf",
+      "sourceFileId": "1BCMW-rRO3Wxi_14jm4FEDYBL2FkAD7Qj",
+      "dstFileId": "1SpcMwXj7q-Qn2XD654qZVntDT1ApfsxL",
+      "size": 344932,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:49:49.146Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7/2. tiếng anh - file viết tay - buổi 36 - vocabulary unit 7.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/3. ANH XPS ĐGNL SP K9/Buổi 36 - Vocabulary Unit 7/UNI 2. Tiếng Anh - File viết tay - Buổi 36 - Vocabulary Unit 7.pdf",
+      "sourceFileId": "1HTwsHPndtlrKIyBG8RqDLT9tJKAvHRP6",
+      "dstFileId": "12MFeAOG0yR8Z4LdFQgiDHO6EvbLjvyzh",
+      "size": 288305,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:49:53.437Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7/3. tiếng anh - bài tập - buổi 36 - vocabulary unit 7.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/3. ANH XPS ĐGNL SP K9/Buổi 36 - Vocabulary Unit 7/UNI 3. Tiếng Anh - Bài tập - Buổi 36 - Vocabulary Unit 7.pdf",
+      "sourceFileId": "1Rxlqo-18q65T1KR3KHYnMfsJfWL8oGip",
+      "dstFileId": "17SWVSDRF9txZqijDknDDBJ1jTzn67Xf-",
+      "size": 269099,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:49:57.724Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/4. lý xps đgnl sp k9/buổi 30 - năng lượng, động lượng, bảo toàn năng lượng/4. vật lý - đáp án - buổi 30 - năng lượng, động lượng, bảo toàn năng lượng.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/4. LÝ XPS ĐGNL SP K9/Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng/UNI 4. Vật lý - Đáp án - Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng.pdf",
+      "sourceFileId": "1VzmIFh-2tifaIEri3QTAzTTlvX5jvfBW",
+      "dstFileId": "1_ZBTedtL2JAC3x_T0-uoqsaoNpSBo7lx",
+      "size": 489090,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:50:02.897Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/4. lý xps đgnl sp k9/buổi 30 - năng lượng, động lượng, bảo toàn năng lượng/5. vật lý - viết tay - buổi 30 - năng lượng, động lượng, bảo toàn năng lượng.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/4. LÝ XPS ĐGNL SP K9/Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng/UNI 5. Vật lý - Viết tay - Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng.pdf",
+      "sourceFileId": "1sfUt81BuBWVzVa6AOvhiZ8YfWaokQVMr",
+      "dstFileId": "1YGXat2jfV-Nt6p6RQkLBv4hhATHdSd-s",
+      "size": 4689241,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:50:09.249Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/bài tập hệ thống ôn tập lớp 10.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/UNI Bài tập hệ thống ôn tập lớp 10.pdf",
+      "sourceFileId": "1L_7aPtDlIXwkjjBxl5AzEL7KGrDi9gyI",
+      "dstFileId": "1GtgAH3sFtHVkh-KnB_a8U4-eBwJvFnfh",
+      "size": 957237,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:50:23.858Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/bài tập hệ thống ôn tập lớp 11.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/UNI Bài tập hệ thống ôn tập lớp 11.pdf",
+      "sourceFileId": "1-zpki3zzwR7XCOC31VBTyzJWOvmZ4u4q",
+      "dstFileId": "1QvNBUU1LhJ1Np7vfKPKAmfuTPu8vfkBM",
+      "size": 574913,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:50:29.240Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/tổng ôn địa lí lớp 10.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/UNI TỔNG ÔN ĐỊA LÍ LỚP 10.pdf",
+      "sourceFileId": "1OnZVUhgkGNzZCdV3U8tbmE-0dhc_xMpC",
+      "dstFileId": "1vIBeqFFTpu6xoS1ekl5aEkydrOisGTu5",
+      "size": 5481707,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:50:43.083Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/tổng ôn địa lí lớp 11.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/UNI TỔNG ÔN ĐỊA LÍ LỚP 11.pdf",
+      "sourceFileId": "1yGJqSjjTXpfGQdFeSDkRtE1zGsgtxdTt",
+      "dstFileId": "1q2J0yzxlNbZ975YOkccyHNcz4OcSLYet",
+      "size": 1058853,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:50:48.440Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/chuyên đề kiến thức trọng tâm/buổi 37 - tổng ôn xác suất điều kiện/5. đáp án - buổi 37 - tổng ôn xác suất điều kiện.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/CHUYÊN ĐỀ KIẾN THỨC TRỌNG TÂM/Buổi 37 - Tổng ôn xác suất điều kiện/UNI 5. Đáp án - Buổi 37 - Tổng ôn xác suất điều kiện.pdf",
+      "sourceFileId": "12bFaBxOiXOeCNsf5Oz8FS5JG1nsiE8nl",
+      "dstFileId": "1U8z5aftQ9nSvVbf1FKmbRHFhM_-yF18m",
+      "size": 5627772,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:50:56.941Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/chuyên đề kiến thức trọng tâm/buổi 37 - tổng ôn xác suất điều kiện/6. file viết tay - buổi 37 - tổng ôn xác suất điều kiện.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/CHUYÊN ĐỀ KIẾN THỨC TRỌNG TÂM/Buổi 37 - Tổng ôn xác suất điều kiện/UNI 6. File viết tay - Buổi 37 - Tổng ôn xác suất điều kiện.pdf",
+      "sourceFileId": "1B89F4Fgt8C53DnZUOa4xyZdP24K1KETP",
+      "dstFileId": "1rWxTmQSjEt-FHNbb0YQlVE_VLCYwqpd7",
+      "size": 4673988,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:51:03.137Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 26 - cảm ứng ở sinh vật/sp- vsat- sinh học- buổi 26- bt kèm đáp án- cảm ứng ở sinh vật.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 26 - Cảm ứng ở sinh vật/UNI SP- VSAT- Sinh học- Buổi 26- BT kèm đáp án- Cảm ứng ở sinh vật.pdf",
+      "sourceFileId": "1NOLWDK9C5xe7-K6h9iuVONcKzS-S5IOK",
+      "dstFileId": "1F1aoz89F6_W3fIsvFymSSRhLkdOA9PkW",
+      "size": 297612,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:51:12.192Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 26 - cảm ứng ở sinh vật/sp- vsat- sinh học- buổi 26- bt- cảm ứng ở sinh vậtt.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 26 - Cảm ứng ở sinh vật/UNI SP- VSAT- Sinh học- Buổi 26- BT- Cảm ứng ở sinh vậtt.pdf",
+      "sourceFileId": "19azdCEJtlpa5GdVPOkLB4KA60EMl8Ozv",
+      "dstFileId": "1RxYWiU-v3kZ4CxvlxTOC2GOetI3rrsnw",
+      "size": 235589,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:51:16.396Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 28 - sh cơ thể- sinh sản ở sv/sp-vsat- sinh học- buổi 28- bt- sh cơ thể- sinh sản ở sv.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 28 - SH Cơ thể- Sinh sản ở SV/UNI SP-VSAT- Sinh học- Buổi 28- BT- SH Cơ thể- Sinh sản ở SV.pdf",
+      "sourceFileId": "1r9ZWjULN8Ars3L5XytpPD16hn7pnVD1f",
+      "dstFileId": "1V1WUQ61pwdF1fC5VcnPsoXKGQxCxxg6v",
+      "size": 213584,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:51:20.261Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 27 - sinh trưởng và phát triển ở sinh vật/spt- vsat- sinh học- buổi 27- bt kèm đáp án- sinh trưởng và phát triển ở sinh vật.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 27 - Sinh trưởng và phát triển ở sinh vật/UNI SPT- VSAT- Sinh học- Buổi 27- BT kèm đáp án- Sinh trưởng và phát triển ở sinh vật.pdf",
+      "sourceFileId": "1xYBAvAyOsReZcpCeHcSuuqpgtn78wcmS",
+      "dstFileId": "19bfcODncg26TVEb7kiLmmSeqGRQx1SdC",
+      "size": 278374,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:51:24.280Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 27 - sinh trưởng và phát triển ở sinh vật/spt- vsat- sinh học- buổi 27- bt- sinh trưởng và phát triển ở sinh vật.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 27 - Sinh trưởng và phát triển ở sinh vật/UNI SPT- VSAT- Sinh học- Buổi 27- BT- Sinh trưởng và phát triển ở sinh vật.pdf",
+      "sourceFileId": "130uQK0sArsghZnT8nNuYcZcD2ZC5DG5A",
+      "dstFileId": "1NSAlw1uafZpyUXUdOQEcRUsOWCAN6S6T",
+      "size": 223680,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:51:28.796Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7/1. tiếng anh - lý thuyết - buổi 31 + 32 + 33 + 34 + 35 - vocabulary unit 7.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/3. ANH XPS ĐGNL SP K9/Buổi 36 - Vocabulary Unit 7/UNI 1. Tiếng Anh - Lý thuyết - Buổi 31 + 32 + 33 + 34 + 35 - Vocabulary Unit 7.pdf",
+      "sourceFileId": "1BCMW-rRO3Wxi_14jm4FEDYBL2FkAD7Qj",
+      "dstFileId": "1p3y5KOTIHVZzEPJyVyZ-bhc5gXa68ukl",
+      "size": 344932,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:34.071Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7/2. tiếng anh - file viết tay - buổi 36 - vocabulary unit 7.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/3. ANH XPS ĐGNL SP K9/Buổi 36 - Vocabulary Unit 7/UNI 2. Tiếng Anh - File viết tay - Buổi 36 - Vocabulary Unit 7.pdf",
+      "sourceFileId": "1HTwsHPndtlrKIyBG8RqDLT9tJKAvHRP6",
+      "dstFileId": "1ipmdu7ccAmNc_kVj1Coi8DUaAtLohYAp",
+      "size": 288305,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:36.072Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7/3. tiếng anh - bài tập - buổi 36 - vocabulary unit 7.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/3. ANH XPS ĐGNL SP K9/Buổi 36 - Vocabulary Unit 7/UNI 3. Tiếng Anh - Bài tập - Buổi 36 - Vocabulary Unit 7.pdf",
+      "sourceFileId": "1Rxlqo-18q65T1KR3KHYnMfsJfWL8oGip",
+      "dstFileId": "1NbKjIKjb68kVcqArRCmf3WeKoIVld3Pg",
+      "size": 269099,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:37.827Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/4. lý xps đgnl sp k9/buổi 30 - năng lượng, động lượng, bảo toàn năng lượng/4. vật lý - đáp án - buổi 30 - năng lượng, động lượng, bảo toàn năng lượng.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/4. LÝ XPS ĐGNL SP K9/Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng/UNI 4. Vật lý - Đáp án - Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng.pdf",
+      "sourceFileId": "1VzmIFh-2tifaIEri3QTAzTTlvX5jvfBW",
+      "dstFileId": "1lEu5NDj4joRIptgpR5H8M-1rqm9rMf9e",
+      "size": 489090,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:39.704Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/4. lý xps đgnl sp k9/buổi 30 - năng lượng, động lượng, bảo toàn năng lượng/5. vật lý - viết tay - buổi 30 - năng lượng, động lượng, bảo toàn năng lượng.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/4. LÝ XPS ĐGNL SP K9/Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng/UNI 5. Vật lý - Viết tay - Buổi 30 - Năng lượng, động lượng, bảo toàn năng lượng.pdf",
+      "sourceFileId": "1sfUt81BuBWVzVa6AOvhiZ8YfWaokQVMr",
+      "dstFileId": "1Ti4_oY1ZoQahiqwsZEEcYDq_Q5gNQwu_",
+      "size": 4689241,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:41.649Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/bài tập hệ thống ôn tập lớp 10.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/UNI Bài tập hệ thống ôn tập lớp 10.pdf",
+      "sourceFileId": "1L_7aPtDlIXwkjjBxl5AzEL7KGrDi9gyI",
+      "dstFileId": "1i7NcU2hvgBfl4d3iBLSCVKAkCW-hHTtj",
+      "size": 957237,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:51.122Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/bài tập hệ thống ôn tập lớp 11.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/UNI Bài tập hệ thống ôn tập lớp 11.pdf",
+      "sourceFileId": "1-zpki3zzwR7XCOC31VBTyzJWOvmZ4u4q",
+      "dstFileId": "15OAC8cuxwNMofKyKFtGRFZlP9h19IZWV",
+      "size": 574913,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:54:52.905Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/tổng ôn địa lí lớp 10.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/UNI TỔNG ÔN ĐỊA LÍ LỚP 10.pdf",
+      "sourceFileId": "1OnZVUhgkGNzZCdV3U8tbmE-0dhc_xMpC",
+      "dstFileId": "1VR0rdhI34AA19UzW3_8Zog97vMj87Cic",
+      "size": 5481707,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:00.012Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11/tổng ôn địa lí lớp 11.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/8. ĐỊA XPS ĐGNL SP K9/9. CHUYÊN ĐỀ LÝ THUYẾT/Buổi 30 Ôn tập kiến thức lớp 10 và 11/UNI TỔNG ÔN ĐỊA LÍ LỚP 11.pdf",
+      "sourceFileId": "1yGJqSjjTXpfGQdFeSDkRtE1zGsgtxdTt",
+      "dstFileId": "1gQ-Hmpdyle3U_TPUYjkVXDzNRhIN-qkz",
+      "size": 1058853,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:01.669Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/chuyên đề kiến thức trọng tâm/buổi 37 - tổng ôn xác suất điều kiện/5. đáp án - buổi 37 - tổng ôn xác suất điều kiện.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/CHUYÊN ĐỀ KIẾN THỨC TRỌNG TÂM/Buổi 37 - Tổng ôn xác suất điều kiện/UNI 5. Đáp án - Buổi 37 - Tổng ôn xác suất điều kiện.pdf",
+      "sourceFileId": "12bFaBxOiXOeCNsf5Oz8FS5JG1nsiE8nl",
+      "dstFileId": "1KsjZ7NAutJu5AsmAeac6jG2pW5bn_Egt",
+      "size": 5627772,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:03.390Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/chuyên đề kiến thức trọng tâm/buổi 37 - tổng ôn xác suất điều kiện/6. file viết tay - buổi 37 - tổng ôn xác suất điều kiện.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/CHUYÊN ĐỀ KIẾN THỨC TRỌNG TÂM/Buổi 37 - Tổng ôn xác suất điều kiện/UNI 6. File viết tay - Buổi 37 - Tổng ôn xác suất điều kiện.pdf",
+      "sourceFileId": "1B89F4Fgt8C53DnZUOa4xyZdP24K1KETP",
+      "dstFileId": "1mBYyFQqTLrIsLpAOVaioA-XjOSKZxfJ5",
+      "size": 4673988,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:05.097Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 26 - cảm ứng ở sinh vật/sp- vsat- sinh học- buổi 26- bt kèm đáp án- cảm ứng ở sinh vật.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 26 - Cảm ứng ở sinh vật/UNI SP- VSAT- Sinh học- Buổi 26- BT kèm đáp án- Cảm ứng ở sinh vật.pdf",
+      "sourceFileId": "1NOLWDK9C5xe7-K6h9iuVONcKzS-S5IOK",
+      "dstFileId": "1nFt0bYendsHWwIx80paD4WHzXBhCk0Q7",
+      "size": 297612,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:10.368Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 26 - cảm ứng ở sinh vật/sp- vsat- sinh học- buổi 26- bt- cảm ứng ở sinh vậtt.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 26 - Cảm ứng ở sinh vật/UNI SP- VSAT- Sinh học- Buổi 26- BT- Cảm ứng ở sinh vậtt.pdf",
+      "sourceFileId": "19azdCEJtlpa5GdVPOkLB4KA60EMl8Ozv",
+      "dstFileId": "1BgLHVHFM8iRtpVFFcYuoM_K7xtHh497y",
+      "size": 235589,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:12.034Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 28 - sh cơ thể- sinh sản ở sv/sp-vsat- sinh học- buổi 28- bt- sh cơ thể- sinh sản ở sv.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 28 - SH Cơ thể- Sinh sản ở SV/UNI SP-VSAT- Sinh học- Buổi 28- BT- SH Cơ thể- Sinh sản ở SV.pdf",
+      "sourceFileId": "1r9ZWjULN8Ars3L5XytpPD16hn7pnVD1f",
+      "dstFileId": "1l2WIlCoErSs1CJKCkuLGDHy85sLjo0G3",
+      "size": 213584,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:13.889Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 27 - sinh trưởng và phát triển ở sinh vật/spt- vsat- sinh học- buổi 27- bt kèm đáp án- sinh trưởng và phát triển ở sinh vật.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 27 - Sinh trưởng và phát triển ở sinh vật/UNI SPT- VSAT- Sinh học- Buổi 27- BT kèm đáp án- Sinh trưởng và phát triển ở sinh vật.pdf",
+      "sourceFileId": "1xYBAvAyOsReZcpCeHcSuuqpgtn78wcmS",
+      "dstFileId": "1GJjEiCDike400VkooCbWSAbFSmU0i53R",
+      "size": 278374,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:15.586Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/lý thuyết/buổi 27 - sinh trưởng và phát triển ở sinh vật/spt- vsat- sinh học- buổi 27- bt- sinh trưởng và phát triển ở sinh vật.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/6. SINH XPS ĐGNL SP K9/LÝ THUYẾT/Buổi 27 - Sinh trưởng và phát triển ở sinh vật/UNI SPT- VSAT- Sinh học- Buổi 27- BT- Sinh trưởng và phát triển ở sinh vật.pdf",
+      "sourceFileId": "130uQK0sArsghZnT8nNuYcZcD2ZC5DG5A",
+      "dstFileId": "166ttpPxDT54DGzbjT44wFPTIjSiu8wq3",
+      "size": 223680,
+      "isUni": true,
+      "syncedAt": "2026-12-06T23:55:17.229Z"
     }
   },
   "dstFolderCache": {
@@ -465374,7 +467185,54 @@
     "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/39. đề hsg lớp 12 môn hóa sở quảng ninh 2026-2027": "12zKRQGHIo_PhDXSEIyPanB0aOknCXwfl",
     "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/8. bộ đề ôn thi học kỳ 1-hóa 12/đề 6,7-bộ đề ôn thi học kỳ 1 năm học 2026-2027": "1BgjBU2mjzDwKTxvjC_c004WcAa11gQ6C",
     "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề tinh hoa 2026-2027 (30 đề)/đề 02-bộ đề tinh hoa 2026-2027": "1Avug8ljVrksQMqO9v4_B40NZ-D4Lc7T3",
-    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/0. sách tài liệu khoá học luyện thi doàn diện địa lý tổng ôn chuyên sâu": "1-bpJRjFzjHcctsIwvz39niz5Ht3bTkG3"
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/0. sách tài liệu khoá học luyện thi doàn diện địa lý tổng ôn chuyên sâu": "1-bpJRjFzjHcctsIwvz39niz5Ht3bTkG3",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs01": "1Dzu93PagtYinU5lSKTrKk1C7WJvTBME_",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs05": "1Ro-7iBRBTj0zTOF-mVITD-ip5tFz4U-M",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs07": "1Bl27VY4Le27CCIdgPRshWotAzkUTE3s0",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs03": "1nD8gidoaOY_TfkKINXgroSGPS4WUQIkw",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs02": "18qoY2uw3KJkxuAnajl8Wi4VoqWCWyFg2",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs04": "1ev8BweATKnRlLplSFyhu0H6dTQHnCHs3",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs06": "1t7MOkXf14lW_aNm0b-uVOblp7fYFwYC1",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs08": "1T3upWPZc7wV1x8KBjHn5VI1MyfD0QDDL",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs09": "1O6GXwVHNfGwBpxdYUYuDbqH91ZU0UhL1",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv26_nl bao hàm loại trừ 03": "1N7hf2_7pczqnrirZcCV6Ol-Cu3_TJ9_A",
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)": "10O64xZDDjg9tMqF0HANS8t8a580-eS5u",
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_bài tập làm thêm tuân 3": "1_rD9gTSgUz9uRV4cdguMx_86FyJDu8AP",
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/0. tài liệu": "1zF_IAumaGwiCAhTkw4z8hA3462QfBK71",
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 15/6": "1ZubnR4t7_JIYPLPRJ6QeUa2VGLJKveNa",
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 16/6": "1k13wdQ9FATVhOozJHz6OPRscYyVxPeJJ",
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 17/6": "1aujJX8A2zuQ0vmMYQwSz5hbNwrQUQfLk",
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 18/6": "1yMN7ruwyff1Vb1bsBE6vRyiIwrKR20GA",
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 19/6": "1bGQKMqDKC-vTu_Wam2udSl68ota1Ekpp",
+    "tiếng anh/anh cô trang anh moon 2k9/5. luyện giải đề vip đgnl/3. tuần 3 (từ ngày 15/6/2026 - 21/6/2026)/[đgnl]_chữa bài ngày 20/6": "10fDU0xs3-oLBs4-iryniaca72GFNd5s_",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/32. tuần 32 (từ ngày 23/11/2026 - 29/11/2026)/[np 2027]_bài tập làm thêm tuần 32": "1oXnJ_e0RQtzZsJQIqSYcFlrwvlwMjJmn",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)": "11Avrs9hieA7bgjXn9mo1Q4YKpvIW3cnh",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 1/12": "17tBM_Lul9MIb_LKhwvXOt4WpsSrj0uDA",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 2/12": "1lAvg_YIxaucefh1vsZ5XruoDgLEuBItJ",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 3/12": "15PgasQW4yG5Dr2ex5os2XADCf5lCsfOH",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 4/12": "1pFrIcFFu3zCxIitUIzL-hhFXDwhv25Bg",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 5/12": "1WYm2hw8iK1ohvkfQxvCSdoN2hTCRYe9w",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/[np 2027]_chữa bài ngày 30/11": "193jZ3SwSPvmxivkcgDaDNts9AUsoYwkM",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/32. tuần 32 (từ ngày 23/11/2026 - 29/11/2026)/[np2027]_chữa thi thử tuần 32": "1_QNyLRxcXqpV_6btdD5WW2aqo7G2liEa",
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)": "1DEHH80Kcp-8G572bhBzcokAmMxfBFkHo",
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_bài tập làm thêm tuần 25": "16teIXiyc0TgOdAJD18FU81KtJRHBcVJG",
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 9/11": "1EwJb6NP20stY3WpWOrtlzY_5FljCKbq8",
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 10/11": "1W15IejQ05wNq-LpWhn708eDs3gdxpYHU",
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 11/11": "1fNF8FKLW2XU9cymx2GGI5bYl0MeGG11r",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/0. tài liệu": "1K0b7Xs-MV-dRsbOBDVdSoOfT7XzujtSP",
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/0. tài liệu": "1vAw-tTnOSUYcx-N4vpCIThrLe1QL2l-B",
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 12/11": "1tKPE5iyLmWxVNpSBZl-W6DQ2RjvtFgjs",
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 13/11": "18MmAtad4weDC7mdaHaBygLepgBnqWNTY",
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_chữa bài tập ngày 14/11": "1dh84xBZD-VMxnz7KmEBXbqAdLAqBLsYw",
+    "tiếng anh/anh cô trang anh moon 2k9/2. từ vựng đọc hiểu nền tảng/25. tuần 25 (từ ngày 9/11/2026 - 15/11/2026)/[tv-đhnt]_thi thử tuần 25": "1YRaSH1y2YbpmL1VzdKO0iAQbc5b4qXEN",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/33. tuần 33 (từ ngày 30/11/2026 - 6/12/2026)/live tuần 33": "1ujkoFHXVzV6mpB3HMt-j0ISIJGws-5xR",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/thi thử định kỳ lần 3 chủ đề: địa lí các ngành kinh tế + các vùng kinh tếthi thử định kỳ lần 3 chủ đề: địa lí các ngành kinh tế + các vùng kinh tế": "1GrJhqdLCGNWI1e7cHqt3GCOxLR55HABP",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7": "1d9lw3IBtW8ucOzFvrUV1siji96rDQ3tn",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11": "15gm48Hoc8adJDcH-dzbel1qkYfehMf1k",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 29 vùng đồng bằng sông cửu long (phần 2)": "1D3h3R80tGhVNsVmctfAo2NtmJaiQY2Yf",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/3. anh xps đgnl sp k9/buổi 36 - vocabulary unit 7": "1Qe-i9YMDngdB-K9mOBHo3pz36ZNGc6U8",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 30 ôn tập kiến thức lớp 10 và 11": "1H5bwG5kcDfRqXEtx6_i0LG7OtH6fRk1l",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/9. chuyên đề lý thuyết/buổi 29 vùng đồng bằng sông cửu long (phần 2)": "1g5HRpgjNc_5sxmoWZ9oZuPmmu0N2e-Cx"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
