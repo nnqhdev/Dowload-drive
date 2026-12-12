@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-12T00:29:35.969Z",
+  "updatedAt": "2026-12-12T23:29:00.910Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -181751,6 +181751,357 @@
       "dstFileId": "1K8PZm6mDNG8NqneLG-4UbXS8XkVS9W7G",
       "isUni": true,
       "syncedAt": "2026-12-12T00:12:16.110Z"
+    },
+    "1ew8t5mfLEkAtxvi9flFcpvRJe0Wbuvrg": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 74. Đọc hiểu văn bản thơ/Buổi 74. Đọc hiểu văn bản văn học - Kiến thức.pdf",
+      "normRelPath": "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 74. đọc hiểu văn bản thơ/buổi 74. đọc hiểu văn bản văn học - kiến thức.pdf",
+      "title": "UNI Buổi 74. Đọc hiểu văn bản văn học - Kiến thức.pdf",
+      "size": 5061647,
+      "dstFileId": "1FpusQdxSJfvJaO8xZEQcyX_i0M2VoINv",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:04:09.199Z"
+    },
+    "19JZ3jRmWA96uG5zZ_f-H_jzTam8J3nAe": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/3. ĐỀ GIỮA KỲ HƯNG YÊN/CHỮA ĐỀ GIỮA KÌ HƯNG YÊN.docx.pdf",
+      "normRelPath": "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/3. đề giữa kỳ hưng yên/chữa đề giữa kì hưng yên.docx.pdf",
+      "title": "UNI CHỮA ĐỀ GIỮA KÌ HƯNG YÊN.docx.pdf",
+      "size": 245943,
+      "dstFileId": "1FW1ZITZUBoBaxlWExodQyzJka8quo1x2",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:04:27.469Z"
+    },
+    "1NIW68-uuyaPl221CZSa9PmEYFV1_F5wl": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/3. ĐỀ GIỮA KỲ HƯNG YÊN/ĐỀ GIỮA KỲ HƯNG YÊN.pdf",
+      "normRelPath": "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/3. đề giữa kỳ hưng yên/đề giữa kỳ hưng yên.pdf",
+      "title": "UNI ĐỀ GIỮA KỲ HƯNG YÊN.pdf",
+      "size": 228508,
+      "dstFileId": "1_i11pcK7dMVr1nBFdmPneCX1jWbU-Smy",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:05:26.665Z"
+    },
+    "13X1G9455uoYQ1VatNIf2IUbL4qq_H0PV": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/163. [NPNC]_Bài tập ngày 01/12/[NPNC]_Bài tập ngày 01-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/163. [npnc]_bài tập ngày 01/12/[npnc]_bài tập ngày 01-12.pdf",
+      "title": "UNI [NPNC]_Bài tập ngày 01-12.pdf",
+      "size": 939980,
+      "dstFileId": "1PlGGnaPVQrurfKCHHAa5V4LUKmwGPn36",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:09:15.985Z"
+    },
+    "1rIpotsJ0peYHu0K5QGIejTfRfDruIG8A": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/164. [NPNC]_Bài tập ngày 02/12/[NPNC]_Bài tập ngày 02-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/164. [npnc]_bài tập ngày 02/12/[npnc]_bài tập ngày 02-12.pdf",
+      "title": "UNI [NPNC]_Bài tập ngày 02-12.pdf",
+      "size": 680798,
+      "dstFileId": "1tdUY9Bc1BSfGsp5LK5aDVu41g0YkmEo8",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:09:44.390Z"
+    },
+    "1dvXrEbiDhRIMqYH4UpFPX4a6tgRvHG_0": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/162. [NPNC]_Bài tập ngày 30/11/[NPNC]_Bài tập ngày 30-11.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/162. [npnc]_bài tập ngày 30/11/[npnc]_bài tập ngày 30-11.pdf",
+      "title": "UNI [NPNC]_Bài tập ngày 30-11.pdf",
+      "size": 698465,
+      "dstFileId": "1WvcRJ52pSnVKQVsr-KCL7wedxGt5BRc-",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:09.040Z"
+    },
+    "1_R3zQVNLJ7hotwXwxkZquLVcHkBCFIav": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/163. [NPƯD]_Bài tập ngày 1/12/[NPƯD]_Bài tập ngày 1-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/163. [npưd]_bài tập ngày 1/12/[npưd]_bài tập ngày 1-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 1-12.pdf",
+      "size": 489579,
+      "dstFileId": "1y3tzSJvb-tnt-vVkJG40ZBN2xlkHdc3F",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:15.465Z"
+    },
+    "1t3nf47qmtDu3tQOERGrhCxAM0t7F9qJe": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/164. [NPƯD]_Bài tập ngày 2/12/[NPƯD]_Bài tập ngày 2-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/164. [npưd]_bài tập ngày 2/12/[npưd]_bài tập ngày 2-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 2-12.pdf",
+      "size": 887591,
+      "dstFileId": "1_9OFrOk2YhnuuCaBLC9OcbiAOCAjnQIC",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:22.486Z"
+    },
+    "1ykk38QjBm3i5EF8e-mMePqG32O8Qpbga": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/162. [NPƯD]_Bài tập ngày 30/11/[NPƯD]_Bài tập ngày 30-11.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/162. [npưd]_bài tập ngày 30/11/[npưd]_bài tập ngày 30-11.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 30-11.pdf",
+      "size": 640320,
+      "dstFileId": "1BkiBm7CpUf24W__-32OJ_nGbs7XNIcR8",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:28.746Z"
+    },
+    "1fS1wVTWLtwhXl9PPbT_cYaP4ggPcDX4v": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/165. [NPNC]_Bài tập ngày 03/12/[NPNC]_Bài tập ngày 03-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/165. [npnc]_bài tập ngày 03/12/[npnc]_bài tập ngày 03-12.pdf",
+      "title": "UNI [NPNC]_Bài tập ngày 03-12.pdf",
+      "size": 539828,
+      "dstFileId": "1HBm5vzT9K18BYIELa-Sbh-yPcQu_oKVE",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:50.763Z"
+    },
+    "114o5DoDVuZW_nfW5TA3xUT0wH4Z35wgH": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/166. [NPNC]_Bài tập ngày 04/12/[NPNC]_Bài tập ngày 04-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/166. [npnc]_bài tập ngày 04/12/[npnc]_bài tập ngày 04-12.pdf",
+      "title": "UNI [NPNC]_Bài tập ngày 04-12.pdf",
+      "size": 615712,
+      "dstFileId": "1ZvE8-CFDD7DqIrqhlu199_xO18V_dk-g",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:57.129Z"
+    },
+    "1ybm_lMugR_TQ8pJnx2kb2JWAlH_SzaQs": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/165. [NPƯD]_Bài tập ngày 3/12/[NPƯD]_Bài tập ngày 3-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/165. [npưd]_bài tập ngày 3/12/[npưd]_bài tập ngày 3-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 3-12.pdf",
+      "size": 471116,
+      "dstFileId": "1n4-aksHcdgao5Ho8204s62BzYyIgwvjh",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:11:48.610Z"
+    },
+    "1XDMxjoPF9rXT_eVwewwMBC56XeqCp2NA": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/166. [NPƯD]_Bài tập ngày 4/12/[NPƯD]_Bài tập ngày 4-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/166. [npưd]_bài tập ngày 4/12/[npưd]_bài tập ngày 4-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 4-12.pdf",
+      "size": 424726,
+      "dstFileId": "1BmGEQP8LTcticxB4hCSDD_byP10l5Gbg",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:11:55.050Z"
+    },
+    "1EKiqTL_Khc_HBagvooJNeokaNEJ-XMmk": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/167. [NPƯD]_Bài tập ngày 7/12/[NPƯD]_Bài tập ngày 7-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/167. [npưd]_bài tập ngày 7/12/[npưd]_bài tập ngày 7-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 7-12.pdf",
+      "size": 783483,
+      "dstFileId": "1FbKZiM9lXO5YBqWIWGv4rGikbP7BtR_w",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:01.376Z"
+    },
+    "1BeyBU3GlNxTO8FBAQjKT3ZE5qGZBQCyZ": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/167. [NPƯD]_Bài tập ngày 7/12/[NPƯD]_Bài tập ngày 7-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/167. [npưd]_bài tập ngày 7/12/[npưd]_bài tập ngày 7-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 7-12.pdf",
+      "size": 767684,
+      "dstFileId": "1kRFemTskseeNTMUzY8yohySh4Iz0cy90",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:05.958Z"
+    },
+    "1YPZSgoil5sjbXe9ZYxomrmXL2iaBJbzZ": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/168. [NPƯD]_Bài tập ngày 8/12/[NPƯD]_Bài tập ngày 8-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/168. [npưd]_bài tập ngày 8/12/[npưd]_bài tập ngày 8-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 8-12.pdf",
+      "size": 492019,
+      "dstFileId": "1nRH-mxc4Xi9XysN_aIAQwyhMMlbkh2fy",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:12.398Z"
+    },
+    "16KOWhe3rfri4SyANn645QlXbRgheMcdI": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/168. [NPƯD]_Bài tập ngày 8/12/[NPƯD]_Bài tập ngày 8-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/168. [npưd]_bài tập ngày 8/12/[npưd]_bài tập ngày 8-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 8-12.pdf",
+      "size": 693958,
+      "dstFileId": "1dsMN2xmIxCjyFOxNxxc7brkUOwTDmUXH",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:18.935Z"
+    },
+    "1s1Szei1UdrRfELMRq6pgsNkfx1cxczZk": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/169. [NPƯD]_Bài tập ngày 9/12/[NPƯD]_Bài tập ngày 9-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/169. [npưd]_bài tập ngày 9/12/[npưd]_bài tập ngày 9-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 9-12.pdf",
+      "size": 755812,
+      "dstFileId": "15z3tREhvbDSfC5eFEcDIMe5yybAkCX3Y",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:45.972Z"
+    },
+    "1f5-0S8f3hgN9aJzve7DQ9BiXWkNYUT_h": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/169. [NPƯD]_Bài tập ngày 9/12/[NPƯD]_Bài tập ngày 9-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/169. [npưd]_bài tập ngày 9/12/[npưd]_bài tập ngày 9-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 9-12.pdf",
+      "size": 1121191,
+      "dstFileId": "1K6pQlbNv9iBltm086wWAJJuvU3nZgu9i",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:51.319Z"
+    },
+    "1tENqI8Y1Zgoqdr1se8EcVSSLEIvO2GZ7": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/170. [NPƯD]_Bài tập ngày 10/12/[NPƯD]_Bài tập ngày 10-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/170. [npưd]_bài tập ngày 10/12/[npưd]_bài tập ngày 10-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 10-12.pdf",
+      "size": 684276,
+      "dstFileId": "18D0VRnsupJCI10g5FLAIt6364a58LbSj",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:18.744Z"
+    },
+    "14O_OttVNiZ0sxinElmbkeULgJaC3F2Hy": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/170. [NPƯD]_Bài tập ngày 10/12/[NPƯD]_Bài tập ngày 10-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/170. [npưd]_bài tập ngày 10/12/[npưd]_bài tập ngày 10-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 10-12.pdf",
+      "size": 513977,
+      "dstFileId": "1GgT8LDbujwYyo_aRtfGqc4xCn1GJALmu",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:23.078Z"
+    },
+    "1Fi10uaEUBuMX1Nralf8raKoXwWmPpArH": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/171. [NPƯD]_Bài tập ngày 11/12/[NPƯD]_Bài tập ngày 11-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/171. [npưd]_bài tập ngày 11/12/[npưd]_bài tập ngày 11-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 11-12.pdf",
+      "size": 560777,
+      "dstFileId": "1kDznqmPR6b1sgucwB-ii-ccuQs0f148d",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:29.766Z"
+    },
+    "1gL_bghJRK9JdAqUlOfswLCrF27T0EAAr": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/171. [NPƯD]_Bài tập ngày 11/12/[NPƯD]_Bài tập ngày 11-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/171. [npưd]_bài tập ngày 11/12/[npưd]_bài tập ngày 11-12.pdf",
+      "title": "UNI [NPƯD]_Bài tập ngày 11-12.pdf",
+      "size": 880190,
+      "dstFileId": "13-5OKGqu3QEaB1iX8mF07TKDXt7bayMB",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:34.202Z"
+    },
+    "1b9EyIySaM3xfcsksKdfStR7YrgJf9Df2": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 7/12/[NP 2027]_Chữa bài ngày 7-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 7/12/[np 2027]_chữa bài ngày 7-12.pdf",
+      "title": "UNI [NP 2027]_Chữa bài ngày 7-12.pdf",
+      "size": 2128204,
+      "dstFileId": "1jJiuyR29TEGel902JehSOj3VRQNAU6pS",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:44.176Z"
+    },
+    "1MliRD66jekNMDrD3YqdMhQsoLcBMGoCV": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 8/12/[NP 2027]_Chữa bài ngày 8-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 8/12/[np 2027]_chữa bài ngày 8-12.pdf",
+      "title": "UNI [NP 2027]_Chữa bài ngày 8-12.pdf",
+      "size": 1837619,
+      "dstFileId": "1dwgiLA4kjuVlSfPnBqBj1ES3r-iV3IFh",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:52.055Z"
+    },
+    "1bPspvn_HCFT3-cCd12Er5TiOO5jNfhNJ": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 9/12/[NP 2027]_Chữa bài ngày 9-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 9/12/[np 2027]_chữa bài ngày 9-12.pdf",
+      "title": "UNI [NP 2027]_Chữa bài ngày 9-12.pdf",
+      "size": 1741666,
+      "dstFileId": "1ReGfk_1WfXkDRZNTfGOhDJw6YNhqiFGw",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:59.461Z"
+    },
+    "1mDfU68oAFF7ip-qPPqtYNQbsb-rRG3Z6": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 10/12/[NP 2027]_Chữa bài ngày 10-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 10/12/[np 2027]_chữa bài ngày 10-12.pdf",
+      "title": "UNI [NP 2027]_Chữa bài ngày 10-12.pdf",
+      "size": 1780437,
+      "dstFileId": "1sg9N9oAgzOhK6JpjPxnOImgFUyep0_-2",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:09.187Z"
+    },
+    "1numUWzOEq0L2A-lxXcbQCNq2TOno06wM": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 11/12/[NP 2027]_Chữa bài ngày 11-12.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 11/12/[np 2027]_chữa bài ngày 11-12.pdf",
+      "title": "UNI [NP 2027]_Chữa bài ngày 11-12.pdf",
+      "size": 1828461,
+      "dstFileId": "1FFXRNqWI0IS781lV-3eBVuCuaoLcgthN",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:17.017Z"
+    },
+    "15EHG72PWBGD6F6Xfz_lw1rY3cTQZjMEx": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/0. TÀI LIỆU/BÀI TẬP TUẦN 34.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/0. tài liệu/bài tập tuần 34.pdf",
+      "title": "UNI BÀI TẬP TUẦN 34.pdf",
+      "size": 4959808,
+      "dstFileId": "1MznWT7bIE5865iiwtdB7QED9rdXFb-d_",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:26.731Z"
+    },
+    "1zbo9RsgXVSvIUNd9xnHWFNRu_00HGtZQ": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/0. TÀI LIỆU/BẢNG TỪ TUẦN 34.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/0. tài liệu/bảng từ tuần 34.pdf",
+      "title": "UNI BẢNG TỪ TUẦN 34.pdf",
+      "size": 3960219,
+      "dstFileId": "1YEa6Ampw9izoz8Rhb-NgYQ1YJQncz35K",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:31.542Z"
+    },
+    "1SErJuYRIB6mt4yqAgu6CaYSZWyxvD52o": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/0. TÀI LIỆU/NGỮ PHÁP NÂNG CAO TUẦN 34.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/0. tài liệu/ngữ pháp nâng cao tuần 34.pdf",
+      "title": "UNI NGỮ PHÁP NÂNG CAO TUẦN 34.pdf",
+      "size": 420424,
+      "dstFileId": "1-CIcOD8IsZ5oNISXIpI3xAt3EY61vqGu",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:35.747Z"
+    },
+    "1KAjQ8hn5YwGwce_lCZLVtWOirTls8etg": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/0. TÀI LIỆU/NGỮ PHÁP ỨNG DỤNG TUẦN 34.pdf",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/0. tài liệu/ngữ pháp ứng dụng tuần 34.pdf",
+      "title": "UNI NGỮ PHÁP ỨNG DỤNG TUẦN 34.pdf",
+      "size": 989821,
+      "dstFileId": "1eiQ5QCGpHyN0mHSITMvCJuV_gnGdxYxU",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:40.090Z"
+    },
+    "1RPDOjwadt87BSdL7NuQa8xMOOjF9Vvmi": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ THI THỬ THPT NGUYỄN KHUYẾN TPCM 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử thpt nguyễn khuyến tpcm 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ THPT NGUYỄN KHUYẾN TPCM 2026-2027-ĐỀ.pdf",
+      "size": 387960,
+      "dstFileId": "1rFmUqi1NmHw_SrywfmKJ3QHG09n5n_f2",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:25.006Z"
+    },
+    "1exovZBw2cotJnEqDVkz5N10UjmT2GtG0": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ THI THỬ TNTHPT ĐÔI CẤN PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tnthpt đôi cấn phú thọ 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ TNTHPT ĐÔI CẤN PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "size": 654409,
+      "dstFileId": "152-55HZaV8SV5Uqj3sxIN5UcfQ9RlGDW",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:29.844Z"
+    },
+    "1xRCL0jj1MuDehPgpCPRP2fAusSVK7Kyu": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ THI THỬ TNTHPT LÊ XOAY PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tnthpt lê xoay phú thọ 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ TNTHPT LÊ XOAY PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "size": 699728,
+      "dstFileId": "1L8_xR7QlV1LPhuFfncVH6_3Nc1GLh6Ob",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:33.805Z"
+    },
+    "1uY0_tZcLMTrfMLnOEeVF5bTo-VRuMJJA": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ THI THỬ TNTHPT NGUYỄN THỊ GIANG PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tnthpt nguyễn thị giang phú thọ 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ TNTHPT NGUYỄN THỊ GIANG PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "size": 424547,
+      "dstFileId": "1e-pLubeKlqzzYF_D5kLSC3JDTTIef-2_",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:37.830Z"
+    },
+    "1pVdy4MOIg0OH6eYcmd4R39GeAqSuhTLi": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ THI THỬ TNTHPT NGUYỄN VĂN CHẤT PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tnthpt nguyễn văn chất phú thọ 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ TNTHPT NGUYỄN VĂN CHẤT PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "size": 581495,
+      "dstFileId": "1HwcqXRJunuuSKA1HeG5Y_BbNsRcAwwdK",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:41.740Z"
+    },
+    "1DmfqvkIQOQ5LsNzkC12RIS2czbFUuG8M": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ THI THỬ TNTHPT TAM DƯƠNG 2 PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tnthpt tam dương 2 phú thọ 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ TNTHPT TAM DƯƠNG 2 PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "size": 485580,
+      "dstFileId": "1T5KeNeHC7slmQqZydI7Mc-YF-LVV20_N",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:45.737Z"
+    },
+    "1KD5Nookv3DmbOuh8Dp8OMCaTgxCmQAQF": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/31. BÀI 23: ĐỒNG BẰNG SÔNG HỒNG/BT23.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/31. bài 23: đồng bằng sông hồng/bt23.pdf",
+      "title": "UNI BT23.pdf",
+      "size": 1644507,
+      "dstFileId": "1GviUh7XX2DNdTWDddRBmHnG60VvRpJ0e",
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:22:14.711Z"
     }
   },
   "syncedNormPaths": {
@@ -458626,6 +458977,318 @@
       "size": 11484423,
       "isUni": true,
       "syncedAt": "2026-12-12T00:12:16.110Z"
+    },
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 74. đọc hiểu văn bản thơ/buổi 74. đọc hiểu văn bản văn học - kiến thức.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 74. Đọc hiểu văn bản thơ/UNI Buổi 74. Đọc hiểu văn bản văn học - Kiến thức.pdf",
+      "sourceFileId": "1ew8t5mfLEkAtxvi9flFcpvRJe0Wbuvrg",
+      "dstFileId": "1FpusQdxSJfvJaO8xZEQcyX_i0M2VoINv",
+      "size": 5061647,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:04:09.199Z"
+    },
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/3. đề giữa kỳ hưng yên/chữa đề giữa kì hưng yên.docx.pdf": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/3. ĐỀ GIỮA KỲ HƯNG YÊN/UNI CHỮA ĐỀ GIỮA KÌ HƯNG YÊN.docx.pdf",
+      "sourceFileId": "19JZ3jRmWA96uG5zZ_f-H_jzTam8J3nAe",
+      "dstFileId": "1FW1ZITZUBoBaxlWExodQyzJka8quo1x2",
+      "size": 245943,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:04:27.469Z"
+    },
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/3. đề giữa kỳ hưng yên/đề giữa kỳ hưng yên.pdf": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/3. ĐỀ GIỮA KỲ HƯNG YÊN/UNI ĐỀ GIỮA KỲ HƯNG YÊN.pdf",
+      "sourceFileId": "1NIW68-uuyaPl221CZSa9PmEYFV1_F5wl",
+      "dstFileId": "1_i11pcK7dMVr1nBFdmPneCX1jWbU-Smy",
+      "size": 228508,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:05:26.665Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/163. [npnc]_bài tập ngày 01/12/[npnc]_bài tập ngày 01-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/163. [NPNC]_Bài tập ngày 01/12/UNI [NPNC]_Bài tập ngày 01-12.pdf",
+      "sourceFileId": "13X1G9455uoYQ1VatNIf2IUbL4qq_H0PV",
+      "dstFileId": "1PlGGnaPVQrurfKCHHAa5V4LUKmwGPn36",
+      "size": 939980,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:09:15.985Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/164. [npnc]_bài tập ngày 02/12/[npnc]_bài tập ngày 02-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/164. [NPNC]_Bài tập ngày 02/12/UNI [NPNC]_Bài tập ngày 02-12.pdf",
+      "sourceFileId": "1rIpotsJ0peYHu0K5QGIejTfRfDruIG8A",
+      "dstFileId": "1tdUY9Bc1BSfGsp5LK5aDVu41g0YkmEo8",
+      "size": 680798,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:09:44.390Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/162. [npnc]_bài tập ngày 30/11/[npnc]_bài tập ngày 30-11.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/162. [NPNC]_Bài tập ngày 30/11/UNI [NPNC]_Bài tập ngày 30-11.pdf",
+      "sourceFileId": "1dvXrEbiDhRIMqYH4UpFPX4a6tgRvHG_0",
+      "dstFileId": "1WvcRJ52pSnVKQVsr-KCL7wedxGt5BRc-",
+      "size": 698465,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:09.040Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/163. [npưd]_bài tập ngày 1/12/[npưd]_bài tập ngày 1-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/163. [NPƯD]_Bài tập ngày 1/12/UNI [NPƯD]_Bài tập ngày 1-12.pdf",
+      "sourceFileId": "1_R3zQVNLJ7hotwXwxkZquLVcHkBCFIav",
+      "dstFileId": "1y3tzSJvb-tnt-vVkJG40ZBN2xlkHdc3F",
+      "size": 489579,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:15.465Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/164. [npưd]_bài tập ngày 2/12/[npưd]_bài tập ngày 2-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/164. [NPƯD]_Bài tập ngày 2/12/UNI [NPƯD]_Bài tập ngày 2-12.pdf",
+      "sourceFileId": "1t3nf47qmtDu3tQOERGrhCxAM0t7F9qJe",
+      "dstFileId": "1_9OFrOk2YhnuuCaBLC9OcbiAOCAjnQIC",
+      "size": 887591,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:22.486Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/162. [npưd]_bài tập ngày 30/11/[npưd]_bài tập ngày 30-11.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/162. [NPƯD]_Bài tập ngày 30/11/UNI [NPƯD]_Bài tập ngày 30-11.pdf",
+      "sourceFileId": "1ykk38QjBm3i5EF8e-mMePqG32O8Qpbga",
+      "dstFileId": "1BkiBm7CpUf24W__-32OJ_nGbs7XNIcR8",
+      "size": 640320,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:28.746Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/165. [npnc]_bài tập ngày 03/12/[npnc]_bài tập ngày 03-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/165. [NPNC]_Bài tập ngày 03/12/UNI [NPNC]_Bài tập ngày 03-12.pdf",
+      "sourceFileId": "1fS1wVTWLtwhXl9PPbT_cYaP4ggPcDX4v",
+      "dstFileId": "1HBm5vzT9K18BYIELa-Sbh-yPcQu_oKVE",
+      "size": 539828,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:50.763Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/166. [npnc]_bài tập ngày 04/12/[npnc]_bài tập ngày 04-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/166. [NPNC]_Bài tập ngày 04/12/UNI [NPNC]_Bài tập ngày 04-12.pdf",
+      "sourceFileId": "114o5DoDVuZW_nfW5TA3xUT0wH4Z35wgH",
+      "dstFileId": "1ZvE8-CFDD7DqIrqhlu199_xO18V_dk-g",
+      "size": 615712,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:10:57.129Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/165. [npưd]_bài tập ngày 3/12/[npưd]_bài tập ngày 3-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/165. [NPƯD]_Bài tập ngày 3/12/UNI [NPƯD]_Bài tập ngày 3-12.pdf",
+      "sourceFileId": "1ybm_lMugR_TQ8pJnx2kb2JWAlH_SzaQs",
+      "dstFileId": "1n4-aksHcdgao5Ho8204s62BzYyIgwvjh",
+      "size": 471116,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:11:48.610Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/166. [npưd]_bài tập ngày 4/12/[npưd]_bài tập ngày 4-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/166. [NPƯD]_Bài tập ngày 4/12/UNI [NPƯD]_Bài tập ngày 4-12.pdf",
+      "sourceFileId": "1XDMxjoPF9rXT_eVwewwMBC56XeqCp2NA",
+      "dstFileId": "1BmGEQP8LTcticxB4hCSDD_byP10l5Gbg",
+      "size": 424726,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:11:55.050Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/167. [npưd]_bài tập ngày 7/12/[npưd]_bài tập ngày 7-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/167. [NPƯD]_Bài tập ngày 7/12/UNI [NPƯD]_Bài tập ngày 7-12.pdf",
+      "sourceFileId": "1EKiqTL_Khc_HBagvooJNeokaNEJ-XMmk",
+      "dstFileId": "1FbKZiM9lXO5YBqWIWGv4rGikbP7BtR_w",
+      "size": 783483,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:01.376Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/167. [npưd]_bài tập ngày 7/12/[npưd]_bài tập ngày 7-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/167. [NPƯD]_Bài tập ngày 7/12/UNI [NPƯD]_Bài tập ngày 7-12.pdf",
+      "sourceFileId": "1BeyBU3GlNxTO8FBAQjKT3ZE5qGZBQCyZ",
+      "dstFileId": "1kRFemTskseeNTMUzY8yohySh4Iz0cy90",
+      "size": 767684,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:05.959Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/168. [npưd]_bài tập ngày 8/12/[npưd]_bài tập ngày 8-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/168. [NPƯD]_Bài tập ngày 8/12/UNI [NPƯD]_Bài tập ngày 8-12.pdf",
+      "sourceFileId": "1YPZSgoil5sjbXe9ZYxomrmXL2iaBJbzZ",
+      "dstFileId": "1nRH-mxc4Xi9XysN_aIAQwyhMMlbkh2fy",
+      "size": 492019,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:12.398Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/168. [npưd]_bài tập ngày 8/12/[npưd]_bài tập ngày 8-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/168. [NPƯD]_Bài tập ngày 8/12/UNI [NPƯD]_Bài tập ngày 8-12.pdf",
+      "sourceFileId": "16KOWhe3rfri4SyANn645QlXbRgheMcdI",
+      "dstFileId": "1dsMN2xmIxCjyFOxNxxc7brkUOwTDmUXH",
+      "size": 693958,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:18.935Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/169. [npưd]_bài tập ngày 9/12/[npưd]_bài tập ngày 9-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/169. [NPƯD]_Bài tập ngày 9/12/UNI [NPƯD]_Bài tập ngày 9-12.pdf",
+      "sourceFileId": "1s1Szei1UdrRfELMRq6pgsNkfx1cxczZk",
+      "dstFileId": "15z3tREhvbDSfC5eFEcDIMe5yybAkCX3Y",
+      "size": 755812,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:45.972Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/169. [npưd]_bài tập ngày 9/12/[npưd]_bài tập ngày 9-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/169. [NPƯD]_Bài tập ngày 9/12/UNI [NPƯD]_Bài tập ngày 9-12.pdf",
+      "sourceFileId": "1f5-0S8f3hgN9aJzve7DQ9BiXWkNYUT_h",
+      "dstFileId": "1K6pQlbNv9iBltm086wWAJJuvU3nZgu9i",
+      "size": 1121191,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:12:51.319Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/170. [npưd]_bài tập ngày 10/12/[npưd]_bài tập ngày 10-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/170. [NPƯD]_Bài tập ngày 10/12/UNI [NPƯD]_Bài tập ngày 10-12.pdf",
+      "sourceFileId": "1tENqI8Y1Zgoqdr1se8EcVSSLEIvO2GZ7",
+      "dstFileId": "18D0VRnsupJCI10g5FLAIt6364a58LbSj",
+      "size": 684276,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:18.744Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/170. [npưd]_bài tập ngày 10/12/[npưd]_bài tập ngày 10-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/170. [NPƯD]_Bài tập ngày 10/12/UNI [NPƯD]_Bài tập ngày 10-12.pdf",
+      "sourceFileId": "14O_OttVNiZ0sxinElmbkeULgJaC3F2Hy",
+      "dstFileId": "1GgT8LDbujwYyo_aRtfGqc4xCn1GJALmu",
+      "size": 513977,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:23.078Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/171. [npưd]_bài tập ngày 11/12/[npưd]_bài tập ngày 11-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.1.NGỮ PHÁP ỨNG DỤNG/171. [NPƯD]_Bài tập ngày 11/12/UNI [NPƯD]_Bài tập ngày 11-12.pdf",
+      "sourceFileId": "1Fi10uaEUBuMX1Nralf8raKoXwWmPpArH",
+      "dstFileId": "1kDznqmPR6b1sgucwB-ii-ccuQs0f148d",
+      "size": 560777,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:29.766Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/171. [npưd]_bài tập ngày 11/12/[npưd]_bài tập ngày 11-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/171. [NPƯD]_Bài tập ngày 11/12/UNI [NPƯD]_Bài tập ngày 11-12.pdf",
+      "sourceFileId": "1gL_bghJRK9JdAqUlOfswLCrF27T0EAAr",
+      "dstFileId": "13-5OKGqu3QEaB1iX8mF07TKDXt7bayMB",
+      "size": 880190,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:34.202Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 7/12/[np 2027]_chữa bài ngày 7-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 7/12/UNI [NP 2027]_Chữa bài ngày 7-12.pdf",
+      "sourceFileId": "1b9EyIySaM3xfcsksKdfStR7YrgJf9Df2",
+      "dstFileId": "1jJiuyR29TEGel902JehSOj3VRQNAU6pS",
+      "size": 2128204,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:44.176Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 8/12/[np 2027]_chữa bài ngày 8-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 8/12/UNI [NP 2027]_Chữa bài ngày 8-12.pdf",
+      "sourceFileId": "1MliRD66jekNMDrD3YqdMhQsoLcBMGoCV",
+      "dstFileId": "1dwgiLA4kjuVlSfPnBqBj1ES3r-iV3IFh",
+      "size": 1837619,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:52.055Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 9/12/[np 2027]_chữa bài ngày 9-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 9/12/UNI [NP 2027]_Chữa bài ngày 9-12.pdf",
+      "sourceFileId": "1bPspvn_HCFT3-cCd12Er5TiOO5jNfhNJ",
+      "dstFileId": "1ReGfk_1WfXkDRZNTfGOhDJw6YNhqiFGw",
+      "size": 1741666,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:13:59.461Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 10/12/[np 2027]_chữa bài ngày 10-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 10/12/UNI [NP 2027]_Chữa bài ngày 10-12.pdf",
+      "sourceFileId": "1mDfU68oAFF7ip-qPPqtYNQbsb-rRG3Z6",
+      "dstFileId": "1sg9N9oAgzOhK6JpjPxnOImgFUyep0_-2",
+      "size": 1780437,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:09.187Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 11/12/[np 2027]_chữa bài ngày 11-12.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 11/12/UNI [NP 2027]_Chữa bài ngày 11-12.pdf",
+      "sourceFileId": "1numUWzOEq0L2A-lxXcbQCNq2TOno06wM",
+      "dstFileId": "1FFXRNqWI0IS781lV-3eBVuCuaoLcgthN",
+      "size": 1828461,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:17.017Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/0. tài liệu/bài tập tuần 34.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/0. TÀI LIỆU/UNI BÀI TẬP TUẦN 34.pdf",
+      "sourceFileId": "15EHG72PWBGD6F6Xfz_lw1rY3cTQZjMEx",
+      "dstFileId": "1MznWT7bIE5865iiwtdB7QED9rdXFb-d_",
+      "size": 4959808,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:26.731Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/0. tài liệu/bảng từ tuần 34.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/0. TÀI LIỆU/UNI BẢNG TỪ TUẦN 34.pdf",
+      "sourceFileId": "1zbo9RsgXVSvIUNd9xnHWFNRu_00HGtZQ",
+      "dstFileId": "1YEa6Ampw9izoz8Rhb-NgYQ1YJQncz35K",
+      "size": 3960219,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:31.542Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/0. tài liệu/ngữ pháp nâng cao tuần 34.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/0. TÀI LIỆU/UNI NGỮ PHÁP NÂNG CAO TUẦN 34.pdf",
+      "sourceFileId": "1SErJuYRIB6mt4yqAgu6CaYSZWyxvD52o",
+      "dstFileId": "1-CIcOD8IsZ5oNISXIpI3xAt3EY61vqGu",
+      "size": 420424,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:35.747Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/0. tài liệu/ngữ pháp ứng dụng tuần 34.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/0. TÀI LIỆU/UNI NGỮ PHÁP ỨNG DỤNG TUẦN 34.pdf",
+      "sourceFileId": "1KAjQ8hn5YwGwce_lCZLVtWOirTls8etg",
+      "dstFileId": "1eiQ5QCGpHyN0mHSITMvCJuV_gnGdxYxU",
+      "size": 989821,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:14:40.090Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử thpt nguyễn khuyến tpcm 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ THI THỬ THPT NGUYỄN KHUYẾN TPCM 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1RPDOjwadt87BSdL7NuQa8xMOOjF9Vvmi",
+      "dstFileId": "1rFmUqi1NmHw_SrywfmKJ3QHG09n5n_f2",
+      "size": 387960,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:25.006Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tnthpt đôi cấn phú thọ 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ THI THỬ TNTHPT ĐÔI CẤN PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1exovZBw2cotJnEqDVkz5N10UjmT2GtG0",
+      "dstFileId": "152-55HZaV8SV5Uqj3sxIN5UcfQ9RlGDW",
+      "size": 654409,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:29.844Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tnthpt lê xoay phú thọ 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ THI THỬ TNTHPT LÊ XOAY PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1xRCL0jj1MuDehPgpCPRP2fAusSVK7Kyu",
+      "dstFileId": "1L8_xR7QlV1LPhuFfncVH6_3Nc1GLh6Ob",
+      "size": 699728,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:33.805Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tnthpt nguyễn thị giang phú thọ 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ THI THỬ TNTHPT NGUYỄN THỊ GIANG PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1uY0_tZcLMTrfMLnOEeVF5bTo-VRuMJJA",
+      "dstFileId": "1e-pLubeKlqzzYF_D5kLSC3JDTTIef-2_",
+      "size": 424547,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:37.830Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tnthpt nguyễn văn chất phú thọ 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ THI THỬ TNTHPT NGUYỄN VĂN CHẤT PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1pVdy4MOIg0OH6eYcmd4R39GeAqSuhTLi",
+      "dstFileId": "1HwcqXRJunuuSKA1HeG5Y_BbNsRcAwwdK",
+      "size": 581495,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:41.740Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tnthpt tam dương 2 phú thọ 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ THI THỬ TNTHPT TAM DƯƠNG 2 PHÚ THỌ 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1DmfqvkIQOQ5LsNzkC12RIS2czbFUuG8M",
+      "dstFileId": "1T5KeNeHC7slmQqZydI7Mc-YF-LVV20_N",
+      "size": 485580,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:19:45.737Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/31. bài 23: đồng bằng sông hồng/bt23.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/31. BÀI 23: ĐỒNG BẰNG SÔNG HỒNG/UNI BT23.pdf",
+      "sourceFileId": "1KD5Nookv3DmbOuh8Dp8OMCaTgxCmQAQF",
+      "dstFileId": "1GviUh7XX2DNdTWDddRBmHnG60VvRpJ0e",
+      "size": 1644507,
+      "isUni": true,
+      "syncedAt": "2026-12-12T23:22:14.711Z"
     }
   },
   "dstFolderCache": {
@@ -475067,7 +475730,39 @@
     "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/100/15. đề kscl định kỳ toán 12 năm học 2026-2027 trường thcs-thpt nguyễn khuyến - tp hcm": "1wM5jz2oe18ceNNGKg9NBc4LcqetOGitT",
     "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/100/12. đề kscl toán 12 lần 1 năm học 2026-2027 trường thpt tam dương - phú thọ": "1WamKp4j4zZxSIOZ9Z6Es9tJOulu2F0M-",
     "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/100/13. đề thi thử tn thpt lần 1 toán năm học 2026-2027 trường thpt giá rai - cà mau": "1DYsLKog3HUuFUl5S1FJ-GLcQXXjG8ZaU",
-    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/100/14. đề thi thử tn thpt toán năm học 2026-2027 trường th-thcs-thpt lê thánh tông - tp hcm": "13hYs8FgS6E906Tq-eFegw5C7yifI5cs2"
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/100/14. đề thi thử tn thpt toán năm học 2026-2027 trường th-thcs-thpt lê thánh tông - tp hcm": "13hYs8FgS6E906Tq-eFegw5C7yifI5cs2",
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 74. đọc hiểu văn bản thơ": "1CWMBaaiD_pMZMWQJ7Cv9p8utmpIXUDMW",
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/3. đề giữa kỳ hưng yên": "1rOXCMJc65nk_zw3a7WfjZKKwOit6Jn8j",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/163. [npnc]_bài tập ngày 01/12": "1nQsbAKJvsOQW-AQBWrLfeO9mu715zfVM",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/164. [npnc]_bài tập ngày 02/12": "1mEYXJzAk0ZLjewBJyUG4532O168RJ-wG",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/162. [npnc]_bài tập ngày 30/11": "148M0gaYrzPl-DIUboSQrAyKq-KlqngdV",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/163. [npưd]_bài tập ngày 1/12": "1YTEjwKtzZY0Qxb3VTCQ6Md1slPw7e-9c",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/164. [npưd]_bài tập ngày 2/12": "1DNGzUKVxhNTKgsefJ6oVR5SZOdyaUtCj",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/162. [npưd]_bài tập ngày 30/11": "1Gdz5rf0k6McIJj8w3tL2ptXsPOXcKygc",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/165. [npnc]_bài tập ngày 03/12": "1n2_qX2fllVYKLsaU1UpVHrepKYqZN-nM",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/166. [npnc]_bài tập ngày 04/12": "1-XtxIhKQZZWywrzgZegThLKRCiEQSPdE",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/167. [npưd]_bài tập ngày 7/12": "1-b6QmXbqYQ8phsek_Tb1Ujz6kInlGB6g",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/171. [npưd]_bài tập ngày 11/12": "1edLPO2IHXSekejDvJIYflde8KvBK-xqU",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/165. [npưd]_bài tập ngày 3/12": "1Avi70DemhDcyC1mLlmZJKSgSPvA1bzKP",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/166. [npưd]_bài tập ngày 4/12": "15WfXLjyRl8MY8G7lkbexR5MHuWRWwlPs",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/167. [npưd]_bài tập ngày 7/12": "1JXp47c_nB2HdOKvcEF0o43R_C4buRfZp",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/168. [npưd]_bài tập ngày 8/12": "1aQKqykPeQXGeHF_gT8Lgr1YGB5iyhkwM",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/168. [npưd]_bài tập ngày 8/12": "1b8YUcH31o8YibCcb3h1-aGZjYsuH9vrn",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/169. [npưd]_bài tập ngày 9/12": "1r36VGa2Z6d2RDOH0mce_CCvbxdujWUX-",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/169. [npưd]_bài tập ngày 9/12": "11Dy5GoAJDG_QfCDb3E-DG6wAfMwCQGe4",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/170. [npưd]_bài tập ngày 10/12": "18frc-52XH2-s7_ym3RHrHhhqsiDOdx9s",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/170. [npưd]_bài tập ngày 10/12": "1RG07MCyIM9yF-PAeNQMnBQblqpuYtMaM",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.1.ngữ pháp ứng dụng/171. [npưd]_bài tập ngày 11/12": "18PaiPLAPAAXDK8AsXTb3pd2f8iyoldwi",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)": "1wZP85M4bUYdnu_fAMSBbgukTGvjNQAsR",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 7/12": "154TG5zYYi4Wyw2NCLoepDt6u-u10Z7H9",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 8/12": "1gw8For6MWMiUQdPYVAnmWKl1PTigMYFu",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 9/12": "1QruRp8ZyAa_SXj6UcAYaBLZD9lPhpHUz",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 10/12": "1MBiRxSUHLcFDfP6UvWwCvHn7RoRp0tTQ",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 11/12": "1jWytwqJE_CE60GHuzPYB6DqOcj8XhaHu",
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/0. tài liệu": "1bP__HBGc4cQ6bUU7uPeRG5isaoCNn_Ai",
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2.1 bổ trợ live c/chương 1: vật lí nhiệt/34. chữ đề ôn thi cuối hk1- đề 01": "1K52ksQd5xISUF-3tpjxzXOxvwsMr3W8H",
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/bài 4: phóng xạ": "19rPwj33bkvRRa6HeLW5wC_VPmwLmTJ5T",
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/31. bài 23: đồng bằng sông hồng": "1rJiB5Er0g1YuE7VjNNSzKVutlJXFi3W2"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {

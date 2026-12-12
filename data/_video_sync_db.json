@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T00:29:36.180Z",
+  "updatedAt": "2026-12-12T23:29:01.090Z",
   "syncedFileIds": {
     "1uPSv4e6so8n3mp5YeBt_H8wYfLvIr1xF": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN QUỐC CHÍ THAYCHI 2K9/1. KHÓA KIẾN THỨC NỀN TẢNG LỚP 12 - 2009/ÔN TẬP GIỮA HỌC KÌ I/6.ĐỀ THI GIỮA HỌC KÌ 1 - ĐỀ SỐ 6/CHỮA ĐỀ ÔN TẬP GIỮA HK1 SỐ 6.mp4",
@@ -188929,6 +188929,134 @@
       "size": 378928509,
       "dstFileId": "1eyDQxlcbP_YdNdUI5hgzUoTk78BqkIix",
       "syncedAt": "2026-12-11T00:14:49.419Z"
+    },
+    "1jmYFUOSdTyXr_oymqx3evF1snaFvWby2": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 74. Đọc hiểu văn bản thơ/Buổi 74. Đọc hiểu văn bản thơ.mp4",
+      "normRelPath": "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 74. đọc hiểu văn bản thơ/buổi 74. đọc hiểu văn bản thơ.mp4",
+      "title": "Buổi 74. Đọc hiểu văn bản thơ.mp4",
+      "size": 673164732,
+      "dstFileId": "1Xu0WaWMCYQ2gc7aVfpabILTvTWUMH-c6",
+      "syncedAt": "2026-12-12T23:04:02.627Z"
+    },
+    "1DBpGbLhaWeDIMseiqFyY3YqCylhMAkei": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/3. ĐỀ GIỮA KỲ HƯNG YÊN/CHỮA ĐỀ THI GIỮA KÌ 1 HƯNG YÊN - NGỮ VĂN 12_3.mp4",
+      "normRelPath": "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/3. đề giữa kỳ hưng yên/chữa đề thi giữa kì 1 hưng yên - ngữ văn 12_3.mp4",
+      "title": "CHỮA ĐỀ THI GIỮA KÌ 1 HƯNG YÊN - NGỮ VĂN 12_3.mp4",
+      "size": 754396169,
+      "dstFileId": "1IzfuZimWMDd6XsERRcuW2P2wMRBEtXRv",
+      "syncedAt": "2026-12-12T23:05:22.419Z"
+    },
+    "1-ZAf2qHWDfMFi2SKCAm29TMvEuJ0BbOm": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/163. [NPNC]_Bài tập ngày 01/12/[NPNC]_Bài tập ngày 1-12.mp4",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/163. [npnc]_bài tập ngày 01/12/[npnc]_bài tập ngày 1-12.mp4",
+      "title": "[NPNC]_Bài tập ngày 1-12.mp4",
+      "size": 116226010,
+      "dstFileId": "11OEN6oe7ayWbGjrjilYZ01lldiMKHOGZ",
+      "syncedAt": "2026-12-12T23:09:11.356Z"
+    },
+    "1s_2f6AD9lA182wouRiZ967Z-YaiqVbhc": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/164. [NPNC]_Bài tập ngày 02/12/[NPNC]_Bài tập ngày 2-12.mp4",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/164. [npnc]_bài tập ngày 02/12/[npnc]_bài tập ngày 2-12.mp4",
+      "title": "[NPNC]_Bài tập ngày 2-12.mp4",
+      "size": 82753517,
+      "dstFileId": "1s0DflfzjWn-EzbRC9tW_GeU-tYlVB9Yk",
+      "syncedAt": "2026-12-12T23:09:39.411Z"
+    },
+    "1MODBbXg3Iahpyi-pu2XqjFxugH2-vg0E": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/162. [NPNC]_Bài tập ngày 30/11/[NPNC]_Bài tập ngày 30-11.mp4",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/162. [npnc]_bài tập ngày 30/11/[npnc]_bài tập ngày 30-11.mp4",
+      "title": "[NPNC]_Bài tập ngày 30-11.mp4",
+      "size": 82355625,
+      "dstFileId": "1TqSQ1d3gqmE6TNidDCIwXym5Nsz73zDq",
+      "syncedAt": "2026-12-12T23:10:04.798Z"
+    },
+    "1octLS5Y9oTMEe8qQgLE3UEmRzSY3l591": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/165. [NPNC]_Bài tập ngày 03/12/[NPNC]_Bài tập ngày 3-12.mp4",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/165. [npnc]_bài tập ngày 03/12/[npnc]_bài tập ngày 3-12.mp4",
+      "title": "[NPNC]_Bài tập ngày 3-12.mp4",
+      "size": 38245477,
+      "dstFileId": "1mHMeh15lFnzZi2d_VDS5UUdUH5txgoJv",
+      "syncedAt": "2026-12-12T23:10:46.747Z"
+    },
+    "1DAD6yKh7msazHNCgKFX8S3_ReqsmYqSx": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/167. [NPƯD]_Bài tập ngày 7/12/[NPNC]_Bài tập ngày 7-12.mp4",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/167. [npưd]_bài tập ngày 7/12/[npnc]_bài tập ngày 7-12.mp4",
+      "title": "[NPNC]_Bài tập ngày 7-12.mp4",
+      "size": 93072146,
+      "dstFileId": "182uRSNgLSOz789oHiM6xh0s74M_1aIl5",
+      "syncedAt": "2026-12-12T23:11:20.306Z"
+    },
+    "16Rzjq99N065yoZ5dQ3r27Htj6rSKT0RD": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/171. [NPƯD]_Bài tập ngày 11/12/[NPNC]_Bài tập ngày 11-12.mp4",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/171. [npưd]_bài tập ngày 11/12/[npnc]_bài tập ngày 11-12.mp4",
+      "title": "[NPNC]_Bài tập ngày 11-12.mp4",
+      "size": 67958689,
+      "dstFileId": "1gbMhz7hCWQ0nzgF7A472AYXxeWXZ2T4V",
+      "syncedAt": "2026-12-12T23:11:42.681Z"
+    },
+    "1_SmSfkr3BW4NX9KiXD5fz4ni1f3awLJv": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/169. [NPƯD]_Bài tập ngày 9/12/[NPƯD]_Bài tập ngày 9-12.mp4",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/169. [npưd]_bài tập ngày 9/12/[npưd]_bài tập ngày 9-12.mp4",
+      "title": "[NPƯD]_Bài tập ngày 9-12.mp4",
+      "size": 105481452,
+      "dstFileId": "1t6UlBNCS8_Yp8LnMun-Ti7Vm4X5vmsaf",
+      "syncedAt": "2026-12-12T23:12:39.650Z"
+    },
+    "1Km_0yMPLQngmWknL_3Q_EqJd3s9Z0Bya": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/170. [NPƯD]_Bài tập ngày 10/12/[NPƯD]_Bài tập ngày 10-12.mp4",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/170. [npưd]_bài tập ngày 10/12/[npưd]_bài tập ngày 10-12.mp4",
+      "title": "[NPƯD]_Bài tập ngày 10-12.mp4",
+      "size": 64725092,
+      "dstFileId": "1TkTB_Y4H5aYHUKJwKYRr3ITwSHQqfLlF",
+      "syncedAt": "2026-12-12T23:13:09.620Z"
+    },
+    "1b8O8mqN-mADJbUhTz4RNvIjMppEU6Xx6": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 10/12/[NP 2027]_Chữa bài ngày 10-12.mp4",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 10/12/[np 2027]_chữa bài ngày 10-12.mp4",
+      "title": "[NP 2027]_Chữa bài ngày 10-12.mp4",
+      "size": 119265532,
+      "dstFileId": "1oxvrIU7mzvvU2VLMWR6ww02nGigSWxlT",
+      "syncedAt": "2026-12-12T23:14:03.776Z"
+    },
+    "189GSzIbrO1T8X6lkblRbSYD4pqNid3MP": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 11/12/[NPNC]_Bài tập ngày 11-12.mp4",
+      "normRelPath": "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 11/12/[npnc]_bài tập ngày 11-12.mp4",
+      "title": "[NPNC]_Bài tập ngày 11-12.mp4",
+      "size": 237990162,
+      "dstFileId": "19alDpCeiSWm4csJV0CIBAU8HQdw1qx1p",
+      "syncedAt": "2026-12-12T23:14:19.036Z"
+    },
+    "1HFGQqrC-Ogj5CgN6Gbu2cvZoDta-DGp7": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2.1 BỔ TRỢ LIVE C/CHƯƠNG 1: VẬT LÍ NHIỆT/34. CHỮ ĐỀ ÔN THI CUỐI HK1- ĐỀ 01/[LIVE 2K9] ÔN THI CUỐI HK1 ĐỀ SỞ HƯNG YÊN - ĐỀ 01 - Thầy Vũ Tuấn Anh_3.mp4",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2.1 bổ trợ live c/chương 1: vật lí nhiệt/34. chữ đề ôn thi cuối hk1- đề 01/[live 2k9] ôn thi cuối hk1 đề sở hưng yên - đề 01 - thầy vũ tuấn anh_3.mp4",
+      "title": "[LIVE 2K9] ÔN THI CUỐI HK1 ĐỀ SỞ HƯNG YÊN - ĐỀ 01 - Thầy Vũ Tuấn Anh_3.mp4",
+      "size": 360587808,
+      "dstFileId": "1lXmfa12MDQc305GdaMMKi7Ch8n1IYk7B",
+      "syncedAt": "2026-12-12T23:16:06.225Z"
+    },
+    "1ZVtA4c6_EGGWQ0WB0evGmfRqXlis5zt6": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/Bài 4: Phóng xạ/Bài 4- Phóng xạ.mp4",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/bài 4: phóng xạ/bài 4- phóng xạ.mp4",
+      "title": "Bài 4- Phóng xạ.mp4",
+      "size": 515685205,
+      "dstFileId": "1_GKkDnLJQtpOsX8fiCYxGGuJePfLAYV2",
+      "syncedAt": "2026-12-12T23:16:52.221Z"
+    },
+    "1HcIb1YLQYlVMvCIiOUZRUhF5hrKfoy7F": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/31. BÀI 23: ĐỒNG BẰNG SÔNG HỒNG/BÀI 23 ĐỒNG BẰNG SÔNG HỒNG.mp4",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/31. bài 23: đồng bằng sông hồng/bài 23 đồng bằng sông hồng.mp4",
+      "title": "BÀI 23 ĐỒNG BẰNG SÔNG HỒNG.mp4",
+      "size": 413141882,
+      "dstFileId": "1oVsBrm9Q22BfZcIVSpkrHBqE63-PclY_",
+      "syncedAt": "2026-12-12T23:22:09.116Z"
+    },
+    "1yMbRPf2Th2GmF2uDQ112BC_tU5-t3KJZ": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/30. BÀI 22: TRUNG DU VÀ MIỀN NÚI PHÍA BẮC/Video chữa BT BÀI 22.mp4",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/30. bài 22: trung du và miền núi phía bắc/video chữa bt bài 22.mp4",
+      "title": "Video chữa BT BÀI 22.mp4",
+      "size": 517863414,
+      "dstFileId": "12yDE_n74qhhV-1LvvzZKGv3RGYngG5x8",
+      "syncedAt": "2026-12-12T23:22:57.944Z"
     }
   },
   "syncedNormPaths": {
@@ -398812,6 +398940,118 @@
       "dstFileId": "10G4NxmgGdmLmHKcbTGmCEfbTz4fq8iwd",
       "size": 1145858308,
       "syncedAt": "2026-12-12T00:10:23.536Z"
+    },
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 74. đọc hiểu văn bản thơ/buổi 74. đọc hiểu văn bản thơ.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 74. Đọc hiểu văn bản thơ/Buổi 74. Đọc hiểu văn bản thơ.mp4",
+      "sourceFileId": "1jmYFUOSdTyXr_oymqx3evF1snaFvWby2",
+      "dstFileId": "1Xu0WaWMCYQ2gc7aVfpabILTvTWUMH-c6",
+      "size": 673164732,
+      "syncedAt": "2026-12-12T23:04:02.627Z"
+    },
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/3. đề giữa kỳ hưng yên/chữa đề thi giữa kì 1 hưng yên - ngữ văn 12_3.mp4": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/3. ĐỀ GIỮA KỲ HƯNG YÊN/CHỮA ĐỀ THI GIỮA KÌ 1 HƯNG YÊN - NGỮ VĂN 12_3.mp4",
+      "sourceFileId": "1DBpGbLhaWeDIMseiqFyY3YqCylhMAkei",
+      "dstFileId": "1IzfuZimWMDd6XsERRcuW2P2wMRBEtXRv",
+      "size": 754396169,
+      "syncedAt": "2026-12-12T23:05:22.419Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/163. [npnc]_bài tập ngày 01/12/[npnc]_bài tập ngày 1-12.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/163. [NPNC]_Bài tập ngày 01/12/[NPNC]_Bài tập ngày 1-12.mp4",
+      "sourceFileId": "1-ZAf2qHWDfMFi2SKCAm29TMvEuJ0BbOm",
+      "dstFileId": "11OEN6oe7ayWbGjrjilYZ01lldiMKHOGZ",
+      "size": 116226010,
+      "syncedAt": "2026-12-12T23:09:11.356Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/164. [npnc]_bài tập ngày 02/12/[npnc]_bài tập ngày 2-12.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/164. [NPNC]_Bài tập ngày 02/12/[NPNC]_Bài tập ngày 2-12.mp4",
+      "sourceFileId": "1s_2f6AD9lA182wouRiZ967Z-YaiqVbhc",
+      "dstFileId": "1s0DflfzjWn-EzbRC9tW_GeU-tYlVB9Yk",
+      "size": 82753517,
+      "syncedAt": "2026-12-12T23:09:39.411Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/162. [npnc]_bài tập ngày 30/11/[npnc]_bài tập ngày 30-11.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/162. [NPNC]_Bài tập ngày 30/11/[NPNC]_Bài tập ngày 30-11.mp4",
+      "sourceFileId": "1MODBbXg3Iahpyi-pu2XqjFxugH2-vg0E",
+      "dstFileId": "1TqSQ1d3gqmE6TNidDCIwXym5Nsz73zDq",
+      "size": 82355625,
+      "syncedAt": "2026-12-12T23:10:04.798Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/165. [npnc]_bài tập ngày 03/12/[npnc]_bài tập ngày 3-12.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/165. [NPNC]_Bài tập ngày 03/12/[NPNC]_Bài tập ngày 3-12.mp4",
+      "sourceFileId": "1octLS5Y9oTMEe8qQgLE3UEmRzSY3l591",
+      "dstFileId": "1mHMeh15lFnzZi2d_VDS5UUdUH5txgoJv",
+      "size": 38245477,
+      "syncedAt": "2026-12-12T23:10:46.747Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/167. [npưd]_bài tập ngày 7/12/[npnc]_bài tập ngày 7-12.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/167. [NPƯD]_Bài tập ngày 7/12/[NPNC]_Bài tập ngày 7-12.mp4",
+      "sourceFileId": "1DAD6yKh7msazHNCgKFX8S3_ReqsmYqSx",
+      "dstFileId": "182uRSNgLSOz789oHiM6xh0s74M_1aIl5",
+      "size": 93072146,
+      "syncedAt": "2026-12-12T23:11:20.306Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/171. [npưd]_bài tập ngày 11/12/[npnc]_bài tập ngày 11-12.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/171. [NPƯD]_Bài tập ngày 11/12/[NPNC]_Bài tập ngày 11-12.mp4",
+      "sourceFileId": "16Rzjq99N065yoZ5dQ3r27Htj6rSKT0RD",
+      "dstFileId": "1gbMhz7hCWQ0nzgF7A472AYXxeWXZ2T4V",
+      "size": 67958689,
+      "syncedAt": "2026-12-12T23:11:42.681Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/169. [npưd]_bài tập ngày 9/12/[npưd]_bài tập ngày 9-12.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/169. [NPƯD]_Bài tập ngày 9/12/[NPƯD]_Bài tập ngày 9-12.mp4",
+      "sourceFileId": "1_SmSfkr3BW4NX9KiXD5fz4ni1f3awLJv",
+      "dstFileId": "1t6UlBNCS8_Yp8LnMun-Ti7Vm4X5vmsaf",
+      "size": 105481452,
+      "syncedAt": "2026-12-12T23:12:39.650Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/0.2.ngữ pháp nâng cao/170. [npưd]_bài tập ngày 10/12/[npưd]_bài tập ngày 10-12.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/0.2.NGỮ PHÁP NÂNG CAO/170. [NPƯD]_Bài tập ngày 10/12/[NPƯD]_Bài tập ngày 10-12.mp4",
+      "sourceFileId": "1Km_0yMPLQngmWknL_3Q_EqJd3s9Z0Bya",
+      "dstFileId": "1TkTB_Y4H5aYHUKJwKYRr3ITwSHQqfLlF",
+      "size": 64725092,
+      "syncedAt": "2026-12-12T23:13:09.620Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 10/12/[np 2027]_chữa bài ngày 10-12.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 10/12/[NP 2027]_Chữa bài ngày 10-12.mp4",
+      "sourceFileId": "1b8O8mqN-mADJbUhTz4RNvIjMppEU6Xx6",
+      "dstFileId": "1oxvrIU7mzvvU2VLMWR6ww02nGigSWxlT",
+      "size": 119265532,
+      "syncedAt": "2026-12-12T23:14:03.777Z"
+    },
+    "tiếng anh/anh cô trang anh moon 2k9/1. ngữ pháp tiếng anh toàn diện/34. tuần 34 (từ ngày 07/12/2026 - 11/12/2026)/[np 2027]_chữa bài ngày 11/12/[npnc]_bài tập ngày 11-12.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ TRANG ANH MOON 2K9/1. NGỮ PHÁP TIẾNG ANH TOÀN DIỆN/34. TUẦN 34 (TỪ NGÀY 07/12/2026 - 11/12/2026)/[NP 2027]_Chữa bài ngày 11/12/[NPNC]_Bài tập ngày 11-12.mp4",
+      "sourceFileId": "189GSzIbrO1T8X6lkblRbSYD4pqNid3MP",
+      "dstFileId": "19alDpCeiSWm4csJV0CIBAU8HQdw1qx1p",
+      "size": 237990162,
+      "syncedAt": "2026-12-12T23:14:19.036Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2.1 bổ trợ live c/chương 1: vật lí nhiệt/34. chữ đề ôn thi cuối hk1- đề 01/[live 2k9] ôn thi cuối hk1 đề sở hưng yên - đề 01 - thầy vũ tuấn anh_3.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2.1 BỔ TRỢ LIVE C/CHƯƠNG 1: VẬT LÍ NHIỆT/34. CHỮ ĐỀ ÔN THI CUỐI HK1- ĐỀ 01/[LIVE 2K9] ÔN THI CUỐI HK1 ĐỀ SỞ HƯNG YÊN - ĐỀ 01 - Thầy Vũ Tuấn Anh_3.mp4",
+      "sourceFileId": "1HFGQqrC-Ogj5CgN6Gbu2cvZoDta-DGp7",
+      "dstFileId": "1lXmfa12MDQc305GdaMMKi7Ch8n1IYk7B",
+      "size": 360587808,
+      "syncedAt": "2026-12-12T23:16:06.225Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/bài 4: phóng xạ/bài 4- phóng xạ.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/Bài 4: Phóng xạ/Bài 4- Phóng xạ.mp4",
+      "sourceFileId": "1ZVtA4c6_EGGWQ0WB0evGmfRqXlis5zt6",
+      "dstFileId": "1_GKkDnLJQtpOsX8fiCYxGGuJePfLAYV2",
+      "size": 515685205,
+      "syncedAt": "2026-12-12T23:16:52.221Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/31. bài 23: đồng bằng sông hồng/bài 23 đồng bằng sông hồng.mp4": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/31. BÀI 23: ĐỒNG BẰNG SÔNG HỒNG/BÀI 23 ĐỒNG BẰNG SÔNG HỒNG.mp4",
+      "sourceFileId": "1HcIb1YLQYlVMvCIiOUZRUhF5hrKfoy7F",
+      "dstFileId": "1oVsBrm9Q22BfZcIVSpkrHBqE63-PclY_",
+      "size": 413141882,
+      "syncedAt": "2026-12-12T23:22:09.116Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/30. bài 22: trung du và miền núi phía bắc/video chữa bt bài 22.mp4": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/30. BÀI 22: TRUNG DU VÀ MIỀN NÚI PHÍA BẮC/Video chữa BT BÀI 22.mp4",
+      "sourceFileId": "1yMbRPf2Th2GmF2uDQ112BC_tU5-t3KJZ",
+      "dstFileId": "12yDE_n74qhhV-1LvvzZKGv3RGYngG5x8",
+      "size": 517863414,
+      "syncedAt": "2026-12-12T23:22:57.944Z"
     }
   }
 }
