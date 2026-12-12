@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T00:24:48.070Z",
+  "updatedAt": "2026-12-12T00:29:36.180Z",
   "syncedFileIds": {
     "1uPSv4e6so8n3mp5YeBt_H8wYfLvIr1xF": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN QUỐC CHÍ THAYCHI 2K9/1. KHÓA KIẾN THỨC NỀN TẢNG LỚP 12 - 2009/ÔN TẬP GIỮA HỌC KÌ I/6.ĐỀ THI GIỮA HỌC KÌ 1 - ĐỀ SỐ 6/CHỮA ĐỀ ÔN TẬP GIỮA HK1 SỐ 6.mp4",
@@ -157275,12 +157275,12 @@
       "syncedAt": "2026-11-12T09:18:31.160Z"
     },
     "1H0U47Ani0a8xF0hGAc1OlexrZMm228IE": {
-      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/07. Ôn thi giữa học kì I - MEGALIVE/Ôn thi giữa học kì I - MEGALIVE.mp4",
-      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/07. ôn thi giữa học kì i - megalive/ôn thi giữa học kì i - megalive.mp4",
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI GIỮA HỌC KÌ I/07. Ôn thi giữa học kì I - MEGALIVE/Ôn thi giữa học kì I - MEGALIVE.mp4",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi giữa học kì i/07. ôn thi giữa học kì i - megalive/ôn thi giữa học kì i - megalive.mp4",
       "title": "Ôn thi giữa học kì I - MEGALIVE.mp4",
       "size": 1145858308,
-      "dstFileId": "1CSsnqVYUBIi_lPwJNFqazctApz8DWA8z",
-      "syncedAt": "2026-11-04T05:29:13.749Z"
+      "dstFileId": "10G4NxmgGdmLmHKcbTGmCEfbTz4fq8iwd",
+      "syncedAt": "2026-12-12T00:10:23.536Z"
     },
     "18ulU06oxMs2gAxAtBDi3F5mgBgAbBP02": {
       "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/05. Theme 8. Mô hình bài toán liên quan đến chuyển động - Buổi 1/Theme 8. Mô hình bài toán liên quan đến chuyển động - Buổi 1.mp4",
@@ -398805,6 +398805,13 @@
       "dstFileId": "1eyDQxlcbP_YdNdUI5hgzUoTk78BqkIix",
       "size": 378928509,
       "syncedAt": "2026-12-11T00:14:49.419Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi giữa học kì i/07. ôn thi giữa học kì i - megalive/ôn thi giữa học kì i - megalive.mp4": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI GIỮA HỌC KÌ I/07. Ôn thi giữa học kì I - MEGALIVE/Ôn thi giữa học kì I - MEGALIVE.mp4",
+      "sourceFileId": "1H0U47Ani0a8xF0hGAc1OlexrZMm228IE",
+      "dstFileId": "10G4NxmgGdmLmHKcbTGmCEfbTz4fq8iwd",
+      "size": 1145858308,
+      "syncedAt": "2026-12-12T00:10:23.536Z"
     }
   }
 }
