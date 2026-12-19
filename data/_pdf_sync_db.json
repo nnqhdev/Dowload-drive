@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T23:37:35.590Z",
+  "updatedAt": "2026-12-19T23:48:06.725Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -189752,6 +189752,573 @@
       "dstFileId": "1yfY89CDfoH1X_zQOCOJhG8-1NVgcXftM",
       "isUni": true,
       "syncedAt": "2026-12-18T23:32:10.566Z"
+    },
+    "1dcp50RbISjMMfWfv_qAqtDDj7bDXasxs": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Minh Khai 2024-2025/Đề Minh Khai 2024-2025.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề minh khai 2024-2025/đề minh khai 2024-2025.pdf",
+      "title": "UNI Đề Minh Khai 2024-2025.pdf",
+      "size": 4786693,
+      "dstFileId": "10fccnEm0O6Ypz2BZmDEXuNhKsPpQ4SfU",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:05:41.742Z"
+    },
+    "1O14waLDyo7y3xfnj-jgbtIzKIm2j-1I-": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Sở GD&ĐT Tỉnh Quảng Ninh/Đề Sở GD&ĐT Tỉnh Quảng Ninh.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề sở gd&đt tỉnh quảng ninh/đề sở gd&đt tỉnh quảng ninh.pdf",
+      "title": "UNI Đề Sở GD&ĐT Tỉnh Quảng Ninh.pdf",
+      "size": 6755889,
+      "dstFileId": "10gA28mL_-xSSl46XFAwf6JQcUmokaOts",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:05:57.633Z"
+    },
+    "1HUdVvzR7gV9EUKXUjWtx3rM05YfaFzDR": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Sở GD&ĐT Tỉnh Quảng Ninh/Đề Sở GD&ĐT Tỉnh Quảng Ninh[Lời giải + Đáp án].pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề sở gd&đt tỉnh quảng ninh/đề sở gd&đt tỉnh quảng ninh[lời giải + đáp án].pdf",
+      "title": "UNI Đề Sở GD&ĐT Tỉnh Quảng Ninh[Lời giải + Đáp án].pdf",
+      "size": 49895924,
+      "dstFileId": "1MBCoa_Q-7G1RGNHA9XDSeemOv2bWB5Uh",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:06:32.706Z"
+    },
+    "1ubw9BCAcFLifMyLa5MExIP78mx56Kkio": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Thượng Cát 2024-2025/Đề Thượng Cát 2024-2025.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề thượng cát 2024-2025/đề thượng cát 2024-2025.pdf",
+      "title": "UNI Đề Thượng Cát 2024-2025.pdf",
+      "size": 5278865,
+      "dstFileId": "10Sxl1SFvTZB_ZhRp870vwPEe6JKE8kc1",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:06:48.984Z"
+    },
+    "1s7QLX4x8P7YvfdWOBKg1rtK54tzUg9UZ": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Trần Quốc Tuấn 2024-2025/Đề Trần Quốc Tuấn 2024-2025.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề trần quốc tuấn 2024-2025/đề trần quốc tuấn 2024-2025.pdf",
+      "title": "UNI Đề Trần Quốc Tuấn 2024-2025.pdf",
+      "size": 4949613,
+      "dstFileId": "1RCKez2gHmp3VwtMj17RvfjW23zq4eKDw",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:07:03.915Z"
+    },
+    "1dr3oRYU_myG4DbL7b6HIeZPE4WvesUsA": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Trung Văn 2024-2025/Đề Trung Văn 2024-2025.pdf",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề trung văn 2024-2025/đề trung văn 2024-2025.pdf",
+      "title": "UNI Đề Trung Văn 2024-2025.pdf",
+      "size": 5669070,
+      "dstFileId": "1jtt_ELzQhu3nFWhIcc2Q58tTXFwMp9qd",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:07:18.800Z"
+    },
+    "1hLrEMG4X9hWzC9NQ1pzQkHwchavVaCXC": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/3. HỌC PHỤ ĐẠO CÙNG CÁC ANH CHỊ TRỢ GIẢNG/10. BẢNG HÓA KIẾN THỨC - ĐỌC HIỂU VĂN BẢN THÔNG TIN/1797247148776-hoc-lieu-buoi-phu-dao-12-12-2026-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/3. học phụ đạo cùng các anh chị trợ giảng/10. bảng hóa kiến thức - đọc hiểu văn bản thông tin/1797247148776-hoc-lieu-buoi-phu-dao-12-12-2026-pdf.pdf",
+      "title": "UNI 1797247148776-hoc-lieu-buoi-phu-dao-12-12-2026-pdf.pdf",
+      "size": 13278507,
+      "dstFileId": "1j-_agAtUmzuYHTcdhuaOFosu-AOb_Zsd",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:11:41.481Z"
+    },
+    "1SMSNs51-7koOiWd8oFoo2FqVSgfqvBNp": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/07. CHUYÊN ĐỀ KÍ/02. CẢM THỤ VB THEO ĐẶC TRƯNG THỂ LOẠI - MÃI MÃI TUỔI HAI MƯƠI/1797394912029-bai-38-cam-thu-van-ban-qua-dac-trung-the-loai-mai-mai-tuoi-hai-muoi-nguyen-van-thac-trich-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/07. chuyên đề kí/02. cảm thụ vb theo đặc trưng thể loại - mãi mãi tuổi hai mươi/1797394912029-bai-38-cam-thu-van-ban-qua-dac-trung-the-loai-mai-mai-tuoi-hai-muoi-nguyen-van-thac-trich-pdf.pdf",
+      "title": "UNI 1797394912029-bai-38-cam-thu-van-ban-qua-dac-trung-the-loai-mai-mai-tuoi-hai-muoi-nguyen-van-thac-trich-pdf.pdf",
+      "size": 15826408,
+      "dstFileId": "1OHkCbDbyZZDyZbuLEBEt6er_QO5pC8gs",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:12:12.609Z"
+    },
+    "1UDNRuYBTipxoXzPVOJnO3j92PLQN8Szc": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/07. CHUYÊN ĐỀ KÍ/03. KỸ NĂNG ĐỌC HIỂU VĂN BẢN KÍ/1797565936414-bai-39-ki-nang-doc-hieu-van-ban-ki-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/07. chuyên đề kí/03. kỹ năng đọc hiểu văn bản kí/1797565936414-bai-39-ki-nang-doc-hieu-van-ban-ki-pdf.pdf",
+      "title": "UNI 1797565936414-bai-39-ki-nang-doc-hieu-van-ban-ki-pdf.pdf",
+      "size": 14331069,
+      "dstFileId": "1aOOLIJY0ueaOjjyKXx0hmySZ5Ayf-9Wt",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:14:07.491Z"
+    },
+    "1a1iCGwZ9B-mFkW8DUgmom7CMdiMdH6xg": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/16. ĐỀ 16/1797224884493-de-luyen-16-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/16. đề 16/1797224884493-de-luyen-16-pdf.pdf",
+      "title": "UNI 1797224884493-de-luyen-16-pdf.pdf",
+      "size": 4413993,
+      "dstFileId": "1tIomtpdqU8-DGG-pCdGpJUWF2V9y_1Gh",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:14:53.035Z"
+    },
+    "1QIBBz92ztjkq-GEts4Z95nh0yB9MC8HG": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/1797316327148-de-14-huong-dan-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1797316327148-de-14-huong-dan-pdf.pdf",
+      "title": "UNI 1797316327148-de-14-huong-dan-pdf.pdf",
+      "size": 20714301,
+      "dstFileId": "1_nomKUOGDtdJyqfmIIbqMuxRF9dUI6yK",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:15:26.872Z"
+    },
+    "17AoVc8Zo9wj5TLV2u5if9DC2tfkDbkso": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/1797577100023-8-75-k2700083-1-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1797577100023-8-75-k2700083-1-pdf.pdf",
+      "title": "UNI 1797577100023-8-75-k2700083-1-pdf.pdf",
+      "size": 21940185,
+      "dstFileId": "19DFJtfvkGEKCYI1t-XWUESRFC0e2EL_9",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:15:41.057Z"
+    },
+    "1i9dXNtSDF1ADCuZ-aQyXxlGC-JFevbIl": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/1797577100023-8-75-k2706039-1-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1797577100023-8-75-k2706039-1-pdf.pdf",
+      "title": "UNI 1797577100023-8-75-k2706039-1-pdf.pdf",
+      "size": 36386777,
+      "dstFileId": "1lN4qBlUafl-ZxYqXJaM95dSBMy2OxWf4",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:16:00.774Z"
+    },
+    "1QNIVd1zyZcsD4JB-TJT09thxs_N9zGF8": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/1797577100023-9-00-k2701792-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1797577100023-9-00-k2701792-pdf.pdf",
+      "title": "UNI 1797577100023-9-00-k2701792-pdf.pdf",
+      "size": 160133951,
+      "dstFileId": "1UWveZJ8wBXiQGAPcbQ7wW1pSEaDwilG1",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:17:35.967Z"
+    },
+    "1Gi-mLA2KJ7kkBMUZxfgpf4-KeDQFejjv": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/1797577100023-9-25-k2702590-pdf.pdf",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1797577100023-9-25-k2702590-pdf.pdf",
+      "title": "UNI 1797577100023-9-25-k2702590-pdf.pdf",
+      "size": 75620044,
+      "dstFileId": "1vl2n235A_9AL5akJ8VLgml05E8sIeEzT",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:18:05.057Z"
+    },
+    "11pW6TVhAaADh4MHhTIRZTKMvMFzTrLy5": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/2. LUYỆN ĐỀ CHUYÊN SÂU KIẾN THỨC/17. ĐỀ THI THỬ THPT LẦN 2/🌿 𝐓𝐓𝐒 – 02 – ĐÁP ÁN ĐỀ THI THỬ LẦN 2 ❤.pdf",
+      "normRelPath": "ngữ văn/văn chị linh thưởng thức sách tts 2k9/2. luyện đề chuyên sâu kiến thức/17. đề thi thử thpt lần 2/🌿 𝐓𝐓𝐒 – 02 – đáp án đề thi thử lần 2 ❤.pdf",
+      "title": "UNI 🌿 𝐓𝐓𝐒 – 02 – ĐÁP ÁN ĐỀ THI THỬ LẦN 2 ❤.pdf",
+      "size": 7143858,
+      "dstFileId": "1grBuP8vL-xltCE0p_AHi44rcgwV5CYlW",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:18:19.709Z"
+    },
+    "1JjrdXRKfnFPp75PUCZaum_Tqwlom52pu": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/41. 🌿 𝐓𝐓𝐒 – BUỔI 41 – CHUYÊN ĐỀ THƠ CA HỒ CHÍ MINH ❤/🌿 𝐓𝐓𝐒 – BUỔI 41 – CHUYÊN ĐỀ THƠ CA HỒ CHÍ MINH ❤.pdf",
+      "normRelPath": "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/41. 🌿 𝐓𝐓𝐒 – buổi 41 – chuyên đề thơ ca hồ chí minh ❤/🌿 𝐓𝐓𝐒 – buổi 41 – chuyên đề thơ ca hồ chí minh ❤.pdf",
+      "title": "UNI 🌿 𝐓𝐓𝐒 – BUỔI 41 – CHUYÊN ĐỀ THƠ CA HỒ CHÍ MINH ❤.pdf",
+      "size": 10620096,
+      "dstFileId": "1U8qM0oARojWH5CaMktMnN79wOkLE62st",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:18:32.307Z"
+    },
+    "1mYbRV1M6VpfS16TBbG25d1QvKBDLiwr3": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/42. 🌿 𝐓𝐓𝐒 – BUỔI 42 – CHUYÊN ĐỀ THƠ CA HỒ CHÍ MINH ❤/🌿 𝐓𝐓𝐒 – BUỔI 42 – CHUYÊN ĐỀ THƠ CA HỒ CHÍ MINH ❤.pdf",
+      "normRelPath": "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/42. 🌿 𝐓𝐓𝐒 – buổi 42 – chuyên đề thơ ca hồ chí minh ❤/🌿 𝐓𝐓𝐒 – buổi 42 – chuyên đề thơ ca hồ chí minh ❤.pdf",
+      "title": "UNI 🌿 𝐓𝐓𝐒 – BUỔI 42 – CHUYÊN ĐỀ THƠ CA HỒ CHÍ MINH ❤.pdf",
+      "size": 10233991,
+      "dstFileId": "1TVL7DqIK9WtJQUAqaTApwVJvMRLpF6y9",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:18:45.385Z"
+    },
+    "1x6c2qsV2yEbw6IuAI7PbdizoFMqfl_-Q": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 76. Đọc hiểu văn bản thơ/Buổi 76. Đọc hiểu văn bản văn học truyện.pdf",
+      "normRelPath": "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 76. đọc hiểu văn bản thơ/buổi 76. đọc hiểu văn bản văn học truyện.pdf",
+      "title": "UNI Buổi 76. Đọc hiểu văn bản văn học truyện.pdf",
+      "size": 1477062,
+      "dstFileId": "1UWmdD8RCuJR9UfEOUHnWUpr2__UCSYJA",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:18:58.835Z"
+    },
+    "1aFtbIZFIj0V-XnxtuRFbwZLHzNuK2C1Q": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/3. 0303 - Hiện tượng cảm ứng điện từ/[0303] – 1. [Tài liệu] Chữa BT6 – Hiện tượng cảm ứng điện từ (tt).pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/3. 0303 - hiện tượng cảm ứng điện từ/[0303] – 1. [tài liệu] chữa bt6 – hiện tượng cảm ứng điện từ (tt).pdf",
+      "title": "UNI [0303] – 1. [Tài liệu] Chữa BT6 – Hiện tượng cảm ứng điện từ (tt).pdf",
+      "size": 1946688,
+      "dstFileId": "1nb_WTXOpA6ka3-Wb2z2Y5H_xjax4CZyc",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:23:37.275Z"
+    },
+    "1J8VGQFCTT3zDH5P9ibaXAgph7oP9qZ-H": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/7. 0307 - Máy biến áp và truyền tải điện năng/[0307] – 1. [Giấy ghi bài] Máy biến áp và truyền tải điện năng.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/7. 0307 - máy biến áp và truyền tải điện năng/[0307] – 1. [giấy ghi bài] máy biến áp và truyền tải điện năng.pdf",
+      "title": "UNI [0307] – 1. [Giấy ghi bài] Máy biến áp và truyền tải điện năng.pdf",
+      "size": 1195665,
+      "dstFileId": "1_2VTC3qip2WziQuLPwjDf5rh3iAckPhJ",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:23:46.805Z"
+    },
+    "1y8-SUWxT2k_ZmFggePcSHYniscR1BOqL": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/8. 0308 - Điện từ trường cảm ứng và sóng điện từ/[0308] – 1. [Giấy ghi bài] Điện từ trường cảm ứng và sóng điện từ.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/8. 0308 - điện từ trường cảm ứng và sóng điện từ/[0308] – 1. [giấy ghi bài] điện từ trường cảm ứng và sóng điện từ.pdf",
+      "title": "UNI [0308] – 1. [Giấy ghi bài] Điện từ trường cảm ứng và sóng điện từ.pdf",
+      "size": 2168828,
+      "dstFileId": "1W7BAziwvYVub-ZHJYTH9BhDbCg8YnV08",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:23:58.325Z"
+    },
+    "1d_9a-9UIknga5UcYxxCAHBCc753LfyrG": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/0402 – Độ hụt khối và năng lượng hạt nhân/[0402] – 4. [Tài liệu] Độ hụt khối và năng lượng hạt nhân.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/4. chương 4: vật lí hạt nhân/0402 – độ hụt khối và năng lượng hạt nhân/[0402] – 4. [tài liệu] độ hụt khối và năng lượng hạt nhân.pdf",
+      "title": "UNI [0402] – 4. [Tài liệu] Độ hụt khối và năng lượng hạt nhân.pdf",
+      "size": 1633376,
+      "dstFileId": "12BBhdr0Pc0Pg1aaUKi78ewEsKvGF-xtZ",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:24:08.875Z"
+    },
+    "19aJo07q6nqMZIaRc8p4taQAS7-WxVynA": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 1]. Bài giảng Lý thuyết của Chuyên đề 17./[TÀI LIỆU] BÀI GIẢNG BUỔI HỌC 17.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 1]. bài giảng lý thuyết của chuyên đề 17./[tài liệu] bài giảng buổi học 17.pdf",
+      "title": "UNI [TÀI LIỆU] BÀI GIẢNG BUỔI HỌC 17.pdf",
+      "size": 742372,
+      "dstFileId": "1QqaUH13tfNqZR20Vm4sZoXfMPxk6uZh6",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:13.108Z"
+    },
+    "1i-L1E4CthusNXDgtPdMPyB9IdBUHXknt": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 1]. Bài giảng Lý thuyết của Chuyên đề 17./[VIẾT TAY] BÀI GIẢNG - BUỔI 17.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 1]. bài giảng lý thuyết của chuyên đề 17./[viết tay] bài giảng - buổi 17.pdf",
+      "title": "UNI [VIẾT TAY] BÀI GIẢNG - BUỔI 17.pdf",
+      "size": 6432977,
+      "dstFileId": "1vmvS1OWQ8KK58SwCG8fE1oMi41I7i7eW",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:19.767Z"
+    },
+    "10UAzN7QsV5aS9F48ph3Dw_wkGbmMmkfy": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 3]. Bài tập rèn luyện - Cơ bản của Chuyên đề 17./[TÀI LIỆU] BUỔI HỌC 17 - BTRL CƠ BẢN.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 3]. bài tập rèn luyện - cơ bản của chuyên đề 17./[tài liệu] buổi học 17 - btrl cơ bản.pdf",
+      "title": "UNI [TÀI LIỆU] BUỔI HỌC 17 - BTRL CƠ BẢN.pdf",
+      "size": 845078,
+      "dstFileId": "1ejUlcNMY9EvjLTV-M4yoaMdmtZdvbCEJ",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:27.931Z"
+    },
+    "1bMMx_AjebsOea6HmnrrkMHxL7PCQMkDk": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 3]. Bài tập rèn luyện - Cơ bản của Chuyên đề 17./[VIẾT TAY] - BTRL - SỐ 1 - BUỔI 17.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 3]. bài tập rèn luyện - cơ bản của chuyên đề 17./[viết tay] - btrl - số 1 - buổi 17.pdf",
+      "title": "UNI [VIẾT TAY] - BTRL - SỐ 1 - BUỔI 17.pdf",
+      "size": 10695536,
+      "dstFileId": "10OIRgEnrPeXAaPVpGsbwNbbc7sxWXByI",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:35.801Z"
+    },
+    "1TQrTAXoE_W7ni7i2suvn0yM6jNWZF1XZ": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 5]. Bài tập rèn luyện - Nâng cao của Chuyên đề 17./[TÀI LIỆU] BUỔI HỌC 17 - BTRL NÂNG CAO.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 5]. bài tập rèn luyện - nâng cao của chuyên đề 17./[tài liệu] buổi học 17 - btrl nâng cao.pdf",
+      "title": "UNI [TÀI LIỆU] BUỔI HỌC 17 - BTRL NÂNG CAO.pdf",
+      "size": 1104596,
+      "dstFileId": "19m2pWuuUha-02V7hoXPHs4cTQ0Adu9rZ",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:45.572Z"
+    },
+    "1saXRa9tY1qMEWHeTGwDgZK5va7DpELEh": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 4]. Luyện tập tinh hoa - Phần 1 - Cơ bản - Chuyên đề 17./Napschool.vn - Bài 4 - CHUYÊN ĐỀ 17 - HỢP KIM VÀ ĂN MÒN KIM LOẠI.OKE.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 4]. luyện tập tinh hoa - phần 1 - cơ bản - chuyên đề 17./napschool.vn - bài 4 - chuyên đề 17 - hợp kim và ăn mòn kim loại.oke.pdf",
+      "title": "UNI Napschool.vn - Bài 4 - CHUYÊN ĐỀ 17 - HỢP KIM VÀ ĂN MÒN KIM LOẠI.OKE.pdf",
+      "size": 896393,
+      "dstFileId": "1X1zxW7vLFMNQKSPkBBIKOcCgWB9czqCX",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:49.980Z"
+    },
+    "1dIOZ68FVz6mtI4BlWHddVn8W2JLKCrTv": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 4]. Luyện tập tinh hoa - Phần 1 - Cơ bản - Chuyên đề 17./VIẾT TAY Napschool.vn - Bài 4 - CHUYÊN ĐỀ 17 - HỢP KIM VÀ ĂN MÒN KIM LOẠI.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 4]. luyện tập tinh hoa - phần 1 - cơ bản - chuyên đề 17./viết tay napschool.vn - bài 4 - chuyên đề 17 - hợp kim và ăn mòn kim loại.pdf",
+      "title": "UNI VIẾT TAY Napschool.vn - Bài 4 - CHUYÊN ĐỀ 17 - HỢP KIM VÀ ĂN MÒN KIM LOẠI.pdf",
+      "size": 17836459,
+      "dstFileId": "1cDYoCWbiVDR5NjF_o2WRziJS7qVfdUSf",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:28:00.697Z"
+    },
+    "1uaBvxpvetxBbO-B5bye1beIaBXBReD5T": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 16/[Bài 6]. Luyện tập tinh hoa - Phần 2 - Nâng cao - Chuyên đề 16./[Bài 6]. Luyện tập tinh hoa - Phần 2 - Nâng cao - Chuyên đề 16..pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 16/[bài 6]. luyện tập tinh hoa - phần 2 - nâng cao - chuyên đề 16./[bài 6]. luyện tập tinh hoa - phần 2 - nâng cao - chuyên đề 16..pdf",
+      "title": "UNI [Bài 6]. Luyện tập tinh hoa - Phần 2 - Nâng cao - Chuyên đề 16..pdf",
+      "size": 1017419,
+      "dstFileId": "1n67XCdeDFFf0XNKL54hJIvkZI8nXrRTv",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:28:07.545Z"
+    },
+    "1oMlbyRC6G8jioGaDSGvWdE040vr_mT4Y": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 2]. Bài TEST ghi nhớ & khắc sâu Lý thuyết của Chuyên đề 17./FILE/[TÀI LIỆU] ② Bài TEST - Ghi nhớ và Khắc sâu kiến thức - Buổi học 17.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 17./file/[tài liệu] ② bài test - ghi nhớ và khắc sâu kiến thức - buổi học 17.pdf",
+      "title": "UNI [TÀI LIỆU] ② Bài TEST - Ghi nhớ và Khắc sâu kiến thức - Buổi học 17.pdf",
+      "size": 977745,
+      "dstFileId": "1rzEVVPpOJBO5y6iYDSKwrN2OBmpj618Q",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:28:15.657Z"
+    },
+    "1Kwi7-PwTXU_oxWrQop-ofe0CYaQfjqZO": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 2]. Bài TEST ghi nhớ & khắc sâu Lý thuyết của Chuyên đề 17./FILE/ĐÁP ÁN.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 17./file/đáp án.pdf",
+      "title": "UNI ĐÁP ÁN.pdf",
+      "size": 981076,
+      "dstFileId": "17eotXJDtCGznwseOcAmQMZ_0sfO4Tjvj",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:28:21.496Z"
+    },
+    "1UrqUpByOamYWcJIwxSbMUabydMcYBVr9": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.7. [Sách] - Tính chất vật lí và hóa học của Chất béo/[VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.7.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.7. [sách] - tính chất vật lí và hóa học của chất béo/[viết tay] - sách chinh phục lý thuyết 12 - 1.7.pdf",
+      "title": "UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.7.pdf",
+      "size": 10928054,
+      "dstFileId": "1s4DJ3npottkeAt4dRYqXsdt851E_LsXX",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:17.076Z"
+    },
+    "1p1xvBHY1xSfnGodQr_fGX8oRc5ZSbIGy": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.8. [Sách] - Ứng dụng của Chất béo và Acid béo/[VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.8.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.8. [sách] - ứng dụng của chất béo và acid béo/[viết tay] - sách chinh phục lý thuyết 12 - 1.8.pdf",
+      "title": "UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.8.pdf",
+      "size": 6728699,
+      "dstFileId": "1_y9fiZO58vaA122C7WdZfGf55IG3-TUv",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:25.346Z"
+    },
+    "1sRcdDKx8zv8Ws_6JQjb_JxHczlEZmt6m": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.9. [Sách] - Thí nghiệm phản ứng xà phòng hóa Chất béo/[VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.9.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.9. [sách] - thí nghiệm phản ứng xà phòng hóa chất béo/[viết tay] - sách chinh phục lý thuyết 12 - 1.9.pdf",
+      "title": "UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.9.pdf",
+      "size": 8537013,
+      "dstFileId": "1_LybgI8Uu3hGYdKNVFNtLAWAI47OMnMf",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:34.023Z"
+    },
+    "1D5FdTIRpHuAhagaKtvuA-YsYQNnUbxoK": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.10. [Sách] - Khái niệm và đặc điểm của Xà phòng và Chất giặt rửa/[VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.10.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.10. [sách] - khái niệm và đặc điểm của xà phòng và chất giặt rửa/[viết tay] - sách chinh phục lý thuyết 12 - 1.10.pdf",
+      "title": "UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.10.pdf",
+      "size": 9949642,
+      "dstFileId": "16jape9rMXOyt-DzuRV577V09ou7MtB6Q",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:44.166Z"
+    },
+    "1BArE7MzCY_3eCHVJnUNmdgzgNrifx-Wo": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.5. [Sách] - Thí nghiệm phản ứng Ester hóa/1.5. [Sách] - Thí nghiệm phản ứng Ester hóa.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.5. [sách] - thí nghiệm phản ứng ester hóa/1.5. [sách] - thí nghiệm phản ứng ester hóa.pdf",
+      "title": "UNI 1.5. [Sách] - Thí nghiệm phản ứng Ester hóa.pdf",
+      "size": 1981098,
+      "dstFileId": "1Mkm0I0NLMO1VZE7UdMG7rLJQ7I2ibN5Y",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:52.311Z"
+    },
+    "1CNrzwlw3o1wzhyB6mkfPn9fzelFdRTgW": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.6. [Sách] - Khái niệm Lipid, Chất béo, Acid béo/1.6. [Sách] - Khái niệm Lipid, Chất béo, Acid béo.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.6. [sách] - khái niệm lipid, chất béo, acid béo/1.6. [sách] - khái niệm lipid, chất béo, acid béo.pdf",
+      "title": "UNI 1.6. [Sách] - Khái niệm Lipid, Chất béo, Acid béo.pdf",
+      "size": 1103838,
+      "dstFileId": "1pgQh7wf_w1hhRKmUfq2tM7Yo6r1Vd_Pz",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:59.345Z"
+    },
+    "1v4ZlISgv2TO7JWvFSB1-BW0h5gOYIpSc": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 6 - [SÁCH] - 10 NGÀY CHINH PHỤC ĐẠI CƯƠNG KIM LOẠI/LIVE 5 - BÀI TẬP SẢN XUẤT KIM LOẠI & HỢP KIM – VIP 1/LIVE 5 - BÀI TẬP SẢN XUẤT KIM LOẠI & HỢP KIM – VIP 1.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 6 - [sách] - 10 ngày chinh phục đại cương kim loại/live 5 - bài tập sản xuất kim loại & hợp kim – vip 1/live 5 - bài tập sản xuất kim loại & hợp kim – vip 1.pdf",
+      "title": "UNI LIVE 5 - BÀI TẬP SẢN XUẤT KIM LOẠI & HỢP KIM – VIP 1.pdf",
+      "size": 7975912,
+      "dstFileId": "1kLWj40mmQMtBSReZja14wNUaG5KDISef",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:33:34.578Z"
+    },
+    "169L1-aM-66C8MTBsLgT-tGk_GbuzJtOP": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 6 - [SÁCH] - 10 NGÀY CHINH PHỤC ĐẠI CƯƠNG KIM LOẠI/LIVE 6 - BÀI TẬP SẢN XUẤT KIM LOẠI & HỢP KIM – VIP 2/LIVE 6 - BÀI TẬP SẢN XUẤT KIM LOẠI & HỢP KIM – VIP 2.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 6 - [sách] - 10 ngày chinh phục đại cương kim loại/live 6 - bài tập sản xuất kim loại & hợp kim – vip 2/live 6 - bài tập sản xuất kim loại & hợp kim – vip 2.pdf",
+      "title": "UNI LIVE 6 - BÀI TẬP SẢN XUẤT KIM LOẠI & HỢP KIM – VIP 2.pdf",
+      "size": 3050299,
+      "dstFileId": "1PMqXpBT6mnJhPh8O_er6U6PudfcsQdB7",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:33:40.929Z"
+    },
+    "1f2UVlz_q0p84UeGoMGVz5kPlljvDolT0": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 7: NGUYÊN TỐ NHÓM IA, IIA/Buổi 9. ÔN THI CUỐI HK1 - ĐỀ 4/ĐỀ ÔN THI CUỐI HK1 - ĐỀ 4 - HÓA 12 - CÔ THÂN THỊ LIÊN.pdf",
+      "normRelPath": "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia/buổi 9. ôn thi cuối hk1 - đề 4/đề ôn thi cuối hk1 - đề 4 - hóa 12 - cô thân thị liên.pdf",
+      "title": "UNI ĐỀ ÔN THI CUỐI HK1 - ĐỀ 4 - HÓA 12 - CÔ THÂN THỊ LIÊN.pdf",
+      "size": 6272191,
+      "dstFileId": "1WHPK3cBxCshe3Eg4C-qUwt0h3sW6RRfO",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:34:05.210Z"
+    },
+    "14SEv6JrQuEEGFkNPOZ7HlG0xwHXFqnjo": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/3. Bài 3 – Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene/[3. Bài 3] – 2. [Đáp án Thi Online] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene/[3. bài 3] – 2. [đáp án thi online] tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene.pdf",
+      "title": "UNI [3. Bài 3] – 2. [Đáp án Thi Online] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "size": 297628,
+      "dstFileId": "1L9N3qjVlDqUxPJ5a1Oz62GkvT9h-VCCe",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:32.822Z"
+    },
+    "1sm3iCA8zCbsAIpiFRePiLZARjop3rqwm": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/3. Bài 3 – Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene/[3. Bài 3] – 6. [Đáp án BTVN] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene/[3. bài 3] – 6. [đáp án btvn] tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene.pdf",
+      "title": "UNI [3. Bài 3] – 6. [Đáp án BTVN] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "size": 289227,
+      "dstFileId": "1bJcGYsLDSP3YAiBAX2MDe3eWHokTGRRk",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:36.871Z"
+    },
+    "1lIVvEvSmbMBC97COi7-bMRgLuUV1WZ-j": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/4. Bài 4 – Tổng ôn căn bản về Đột biến gene/[4. Bài 4] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về Đột biến gene.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/4. bài 4 – tổng ôn căn bản về đột biến gene/[4. bài 4] – 1. [tài liệu thi online] tổng ôn căn bản về đột biến gene.pdf",
+      "title": "UNI [4. Bài 4] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về Đột biến gene.pdf",
+      "size": 1642569,
+      "dstFileId": "1Y-dLVtqOZO4RrQrlyixF5fnbwz50EyOd",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:43.930Z"
+    },
+    "1cfWZ30BKmiX8PL7g-B1s5q3EIZ-YOHyG": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/4. Bài 4 – Tổng ôn căn bản về Đột biến gene/[4. Bài 4] – 2. [Đáp án Thi Online] Tổng ôn căn bản về Đột biến gene.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/4. bài 4 – tổng ôn căn bản về đột biến gene/[4. bài 4] – 2. [đáp án thi online] tổng ôn căn bản về đột biến gene.pdf",
+      "title": "UNI [4. Bài 4] – 2. [Đáp án Thi Online] Tổng ôn căn bản về Đột biến gene.pdf",
+      "size": 322335,
+      "dstFileId": "1ccKOCIpsPs41ydJt_0jEaLwYUS_cq8KP",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:47.766Z"
+    },
+    "1wS3qVepJuOnRBQorEfCQ0_3tWaXcWHOQ": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/1. Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01/[Đề chuẩn cấu trúc TN THPT 2027 – Số 01] – 1. [Tài liệu Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/1. đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01/[đề chuẩn cấu trúc tn thpt 2027 – số 01] – 1. [tài liệu thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01.pdf",
+      "title": "UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 01] – 1. [Tài liệu Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01.pdf",
+      "size": 887101,
+      "dstFileId": "1_L6lKw4udYQpP5hI21t1xqX40ju7VrRM",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:54.122Z"
+    },
+    "1PbSQAVdlh5FmX9Lz65f_4Qm9bLBnU_WQ": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/1. Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01/[Đề chuẩn cấu trúc TN THPT 2027 – Số 01] – 2. [Đáp án Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/1. đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01/[đề chuẩn cấu trúc tn thpt 2027 – số 01] – 2. [đáp án thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01.pdf",
+      "title": "UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 01] – 2. [Đáp án Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01.pdf",
+      "size": 449898,
+      "dstFileId": "1k3kkzwyXhQofS9PMj3eK4ilywq3Q-ZT2",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:58.328Z"
+    },
+    "1LHWMrt_D7vYNfo6O-QWt8VIH0WASc4ha": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/6. Buổi 45 – Ôn tập cuối kì 1 (buổi 2)/[Buổi 45] – 5. [Tài liệu BTVN] Ôn tập cuối kì 1 (buổi 2).pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/6. buổi 45 – ôn tập cuối kì 1 (buổi 2)/[buổi 45] – 5. [tài liệu btvn] ôn tập cuối kì 1 (buổi 2).pdf",
+      "title": "UNI [Buổi 45] – 5. [Tài liệu BTVN] Ôn tập cuối kì 1 (buổi 2).pdf",
+      "size": 814461,
+      "dstFileId": "1g1-4OcsWQHi-D5gHfojGCGVjvFKeQ6M-",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:36:03.401Z"
+    },
+    "1ffULTx9b8MDaek7j9VbtX4iWCUuhunq-": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/6. Buổi 45 – Ôn tập cuối kì 1 (buổi 2)/[Buổi 45] – 6. [Đáp án BTVN] Ôn tập cuối kì 1 (buổi 2).pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/6. buổi 45 – ôn tập cuối kì 1 (buổi 2)/[buổi 45] – 6. [đáp án btvn] ôn tập cuối kì 1 (buổi 2).pdf",
+      "title": "UNI [Buổi 45] – 6. [Đáp án BTVN] Ôn tập cuối kì 1 (buổi 2).pdf",
+      "size": 301927,
+      "dstFileId": "15VK2o7YcXeTctZvhFBe1sUegvY6cYxLd",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:36:07.582Z"
+    },
+    "11wN9snh19jNJX1OAcxE_Q-Fcw768Sv-U": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/3. KHÓA TỔNG ÔN LỊCH SỬ CÔ HƯƠNG/44. Bài Test số 11 chủ đề 5/1797427552643-lich-su-co-huong-tong-on-chuyen-sau-2027-bai-test-so-11-pdf.pdf",
+      "normRelPath": "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/3. khóa tổng ôn lịch sử cô hương/44. bài test số 11 chủ đề 5/1797427552643-lich-su-co-huong-tong-on-chuyen-sau-2027-bai-test-so-11-pdf.pdf",
+      "title": "UNI 1797427552643-lich-su-co-huong-tong-on-chuyen-sau-2027-bai-test-so-11-pdf.pdf",
+      "size": 256802,
+      "dstFileId": "1t4Yg-XSVY05uXYg67T3PGNNyY0vQJFR6",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:26.767Z"
+    },
+    "11IkORLqgN2PdU0eJCenUdFyxel7JWjKN": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/3. KHÓA TỔNG ÔN LỊCH SỬ CÔ HƯƠNG/ÔN TẬP CUỐI KÌ 1/File PDF chiến dịch ôn thi cuối học kì 1 - Buổi 1.pdf",
+      "normRelPath": "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/3. khóa tổng ôn lịch sử cô hương/ôn tập cuối kì 1/file pdf chiến dịch ôn thi cuối học kì 1 - buổi 1.pdf",
+      "title": "UNI File PDF chiến dịch ôn thi cuối học kì 1 - Buổi 1.pdf",
+      "size": 356991,
+      "dstFileId": "1iRDdpChFHUG2ljbLjUWDw1htwBxjy2an",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:37.349Z"
+    },
+    "1KJlUREagbV6sy8HJOU863kLw_3_rociT": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/0. A0 LỊCH SỬ CÔ LAN HƯƠNG/TÀI LIỆU TẶNG THÊM/Phân loại câu hỏi ĐGNL và học sinh giỏi 12 - chủ đề 2.pdf",
+      "normRelPath": "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/0. a0 lịch sử cô lan hương/tài liệu tặng thêm/phân loại câu hỏi đgnl và học sinh giỏi 12 - chủ đề 2.pdf",
+      "title": "UNI Phân loại câu hỏi ĐGNL và học sinh giỏi 12 - chủ đề 2.pdf",
+      "size": 538944,
+      "dstFileId": "1DyxLi6W5mN5TVCmyt1ZW74Gd1nEBv-nQ",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:41.788Z"
+    },
+    "1x1VyfUg5jPoU9M5gQ8EshDIeyCxKO_K0": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/0. A0 LỊCH SỬ CÔ LAN HƯƠNG/TÀI LIỆU TẶNG THÊM/Tài liệu ĐGNL và học sinh giỏi 12 - lịch sử 11 chủ đề 2.pdf",
+      "normRelPath": "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/0. a0 lịch sử cô lan hương/tài liệu tặng thêm/tài liệu đgnl và học sinh giỏi 12 - lịch sử 11 chủ đề 2.pdf",
+      "title": "UNI Tài liệu ĐGNL và học sinh giỏi 12 - lịch sử 11 chủ đề 2.pdf",
+      "size": 910156,
+      "dstFileId": "1-QMKzk5KoW-CQ3t1v395iTJ-pd0U70lZ",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:46.810Z"
+    },
+    "1lBOcwLerbvF47gz_kW1i5FozPgh4todV": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/0. A0 LỊCH SỬ CÔ LAN HƯƠNG/TÀI LIỆU TẶNG THÊM/Tài liệu ôn ĐGNL và học sinh giỏi 12 - Cách mạng tháng Tám chủ đề 3.pdf",
+      "normRelPath": "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/0. a0 lịch sử cô lan hương/tài liệu tặng thêm/tài liệu ôn đgnl và học sinh giỏi 12 - cách mạng tháng tám chủ đề 3.pdf",
+      "title": "UNI Tài liệu ôn ĐGNL và học sinh giỏi 12 - Cách mạng tháng Tám chủ đề 3.pdf",
+      "size": 1833972,
+      "dstFileId": "187WeMZwk6zEdsDuTxvhdzMpDyBV9YQ7V",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:52.225Z"
+    },
+    "1ll0nQRCAE3cxY5WvmXHa3rk_8yb2uNwK": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/0. A0 LỊCH SỬ CÔ LAN HƯƠNG/TÀI LIỆU TẶNG THÊM/Tài liệu ôn ĐGNL và học sinh giỏi 12 - Kháng chiến chống Pháp chủ đề 3.pdf",
+      "normRelPath": "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/0. a0 lịch sử cô lan hương/tài liệu tặng thêm/tài liệu ôn đgnl và học sinh giỏi 12 - kháng chiến chống pháp chủ đề 3.pdf",
+      "title": "UNI Tài liệu ôn ĐGNL và học sinh giỏi 12 - Kháng chiến chống Pháp chủ đề 3.pdf",
+      "size": 623575,
+      "dstFileId": "1rqWbCH4jpJZ9Ms2cWeShjF1ZHPaXF4sx",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:56.394Z"
+    },
+    "1IiZL90NK6Fr0cm0NxBjw2Pk8SwwdbR77": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY ĐÀM THANH TÙNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU ĐỊA LÝ 2027/2. ĐỊA LÝ 10/10. CHƯƠNG 8 - TEST ĐỊA LÍ DÂN CƯ/1797475528209-2027-dltt-a1-chuong-8-de-pdf.pdf",
+      "normRelPath": "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/10. chương 8 - test địa lí dân cư/1797475528209-2027-dltt-a1-chuong-8-de-pdf.pdf",
+      "title": "UNI 1797475528209-2027-dltt-a1-chuong-8-de-pdf.pdf",
+      "size": 740095,
+      "dstFileId": "1GtsIPMYHeDneQUraMrNh7UkNH-OUUpSe",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:39:12.838Z"
+    },
+    "14yL47BD7tL2ty3FZGL1j02zEtkUvb_Av": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY ĐÀM THANH TÙNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU ĐỊA LÝ 2027/2. ĐỊA LÝ 10/11. CHƯƠNG 9 - CÁC NGUỒN LỰC, MỘT SỐ TIÊU CHÍ ĐÁNH GIÁ SỰ PHÁT TRIỂN KINH TẾ/1797500450660-2027-dltt-a1-chuong-9-de-pdf.pdf",
+      "normRelPath": "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/11. chương 9 - các nguồn lực, một số tiêu chí đánh giá sự phát triển kinh tế/1797500450660-2027-dltt-a1-chuong-9-de-pdf.pdf",
+      "title": "UNI 1797500450660-2027-dltt-a1-chuong-9-de-pdf.pdf",
+      "size": 737780,
+      "dstFileId": "1pMmTPmTbFSRzxLjjZe7QyXDqJGAI1FZx",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:39:19.329Z"
+    },
+    "1088tPe5zPbzr7Xjs1StoEOI_f-ANYCJu": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY ĐÀM THANH TÙNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU ĐỊA LÝ 2027/2. ĐỊA LÝ 10/10. CHƯƠNG 8 - TEST ĐỊA LÍ DÂN CƯ/CHƯƠNG 8 - PHIẾU BÀI TẬP.pdf",
+      "normRelPath": "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/10. chương 8 - test địa lí dân cư/chương 8 - phiếu bài tập.pdf",
+      "title": "UNI CHƯƠNG 8 - PHIẾU BÀI TẬP.pdf",
+      "size": 2103844,
+      "dstFileId": "1GwPLVkq1KlSdxb45kjvB-XepbHGxznfl",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:39:29.144Z"
+    },
+    "1iE1glQygKEwoubohy2_N22Fsc1HIQd7l": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY ĐÀM THANH TÙNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU ĐỊA LÝ 2027/2. ĐỊA LÝ 10/11. CHƯƠNG 9 - CÁC NGUỒN LỰC, MỘT SỐ TIÊU CHÍ ĐÁNH GIÁ SỰ PHÁT TRIỂN KINH TẾ/CHƯƠNG 9 - PHIẾU BÀI TẬP.pdf",
+      "normRelPath": "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/11. chương 9 - các nguồn lực, một số tiêu chí đánh giá sự phát triển kinh tế/chương 9 - phiếu bài tập.pdf",
+      "title": "UNI CHƯƠNG 9 - PHIẾU BÀI TẬP.pdf",
+      "size": 1984307,
+      "dstFileId": "1mkxTVWezi0fCaRZp--8VsaQ1Eeh353dH",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:39:35.167Z"
+    },
+    "1Xk3UhXGIXw3dB9XQOojq8ghWmpy-9KTZ": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/32. BÀI 24: BẮC TRUNG BỘ/BT24.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/32. bài 24: bắc trung bộ/bt24.pdf",
+      "title": "UNI BT24.pdf",
+      "size": 1481635,
+      "dstFileId": "1z9W1pdAGCAW603XFZC_9q3d_h0wZQJes",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:40:41.883Z"
+    },
+    "1G_yUpsBdRtMFzEDI6jojhf5Mzml-1Toy": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/3. chữa đề 03/File đề số 03.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/3. chữa đề 03/file đề số 03.pdf",
+      "title": "UNI File đề số 03.pdf",
+      "size": 3318485,
+      "dstFileId": "1q3J9e20GV24Frr3LjQhaXK_SK-88gfI8",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:41:26.315Z"
+    },
+    "1VVkECAQ744ZjsiPlTNWNRsHQRSDDJajM": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/4. ĐỀ THI THỬ KIỂM TRA CUỐI HK1/File đề thi thử.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/4. đề thi thử kiểm tra cuối hk1/file đề thi thử.pdf",
+      "title": "UNI File đề thi thử.pdf",
+      "size": 1684571,
+      "dstFileId": "1kazycXy-m809RzVTPqYd9Wo-Br28ZJu3",
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:41:31.019Z"
     }
   },
   "syncedNormPaths": {
@@ -483283,6 +483850,510 @@
       "size": 6619402,
       "isUni": true,
       "syncedAt": "2026-12-18T23:32:10.566Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề minh khai 2024-2025/đề minh khai 2024-2025.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Minh Khai 2024-2025/UNI Đề Minh Khai 2024-2025.pdf",
+      "sourceFileId": "1dcp50RbISjMMfWfv_qAqtDDj7bDXasxs",
+      "dstFileId": "10fccnEm0O6Ypz2BZmDEXuNhKsPpQ4SfU",
+      "size": 4786693,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:05:41.742Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề sở gd&đt tỉnh quảng ninh/đề sở gd&đt tỉnh quảng ninh.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Sở GD&ĐT Tỉnh Quảng Ninh/UNI Đề Sở GD&ĐT Tỉnh Quảng Ninh.pdf",
+      "sourceFileId": "1O14waLDyo7y3xfnj-jgbtIzKIm2j-1I-",
+      "dstFileId": "10gA28mL_-xSSl46XFAwf6JQcUmokaOts",
+      "size": 6755889,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:05:57.633Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề sở gd&đt tỉnh quảng ninh/đề sở gd&đt tỉnh quảng ninh[lời giải + đáp án].pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Sở GD&ĐT Tỉnh Quảng Ninh/UNI Đề Sở GD&ĐT Tỉnh Quảng Ninh[Lời giải + Đáp án].pdf",
+      "sourceFileId": "1HUdVvzR7gV9EUKXUjWtx3rM05YfaFzDR",
+      "dstFileId": "1MBCoa_Q-7G1RGNHA9XDSeemOv2bWB5Uh",
+      "size": 49895924,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:06:32.706Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề thượng cát 2024-2025/đề thượng cát 2024-2025.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Thượng Cát 2024-2025/UNI Đề Thượng Cát 2024-2025.pdf",
+      "sourceFileId": "1ubw9BCAcFLifMyLa5MExIP78mx56Kkio",
+      "dstFileId": "10Sxl1SFvTZB_ZhRp870vwPEe6JKE8kc1",
+      "size": 5278865,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:06:48.984Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề trần quốc tuấn 2024-2025/đề trần quốc tuấn 2024-2025.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Trần Quốc Tuấn 2024-2025/UNI Đề Trần Quốc Tuấn 2024-2025.pdf",
+      "sourceFileId": "1s7QLX4x8P7YvfdWOBKg1rtK54tzUg9UZ",
+      "dstFileId": "1RCKez2gHmp3VwtMj17RvfjW23zq4eKDw",
+      "size": 4949613,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:07:03.915Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề trung văn 2024-2025/đề trung văn 2024-2025.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/ĐỀ ÔN TẬP CUỐI HK1/Đề Trung Văn 2024-2025/UNI Đề Trung Văn 2024-2025.pdf",
+      "sourceFileId": "1dr3oRYU_myG4DbL7b6HIeZPE4WvesUsA",
+      "dstFileId": "1jtt_ELzQhu3nFWhIcc2Q58tTXFwMp9qd",
+      "size": 5669070,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:07:18.800Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/3. học phụ đạo cùng các anh chị trợ giảng/10. bảng hóa kiến thức - đọc hiểu văn bản thông tin/1797247148776-hoc-lieu-buoi-phu-dao-12-12-2026-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/3. HỌC PHỤ ĐẠO CÙNG CÁC ANH CHỊ TRỢ GIẢNG/10. BẢNG HÓA KIẾN THỨC - ĐỌC HIỂU VĂN BẢN THÔNG TIN/UNI 1797247148776-hoc-lieu-buoi-phu-dao-12-12-2026-pdf.pdf",
+      "sourceFileId": "1hLrEMG4X9hWzC9NQ1pzQkHwchavVaCXC",
+      "dstFileId": "1j-_agAtUmzuYHTcdhuaOFosu-AOb_Zsd",
+      "size": 13278507,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:11:41.481Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/07. chuyên đề kí/02. cảm thụ vb theo đặc trưng thể loại - mãi mãi tuổi hai mươi/1797394912029-bai-38-cam-thu-van-ban-qua-dac-trung-the-loai-mai-mai-tuoi-hai-muoi-nguyen-van-thac-trich-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/07. CHUYÊN ĐỀ KÍ/02. CẢM THỤ VB THEO ĐẶC TRƯNG THỂ LOẠI - MÃI MÃI TUỔI HAI MƯƠI/UNI 1797394912029-bai-38-cam-thu-van-ban-qua-dac-trung-the-loai-mai-mai-tuoi-hai-muoi-nguyen-van-thac-trich-pdf.pdf",
+      "sourceFileId": "1SMSNs51-7koOiWd8oFoo2FqVSgfqvBNp",
+      "dstFileId": "1OHkCbDbyZZDyZbuLEBEt6er_QO5pC8gs",
+      "size": 15826408,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:12:12.609Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/07. chuyên đề kí/03. kỹ năng đọc hiểu văn bản kí/1797565936414-bai-39-ki-nang-doc-hieu-van-ban-ki-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/07. CHUYÊN ĐỀ KÍ/03. KỸ NĂNG ĐỌC HIỂU VĂN BẢN KÍ/UNI 1797565936414-bai-39-ki-nang-doc-hieu-van-ban-ki-pdf.pdf",
+      "sourceFileId": "1UDNRuYBTipxoXzPVOJnO3j92PLQN8Szc",
+      "dstFileId": "1aOOLIJY0ueaOjjyKXx0hmySZ5Ayf-9Wt",
+      "size": 14331069,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:14:07.492Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/16. đề 16/1797224884493-de-luyen-16-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/16. ĐỀ 16/UNI 1797224884493-de-luyen-16-pdf.pdf",
+      "sourceFileId": "1a1iCGwZ9B-mFkW8DUgmom7CMdiMdH6xg",
+      "dstFileId": "1tIomtpdqU8-DGG-pCdGpJUWF2V9y_1Gh",
+      "size": 4413993,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:14:53.035Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1797316327148-de-14-huong-dan-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/UNI 1797316327148-de-14-huong-dan-pdf.pdf",
+      "sourceFileId": "1QIBBz92ztjkq-GEts4Z95nh0yB9MC8HG",
+      "dstFileId": "1_nomKUOGDtdJyqfmIIbqMuxRF9dUI6yK",
+      "size": 20714301,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:15:26.872Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1797577100023-8-75-k2700083-1-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/UNI 1797577100023-8-75-k2700083-1-pdf.pdf",
+      "sourceFileId": "17AoVc8Zo9wj5TLV2u5if9DC2tfkDbkso",
+      "dstFileId": "19DFJtfvkGEKCYI1t-XWUESRFC0e2EL_9",
+      "size": 21940185,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:15:41.057Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1797577100023-8-75-k2706039-1-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/UNI 1797577100023-8-75-k2706039-1-pdf.pdf",
+      "sourceFileId": "1i9dXNtSDF1ADCuZ-aQyXxlGC-JFevbIl",
+      "dstFileId": "1lN4qBlUafl-ZxYqXJaM95dSBMy2OxWf4",
+      "size": 36386777,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:16:00.774Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1797577100023-9-00-k2701792-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/UNI 1797577100023-9-00-k2701792-pdf.pdf",
+      "sourceFileId": "1QNIVd1zyZcsD4JB-TJT09thxs_N9zGF8",
+      "dstFileId": "1UWveZJ8wBXiQGAPcbQ7wW1pSEaDwilG1",
+      "size": 160133951,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:17:35.967Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/14. đề 14/1797577100023-9-25-k2702590-pdf.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/LIVESTREAM CHỮA ĐỀ LUYỆN/THI THỬ/KHẢO SÁT/ĐỀ LUYỆN/14. ĐỀ 14/UNI 1797577100023-9-25-k2702590-pdf.pdf",
+      "sourceFileId": "1Gi-mLA2KJ7kkBMUZxfgpf4-KeDQFejjv",
+      "dstFileId": "1vl2n235A_9AL5akJ8VLgml05E8sIeEzT",
+      "size": 75620044,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:18:05.057Z"
+    },
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/2. luyện đề chuyên sâu kiến thức/17. đề thi thử thpt lần 2/🌿 𝐓𝐓𝐒 – 02 – đáp án đề thi thử lần 2 ❤.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/2. LUYỆN ĐỀ CHUYÊN SÂU KIẾN THỨC/17. ĐỀ THI THỬ THPT LẦN 2/UNI 🌿 𝐓𝐓𝐒 – 02 – ĐÁP ÁN ĐỀ THI THỬ LẦN 2 ❤.pdf",
+      "sourceFileId": "11pW6TVhAaADh4MHhTIRZTKMvMFzTrLy5",
+      "dstFileId": "1grBuP8vL-xltCE0p_AHi44rcgwV5CYlW",
+      "size": 7143858,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:18:19.709Z"
+    },
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/41. 🌿 𝐓𝐓𝐒 – buổi 41 – chuyên đề thơ ca hồ chí minh ❤/🌿 𝐓𝐓𝐒 – buổi 41 – chuyên đề thơ ca hồ chí minh ❤.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/41. 🌿 𝐓𝐓𝐒 – BUỔI 41 – CHUYÊN ĐỀ THƠ CA HỒ CHÍ MINH ❤/UNI 🌿 𝐓𝐓𝐒 – BUỔI 41 – CHUYÊN ĐỀ THƠ CA HỒ CHÍ MINH ❤.pdf",
+      "sourceFileId": "1JjrdXRKfnFPp75PUCZaum_Tqwlom52pu",
+      "dstFileId": "1U8qM0oARojWH5CaMktMnN79wOkLE62st",
+      "size": 10620096,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:18:32.307Z"
+    },
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/42. 🌿 𝐓𝐓𝐒 – buổi 42 – chuyên đề thơ ca hồ chí minh ❤/🌿 𝐓𝐓𝐒 – buổi 42 – chuyên đề thơ ca hồ chí minh ❤.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CHỊ LINH THƯỞNG THỨC SÁCH TTS 2K9/1. KHOÁ CHUYÊN SÂU KIẾN THỨC 5 THÁNG ĐẶC BIỆT/42. 🌿 𝐓𝐓𝐒 – BUỔI 42 – CHUYÊN ĐỀ THƠ CA HỒ CHÍ MINH ❤/UNI 🌿 𝐓𝐓𝐒 – BUỔI 42 – CHUYÊN ĐỀ THƠ CA HỒ CHÍ MINH ❤.pdf",
+      "sourceFileId": "1mYbRV1M6VpfS16TBbG25d1QvKBDLiwr3",
+      "dstFileId": "1TVL7DqIK9WtJQUAqaTApwVJvMRLpF6y9",
+      "size": 10233991,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:18:45.385Z"
+    },
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 76. đọc hiểu văn bản thơ/buổi 76. đọc hiểu văn bản văn học truyện.pdf": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 76. Đọc hiểu văn bản thơ/UNI Buổi 76. Đọc hiểu văn bản văn học truyện.pdf",
+      "sourceFileId": "1x6c2qsV2yEbw6IuAI7PbdizoFMqfl_-Q",
+      "dstFileId": "1UWmdD8RCuJR9UfEOUHnWUpr2__UCSYJA",
+      "size": 1477062,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:18:58.835Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/3. 0303 - hiện tượng cảm ứng điện từ/[0303] – 1. [tài liệu] chữa bt6 – hiện tượng cảm ứng điện từ (tt).pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/3. 0303 - Hiện tượng cảm ứng điện từ/UNI [0303] – 1. [Tài liệu] Chữa BT6 – Hiện tượng cảm ứng điện từ (tt).pdf",
+      "sourceFileId": "1aFtbIZFIj0V-XnxtuRFbwZLHzNuK2C1Q",
+      "dstFileId": "1nb_WTXOpA6ka3-Wb2z2Y5H_xjax4CZyc",
+      "size": 1946688,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:23:37.276Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/7. 0307 - máy biến áp và truyền tải điện năng/[0307] – 1. [giấy ghi bài] máy biến áp và truyền tải điện năng.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/7. 0307 - Máy biến áp và truyền tải điện năng/UNI [0307] – 1. [Giấy ghi bài] Máy biến áp và truyền tải điện năng.pdf",
+      "sourceFileId": "1J8VGQFCTT3zDH5P9ibaXAgph7oP9qZ-H",
+      "dstFileId": "1_2VTC3qip2WziQuLPwjDf5rh3iAckPhJ",
+      "size": 1195665,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:23:46.805Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/8. 0308 - điện từ trường cảm ứng và sóng điện từ/[0308] – 1. [giấy ghi bài] điện từ trường cảm ứng và sóng điện từ.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/8. 0308 - Điện từ trường cảm ứng và sóng điện từ/UNI [0308] – 1. [Giấy ghi bài] Điện từ trường cảm ứng và sóng điện từ.pdf",
+      "sourceFileId": "1y8-SUWxT2k_ZmFggePcSHYniscR1BOqL",
+      "dstFileId": "1W7BAziwvYVub-ZHJYTH9BhDbCg8YnV08",
+      "size": 2168828,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:23:58.325Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/4. chương 4: vật lí hạt nhân/0402 – độ hụt khối và năng lượng hạt nhân/[0402] – 4. [tài liệu] độ hụt khối và năng lượng hạt nhân.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1. LIVE I CHUYÊN ĐỀ CƠ BẢN/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/0402 – Độ hụt khối và năng lượng hạt nhân/UNI [0402] – 4. [Tài liệu] Độ hụt khối và năng lượng hạt nhân.pdf",
+      "sourceFileId": "1d_9a-9UIknga5UcYxxCAHBCc753LfyrG",
+      "dstFileId": "12BBhdr0Pc0Pg1aaUKi78ewEsKvGF-xtZ",
+      "size": 1633376,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:24:08.875Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 1]. bài giảng lý thuyết của chuyên đề 17./[tài liệu] bài giảng buổi học 17.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 1]. Bài giảng Lý thuyết của Chuyên đề 17./UNI [TÀI LIỆU] BÀI GIẢNG BUỔI HỌC 17.pdf",
+      "sourceFileId": "19aJo07q6nqMZIaRc8p4taQAS7-WxVynA",
+      "dstFileId": "1QqaUH13tfNqZR20Vm4sZoXfMPxk6uZh6",
+      "size": 742372,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:13.108Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 1]. bài giảng lý thuyết của chuyên đề 17./[viết tay] bài giảng - buổi 17.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 1]. Bài giảng Lý thuyết của Chuyên đề 17./UNI [VIẾT TAY] BÀI GIẢNG - BUỔI 17.pdf",
+      "sourceFileId": "1i-L1E4CthusNXDgtPdMPyB9IdBUHXknt",
+      "dstFileId": "1vmvS1OWQ8KK58SwCG8fE1oMi41I7i7eW",
+      "size": 6432977,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:19.767Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 3]. bài tập rèn luyện - cơ bản của chuyên đề 17./[tài liệu] buổi học 17 - btrl cơ bản.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 3]. Bài tập rèn luyện - Cơ bản của Chuyên đề 17./UNI [TÀI LIỆU] BUỔI HỌC 17 - BTRL CƠ BẢN.pdf",
+      "sourceFileId": "10UAzN7QsV5aS9F48ph3Dw_wkGbmMmkfy",
+      "dstFileId": "1ejUlcNMY9EvjLTV-M4yoaMdmtZdvbCEJ",
+      "size": 845078,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:27.931Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 3]. bài tập rèn luyện - cơ bản của chuyên đề 17./[viết tay] - btrl - số 1 - buổi 17.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 3]. Bài tập rèn luyện - Cơ bản của Chuyên đề 17./UNI [VIẾT TAY] - BTRL - SỐ 1 - BUỔI 17.pdf",
+      "sourceFileId": "1bMMx_AjebsOea6HmnrrkMHxL7PCQMkDk",
+      "dstFileId": "10OIRgEnrPeXAaPVpGsbwNbbc7sxWXByI",
+      "size": 10695536,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:35.801Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 5]. bài tập rèn luyện - nâng cao của chuyên đề 17./[tài liệu] buổi học 17 - btrl nâng cao.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 5]. Bài tập rèn luyện - Nâng cao của Chuyên đề 17./UNI [TÀI LIỆU] BUỔI HỌC 17 - BTRL NÂNG CAO.pdf",
+      "sourceFileId": "1TQrTAXoE_W7ni7i2suvn0yM6jNWZF1XZ",
+      "dstFileId": "19m2pWuuUha-02V7hoXPHs4cTQ0Adu9rZ",
+      "size": 1104596,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:45.572Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 4]. luyện tập tinh hoa - phần 1 - cơ bản - chuyên đề 17./napschool.vn - bài 4 - chuyên đề 17 - hợp kim và ăn mòn kim loại.oke.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 4]. Luyện tập tinh hoa - Phần 1 - Cơ bản - Chuyên đề 17./UNI Napschool.vn - Bài 4 - CHUYÊN ĐỀ 17 - HỢP KIM VÀ ĂN MÒN KIM LOẠI.OKE.pdf",
+      "sourceFileId": "1saXRa9tY1qMEWHeTGwDgZK5va7DpELEh",
+      "dstFileId": "1X1zxW7vLFMNQKSPkBBIKOcCgWB9czqCX",
+      "size": 896393,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:27:49.980Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 4]. luyện tập tinh hoa - phần 1 - cơ bản - chuyên đề 17./viết tay napschool.vn - bài 4 - chuyên đề 17 - hợp kim và ăn mòn kim loại.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 4]. Luyện tập tinh hoa - Phần 1 - Cơ bản - Chuyên đề 17./UNI VIẾT TAY Napschool.vn - Bài 4 - CHUYÊN ĐỀ 17 - HỢP KIM VÀ ĂN MÒN KIM LOẠI.pdf",
+      "sourceFileId": "1dIOZ68FVz6mtI4BlWHddVn8W2JLKCrTv",
+      "dstFileId": "1cDYoCWbiVDR5NjF_o2WRziJS7qVfdUSf",
+      "size": 17836459,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:28:00.697Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 16/[bài 6]. luyện tập tinh hoa - phần 2 - nâng cao - chuyên đề 16./[bài 6]. luyện tập tinh hoa - phần 2 - nâng cao - chuyên đề 16..pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 16/[Bài 6]. Luyện tập tinh hoa - Phần 2 - Nâng cao - Chuyên đề 16./UNI [Bài 6]. Luyện tập tinh hoa - Phần 2 - Nâng cao - Chuyên đề 16..pdf",
+      "sourceFileId": "1uaBvxpvetxBbO-B5bye1beIaBXBReD5T",
+      "dstFileId": "1n67XCdeDFFf0XNKL54hJIvkZI8nXrRTv",
+      "size": 1017419,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:28:07.545Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 17./file/[tài liệu] ② bài test - ghi nhớ và khắc sâu kiến thức - buổi học 17.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 2]. Bài TEST ghi nhớ & khắc sâu Lý thuyết của Chuyên đề 17./FILE/UNI [TÀI LIỆU] ② Bài TEST - Ghi nhớ và Khắc sâu kiến thức - Buổi học 17.pdf",
+      "sourceFileId": "1oMlbyRC6G8jioGaDSGvWdE040vr_mT4Y",
+      "dstFileId": "1rzEVVPpOJBO5y6iYDSKwrN2OBmpj618Q",
+      "size": 977745,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:28:15.657Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 17./file/đáp án.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/1. LIVE I LÀM CHỦ KIẾN THỨC LỚP 12/CHUYÊN ĐỀ 17/[Bài 2]. Bài TEST ghi nhớ & khắc sâu Lý thuyết của Chuyên đề 17./FILE/UNI ĐÁP ÁN.pdf",
+      "sourceFileId": "1Kwi7-PwTXU_oxWrQop-ofe0CYaQfjqZO",
+      "dstFileId": "17eotXJDtCGznwseOcAmQMZ_0sfO4Tjvj",
+      "size": 981076,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:28:21.496Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.7. [sách] - tính chất vật lí và hóa học của chất béo/[viết tay] - sách chinh phục lý thuyết 12 - 1.7.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.7. [Sách] - Tính chất vật lí và hóa học của Chất béo/UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.7.pdf",
+      "sourceFileId": "1UrqUpByOamYWcJIwxSbMUabydMcYBVr9",
+      "dstFileId": "1s4DJ3npottkeAt4dRYqXsdt851E_LsXX",
+      "size": 10928054,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:17.076Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.8. [sách] - ứng dụng của chất béo và acid béo/[viết tay] - sách chinh phục lý thuyết 12 - 1.8.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.8. [Sách] - Ứng dụng của Chất béo và Acid béo/UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.8.pdf",
+      "sourceFileId": "1p1xvBHY1xSfnGodQr_fGX8oRc5ZSbIGy",
+      "dstFileId": "1_y9fiZO58vaA122C7WdZfGf55IG3-TUv",
+      "size": 6728699,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:25.346Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.9. [sách] - thí nghiệm phản ứng xà phòng hóa chất béo/[viết tay] - sách chinh phục lý thuyết 12 - 1.9.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.9. [Sách] - Thí nghiệm phản ứng xà phòng hóa Chất béo/UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.9.pdf",
+      "sourceFileId": "1sRcdDKx8zv8Ws_6JQjb_JxHczlEZmt6m",
+      "dstFileId": "1_LybgI8Uu3hGYdKNVFNtLAWAI47OMnMf",
+      "size": 8537013,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:34.023Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.10. [sách] - khái niệm và đặc điểm của xà phòng và chất giặt rửa/[viết tay] - sách chinh phục lý thuyết 12 - 1.10.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.10. [Sách] - Khái niệm và đặc điểm của Xà phòng và Chất giặt rửa/UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 1.10.pdf",
+      "sourceFileId": "1D5FdTIRpHuAhagaKtvuA-YsYQNnUbxoK",
+      "dstFileId": "16jape9rMXOyt-DzuRV577V09ou7MtB6Q",
+      "size": 9949642,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:44.166Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.5. [sách] - thí nghiệm phản ứng ester hóa/1.5. [sách] - thí nghiệm phản ứng ester hóa.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.5. [Sách] - Thí nghiệm phản ứng Ester hóa/UNI 1.5. [Sách] - Thí nghiệm phản ứng Ester hóa.pdf",
+      "sourceFileId": "1BArE7MzCY_3eCHVJnUNmdgzgNrifx-Wo",
+      "dstFileId": "1Mkm0I0NLMO1VZE7UdMG7rLJQ7I2ibN5Y",
+      "size": 1981098,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:52.311Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.6. [sách] - khái niệm lipid, chất béo, acid béo/1.6. [sách] - khái niệm lipid, chất béo, acid béo.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 1 ESTER LIPID CHẤT GIẶT RỬA/VIDEO CHỮA BÀI TẬP/1.6. [Sách] - Khái niệm Lipid, Chất béo, Acid béo/UNI 1.6. [Sách] - Khái niệm Lipid, Chất béo, Acid béo.pdf",
+      "sourceFileId": "1CNrzwlw3o1wzhyB6mkfPn9fzelFdRTgW",
+      "dstFileId": "1pgQh7wf_w1hhRKmUfq2tM7Yo6r1Vd_Pz",
+      "size": 1103838,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:30:59.345Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 6 - [sách] - 10 ngày chinh phục đại cương kim loại/live 5 - bài tập sản xuất kim loại & hợp kim – vip 1/live 5 - bài tập sản xuất kim loại & hợp kim – vip 1.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 6 - [SÁCH] - 10 NGÀY CHINH PHỤC ĐẠI CƯƠNG KIM LOẠI/LIVE 5 - BÀI TẬP SẢN XUẤT KIM LOẠI & HỢP KIM – VIP 1/UNI LIVE 5 - BÀI TẬP SẢN XUẤT KIM LOẠI & HỢP KIM – VIP 1.pdf",
+      "sourceFileId": "1v4ZlISgv2TO7JWvFSB1-BW0h5gOYIpSc",
+      "dstFileId": "1kLWj40mmQMtBSReZja14wNUaG5KDISef",
+      "size": 7975912,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:33:34.578Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 6 - [sách] - 10 ngày chinh phục đại cương kim loại/live 6 - bài tập sản xuất kim loại & hợp kim – vip 2/live 6 - bài tập sản xuất kim loại & hợp kim – vip 2.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 6 - [SÁCH] - 10 NGÀY CHINH PHỤC ĐẠI CƯƠNG KIM LOẠI/LIVE 6 - BÀI TẬP SẢN XUẤT KIM LOẠI & HỢP KIM – VIP 2/UNI LIVE 6 - BÀI TẬP SẢN XUẤT KIM LOẠI & HỢP KIM – VIP 2.pdf",
+      "sourceFileId": "169L1-aM-66C8MTBsLgT-tGk_GbuzJtOP",
+      "dstFileId": "1PMqXpBT6mnJhPh8O_er6U6PudfcsQdB7",
+      "size": 3050299,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:33:40.929Z"
+    },
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia/buổi 9. ôn thi cuối hk1 - đề 4/đề ôn thi cuối hk1 - đề 4 - hóa 12 - cô thân thị liên.pdf": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 7: NGUYÊN TỐ NHÓM IA, IIA/Buổi 9. ÔN THI CUỐI HK1 - ĐỀ 4/UNI ĐỀ ÔN THI CUỐI HK1 - ĐỀ 4 - HÓA 12 - CÔ THÂN THỊ LIÊN.pdf",
+      "sourceFileId": "1f2UVlz_q0p84UeGoMGVz5kPlljvDolT0",
+      "dstFileId": "1WHPK3cBxCshe3Eg4C-qUwt0h3sW6RRfO",
+      "size": 6272191,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:34:05.210Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene/[3. bài 3] – 2. [đáp án thi online] tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/3. Bài 3 – Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene/UNI [3. Bài 3] – 2. [Đáp án Thi Online] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "sourceFileId": "14SEv6JrQuEEGFkNPOZ7HlG0xwHXFqnjo",
+      "dstFileId": "1L9N3qjVlDqUxPJ5a1Oz62GkvT9h-VCCe",
+      "size": 297628,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:32.822Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene/[3. bài 3] – 6. [đáp án btvn] tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/3. Bài 3 – Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene/UNI [3. Bài 3] – 6. [Đáp án BTVN] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "sourceFileId": "1sm3iCA8zCbsAIpiFRePiLZARjop3rqwm",
+      "dstFileId": "1bJcGYsLDSP3YAiBAX2MDe3eWHokTGRRk",
+      "size": 289227,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:36.871Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/4. bài 4 – tổng ôn căn bản về đột biến gene/[4. bài 4] – 1. [tài liệu thi online] tổng ôn căn bản về đột biến gene.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/4. Bài 4 – Tổng ôn căn bản về Đột biến gene/UNI [4. Bài 4] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về Đột biến gene.pdf",
+      "sourceFileId": "1lIVvEvSmbMBC97COi7-bMRgLuUV1WZ-j",
+      "dstFileId": "1Y-dLVtqOZO4RrQrlyixF5fnbwz50EyOd",
+      "size": 1642569,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:43.930Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/4. bài 4 – tổng ôn căn bản về đột biến gene/[4. bài 4] – 2. [đáp án thi online] tổng ôn căn bản về đột biến gene.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/4. Bài 4 – Tổng ôn căn bản về Đột biến gene/UNI [4. Bài 4] – 2. [Đáp án Thi Online] Tổng ôn căn bản về Đột biến gene.pdf",
+      "sourceFileId": "1cfWZ30BKmiX8PL7g-B1s5q3EIZ-YOHyG",
+      "dstFileId": "1ccKOCIpsPs41ydJt_0jEaLwYUS_cq8KP",
+      "size": 322335,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:47.766Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/1. đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01/[đề chuẩn cấu trúc tn thpt 2027 – số 01] – 1. [tài liệu thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/1. Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01/UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 01] – 1. [Tài liệu Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01.pdf",
+      "sourceFileId": "1wS3qVepJuOnRBQorEfCQ0_3tWaXcWHOQ",
+      "dstFileId": "1_L6lKw4udYQpP5hI21t1xqX40ju7VrRM",
+      "size": 887101,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:54.122Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/1. đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01/[đề chuẩn cấu trúc tn thpt 2027 – số 01] – 2. [đáp án thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/1. Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01/UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 01] – 2. [Đáp án Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01.pdf",
+      "sourceFileId": "1PbSQAVdlh5FmX9Lz65f_4Qm9bLBnU_WQ",
+      "dstFileId": "1k3kkzwyXhQofS9PMj3eK4ilywq3Q-ZT2",
+      "size": 449898,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:35:58.328Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/6. buổi 45 – ôn tập cuối kì 1 (buổi 2)/[buổi 45] – 5. [tài liệu btvn] ôn tập cuối kì 1 (buổi 2).pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/6. Buổi 45 – Ôn tập cuối kì 1 (buổi 2)/UNI [Buổi 45] – 5. [Tài liệu BTVN] Ôn tập cuối kì 1 (buổi 2).pdf",
+      "sourceFileId": "1LHWMrt_D7vYNfo6O-QWt8VIH0WASc4ha",
+      "dstFileId": "1g1-4OcsWQHi-D5gHfojGCGVjvFKeQ6M-",
+      "size": 814461,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:36:03.401Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/6. buổi 45 – ôn tập cuối kì 1 (buổi 2)/[buổi 45] – 6. [đáp án btvn] ôn tập cuối kì 1 (buổi 2).pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/6. Buổi 45 – Ôn tập cuối kì 1 (buổi 2)/UNI [Buổi 45] – 6. [Đáp án BTVN] Ôn tập cuối kì 1 (buổi 2).pdf",
+      "sourceFileId": "1ffULTx9b8MDaek7j9VbtX4iWCUuhunq-",
+      "dstFileId": "15VK2o7YcXeTctZvhFBe1sUegvY6cYxLd",
+      "size": 301927,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:36:07.582Z"
+    },
+    "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/3. khóa tổng ôn lịch sử cô hương/44. bài test số 11 chủ đề 5/1797427552643-lich-su-co-huong-tong-on-chuyen-sau-2027-bai-test-so-11-pdf.pdf": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/3. KHÓA TỔNG ÔN LỊCH SỬ CÔ HƯƠNG/44. Bài Test số 11 chủ đề 5/UNI 1797427552643-lich-su-co-huong-tong-on-chuyen-sau-2027-bai-test-so-11-pdf.pdf",
+      "sourceFileId": "11wN9snh19jNJX1OAcxE_Q-Fcw768Sv-U",
+      "dstFileId": "1t4Yg-XSVY05uXYg67T3PGNNyY0vQJFR6",
+      "size": 256802,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:26.767Z"
+    },
+    "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/3. khóa tổng ôn lịch sử cô hương/ôn tập cuối kì 1/file pdf chiến dịch ôn thi cuối học kì 1 - buổi 1.pdf": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/3. KHÓA TỔNG ÔN LỊCH SỬ CÔ HƯƠNG/ÔN TẬP CUỐI KÌ 1/UNI File PDF chiến dịch ôn thi cuối học kì 1 - Buổi 1.pdf",
+      "sourceFileId": "11IkORLqgN2PdU0eJCenUdFyxel7JWjKN",
+      "dstFileId": "1iRDdpChFHUG2ljbLjUWDw1htwBxjy2an",
+      "size": 356991,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:37.349Z"
+    },
+    "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/0. a0 lịch sử cô lan hương/tài liệu tặng thêm/phân loại câu hỏi đgnl và học sinh giỏi 12 - chủ đề 2.pdf": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/0. A0 LỊCH SỬ CÔ LAN HƯƠNG/TÀI LIỆU TẶNG THÊM/UNI Phân loại câu hỏi ĐGNL và học sinh giỏi 12 - chủ đề 2.pdf",
+      "sourceFileId": "1KJlUREagbV6sy8HJOU863kLw_3_rociT",
+      "dstFileId": "1DyxLi6W5mN5TVCmyt1ZW74Gd1nEBv-nQ",
+      "size": 538944,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:41.788Z"
+    },
+    "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/0. a0 lịch sử cô lan hương/tài liệu tặng thêm/tài liệu đgnl và học sinh giỏi 12 - lịch sử 11 chủ đề 2.pdf": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/0. A0 LỊCH SỬ CÔ LAN HƯƠNG/TÀI LIỆU TẶNG THÊM/UNI Tài liệu ĐGNL và học sinh giỏi 12 - lịch sử 11 chủ đề 2.pdf",
+      "sourceFileId": "1x1VyfUg5jPoU9M5gQ8EshDIeyCxKO_K0",
+      "dstFileId": "1-QMKzk5KoW-CQ3t1v395iTJ-pd0U70lZ",
+      "size": 910156,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:46.811Z"
+    },
+    "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/0. a0 lịch sử cô lan hương/tài liệu tặng thêm/tài liệu ôn đgnl và học sinh giỏi 12 - cách mạng tháng tám chủ đề 3.pdf": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/0. A0 LỊCH SỬ CÔ LAN HƯƠNG/TÀI LIỆU TẶNG THÊM/UNI Tài liệu ôn ĐGNL và học sinh giỏi 12 - Cách mạng tháng Tám chủ đề 3.pdf",
+      "sourceFileId": "1lBOcwLerbvF47gz_kW1i5FozPgh4todV",
+      "dstFileId": "187WeMZwk6zEdsDuTxvhdzMpDyBV9YQ7V",
+      "size": 1833972,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:52.225Z"
+    },
+    "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/0. a0 lịch sử cô lan hương/tài liệu tặng thêm/tài liệu ôn đgnl và học sinh giỏi 12 - kháng chiến chống pháp chủ đề 3.pdf": {
+      "relPath": "LỊCH SỬ/SỬ CÔ NGÔ THỊ LAN HƯƠNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU LỊCH SỬ 2027/0. A0 LỊCH SỬ CÔ LAN HƯƠNG/TÀI LIỆU TẶNG THÊM/UNI Tài liệu ôn ĐGNL và học sinh giỏi 12 - Kháng chiến chống Pháp chủ đề 3.pdf",
+      "sourceFileId": "1ll0nQRCAE3cxY5WvmXHa3rk_8yb2uNwK",
+      "dstFileId": "1rqWbCH4jpJZ9Ms2cWeShjF1ZHPaXF4sx",
+      "size": 623575,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:38:56.394Z"
+    },
+    "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/10. chương 8 - test địa lí dân cư/1797475528209-2027-dltt-a1-chuong-8-de-pdf.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY ĐÀM THANH TÙNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU ĐỊA LÝ 2027/2. ĐỊA LÝ 10/10. CHƯƠNG 8 - TEST ĐỊA LÍ DÂN CƯ/UNI 1797475528209-2027-dltt-a1-chuong-8-de-pdf.pdf",
+      "sourceFileId": "1IiZL90NK6Fr0cm0NxBjw2Pk8SwwdbR77",
+      "dstFileId": "1GtsIPMYHeDneQUraMrNh7UkNH-OUUpSe",
+      "size": 740095,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:39:12.838Z"
+    },
+    "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/11. chương 9 - các nguồn lực, một số tiêu chí đánh giá sự phát triển kinh tế/1797500450660-2027-dltt-a1-chuong-9-de-pdf.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY ĐÀM THANH TÙNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU ĐỊA LÝ 2027/2. ĐỊA LÝ 10/11. CHƯƠNG 9 - CÁC NGUỒN LỰC, MỘT SỐ TIÊU CHÍ ĐÁNH GIÁ SỰ PHÁT TRIỂN KINH TẾ/UNI 1797500450660-2027-dltt-a1-chuong-9-de-pdf.pdf",
+      "sourceFileId": "14yL47BD7tL2ty3FZGL1j02zEtkUvb_Av",
+      "dstFileId": "1pMmTPmTbFSRzxLjjZe7QyXDqJGAI1FZx",
+      "size": 737780,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:39:19.329Z"
+    },
+    "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/10. chương 8 - test địa lí dân cư/chương 8 - phiếu bài tập.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY ĐÀM THANH TÙNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU ĐỊA LÝ 2027/2. ĐỊA LÝ 10/10. CHƯƠNG 8 - TEST ĐỊA LÍ DÂN CƯ/UNI CHƯƠNG 8 - PHIẾU BÀI TẬP.pdf",
+      "sourceFileId": "1088tPe5zPbzr7Xjs1StoEOI_f-ANYCJu",
+      "dstFileId": "1GwPLVkq1KlSdxb45kjvB-XepbHGxznfl",
+      "size": 2103844,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:39:29.144Z"
+    },
+    "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/11. chương 9 - các nguồn lực, một số tiêu chí đánh giá sự phát triển kinh tế/chương 9 - phiếu bài tập.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY ĐÀM THANH TÙNG ATSCHOOL 2K9/KHOÁ A1 TỔNG ÔN CHUYÊN SÂU ĐỊA LÝ 2027/2. ĐỊA LÝ 10/11. CHƯƠNG 9 - CÁC NGUỒN LỰC, MỘT SỐ TIÊU CHÍ ĐÁNH GIÁ SỰ PHÁT TRIỂN KINH TẾ/UNI CHƯƠNG 9 - PHIẾU BÀI TẬP.pdf",
+      "sourceFileId": "1iE1glQygKEwoubohy2_N22Fsc1HIQd7l",
+      "dstFileId": "1mkxTVWezi0fCaRZp--8VsaQ1Eeh353dH",
+      "size": 1984307,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:39:35.167Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/32. bài 24: bắc trung bộ/bt24.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/32. BÀI 24: BẮC TRUNG BỘ/UNI BT24.pdf",
+      "sourceFileId": "1Xk3UhXGIXw3dB9XQOojq8ghWmpy-9KTZ",
+      "dstFileId": "1z9W1pdAGCAW603XFZC_9q3d_h0wZQJes",
+      "size": 1481635,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:40:41.883Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/3. chữa đề 03/file đề số 03.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/3. chữa đề 03/UNI File đề số 03.pdf",
+      "sourceFileId": "1G_yUpsBdRtMFzEDI6jojhf5Mzml-1Toy",
+      "dstFileId": "1q3J9e20GV24Frr3LjQhaXK_SK-88gfI8",
+      "size": 3318485,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:41:26.315Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/4. đề thi thử kiểm tra cuối hk1/file đề thi thử.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/4. ĐỀ THI THỬ KIỂM TRA CUỐI HK1/UNI File đề thi thử.pdf",
+      "sourceFileId": "1VVkECAQ744ZjsiPlTNWNRsHQRSDDJajM",
+      "dstFileId": "1kazycXy-m809RzVTPqYd9Wo-Br28ZJu3",
+      "size": 1684571,
+      "isUni": true,
+      "syncedAt": "2026-12-19T23:41:31.019Z"
     }
   },
   "dstFolderCache": {
@@ -500425,7 +501496,62 @@
     "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/2. đợt 2 - live p/1. định lượng/#54. buổi 44 giới hạn của hàm số, dãy số": "1_ngA9nmqJ0JR9Cxhidb3Sx5kM1Ol1Cgj",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/2. đợt 2 - live p/1. định lượng/#55. buổi 45 bài toán giới hạn chứa ẩn a, b, c": "1ajWqZtZUNMhaoW6I6j7hpl4ed5jSlX2N",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/2. đợt 2 - live p/1. định lượng/#56. buổi 46 cơ bản về định nghĩa của đạo hàm và cách lập phương trình tiếp tuyến": "1UW6qNuR6jXVWGxdTVqTdYaTTKP-K_uA7",
-    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/2. đợt 2 - live p/1. định lượng/#57. buổi 47 ôn tập hệ thức lượng trong tam giác": "10oeJxrCzFlacYT9dLeOkAhUh5PKLjMNn"
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/2. đợt 2 - live p/1. định lượng/#57. buổi 47 ôn tập hệ thức lượng trong tam giác": "10oeJxrCzFlacYT9dLeOkAhUh5PKLjMNn",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề minh khai 2024-2025": "1JGd_lrbP5fLo_PZQk0JnDXrKGq1fNaAm",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề sở gd&đt tỉnh quảng ninh": "11_SiRf_pfJnnS2o1HYxdYPLdjcN9QiaB",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề thượng cát 2024-2025": "1e4wl0aV_y5WFjpouuueof_4w2sbZGaIc",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề trần quốc tuấn 2024-2025": "1qkEHlzB3kzm-PyWOUcqNGwKfPUE09BA8",
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/đề ôn tập cuối hk1/đề trung văn 2024-2025": "1ZIeMlzBcsoHDVx68U0Qmf2Zmpf32FaWj",
+    "ngữ văn/văn cô sương mai qanda 2k9/3. học phụ đạo cùng các anh chị trợ giảng/10. bảng hóa kiến thức - đọc hiểu văn bản thông tin": "1stFxHMG4GHkh6Dh8J39cvFWBo0L9wnF2",
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/07. chuyên đề kí/02. cảm thụ vb theo đặc trưng thể loại - mãi mãi tuổi hai mươi": "1BJsnMb2h4XQqOrly4IdIT3axNcSO6ndd",
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/07. chuyên đề kí/03. kỹ năng đọc hiểu văn bản kí": "1paWbWmhJIv8UdCOyF514W4bGJ0qGsEY2",
+    "ngữ văn/văn cô sương mai qanda 2k9/livestream chữa đề luyện/thi thử/khảo sát/đề luyện/16. đề 16": "1MglkdFCTHrRFDrgpgV8GVfM216CttgdO",
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/41. 🌿 𝐓𝐓𝐒 – buổi 41 – chuyên đề thơ ca hồ chí minh ❤": "1BXXE2y9ecjI5DZSrKcrq6IpgGl2E1RwR",
+    "ngữ văn/văn chị linh thưởng thức sách tts 2k9/1. khoá chuyên sâu kiến thức 5 tháng đặc biệt/42. 🌿 𝐓𝐓𝐒 – buổi 42 – chuyên đề thơ ca hồ chí minh ❤": "1R3Wju4CaVtsK2WrL4s4qJ8LS-NslUlYI",
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 77. đọc hiểu văn bản truyện": "1dUslelLMegfIvNf3pK8n1jtj54T60ipX",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/2. live m tiến trình nghiêng cứu vật lý/25 - tìm hiểu nguyên lý hoạt động của máy biến áp": "1tRvyBLknVMxeD4V8z-9MUWL398PeaulG",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/7. 0307 - máy biến áp và truyền tải điện năng": "1U-Ztq7Uc-d3I3txgnBqcxuLkcIN6_c8k",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/8. 0308 - điện từ trường cảm ứng và sóng điện từ": "1rBPyYGmSTuju673hC0Ce6HDaJcXUTiXO",
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1. live i chuyên đề cơ bản/4. chương 4: vật lí hạt nhân/0402 – độ hụt khối và năng lượng hạt nhân": "1pk5cd1N5C5fNZRM8PbiCCTt5VKyrnKJ1",
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2.1 bổ trợ live c/chương 1: vật lí nhiệt/36. chữa đề ôn thi cuối hk1- đề 03": "1AaTIWRwTjbAvlBPJc90v_L5cvSXLhP_M",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17": "1KIifjUH3UioGUCqzaQ2fQS-cd-zEOzgJ",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 1]. bài giảng lý thuyết của chuyên đề 17.": "1zSKo9bH2PhfUqtLh8wWs75Ckn8GQZ6iR",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 3]. bài tập rèn luyện - cơ bản của chuyên đề 17.": "16jTsPPIx5UTTewyvZR2R8BUpgkeJ4EzH",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 4]. luyện tập tinh hoa - phần 1 - cơ bản - chuyên đề 17.": "1lrPi29fsy6wxi5wOZUatd2pHm0mmegP9",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 5]. bài tập rèn luyện - nâng cao của chuyên đề 17.": "1JC4GeocBSVPfY6q3zvArKfzA4B0O-f2c",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 16/[bài 6]. luyện tập tinh hoa - phần 2 - nâng cao - chuyên đề 16.": "1klTwExA3s-Z6aBzAy2xcvSfblN4Lu9yc",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 17.": "13vpmucsU1gu9AxQmoEfYzrRU0MmSAVas",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 2]. bài test ghi nhớ & khắc sâu lý thuyết của chuyên đề 17./file": "1Nw3lYEi8NUVAW0WnAmktx7luPJP7D3zr",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 17/[bài 5]. bài tập rèn luyện - nâng cao của chuyên đề 17./video": "1KicjcutygTxh-MlQd5ydYvE0Z0E0GBJs",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/1. live i làm chủ kiến thức lớp 12/chuyên đề 16/[bài 6]. luyện tập tinh hoa - phần 2 - nâng cao - chuyên đề 16./video": "1cbcYfgVQqKEMYK5oy_2cFt0-I8VH1yUZ",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.7. [sách] - tính chất vật lí và hóa học của chất béo": "1zU970-z0S_Y9be7OBmKpSbDhHVL4X3Qu",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.8. [sách] - ứng dụng của chất béo và acid béo": "1YusF3IokWeF466SeeWJYKhGhBdm_caBM",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.9. [sách] - thí nghiệm phản ứng xà phòng hóa chất béo": "1MpIOViJXmHz4nfSauxb7DoLA9RxsZVrq",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.10. [sách] - khái niệm và đặc điểm của xà phòng và chất giặt rửa": "1aI64qOlSXtuLU35DVDcLk14TGwJzM0_s",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.5. [sách] - thí nghiệm phản ứng ester hóa": "18tyFpVBCxlGoXj7aF4el2368x9dBs0Gc",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.6. [sách] - khái niệm lipid, chất béo, acid béo": "1ip-YFKiS7k20QMQKHMl4oQMl2VEXsYxp",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.5. [sách] - thí nghiệm phản ứng ester hóa/video": "1Nw4_h4IWl7UPyq53GZayXTPKRjFO3N2R",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 1 ester lipid chất giặt rửa/video chữa bài tập/1.6. [sách] - khái niệm lipid, chất béo, acid béo/video": "1WBx9xbHcmh9vQZX5faBGGOgldDnljO8-",
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 6 - [sách] - 10 ngày chinh phục đại cương kim loại/live 5 - bài tập sản xuất kim loại & hợp kim – vip 1": "1a0kYjgQZ4cLHjiLDUVr2Bf66bZTueDb-",
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 6 - [sách] - 10 ngày chinh phục đại cương kim loại/live 6 - bài tập sản xuất kim loại & hợp kim – vip 2": "1mPV_1U-QH76dmEKe2AwbeuEUf9ILYFrj",
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia/buổi 9. ôn thi cuối hk1 - đề 4": "1whEEUSVofZx33KdGOfP5T1rWmegKQOlw",
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027": "1kWVqmTRc8GPO8swJOYgom0wrPMe3gnBh",
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ": "1LkKMZbHdtacbgPtchLNWlZoLYN-qC0-G",
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/1. moon - tnpt_ luyện đề sinh học (60 đề minh hoạ) thầy phan khắc nghệ": "1V9mBXUiH8bznEU48gk0fjJHP7tX8Tvyn",
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene": "11AFC86k12I2Usci3fRR3UZzsYVxmaY4c",
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/4. bài 4 – tổng ôn căn bản về đột biến gene": "15wrVTm1ox4cjaPePXfayFMFlPyoxPrRG",
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/1. đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01": "1LaEGa6cnJCX_uv_lOvvyQcmqyOyLQ4MO",
+    "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/3. khóa tổng ôn lịch sử cô hương/46. kkgg bài test 11 - bài 2 chủ đề đối ngoại, vững kiến thức và thạo kkgg": "1jvpX6E0iWzay3grFIxdFD9ELHSjmEZ5w",
+    "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/3. khóa tổng ôn lịch sử cô hương/44. bài test số 11 chủ đề 5": "1Leczh42sMO9gS3UTfFNWtytj5R3CeTB4",
+    "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/3. khóa tổng ôn lịch sử cô hương/45. buổi 35 chủ đề đối ngoại - phần 4": "1JEbz5JKHbAG462EhTqyvG6KjphB3qawr",
+    "lịch sử/sử cô ngô thị lan hương atschool 2k9/khoá a1 tổng ôn chuyên sâu lịch sử 2027/3. khóa tổng ôn lịch sử cô hương/ôn tập cuối kì 1": "1fWFnPIrMypbfC555iUjVcVeUu2PVRLVC",
+    "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/10. chương 8 - test địa lí dân cư": "1HDCyGBRCDdGb582t_NloPHmF0ITNQnyr",
+    "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/11. chương 9 - các nguồn lực, một số tiêu chí đánh giá sự phát triển kinh tế": "1D1tD01WL_6jX7M2mcrE704XToHr92blK",
+    "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/13. buổi 35. địa lí 10 - chương 11": "1z5NL7vkbYgx3fjcN7_WwgMT6Z0L5OMbY",
+    "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/12. chương 9, 10 - live 34 video lý thuyết": "14rmx37H_T_OgzR-TrfWvBpzd7B5uY1h5",
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/32. bài 24: bắc trung bộ": "1xshG7LOEPZR6IoqC24T9jZWIC465nCeL",
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/4. đề thi thử kiểm tra cuối hk1": "10UMoTZr9wAueRWEtY8lhm7BYbMPDu2qp",
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/3. chữa đề 03": "1xXhaWAPhHL359807bknyxOFMNXZm8EEh"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
