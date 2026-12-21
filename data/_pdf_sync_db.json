@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-19T23:48:06.725Z",
+  "updatedAt": "2026-12-21T00:05:37.600Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -190319,6 +190319,915 @@
       "dstFileId": "1kazycXy-m809RzVTPqYd9Wo-Br28ZJu3",
       "isUni": true,
       "syncedAt": "2026-12-19T23:41:31.019Z"
+    },
+    "1IcXETwMpQi9HYCDIRPIzoNaERu8wUUkN": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/handover - T3$10 - Ứng dụng tích phân tính thể tích qua diện tích mặt cắt.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/handover - t3$10 - ứng dụng tích phân tính thể tích qua diện tích mặt cắt.pdf",
+      "title": "UNI handover - T3$10 - Ứng dụng tích phân tính thể tích qua diện tích mặt cắt.pdf",
+      "size": 11404527,
+      "dstFileId": "15PxTqXp_PjzeJIM1x4OK6EqE6gd6BWcC",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:19:29.244Z"
+    },
+    "1jgp_uOUkngpaojGRg10NUMrU-2HhUocM": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt - Bản cách.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt - bản cách.pdf",
+      "title": "UNI T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt - Bản cách.pdf",
+      "size": 1573923,
+      "dstFileId": "1eDSfwMA2Y2IDn51zN6Af9Eo-0b4IRDhv",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:19:34.398Z"
+    },
+    "1U55OyTxhjIW_Nd9naWXZ1w6sT5V98_Vq": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt - Bản thường.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt - bản thường.pdf",
+      "title": "UNI T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt - Bản thường.pdf",
+      "size": 1357498,
+      "dstFileId": "1zijFKPK5bDM-6jODhRG7ny9xqosCmhwI",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:19:39.702Z"
+    },
+    "1rX2BIfUdJnUq6nC_e5GmiEsxXBWW6JEt": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/T3$10 (test) - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/t3$10 (test) - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt.pdf",
+      "title": "UNI T3$10 (test) - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt.pdf",
+      "size": 682574,
+      "dstFileId": "1XWuNQNCP2xY3MtExnDKkmhkgrLLRgdDT",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:19:44.529Z"
+    },
+    "1N7uUdpbq_5l6Z7gu8esYQXUwCpn_gnIb": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.1 LỘ TRÌNH T2 - THÔNG HIỂU VÀ VẬN DỤNG/5. CHƯƠNG 5 - PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG, MẶT CẦU/T2E1 - Phương trình mặt phẳng/handover - T2E2 - Phương trình mặt phẳng - phần 1.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e1 - phương trình mặt phẳng/handover - t2e2 - phương trình mặt phẳng - phần 1.pdf",
+      "title": "UNI handover - T2E2 - Phương trình mặt phẳng - phần 1.pdf",
+      "size": 10811169,
+      "dstFileId": "126Sct6H79D4rjqKreIek3UAceeR28997",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:20:00.166Z"
+    },
+    "1qmR-TOnXljaX1O6UGJZxRMpCxZRMTZZL": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.1 LỘ TRÌNH T2 - THÔNG HIỂU VÀ VẬN DỤNG/5. CHƯƠNG 5 - PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG, MẶT CẦU/T2E1 - Phương trình mặt phẳng/T2E1 - Phương trình mặt phẳng - 9 dạng toán.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e1 - phương trình mặt phẳng/t2e1 - phương trình mặt phẳng - 9 dạng toán.pdf",
+      "title": "UNI T2E1 - Phương trình mặt phẳng - 9 dạng toán.pdf",
+      "size": 4713334,
+      "dstFileId": "1R1r9K_A3g2krWgkwz-p1VwF0qnmImSmj",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:20:08.486Z"
+    },
+    "1Rm0uR3JPeU1aRTymLW5LonPufdfbpfYv": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F1 - Xác suất có điều kiện/BOOK2F1 - Xác suất có điều kiện.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f1 - xác suất có điều kiện/book2f1 - xác suất có điều kiện.pdf",
+      "title": "UNI BOOK2F1 - Xác suất có điều kiện.pdf",
+      "size": 854634,
+      "dstFileId": "17DC28F2xz3kAAs95l8AGpwmZGDcZJsjf",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:20:25.816Z"
+    },
+    "1jUJMaMQJVJWMk-zjwU_OvKRFvSFH0-FS": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F2 - Công thức xác suất toàn phần, công thức Bayes/BOOK2F2 - Công thức xác suất toàn phần, công thức Bayes.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f2 - công thức xác suất toàn phần, công thức bayes/book2f2 - công thức xác suất toàn phần, công thức bayes.pdf",
+      "title": "UNI BOOK2F2 - Công thức xác suất toàn phần, công thức Bayes.pdf",
+      "size": 1431387,
+      "dstFileId": "1vrS7crYuOB_li6D-ybKoEb1ACSOrRGM5",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:20:43.525Z"
+    },
+    "1XMGLI_B4cunUSQ2CHebOjn2_IQ9x6w7r": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F3 - Biến ngẫu nhiên rời rạc và các số đặc trưng/BOOK2F3 - Biến ngẫu nhiên rời rạc và các số đặc trưng.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f3 - biến ngẫu nhiên rời rạc và các số đặc trưng/book2f3 - biến ngẫu nhiên rời rạc và các số đặc trưng.pdf",
+      "title": "UNI BOOK2F3 - Biến ngẫu nhiên rời rạc và các số đặc trưng.pdf",
+      "size": 756531,
+      "dstFileId": "18tyHB0jewIVqo-MousS1bXL4BhdW9vsV",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:20:51.870Z"
+    },
+    "1USL1cck6pDVfwi47iJj0hhLMvYfztI3_": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F1 - Xác suất có điều kiện/handover - BOOK2F1 - Xác suất có điều kiện.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f1 - xác suất có điều kiện/handover - book2f1 - xác suất có điều kiện.pdf",
+      "title": "UNI handover - BOOK2F1 - Xác suất có điều kiện.pdf",
+      "size": 28728828,
+      "dstFileId": "1Z8_1owxF4MujCFykgwXdkgZJJxcYq8MT",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:03.989Z"
+    },
+    "1gte-PlpFhN-v1BOYsSU68aCGBDMS2xg2": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F2 - Công thức xác suất toàn phần, công thức Bayes/handover - BOOK2F2 - Công thức xác suất toàn phần, công thức Bayes.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f2 - công thức xác suất toàn phần, công thức bayes/handover - book2f2 - công thức xác suất toàn phần, công thức bayes.pdf",
+      "title": "UNI handover - BOOK2F2 - Công thức xác suất toàn phần, công thức Bayes.pdf",
+      "size": 23187744,
+      "dstFileId": "1DGzGHxAbOa-5szhnhOt8_EWQlVv0nMS9",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:14.720Z"
+    },
+    "15UpZ11a3fltkvdiNmbcMIrYeLPZlk9uM": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F3 - Biến ngẫu nhiên rời rạc và các số đặc trưng/handover - BOOK2F3 - Biến ngẫu nhiên rời rạc và các số đặc trưng.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f3 - biến ngẫu nhiên rời rạc và các số đặc trưng/handover - book2f3 - biến ngẫu nhiên rời rạc và các số đặc trưng.pdf",
+      "title": "UNI handover - BOOK2F3 - Biến ngẫu nhiên rời rạc và các số đặc trưng.pdf",
+      "size": 9211236,
+      "dstFileId": "1eNLZ98RuSpqEigdQic5DBSIAxaYoOnlk",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:22.340Z"
+    },
+    "1D0N6qEPY6ERmGLgn0uIarYtAecRs4g3Z": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4D - BỔ TRỢ LUYỆN ĐỀ CUỐI KỲ 1/NS4D.8 - Đề thi HK1 toán 12 sở Quảng Ninh/handover - NS4D.8 - Đề thi HK1 sở Quảng Ninh.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.8 - đề thi hk1 toán 12 sở quảng ninh/handover - ns4d.8 - đề thi hk1 sở quảng ninh.pdf",
+      "title": "UNI handover - NS4D.8 - Đề thi HK1 sở Quảng Ninh.pdf",
+      "size": 7394832,
+      "dstFileId": "1YQ7gyAxaqnKVGiOsPku-aUKFrw42IHL_",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:30.440Z"
+    },
+    "1mgOH3q7Yl3AicpGTmT7IU7y_JvXrFDnH": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4D - BỔ TRỢ LUYỆN ĐỀ CUỐI KỲ 1/NS4D.8 - Đề thi HK1 toán 12 sở Quảng Ninh/NS4D.8 (test) - Đề thi HK1 sở Quảng Ninh.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.8 - đề thi hk1 toán 12 sở quảng ninh/ns4d.8 (test) - đề thi hk1 sở quảng ninh.pdf",
+      "title": "UNI NS4D.8 (test) - Đề thi HK1 sở Quảng Ninh.pdf",
+      "size": 882818,
+      "dstFileId": "10jiRg1XzvhDHMbV5tJnynLVDuaF3olRp",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:37.268Z"
+    },
+    "1xImx4R-4GpspNEc1ySgjrICqpYLDCSa4": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4D - BỔ TRỢ LUYỆN ĐỀ CUỐI KỲ 1/NS4D.9 - Đề thi HK1 Toán 12 sở Hà Nội/NS4D.9 (test) - Đề thi HK1 Toán 12 sở Hà Nội.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.9 - đề thi hk1 toán 12 sở hà nội/ns4d.9 (test) - đề thi hk1 toán 12 sở hà nội.pdf",
+      "title": "UNI NS4D.9 (test) - Đề thi HK1 Toán 12 sở Hà Nội.pdf",
+      "size": 803458,
+      "dstFileId": "1TfhYt_dPZJrdmbSSLK5-sD-INcepCMTL",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:45.798Z"
+    },
+    "1o3JrXRlOgar95kpYpzTz6e10IfWZB9o1": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/BỔ TRỢ TSA - HSA - VACT TDMU 2027/TDMUX08_Hai phương pháp tính nguyên hàm/BVT_TDMUX08_PHƯƠNG PHÁP TÍNH NGUYÊN HÀM ĐỔI BIẾN - VIẾT TAY.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/bổ trợ tsa - hsa - vact tdmu 2027/tdmux08_hai phương pháp tính nguyên hàm/bvt_tdmux08_phương pháp tính nguyên hàm đổi biến - viết tay.pdf",
+      "title": "UNI BVT_TDMUX08_PHƯƠNG PHÁP TÍNH NGUYÊN HÀM ĐỔI BIẾN - VIẾT TAY.pdf",
+      "size": 26337405,
+      "dstFileId": "1dS1lz-2eqvocgso0yhpCpzNqOzZ-hh8D",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:59:22.727Z"
+    },
+    "19zeGMkjlku7UqredTjyMdCAx-utSvSDq": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/BỔ TRỢ TSA - HSA - VACT TDMU 2027/TDMUX09_Phương pháp nguyên hàm từng phần/ĐỀ TDMUX09_ĐTL_PP TÍNH NGUYÊN HÀM TỪNG PHẦN.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/bổ trợ tsa - hsa - vact tdmu 2027/tdmux09_phương pháp nguyên hàm từng phần/đề tdmux09_đtl_pp tính nguyên hàm từng phần.pdf",
+      "title": "UNI ĐỀ TDMUX09_ĐTL_PP TÍNH NGUYÊN HÀM TỪNG PHẦN.pdf",
+      "size": 1415424,
+      "dstFileId": "1o_eWRld2FMdDH20jVPy0x7oihZA2LL8_",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:59:26.118Z"
+    },
+    "1OxF7gK2q1AnCxwLIQTuyOFlnExtQon7H": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/BỔ TRỢ TSA - HSA - VACT TDMU 2027/TDMUX09_Phương pháp nguyên hàm từng phần/TDMUX09_FGC_PP TÍNH NGUYÊN HÀM TỪNG PHẦN.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/bổ trợ tsa - hsa - vact tdmu 2027/tdmux09_phương pháp nguyên hàm từng phần/tdmux09_fgc_pp tính nguyên hàm từng phần.pdf",
+      "title": "UNI TDMUX09_FGC_PP TÍNH NGUYÊN HÀM TỪNG PHẦN.pdf",
+      "size": 6082472,
+      "dstFileId": "1TydwTdqmYqqLt_hxX-MFa3-jRVitAY-W",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:59:27.623Z"
+    },
+    "1BNfQHWzePh5m-NWjC4qjvO5tFs7FdzLf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/4. KHOÁ TDMT 2027 KSCL VÀ ÔN GIỮA KÌ - ÔN HỌC KÌ TOÁN LÝ CHẤT LƯỢNG CAO/Toán 11/TDM11T202706/ĐỀ TDM11T202706_KSCL TOÁN 11 LẦN 06_HK103_GIỚI HẠN HÀM SỐ_2MP SONG SONG.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/4. khoá tdmt 2027 kscl và ôn giữa kì - ôn học kì toán lý chất lượng cao/toán 11/tdm11t202706/đề tdm11t202706_kscl toán 11 lần 06_hk103_giới hạn hàm số_2mp song song.pdf",
+      "title": "UNI ĐỀ TDM11T202706_KSCL TOÁN 11 LẦN 06_HK103_GIỚI HẠN HÀM SỐ_2MP SONG SONG.pdf",
+      "size": 4280058,
+      "dstFileId": "1UN95HUnR6we3Md-uRy_GVtJLCSRLduS6",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:23:27.368Z"
+    },
+    "1HI9_DdIzrOxSeOd15ClAflsKrXZLWp6o": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.3 TDMYR2027 - VDC Toán thực tế/TDMYR102_Tốc độ dâng của mực nước trong bình/BVT_LIVE_TDMYR102_ĐTL_TỐC ĐỘ DÂNG CỦA MỰC NƯỚC 2.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.3 tdmyr2027 - vdc toán thực tế/tdmyr102_tốc độ dâng của mực nước trong bình/bvt_live_tdmyr102_đtl_tốc độ dâng của mực nước 2.pdf",
+      "title": "UNI BVT_LIVE_TDMYR102_ĐTL_TỐC ĐỘ DÂNG CỦA MỰC NƯỚC 2.pdf",
+      "size": 13934393,
+      "dstFileId": "1z1qgKaaRtMT4zTkY9wTK1XAmwX1oS4g1",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:23:45.321Z"
+    },
+    "1VHJcLuUuRhVQF-omaUHN6mm5I-bijQ5a": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.3 TDMYR2027 - VDC Toán thực tế/TDMYR102_Tốc độ dâng của mực nước trong bình/KEY ĐỀ TDMYR102_ĐTL_TỐC ĐỘ DÂNG CỦA MỰC NƯỚC TRONG BÌNH_2027A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.3 tdmyr2027 - vdc toán thực tế/tdmyr102_tốc độ dâng của mực nước trong bình/key đề tdmyr102_đtl_tốc độ dâng của mực nước trong bình_2027a.pdf",
+      "title": "UNI KEY ĐỀ TDMYR102_ĐTL_TỐC ĐỘ DÂNG CỦA MỰC NƯỚC TRONG BÌNH_2027A.pdf",
+      "size": 391403,
+      "dstFileId": "1iqORMBVRUe58OVDtWxpyXASvXuE-sxtr",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:24:34.225Z"
+    },
+    "1r76CIwvkqrLSnrJefh5jV39JgzEPrTys": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV23_Kĩ năng tô màu TDM/BVT_LIVE_TDMYV23_ĐTL_BÀI TOÁN TÔ MÀU .pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm/bvt_live_tdmyv23_đtl_bài toán tô màu .pdf",
+      "title": "UNI BVT_LIVE_TDMYV23_ĐTL_BÀI TOÁN TÔ MÀU .pdf",
+      "size": 14770660,
+      "dstFileId": "1IyT7tAXSeARRXYIrS1vsryGuePOeHpLm",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:24:54.958Z"
+    },
+    "1WotzshkmcdWta9wz2dD51wtfDmKgSJ6A": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV23_Kĩ năng tô màu TDM/BVT_TDMYV23_FCD_KN TÔ MÀU_2027A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm/bvt_tdmyv23_fcd_kn tô màu_2027a.pdf",
+      "title": "UNI BVT_TDMYV23_FCD_KN TÔ MÀU_2027A.pdf",
+      "size": 11143414,
+      "dstFileId": "1vR8bttOKw8Cw4AWDS04dcD1tLqcneP3n",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:25:11.969Z"
+    },
+    "1RvxbjPhct623SRFpcgGdf-TyapyHVwg8": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV23_Kĩ năng tô màu TDM/ĐỀ TDMYV23_KĨ NĂNG TÔ MÀU PHIÊN BẢN TDM_2027B.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm/đề tdmyv23_kĩ năng tô màu phiên bản tdm_2027b.pdf",
+      "title": "UNI ĐỀ TDMYV23_KĨ NĂNG TÔ MÀU PHIÊN BẢN TDM_2027B.pdf",
+      "size": 3540662,
+      "dstFileId": "1m9L2P-MLolE1p9Cq_VzAjeYVSbiEdLqo",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:25:46.394Z"
+    },
+    "1Q0o-JKNlm6ojwGxJO8ZAtfNRup6yYYHA": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV23_Kĩ năng tô màu TDM/KEY ĐỀ TDMYV23_KĨ NĂNG TÔ MÀU PHIÊN BẢN TDM_2027B.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm/key đề tdmyv23_kĩ năng tô màu phiên bản tdm_2027b.pdf",
+      "title": "UNI KEY ĐỀ TDMYV23_KĨ NĂNG TÔ MÀU PHIÊN BẢN TDM_2027B.pdf",
+      "size": 394763,
+      "dstFileId": "12U2fIEzYxZSbz0W0PJ1ijjqGyb6g6kQ-",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:25:51.156Z"
+    },
+    "1yU7dVHC09St96uwoDl1zjq8vTFgLP_XE": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV23_Kĩ năng tô màu TDM/TDMYV23_FCD_KN TÔ MÀU_2027A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm/tdmyv23_fcd_kn tô màu_2027a.pdf",
+      "title": "UNI TDMYV23_FCD_KN TÔ MÀU_2027A.pdf",
+      "size": 6038780,
+      "dstFileId": "11o98W1z6HRxlbSwvKkvymHUMJAs6yjyW",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:26:05.777Z"
+    },
+    "1CgVTkPA0yDCqkdiR71N4T5-wEizRAOrY": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZA2027/TDMZA01/BVT_TDMYV22_FGC_KN ĐẾM TAM GIÁC VÀ HÌNH VUÔNG TRÊN LƯỚI ĐIỂM_2027A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmza2027/tdmza01/bvt_tdmyv22_fgc_kn đếm tam giác và hình vuông trên lưới điểm_2027a.pdf",
+      "title": "UNI BVT_TDMYV22_FGC_KN ĐẾM TAM GIÁC VÀ HÌNH VUÔNG TRÊN LƯỚI ĐIỂM_2027A.pdf",
+      "size": 7951421,
+      "dstFileId": "1GuKfwXvu4H97wItm5VF1IPyKZmtuuF9j",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:27:29.662Z"
+    },
+    "1l3hMwi15p5V6h_OhRCL09P9DLmghrLia": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZA2027/TDMZA01/ĐỀ TDMZA01_ĐTL_ĐẾM HÌNH ĐẶC BIỆT TRÊN LƯỚI ĐIỂM_2027A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmza2027/tdmza01/đề tdmza01_đtl_đếm hình đặc biệt trên lưới điểm_2027a.pdf",
+      "title": "UNI ĐỀ TDMZA01_ĐTL_ĐẾM HÌNH ĐẶC BIỆT TRÊN LƯỚI ĐIỂM_2027A.pdf",
+      "size": 2790400,
+      "dstFileId": "1vEHPeXKm6OC69YpvI5w8Kgi1mcYz2xuO",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:28:36.107Z"
+    },
+    "1hJWxK0vqV5CWx3EWVVbAF1KFTplN_O6g": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZA2027/TDMZA01/TDMYV22_FGC_KN ĐẾM TAM GIÁC VÀ HÌNH VUÔNG TRÊN LƯỚI ĐIỂM_2027A.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmza2027/tdmza01/tdmyv22_fgc_kn đếm tam giác và hình vuông trên lưới điểm_2027a.pdf",
+      "title": "UNI TDMYV22_FGC_KN ĐẾM TAM GIÁC VÀ HÌNH VUÔNG TRÊN LƯỚI ĐIỂM_2027A.pdf",
+      "size": 4027191,
+      "dstFileId": "1S24hsW4r_9zWnuVBP6jepdLUaBFvdipQ",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:28:47.553Z"
+    },
+    "1QTAFzIwSltMcKZaV97Iv8xaON38qUrqL": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS2027/TDMZS13/ĐỀ TDMZS13_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12F.pdf",
+      "normRelPath": "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs2027/tdmzs13/đề tdmzs13_đề sưu tầm chọn lọc tháng 12f.pdf",
+      "title": "UNI ĐỀ TDMZS13_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12F.pdf",
+      "size": 3025396,
+      "dstFileId": "1ZUAQ0uRr3c0usJyTD_D9pFHAeN6HN-bs",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:29:33.675Z"
+    },
+    "1A_MwgGwU8qMNzos4a0twXkOIxV2QBajs": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/BẢN TIN TỪ VỰNG/4. One Sentence, Two Languages/[4. One Sentence, Two Languages] – 2. [Giải chi tiết] One Sentence, Two Languages.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/bản tin từ vựng/4. one sentence, two languages/[4. one sentence, two languages] – 2. [giải chi tiết] one sentence, two languages.pdf",
+      "title": "UNI [4. One Sentence, Two Languages] – 2. [Giải chi tiết] One Sentence, Two Languages.pdf",
+      "size": 3692460,
+      "dstFileId": "1rJaEIb4eYZPAlbxunk7Ssncrqqbptg3X",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:35:38.354Z"
+    },
+    "1zqolkDPW9NoB13wrCFpUlXZ_ftVGRTft": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN NGỮ PHÁP/3. Cấu tạo từ – Word formation/[3. Cấu tạo từ] – 4. [Giải chi tiết] Cấu tạo từ – Word formation.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn ngữ pháp/3. cấu tạo từ – word formation/[3. cấu tạo từ] – 4. [giải chi tiết] cấu tạo từ – word formation.pdf",
+      "title": "UNI [3. Cấu tạo từ] – 4. [Giải chi tiết] Cấu tạo từ – Word formation.pdf",
+      "size": 4775427,
+      "dstFileId": "17lR47eVCmCK7u8dDdKNTE7KPduMIdNXt",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:35:46.033Z"
+    },
+    "1JNxA4PQCmc0tgu7b_PSxsqNpVa1hGlZ2": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/3.2. Career & Employment – Test 2/[3.2. Test 2] – 2. [Giải chi tiết] Career & Employment – Test 2.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/3.2. career & employment – test 2/[3.2. test 2] – 2. [giải chi tiết] career & employment – test 2.pdf",
+      "title": "UNI [3.2. Test 2] – 2. [Giải chi tiết] Career & Employment – Test 2.pdf",
+      "size": 7702306,
+      "dstFileId": "1PT2QSGFUl1nG5YoIRhydkwQksBXRs4ZW",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:35:55.376Z"
+    },
+    "1n68K62vNxkWz1wADH2Uav9vNCvNiGQFf": {
+      "relPath": "VẬT LÝ/LÝ THẦY NGUYỄN ĐĂNG ÁI TDM 2k9/1. TDPX2027 BẢN CHẤT VÀ NỀN TẢNG VẬN DỤNG VẬT LÝ THPT/Chương 4_HẠT NHÂN/TDPX41_Cấu trúc hạt nhân/BVT_TDPXX41_FCD_CẤU TRÚC CỦA HẠT NHÂN_PB1.pdf",
+      "normRelPath": "vật lý/lý thầy nguyễn đăng ái tdm 2k9/1. tdpx2027 bản chất và nền tảng vận dụng vật lý thpt/chương 4_hạt nhân/tdpx41_cấu trúc hạt nhân/bvt_tdpxx41_fcd_cấu trúc của hạt nhân_pb1.pdf",
+      "title": "UNI BVT_TDPXX41_FCD_CẤU TRÚC CỦA HẠT NHÂN_PB1.pdf",
+      "size": 17981564,
+      "dstFileId": "1FixDuiPmgFLgyuIvF5dTZNh9SsJ57z3n",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:40:20.241Z"
+    },
+    "1ocv2hlNhFPam2P439BJp6QGq1II3Lh7f": {
+      "relPath": "VẬT LÝ/LÝ THẦY NGUYỄN ĐĂNG ÁI TDM 2k9/1. TDPX2027 BẢN CHẤT VÀ NỀN TẢNG VẬN DỤNG VẬT LÝ THPT/Chương 4_HẠT NHÂN/TDPX41_Cấu trúc hạt nhân/ĐỀ TDPX41_ĐTL_CẤU TRÚC CỦA HẠT NHÂN.pdf",
+      "normRelPath": "vật lý/lý thầy nguyễn đăng ái tdm 2k9/1. tdpx2027 bản chất và nền tảng vận dụng vật lý thpt/chương 4_hạt nhân/tdpx41_cấu trúc hạt nhân/đề tdpx41_đtl_cấu trúc của hạt nhân.pdf",
+      "title": "UNI ĐỀ TDPX41_ĐTL_CẤU TRÚC CỦA HẠT NHÂN.pdf",
+      "size": 4375037,
+      "dstFileId": "1kOn5ZrZRJYEXeJmjyRZYYaDptFABagaN",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:40:31.151Z"
+    },
+    "1qYDUHrfv8S2yAr_HonoUbANnyPbOGTVt": {
+      "relPath": "VẬT LÝ/LÝ THẦY NGUYỄN ĐĂNG ÁI TDM 2k9/1. TDPX2027 BẢN CHẤT VÀ NỀN TẢNG VẬN DỤNG VẬT LÝ THPT/Chương 4_HẠT NHÂN/TDPX41_Cấu trúc hạt nhân/TDPX41_FGC_CẤU TRÚC CỦA HẠT NHÂN.pdf",
+      "normRelPath": "vật lý/lý thầy nguyễn đăng ái tdm 2k9/1. tdpx2027 bản chất và nền tảng vận dụng vật lý thpt/chương 4_hạt nhân/tdpx41_cấu trúc hạt nhân/tdpx41_fgc_cấu trúc của hạt nhân.pdf",
+      "title": "UNI TDPX41_FGC_CẤU TRÚC CỦA HẠT NHÂN.pdf",
+      "size": 14033814,
+      "dstFileId": "1K8hgPVZ3u0d45d_LvVC3zJQGB385KSYQ",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:40:51.813Z"
+    },
+    "1yh7nFVmcwMQueD00l1sBSuyi933wJ5Md": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/3. Bài 3 – Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene/[3. Bài 3] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene/[3. bài 3] – 1. [tài liệu thi online] tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene.pdf",
+      "title": "UNI [3. Bài 3] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "size": 2031235,
+      "dstFileId": "14sZ9nj21Mz3aaoF2VE4P29lRPOyKhx8U",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:43:13.325Z"
+    },
+    "104b71kpEzZwtpLNnnSN-93LvkZ6Od6V9": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/3. Bài 3 – Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene/[3. Bài 3] – 4. [Bản viết tay] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene/[3. bài 3] – 4. [bản viết tay] tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene.pdf",
+      "title": "UNI [3. Bài 3] – 4. [Bản viết tay] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "size": 3083096,
+      "dstFileId": "1NrOGUlV_PTiLWY81fvI34UVLXQkmtyTU",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:43:21.208Z"
+    },
+    "1z_1TXDKS52h7ntaxC94vKbQO8byhJjUb": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/3. Bài 3 – Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene/[3. Bài 3] – 5. [Tài liệu BTVN] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene/[3. bài 3] – 5. [tài liệu btvn] tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene.pdf",
+      "title": "UNI [3. Bài 3] – 5. [Tài liệu BTVN] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "size": 2443328,
+      "dstFileId": "1chOSneBkO_rXL0C0syPZmaaNnPwIbYxP",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:43:26.514Z"
+    },
+    "1tMZkB9GjMzt5ZG9Up3UixvJCMmCeyZNK": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/4. Bài 4 – Tổng ôn căn bản về Đột biến gene/[4. Bài 4] – 4. [Bản viết tay] Tổng ôn căn bản về Đột biến gene.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/4. bài 4 – tổng ôn căn bản về đột biến gene/[4. bài 4] – 4. [bản viết tay] tổng ôn căn bản về đột biến gene.pdf",
+      "title": "UNI [4. Bài 4] – 4. [Bản viết tay] Tổng ôn căn bản về Đột biến gene.pdf",
+      "size": 3145277,
+      "dstFileId": "1J33aRtTH6e0axX_-JfvPtUlQHBw8DCyB",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:43:39.430Z"
+    },
+    "1nVbGTic4rXaGnehEbNQTRDxQYnsxNnWm": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/03 - CHỮA ĐỀ KSCL LẦN 3/ĐỀ KHẢO SÁT 2K9 (BẢN DÙNG ĐỂ VIẾT TAY).pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/03 - chữa đề kscl lần 3/đề khảo sát 2k9 (bản dùng để viết tay).pdf",
+      "title": "UNI ĐỀ KHẢO SÁT 2K9 (BẢN DÙNG ĐỂ VIẾT TAY).pdf",
+      "size": 6729748,
+      "dstFileId": "1ne2-3EVVk8r8VfoojSeUgNufxcCBBTqd",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:44:38.876Z"
+    },
+    "1T-v_I0elAZRtL-NC9sH3G8adelbKKGv4": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/03 - CHỮA ĐỀ KSCL LẦN 3/ĐỀ KHẢO SÁT 2K9.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/03 - chữa đề kscl lần 3/đề khảo sát 2k9.pdf",
+      "title": "UNI ĐỀ KHẢO SÁT 2K9.pdf",
+      "size": 461099,
+      "dstFileId": "1NSw3s70nk226tZEv5Ajm0upb0Qr5IMaR",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:44:42.990Z"
+    },
+    "1wzCgPmTKIGj1VRuItoBbBmQyQn_QjYC-": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/05 - CHỮA ĐỀ ÔN TẬP CUỐI HỌC KỲ I - ĐỀ SỐ 1/ĐỀ SỐ 1 CUỐI KÌ 1 SINH HỌC 12 - Đề chép tay.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/05 - chữa đề ôn tập cuối học kỳ i - đề số 1/đề số 1 cuối kì 1 sinh học 12 - đề chép tay.pdf",
+      "title": "UNI ĐỀ SỐ 1 CUỐI KÌ 1 SINH HỌC 12 - Đề chép tay.pdf",
+      "size": 8567490,
+      "dstFileId": "13fsfwj1zsdpxLn4wmgp6O65AsIL0Fm6h",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:44:51.781Z"
+    },
+    "1WDMUEHpzQndMWX06Hv4x9DUSn8Kc5KtS": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/05 - CHỮA ĐỀ ÔN TẬP CUỐI HỌC KỲ I - ĐỀ SỐ 1/ĐỀ SỐ 1 CUỐI KÌ 1 SINH HỌC 12 - Đề.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/05 - chữa đề ôn tập cuối học kỳ i - đề số 1/đề số 1 cuối kì 1 sinh học 12 - đề.pdf",
+      "title": "UNI ĐỀ SỐ 1 CUỐI KÌ 1 SINH HỌC 12 - Đề.pdf",
+      "size": 1747382,
+      "dstFileId": "1IGSGT6SI-Sv_NGOXNNtPzmWTvl_-mXTL",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:44:57.198Z"
+    },
+    "1Rj3I4epyHK7MvYiLYDhlYndIlLakUkWv": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/01 - CHỮA ĐỀ KSCL LẦN 1/KSCL ĐẦU NĂM 2K9 ctay.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/01 - chữa đề kscl lần 1/kscl đầu năm 2k9 ctay.pdf",
+      "title": "UNI KSCL ĐẦU NĂM 2K9 ctay.pdf",
+      "size": 7436839,
+      "dstFileId": "1CKYY88qgjYbe_DLi1b-pxeQHeVhisgh8",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:08.505Z"
+    },
+    "1vKpUDKhSmLztxRWrfaUVkMFnL5PhRnel": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/02 - CHỮA ĐỀ KSCL LẦN 2/KSCL ĐẦU NĂM 2K9 XPS (1).pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/02 - chữa đề kscl lần 2/kscl đầu năm 2k9 xps (1).pdf",
+      "title": "UNI KSCL ĐẦU NĂM 2K9 XPS (1).pdf",
+      "size": 398106,
+      "dstFileId": "1cPlZ79x75OxVqMUBM3TrCYDYB4-LZpOs",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:13.061Z"
+    },
+    "1fdhPohqNSB5hEw_vg4P3IZTLPxm0v2zL": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/02 - CHỮA ĐỀ KSCL LẦN 2/KSCL ĐẦU NĂM 2K9 XPS lần 2.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/02 - chữa đề kscl lần 2/kscl đầu năm 2k9 xps lần 2.pdf",
+      "title": "UNI KSCL ĐẦU NĂM 2K9 XPS lần 2.pdf",
+      "size": 2324445,
+      "dstFileId": "15k5wpZKo2W0XvkhZQ9RpzVeh03xw7HlI",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:20.575Z"
+    },
+    "1ahDeZwEtxbU0g07DnZ0uXd7pVSVV4xRH": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/01 - CHỮA ĐỀ KSCL LẦN 1/KSCL ĐẦU NĂM 2K9.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/01 - chữa đề kscl lần 1/kscl đầu năm 2k9.pdf",
+      "title": "UNI KSCL ĐẦU NĂM 2K9.pdf",
+      "size": 562334,
+      "dstFileId": "1-erQXcsp-P4jQ_2AFoG6VegmrZ2hE17B",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:24.840Z"
+    },
+    "1vS47B7I53c8g3gbtcuhVVfdheiF2kyie": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/04 - CHỮA ĐỀ THI THỬ/TCK - THI THỬ THÁNG 7 CHÉP TAY.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/04 - chữa đề thi thử/tck - thi thử tháng 7 chép tay.pdf",
+      "title": "UNI TCK - THI THỬ THÁNG 7 CHÉP TAY.pdf",
+      "size": 11145196,
+      "dstFileId": "1u2r4QyL2hDVXI0p0SJ5rDrqxmX9p5arO",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:41.038Z"
+    },
+    "1JjUtewP_YFUX7nm82MZbvtpJ1YP-8Fc3": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/04 - CHỮA ĐỀ THI THỬ/TCK - THI THỬ THÁNG 7.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/04 - chữa đề thi thử/tck - thi thử tháng 7.pdf",
+      "title": "UNI TCK - THI THỬ THÁNG 7.pdf",
+      "size": 2050649,
+      "dstFileId": "1XptypYEvPdvYLxRwOqopsoP58Ao_NEwB",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:46.850Z"
+    },
+    "1X2IpYfdEhOUcukIGA_ryKpPybI0EaScR": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/07 - THI THỬ CUỐI KỲ I - ĐỀ 1/ĐỀ KIỂM TRA CUỐI KÌ 1 SINH HỌC 12 - 12.12 CHÉP TAY.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/07 - thi thử cuối kỳ i - đề 1/đề kiểm tra cuối kì 1 sinh học 12 - 12.12 chép tay.pdf",
+      "title": "UNI ĐỀ KIỂM TRA CUỐI KÌ 1 SINH HỌC 12 - 12.12 CHÉP TAY.pdf",
+      "size": 5731289,
+      "dstFileId": "1ankp-MypOff8EWLr8LQhdRbdR278J3Z3",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:46:01.381Z"
+    },
+    "1GuRC9QwMUPDIT5R7EwEg86m7st3uuU9Z": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/06 - CHỮA ĐỀ ÔN TẬP CUỐI HỌC KỲ I - ĐỀ SỐ 2/ĐỀ SỐ 2 CUỐI KÌ 1 SINH HỌC 12 - Đề chép tay.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/06 - chữa đề ôn tập cuối học kỳ i - đề số 2/đề số 2 cuối kì 1 sinh học 12 - đề chép tay.pdf",
+      "title": "UNI ĐỀ SỐ 2 CUỐI KÌ 1 SINH HỌC 12 - Đề chép tay.pdf",
+      "size": 3871005,
+      "dstFileId": "1lSOETYhACp4W27WQd333dyZKH6bs2D9x",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:46:09.413Z"
+    },
+    "1pQq_z-AL0KwVSthRUfce5w5BecGyj-Ga": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/06 - CHỮA ĐỀ ÔN TẬP CUỐI HỌC KỲ I - ĐỀ SỐ 2/ĐỀ SỐ 2 CUỐI KÌ 1 SINH HỌC 12 - Đề.pdf",
+      "normRelPath": "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/06 - chữa đề ôn tập cuối học kỳ i - đề số 2/đề số 2 cuối kì 1 sinh học 12 - đề.pdf",
+      "title": "UNI ĐỀ SỐ 2 CUỐI KÌ 1 SINH HỌC 12 - Đề.pdf",
+      "size": 1281120,
+      "dstFileId": "1w9Bdw8Q_kl4vrEEWg7Bk7iGpkXVP80eN",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:46:14.937Z"
+    },
+    "1ITh3jXkvYmJW_ER04AMxDlwMl0Llehj-": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/CHỦ ĐỀ 32. KHÍ QUYỂN, THỦY QUYỂN/04 - File PDF bài tập/File PDF bài tập.pdf",
+      "normRelPath": "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 32. khí quyển, thủy quyển/04 - file pdf bài tập/file pdf bài tập.pdf",
+      "title": "UNI File PDF bài tập.pdf",
+      "size": 8087355,
+      "dstFileId": "1VpcIc5fDZXMDC8eDIiudHGX0fJvE-MzO",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:47:09.953Z"
+    },
+    "1GDoS2DQ6gR7JUawNO03HGeFqrbheoh7X": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/CHỦ ĐỀ 33 - SINH QUYỂN, CÁC QUY LUẬT CỦA VỎ ĐỊA LÍ/04 - File PDF bài tập/File PDF bài tập.pdf",
+      "normRelPath": "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 33 - sinh quyển, các quy luật của vỏ địa lí/04 - file pdf bài tập/file pdf bài tập.pdf",
+      "title": "UNI File PDF bài tập.pdf",
+      "size": 57865444,
+      "dstFileId": "1MGwRogzLFHS4LMJGPRfvyTimT-yc_KcW",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:47:51.188Z"
+    },
+    "1zmBqXJNjxul3C578ROezFak1ciI5RbxX": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/CHỦ ĐỀ 32. KHÍ QUYỂN, THỦY QUYỂN/04 - File PDF bài tập/HS - CHỦ ĐỀ 32. KHÍ QUYỂN, THỦY QUYỂN.pdf",
+      "normRelPath": "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 32. khí quyển, thủy quyển/04 - file pdf bài tập/hs - chủ đề 32. khí quyển, thủy quyển.pdf",
+      "title": "UNI HS - CHỦ ĐỀ 32. KHÍ QUYỂN, THỦY QUYỂN.pdf",
+      "size": 8087355,
+      "dstFileId": "1yPjBNz341G03GUXkmcxqZENQUwktZ_1D",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:47:58.499Z"
+    },
+    "1wrZgA6-gLFhZC3Ff2BnT6eFgOmrqvCCh": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/CHỦ ĐỀ 33 - SINH QUYỂN, CÁC QUY LUẬT CỦA VỎ ĐỊA LÍ/04 - File PDF bài tập/HS - CHỦ ĐỀ 33. SINH QUYỂN, CÁC QUY LUẬT CỦA VỎ ĐỊA LÍ.pdf",
+      "normRelPath": "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 33 - sinh quyển, các quy luật của vỏ địa lí/04 - file pdf bài tập/hs - chủ đề 33. sinh quyển, các quy luật của vỏ địa lí.pdf",
+      "title": "UNI HS - CHỦ ĐỀ 33. SINH QUYỂN, CÁC QUY LUẬT CỦA VỎ ĐỊA LÍ.pdf",
+      "size": 57865444,
+      "dstFileId": "1oh4F8Xky2hOoLwYUKuM54YSy7GSbadi1",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:48:36.171Z"
+    },
+    "1JwMYRr2mWNsex3g-v45zPuU0-qcphlrp": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/1. Luyện đề HQ - OA - Phần Ngôn ngữ - Văn học/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/1. luyện đề hq - oa - phần ngôn ngữ - văn học/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 935472,
+      "dstFileId": "1DgLfzd_jSGVYkOeqVHOP2T1PlmwAgYr8",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:50:54.351Z"
+    },
+    "12KiNmvAv2YOxAuiCIwi8pPU0-7kn7-bK": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/1. Luyện đề HQ - OA - Phần Toán học và Xử lí số liệu - P1/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/1. luyện đề hq - oa - phần toán học và xử lí số liệu - p1/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1476649,
+      "dstFileId": "1sa6aP1FEB_T_XuTLKiUmdq-7MtgHQk75",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:51:00.295Z"
+    },
+    "1UA1LogyUcuzIJopdrAAOSHMw0xVnZm_Y": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. HÓA/1. THÁNG 12 - 2026/1. Luyện đề HQ - OA - Môn Hóa học/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa/1. tháng 12 - 2026/1. luyện đề hq - oa - môn hóa học/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 4942825,
+      "dstFileId": "1QBN9efe4C01nSEXGabf_2qHTwjOBt4gv",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:51:06.680Z"
+    },
+    "1-ARTVR45XBE-GHsNFq6Wfj_ko8WEOKAy": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/5. SINH/1. THÁNG 12 - 2026/1. Luyện đề HQ - OA - Môn Sinh học/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh/1. tháng 12 - 2026/1. luyện đề hq - oa - môn sinh học/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 664519,
+      "dstFileId": "1nhjrKxP7YpX6fZY-_RydDpOMM9Q4mWVU",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:51:11.480Z"
+    },
+    "1cb1G1ttfUILKADGjiuCZ5Wd6QXCo2ehW": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. LÝ/1. THÁNG 12 - 2026/1. Luyện đề HQ - OA - Môn Vật Lý/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý/1. tháng 12 - 2026/1. luyện đề hq - oa - môn vật lý/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 724068,
+      "dstFileId": "10BVFoH7nyRpAeUQeAime1p5Fh3xL2fpT",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:51:16.179Z"
+    },
+    "1vUENviFuPxa1rCaw6wj-n-6B-gREUw-E": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/2. Luyện đề HQ - OA - Phần Toán học và Xử lí số liệu - P2/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/2. luyện đề hq - oa - phần toán học và xử lí số liệu - p2/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1476649,
+      "dstFileId": "12PdGFLrkoHj4fymzugkbgxgHKs5X5V2a",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:52:01.425Z"
+    },
+    "1X40Q757Xa7rGnKNddtWWdqWtvGmPNSII": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/2. Luyện đề HQ - OB - Phần Ngôn ngữ - Văn học/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/2. luyện đề hq - ob - phần ngôn ngữ - văn học/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 4611362,
+      "dstFileId": "1EVYcGIO6zXwon8OaB_Ey8YRdQ2CUQ7DU",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:52:08.926Z"
+    },
+    "17AMhpKgcOHR669EnDK_XvzIyzfjdVszq": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. HÓA/1. THÁNG 12 - 2026/2. Luyện đề HQ - OB - Môn Hóa học/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa/1. tháng 12 - 2026/2. luyện đề hq - ob - môn hóa học/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 4678765,
+      "dstFileId": "1KEBPtQ3Sl7laRA6mvsIXebYIESgsCutF",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:52:15.742Z"
+    },
+    "1nXKkM1RVIp2-qNI1GNu4tCu8Jk08dB0d": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/5. SINH/1. THÁNG 12 - 2026/2. Luyện đề HQ - OB - Môn Sinh học/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh/1. tháng 12 - 2026/2. luyện đề hq - ob - môn sinh học/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 677630,
+      "dstFileId": "1aDnGXOhkdKOryzaQ9K4waTIW_bSa0y_b",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:52:21.278Z"
+    },
+    "12veQyWuy8h-TTgsRGP5NPienixCJanqk": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. LÝ/1. THÁNG 12 - 2026/2. Luyện đề HQ - OB - Môn Vật Lý/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý/1. tháng 12 - 2026/2. luyện đề hq - ob - môn vật lý/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 785966,
+      "dstFileId": "1u8C_QJTsIK0hgedsqpmaTKznC6KA7TwP",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:52:27.028Z"
+    },
+    "1eV0op1iNTgPbjR8ex4jWkdiyiZ_j5lQR": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/3. Luyện đề HQ - OB - Phần Toán học và Xử lí số liệu - P1/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/3. luyện đề hq - ob - phần toán học và xử lí số liệu - p1/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1856484,
+      "dstFileId": "1jI3nDebqM9hkpNIcIzTq6tWdxt42shcn",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:16.211Z"
+    },
+    "1YPQRA_Cqa5enAhXNnofOons6RTfjGQpQ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Phần Ngôn ngữ - Văn học/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/3. luyện đề hq - oc - phần ngôn ngữ - văn học/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 993089,
+      "dstFileId": "1bWMUQtK7_n3Nlmb9IipcbkpzJ1NJ_MVA",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:21.797Z"
+    },
+    "1ToTTQsESwMWwp3UmZOL2t0XZP-dR87m7": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. HÓA/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Môn Hóa học/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa/1. tháng 12 - 2026/3. luyện đề hq - oc - môn hóa học/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 4744511,
+      "dstFileId": "14muVI8Uh_tzAcR5PrYULWXr0q6oInLBB",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:28.798Z"
+    },
+    "1nqyrO1LRWWmE2CbYTdyzBzuVUd1_mWcn": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/5. SINH/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Môn Sinh học/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh/1. tháng 12 - 2026/3. luyện đề hq - oc - môn sinh học/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 788932,
+      "dstFileId": "1gINvqipFvSlEFdU2LjvaV0gcTUioHaFt",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:33.929Z"
+    },
+    "17r65Ob1qlpEv4Dfe_zBGrge41SLvyb8d": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. LÝ/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Môn Vật Lý/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý/1. tháng 12 - 2026/3. luyện đề hq - oc - môn vật lý/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 809730,
+      "dstFileId": "11j72YY6xD4XW2F6aJSGQDSfpTfhB5r1X",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:38.866Z"
+    },
+    "1RCtRw33IlAbQhuX-NWez_8LNh7j6TCIh": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/4. Luyện đề HQ - OB - Phần Toán học và Xử lí số liệu - P2/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/4. luyện đề hq - ob - phần toán học và xử lí số liệu - p2/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1856484,
+      "dstFileId": "1nDDnCKlvMU4n8YXH9xtQJcHjBHgMrcbP",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:55.018Z"
+    },
+    "1Y_1GgEC2BLaV90c_2rrpmmIwEVKqrXa-": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/5. Luyện đề HQ - OC - Phần Toán học và Xử lí số liệu - P1/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/5. luyện đề hq - oc - phần toán học và xử lí số liệu - p1/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1754298,
+      "dstFileId": "15lcvrDUmmQ7zQpY_lacAWefMOBToyDhi",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:54:11.115Z"
+    },
+    "10nOwVExqzI7WP3OYV5PYwtwB4zYI8kbp": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/2. Đại cương Hữu cơ và Hydrocacbon/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/2. đại cương hữu cơ và hydrocacbon/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 529580,
+      "dstFileId": "1edN4Rv_2NOL2SzZLpFWP0vJZTUlPc1VB",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:57:04.342Z"
+    },
+    "1qD-EZEitgheqpJWowffV5Ar5rFCab4IC": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/2. Đại cương Hữu cơ và Hydrocacbon/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/2. đại cương hữu cơ và hydrocacbon/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 544394,
+      "dstFileId": "1LIHaLEeu8T2vc6lvqK4nHkfKzZPVvANu",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:57:09.950Z"
+    },
+    "1v7AvP2X0U1GsjPrn8g5IIqLrw0DzWS_Z": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/2. Đại cương Hữu cơ và Hydrocacbon/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/2. đại cương hữu cơ và hydrocacbon/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 4954874,
+      "dstFileId": "14-5KZk5IqIRY-uso1CEDtJTx131Z92Wy",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:57:18.139Z"
+    },
+    "1oOvs7Y4G4Hl1Kh23oekIIG23ZR4_VKzR": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/3. Từ trường và cảm ứng điện từ/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/3. từ trường và cảm ứng điện từ/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 854524,
+      "dstFileId": "1NWtg0nA1TqUeMwNwAG8mgFsnGr0iTVME",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:57:51.672Z"
+    },
+    "1SsebMXL04rqD94nT7kK_qeHRSYSzAx6_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/4. Cơ sở của sự di truyền và biến dị/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/4. cơ sở của sự di truyền và biến dị/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 543352,
+      "dstFileId": "15eKGribXgAUEQcofBZsWg-bQSP7P3Y8_",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:57:56.104Z"
+    },
+    "1U60JQI01BR-d6FrBd6Zaf3qAnDQiTo82": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/4. Phương trình lượng giác/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/4. phương trình lượng giác/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 508792,
+      "dstFileId": "1gQWG7QHYskJhk2WLCk7wp6HXyvPL73VS",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:01.156Z"
+    },
+    "1ixZt7Ojl6Uu7cUBObqkL8Hz2e2dbIjXO": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/3. Từ trường và cảm ứng điện từ/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/3. từ trường và cảm ứng điện từ/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 870173,
+      "dstFileId": "1wuqbta7GinJa_FO0EjklhW2j0nqltb_Z",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:07.036Z"
+    },
+    "1yViV9YsG2u53EVCDEUo_4gGobSNbhiMw": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/4. Cơ sở của sự di truyền và biến dị/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/4. cơ sở của sự di truyền và biến dị/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 556733,
+      "dstFileId": "1ahLI3qlwnLGzFZ0K0cYQfIjEpFod-e8a",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:11.692Z"
+    },
+    "12TDJakwi8P2NPIXBjgN0okw_GGt2Z1ce": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/4. Phương trình lượng giác/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/4. phương trình lượng giác/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 526590,
+      "dstFileId": "1yYlPAqa7csoJy_Qog5QGazwi-PnG4PM6",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:16.331Z"
+    },
+    "1r_MjShwOWf217YtVybOqSRGOe9ZLqrf6": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/4. Phương trình lượng giác/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/4. phương trình lượng giác/tài liệu live.pdf",
+      "title": "UNI Tài liệu live.pdf",
+      "size": 1407968,
+      "dstFileId": "1XkT0OY6MPQ6MDO8sgtyxvxUI9lk8Qi5w",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:21.695Z"
+    },
+    "1wnSIBoY5MCe6-lOaBMMHBN6x4P81Z7UE": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/3. Từ trường và cảm ứng điện từ/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/3. từ trường và cảm ứng điện từ/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 1389639,
+      "dstFileId": "12UBSEMoY7z7wR6KnyHaFl_TQ4D-8Z-c4",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:27.307Z"
+    },
+    "1XfKFcrlaxXonLSaCoWJ7OWCoBdrRpxmw": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/4. Cơ sở của sự di truyền và biến dị/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/4. cơ sở của sự di truyền và biến dị/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 8789928,
+      "dstFileId": "1fOQDsTGjRpAAXU-Yx4f7o-HAXsrUB89U",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:36.740Z"
+    },
+    "1uCUssOkaKMj8E0aD_7a_4BwUGM1OHWaR": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/5. Nguyên hàm, tích phân và phương pháp tính/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/5. nguyên hàm, tích phân và phương pháp tính/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 506294,
+      "dstFileId": "1VECQAQGQ7wiTgXquhBVX5uaJ4L4V_aQ0",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:52.816Z"
+    },
+    "1x2kkn5OFsERDdtoi3zIn6Bxm2otj80bN": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/5. Nguyên hàm, tích phân và phương pháp tính/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/5. nguyên hàm, tích phân và phương pháp tính/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 535499,
+      "dstFileId": "1UulO3C1rmCOXLFi3OShSlQcktpgLsq-2",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:57.145Z"
+    },
+    "1PnYU8SUEIdhTHpWWhnQBsPvyF0YLzexU": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/5. Nguyên hàm, tích phân và phương pháp tính/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/5. nguyên hàm, tích phân và phương pháp tính/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 1802010,
+      "dstFileId": "11G8V3FtRqSIJHpIOJK0ogVh_UG6elNap",
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:59:02.938Z"
+    },
+    "1vghsmVfRQy9BX9re3VyfObYK7zoPeA4v": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/3. LUYỆN ĐỀ/ĐỀ SỐ 3/1. ĐỀ SỐ 2.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3/1. đề số 2.pdf",
+      "title": "UNI 1. ĐỀ SỐ 2.pdf",
+      "size": 8950386,
+      "dstFileId": "1zgQ8WIEwfo8KIYL8lvVIrTSNTgydESMy",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:04:57.626Z"
+    },
+    "11mG-59SYl2SKxjzLmQVeWW3AN9UTDn-z": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/3. LUYỆN ĐỀ/ĐỀ SỐ 3/2. ĐỀ SỐ 2- Cách dòng.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3/2. đề số 2- cách dòng.pdf",
+      "title": "UNI 2. ĐỀ SỐ 2- Cách dòng.pdf",
+      "size": 968183,
+      "dstFileId": "1jJM0RVn-mbnMasqoQsJDXLiMIYJBs-7P",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:04:59.222Z"
+    },
+    "1MWSMXSwQe1c57j0KjElHPzWPZCR34Y0C": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/3. LUYỆN ĐỀ/ĐỀ SỐ 3/3. File viết tay - Buổi 2 - Đề số 1&2.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3/3. file viết tay - buổi 2 - đề số 1&2.pdf",
+      "title": "UNI 3. File viết tay - Buổi 2 - Đề số 1&2.pdf",
+      "size": 5394413,
+      "dstFileId": "1GXTbPXiKdy3UuNTPcBGvHKJGhtFjE8IL",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:05:00.783Z"
+    },
+    "198MXN_Gz_PGnoL6zrZ-J8sAz3w7uGoPx": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. ANH/1. PHẦN TIẾNG ANH_THÁNG 12-2026/1. Phương pháp và kĩ năng xử lí phần Ngôn ngữ Tiếng Anh/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/3. anh/1. phần tiếng anh_tháng 12-2026/1. phương pháp và kĩ năng xử lí phần ngôn ngữ tiếng anh/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 427783,
+      "dstFileId": "1NCyH5Og8ZWMByYhUtfdIhZw8cP1TsRex",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:01:55.111Z"
+    },
+    "1km_OJEBvx27DlcsEPjbMViMzxYrLP3jZ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. KHOA HỌC/1. SUY LUẬN KHOA HỌC_THÁNG 12 - 2026/1. Phương pháp xử lý phần Suy luận Khoa học/Bài tập.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/4. khoa học/1. suy luận khoa học_tháng 12 - 2026/1. phương pháp xử lý phần suy luận khoa học/bài tập.pdf",
+      "title": "UNI Bài tập.pdf",
+      "size": 467288,
+      "dstFileId": "15Kkkg9-ui0Q7DGkwKYp-Skp5kfGHOXg6",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:01:59.886Z"
+    },
+    "1qN5o3pI5TdMeR-hcA0e4mFOtmi1SlpKf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. ANH/1. PHẦN TIẾNG ANH_THÁNG 12-2026/1. Phương pháp và kĩ năng xử lí phần Ngôn ngữ Tiếng Anh/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/3. anh/1. phần tiếng anh_tháng 12-2026/1. phương pháp và kĩ năng xử lí phần ngôn ngữ tiếng anh/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 437214,
+      "dstFileId": "1Nx7ZvSN35OmpyBF5L7Trd5Oib_8wGwOj",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:04.415Z"
+    },
+    "14tr-drLYFOEG3oWeiSQUAR0DCBzRrwS8": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. KHOA HỌC/1. SUY LUẬN KHOA HỌC_THÁNG 12 - 2026/1. Phương pháp xử lý phần Suy luận Khoa học/Đáp án.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/4. khoa học/1. suy luận khoa học_tháng 12 - 2026/1. phương pháp xử lý phần suy luận khoa học/đáp án.pdf",
+      "title": "UNI Đáp án.pdf",
+      "size": 475127,
+      "dstFileId": "19rNrz3ag_51DdF5ElvYFawAhtJOqX9Dj",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:08.925Z"
+    },
+    "1zcxLOTLr6BzJZG4YWdOLc3UxkLUarEp0": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. TOÁN/1. PHẦN TOÁN - LOGIC & PYSL_THÁNG 12-2026/1. Phương pháp và kĩ năng xủ lý phần Toán - P1/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/1. toán/1. phần toán - logic & pysl_tháng 12-2026/1. phương pháp và kĩ năng xủ lý phần toán - p1/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 5257740,
+      "dstFileId": "1IOpTnnLEIRZpmn7-9J8eFeuZKA3uLlgC",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:15.260Z"
+    },
+    "1jSVI0cU1KROfUDSLTE6uwLHG4yEv1Lq6": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. ANH/1. PHẦN TIẾNG ANH_THÁNG 12-2026/1. Phương pháp và kĩ năng xử lí phần Ngôn ngữ Tiếng Anh/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/3. anh/1. phần tiếng anh_tháng 12-2026/1. phương pháp và kĩ năng xử lí phần ngôn ngữ tiếng anh/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 4717694,
+      "dstFileId": "1mQ3NVoLer-KFqUfMzKNpxLymeZ7oQk6J",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:21.279Z"
+    },
+    "1b34UtMgnPHSJnvFNEnCUCkEUp5m0i7tA": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. VĂN/1. TIẾNG VIỆT - THÁNG 12 - 2026/1. Phương pháp và kĩ năng xử lí phần Ngôn ngữ Tiếng việt/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/2. văn/1. tiếng việt - tháng 12 - 2026/1. phương pháp và kĩ năng xử lí phần ngôn ngữ tiếng việt/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 444274,
+      "dstFileId": "1GXy3ZYtPjdUPu1QysgAsESsLfX9RZiSI",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:26.177Z"
+    },
+    "1Hu-Fb2tV1r_Ltcngd6Pkjq2UC8xFNjpN": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. KHOA HỌC/1. SUY LUẬN KHOA HỌC_THÁNG 12 - 2026/1. Phương pháp xử lý phần Suy luận Khoa học/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/4. khoa học/1. suy luận khoa học_tháng 12 - 2026/1. phương pháp xử lý phần suy luận khoa học/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 4713311,
+      "dstFileId": "1S5SSY6HA65zkizNxdZcc1uwMW3McT2xt",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:32.631Z"
+    },
+    "19zUh_K_J-HUGe1TS-VpjbkLLZfNayhAz": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. TOÁN/1. PHẦN TOÁN - LOGIC & PYSL_THÁNG 12-2026/2. Phương pháp và kĩ năng xủ lý phần Toán - P2/Tài liệu.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/1. toán/1. phần toán - logic & pysl_tháng 12-2026/2. phương pháp và kĩ năng xủ lý phần toán - p2/tài liệu.pdf",
+      "title": "UNI Tài liệu.pdf",
+      "size": 5228752,
+      "dstFileId": "1GrwvmSgwCDezpFt6YgBz6WII7DfTfWcm",
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:47.721Z"
     }
   },
   "syncedNormPaths": {
@@ -484354,6 +485263,862 @@
       "size": 1684571,
       "isUni": true,
       "syncedAt": "2026-12-19T23:41:31.019Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/handover - t3$10 - ứng dụng tích phân tính thể tích qua diện tích mặt cắt.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/UNI handover - T3$10 - Ứng dụng tích phân tính thể tích qua diện tích mặt cắt.pdf",
+      "sourceFileId": "1IcXETwMpQi9HYCDIRPIzoNaERu8wUUkN",
+      "dstFileId": "15PxTqXp_PjzeJIM1x4OK6EqE6gd6BWcC",
+      "size": 11404527,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:19:29.245Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt - bản cách.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/UNI T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt - Bản cách.pdf",
+      "sourceFileId": "1jgp_uOUkngpaojGRg10NUMrU-2HhUocM",
+      "dstFileId": "1eDSfwMA2Y2IDn51zN6Af9Eo-0b4IRDhv",
+      "size": 1573923,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:19:34.398Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt - bản thường.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/UNI T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt - Bản thường.pdf",
+      "sourceFileId": "1U55OyTxhjIW_Nd9naWXZ1w6sT5V98_Vq",
+      "dstFileId": "1zijFKPK5bDM-6jODhRG7ny9xqosCmhwI",
+      "size": 1357498,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:19:39.702Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/t3$10 (test) - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$10 - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt/UNI T3$10 (test) - Ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt.pdf",
+      "sourceFileId": "1rX2BIfUdJnUq6nC_e5GmiEsxXBWW6JEt",
+      "dstFileId": "1XWuNQNCP2xY3MtExnDKkmhkgrLLRgdDT",
+      "size": 682574,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:19:44.529Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e1 - phương trình mặt phẳng/handover - t2e2 - phương trình mặt phẳng - phần 1.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.1 LỘ TRÌNH T2 - THÔNG HIỂU VÀ VẬN DỤNG/5. CHƯƠNG 5 - PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG, MẶT CẦU/T2E1 - Phương trình mặt phẳng/UNI handover - T2E2 - Phương trình mặt phẳng - phần 1.pdf",
+      "sourceFileId": "1N7uUdpbq_5l6Z7gu8esYQXUwCpn_gnIb",
+      "dstFileId": "126Sct6H79D4rjqKreIek3UAceeR28997",
+      "size": 10811169,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:20:00.166Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e1 - phương trình mặt phẳng/t2e1 - phương trình mặt phẳng - 9 dạng toán.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.1 LỘ TRÌNH T2 - THÔNG HIỂU VÀ VẬN DỤNG/5. CHƯƠNG 5 - PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG, MẶT CẦU/T2E1 - Phương trình mặt phẳng/UNI T2E1 - Phương trình mặt phẳng - 9 dạng toán.pdf",
+      "sourceFileId": "1qmR-TOnXljaX1O6UGJZxRMpCxZRMTZZL",
+      "dstFileId": "1R1r9K_A3g2krWgkwz-p1VwF0qnmImSmj",
+      "size": 4713334,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:20:08.486Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f1 - xác suất có điều kiện/book2f1 - xác suất có điều kiện.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F1 - Xác suất có điều kiện/UNI BOOK2F1 - Xác suất có điều kiện.pdf",
+      "sourceFileId": "1Rm0uR3JPeU1aRTymLW5LonPufdfbpfYv",
+      "dstFileId": "17DC28F2xz3kAAs95l8AGpwmZGDcZJsjf",
+      "size": 854634,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:20:25.816Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f2 - công thức xác suất toàn phần, công thức bayes/book2f2 - công thức xác suất toàn phần, công thức bayes.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F2 - Công thức xác suất toàn phần, công thức Bayes/UNI BOOK2F2 - Công thức xác suất toàn phần, công thức Bayes.pdf",
+      "sourceFileId": "1jUJMaMQJVJWMk-zjwU_OvKRFvSFH0-FS",
+      "dstFileId": "1vrS7crYuOB_li6D-ybKoEb1ACSOrRGM5",
+      "size": 1431387,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:20:43.525Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f3 - biến ngẫu nhiên rời rạc và các số đặc trưng/book2f3 - biến ngẫu nhiên rời rạc và các số đặc trưng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F3 - Biến ngẫu nhiên rời rạc và các số đặc trưng/UNI BOOK2F3 - Biến ngẫu nhiên rời rạc và các số đặc trưng.pdf",
+      "sourceFileId": "1XMGLI_B4cunUSQ2CHebOjn2_IQ9x6w7r",
+      "dstFileId": "18tyHB0jewIVqo-MousS1bXL4BhdW9vsV",
+      "size": 756531,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:20:51.870Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f1 - xác suất có điều kiện/handover - book2f1 - xác suất có điều kiện.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F1 - Xác suất có điều kiện/UNI handover - BOOK2F1 - Xác suất có điều kiện.pdf",
+      "sourceFileId": "1USL1cck6pDVfwi47iJj0hhLMvYfztI3_",
+      "dstFileId": "1Z8_1owxF4MujCFykgwXdkgZJJxcYq8MT",
+      "size": 28728828,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:03.989Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f2 - công thức xác suất toàn phần, công thức bayes/handover - book2f2 - công thức xác suất toàn phần, công thức bayes.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F2 - Công thức xác suất toàn phần, công thức Bayes/UNI handover - BOOK2F2 - Công thức xác suất toàn phần, công thức Bayes.pdf",
+      "sourceFileId": "1gte-PlpFhN-v1BOYsSU68aCGBDMS2xg2",
+      "dstFileId": "1DGzGHxAbOa-5szhnhOt8_EWQlVv0nMS9",
+      "size": 23187744,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:14.720Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f3 - biến ngẫu nhiên rời rạc và các số đặc trưng/handover - book2f3 - biến ngẫu nhiên rời rạc và các số đặc trưng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 2 - Hành trình chinh phục Toán 12 tập 2/BOOK2 - MÃ F - XÁC SUẤT/BOOK2F3 - Biến ngẫu nhiên rời rạc và các số đặc trưng/UNI handover - BOOK2F3 - Biến ngẫu nhiên rời rạc và các số đặc trưng.pdf",
+      "sourceFileId": "15UpZ11a3fltkvdiNmbcMIrYeLPZlk9uM",
+      "dstFileId": "1eNLZ98RuSpqEigdQic5DBSIAxaYoOnlk",
+      "size": 9211236,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:22.340Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.8 - đề thi hk1 toán 12 sở quảng ninh/handover - ns4d.8 - đề thi hk1 sở quảng ninh.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4D - BỔ TRỢ LUYỆN ĐỀ CUỐI KỲ 1/NS4D.8 - Đề thi HK1 toán 12 sở Quảng Ninh/UNI handover - NS4D.8 - Đề thi HK1 sở Quảng Ninh.pdf",
+      "sourceFileId": "1D0N6qEPY6ERmGLgn0uIarYtAecRs4g3Z",
+      "dstFileId": "1YQ7gyAxaqnKVGiOsPku-aUKFrw42IHL_",
+      "size": 7394832,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:30.441Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.8 - đề thi hk1 toán 12 sở quảng ninh/ns4d.8 (test) - đề thi hk1 sở quảng ninh.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4D - BỔ TRỢ LUYỆN ĐỀ CUỐI KỲ 1/NS4D.8 - Đề thi HK1 toán 12 sở Quảng Ninh/UNI NS4D.8 (test) - Đề thi HK1 sở Quảng Ninh.pdf",
+      "sourceFileId": "1mgOH3q7Yl3AicpGTmT7IU7y_JvXrFDnH",
+      "dstFileId": "10jiRg1XzvhDHMbV5tJnynLVDuaF3olRp",
+      "size": 882818,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:37.268Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.9 - đề thi hk1 toán 12 sở hà nội/ns4d.9 (test) - đề thi hk1 toán 12 sở hà nội.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4D - BỔ TRỢ LUYỆN ĐỀ CUỐI KỲ 1/NS4D.9 - Đề thi HK1 Toán 12 sở Hà Nội/UNI NS4D.9 (test) - Đề thi HK1 Toán 12 sở Hà Nội.pdf",
+      "sourceFileId": "1xImx4R-4GpspNEc1ySgjrICqpYLDCSa4",
+      "dstFileId": "1TfhYt_dPZJrdmbSSLK5-sD-INcepCMTL",
+      "size": 803458,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:21:45.798Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/bổ trợ tsa - hsa - vact tdmu 2027 - tư duy mở/tdmux08_hai phương pháp tính nguyên hàm/bvt_tdmux08_phương pháp tính nguyên hàm đổi biến - viết tay.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/BỔ TRỢ TSA - HSA - VACT TDMU 2027 - Tư Duy Mở/TDMUX08_Hai phương pháp tính nguyên hàm/UNI BVT_TDMUX08_PHƯƠNG PHÁP TÍNH NGUYÊN HÀM ĐỔI BIẾN - VIẾT TAY.pdf",
+      "sourceFileId": "1o3JrXRlOgar95kpYpzTz6e10IfWZB9o1",
+      "dstFileId": "1jjQdqflJXYjf8uU2N_B4WXAsFx3l0t0D",
+      "size": 26337405,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:22:53.268Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/bổ trợ tsa - hsa - vact tdmu 2027 - tư duy mở/tdmux09_phương pháp nguyên hàm từng phần/đề tdmux09_đtl_pp tính nguyên hàm từng phần.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/BỔ TRỢ TSA - HSA - VACT TDMU 2027 - Tư Duy Mở/TDMUX09_Phương pháp nguyên hàm từng phần/UNI ĐỀ TDMUX09_ĐTL_PP TÍNH NGUYÊN HÀM TỪNG PHẦN.pdf",
+      "sourceFileId": "19zeGMkjlku7UqredTjyMdCAx-utSvSDq",
+      "dstFileId": "1C6SWHl5s_yEm_wBlK8-SZjDNADhGy_hy",
+      "size": 1415424,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:23:01.997Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/bổ trợ tsa - hsa - vact tdmu 2027 - tư duy mở/tdmux09_phương pháp nguyên hàm từng phần/tdmux09_fgc_pp tính nguyên hàm từng phần.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/BỔ TRỢ TSA - HSA - VACT TDMU 2027 - Tư Duy Mở/TDMUX09_Phương pháp nguyên hàm từng phần/UNI TDMUX09_FGC_PP TÍNH NGUYÊN HÀM TỪNG PHẦN.pdf",
+      "sourceFileId": "1OxF7gK2q1AnCxwLIQTuyOFlnExtQon7H",
+      "dstFileId": "1OMf9H7GPjMmHevctmww87n_x54dTiiAR",
+      "size": 6082472,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:23:14.069Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/4. khoá tdmt 2027 kscl và ôn giữa kì - ôn học kì toán lý chất lượng cao/toán 11/tdm11t202706/đề tdm11t202706_kscl toán 11 lần 06_hk103_giới hạn hàm số_2mp song song.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/4. KHOÁ TDMT 2027 KSCL VÀ ÔN GIỮA KÌ - ÔN HỌC KÌ TOÁN LÝ CHẤT LƯỢNG CAO/Toán 11/TDM11T202706/UNI ĐỀ TDM11T202706_KSCL TOÁN 11 LẦN 06_HK103_GIỚI HẠN HÀM SỐ_2MP SONG SONG.pdf",
+      "sourceFileId": "1BNfQHWzePh5m-NWjC4qjvO5tFs7FdzLf",
+      "dstFileId": "1UN95HUnR6we3Md-uRy_GVtJLCSRLduS6",
+      "size": 4280058,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:23:27.368Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.3 tdmyr2027 - vdc toán thực tế/tdmyr102_tốc độ dâng của mực nước trong bình/bvt_live_tdmyr102_đtl_tốc độ dâng của mực nước 2.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.3 TDMYR2027 - VDC Toán thực tế/TDMYR102_Tốc độ dâng của mực nước trong bình/UNI BVT_LIVE_TDMYR102_ĐTL_TỐC ĐỘ DÂNG CỦA MỰC NƯỚC 2.pdf",
+      "sourceFileId": "1HI9_DdIzrOxSeOd15ClAflsKrXZLWp6o",
+      "dstFileId": "1z1qgKaaRtMT4zTkY9wTK1XAmwX1oS4g1",
+      "size": 13934393,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:23:45.321Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.3 tdmyr2027 - vdc toán thực tế/tdmyr102_tốc độ dâng của mực nước trong bình/key đề tdmyr102_đtl_tốc độ dâng của mực nước trong bình_2027a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.3 TDMYR2027 - VDC Toán thực tế/TDMYR102_Tốc độ dâng của mực nước trong bình/UNI KEY ĐỀ TDMYR102_ĐTL_TỐC ĐỘ DÂNG CỦA MỰC NƯỚC TRONG BÌNH_2027A.pdf",
+      "sourceFileId": "1VHJcLuUuRhVQF-omaUHN6mm5I-bijQ5a",
+      "dstFileId": "1iqORMBVRUe58OVDtWxpyXASvXuE-sxtr",
+      "size": 391403,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:24:34.225Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm/bvt_live_tdmyv23_đtl_bài toán tô màu .pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV23_Kĩ năng tô màu TDM/UNI BVT_LIVE_TDMYV23_ĐTL_BÀI TOÁN TÔ MÀU .pdf",
+      "sourceFileId": "1r76CIwvkqrLSnrJefh5jV39JgzEPrTys",
+      "dstFileId": "1IyT7tAXSeARRXYIrS1vsryGuePOeHpLm",
+      "size": 14770660,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:24:54.958Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm/bvt_tdmyv23_fcd_kn tô màu_2027a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV23_Kĩ năng tô màu TDM/UNI BVT_TDMYV23_FCD_KN TÔ MÀU_2027A.pdf",
+      "sourceFileId": "1WotzshkmcdWta9wz2dD51wtfDmKgSJ6A",
+      "dstFileId": "1vR8bttOKw8Cw4AWDS04dcD1tLqcneP3n",
+      "size": 11143414,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:25:11.969Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm/đề tdmyv23_kĩ năng tô màu phiên bản tdm_2027b.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV23_Kĩ năng tô màu TDM/UNI ĐỀ TDMYV23_KĨ NĂNG TÔ MÀU PHIÊN BẢN TDM_2027B.pdf",
+      "sourceFileId": "1RvxbjPhct623SRFpcgGdf-TyapyHVwg8",
+      "dstFileId": "1m9L2P-MLolE1p9Cq_VzAjeYVSbiEdLqo",
+      "size": 3540662,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:25:46.394Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm/key đề tdmyv23_kĩ năng tô màu phiên bản tdm_2027b.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV23_Kĩ năng tô màu TDM/UNI KEY ĐỀ TDMYV23_KĨ NĂNG TÔ MÀU PHIÊN BẢN TDM_2027B.pdf",
+      "sourceFileId": "1Q0o-JKNlm6ojwGxJO8ZAtfNRup6yYYHA",
+      "dstFileId": "12U2fIEzYxZSbz0W0PJ1ijjqGyb6g6kQ-",
+      "size": 394763,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:25:51.156Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm/tdmyv23_fcd_kn tô màu_2027a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/2. KHOÁ TDMY 2027 CHINH PHỤC TINH HOA VẬN DỤNG CAO TOÁN 9+/2.2 TDMYV2027 - VDC THXS/TDMYV23_Kĩ năng tô màu TDM/UNI TDMYV23_FCD_KN TÔ MÀU_2027A.pdf",
+      "sourceFileId": "1yU7dVHC09St96uwoDl1zjq8vTFgLP_XE",
+      "dstFileId": "11o98W1z6HRxlbSwvKkvymHUMJAs6yjyW",
+      "size": 6038780,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:26:05.777Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmza2027/tdmza01/bvt_tdmyv22_fgc_kn đếm tam giác và hình vuông trên lưới điểm_2027a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZA2027/TDMZA01/UNI BVT_TDMYV22_FGC_KN ĐẾM TAM GIÁC VÀ HÌNH VUÔNG TRÊN LƯỚI ĐIỂM_2027A.pdf",
+      "sourceFileId": "1CgVTkPA0yDCqkdiR71N4T5-wEizRAOrY",
+      "dstFileId": "1GuKfwXvu4H97wItm5VF1IPyKZmtuuF9j",
+      "size": 7951421,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:27:29.662Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmza2027/tdmza01/đề tdmza01_đtl_đếm hình đặc biệt trên lưới điểm_2027a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZA2027/TDMZA01/UNI ĐỀ TDMZA01_ĐTL_ĐẾM HÌNH ĐẶC BIỆT TRÊN LƯỚI ĐIỂM_2027A.pdf",
+      "sourceFileId": "1l3hMwi15p5V6h_OhRCL09P9DLmghrLia",
+      "dstFileId": "1vEHPeXKm6OC69YpvI5w8Kgi1mcYz2xuO",
+      "size": 2790400,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:28:36.107Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmza2027/tdmza01/tdmyv22_fgc_kn đếm tam giác và hình vuông trên lưới điểm_2027a.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZA2027/TDMZA01/UNI TDMYV22_FGC_KN ĐẾM TAM GIÁC VÀ HÌNH VUÔNG TRÊN LƯỚI ĐIỂM_2027A.pdf",
+      "sourceFileId": "1hJWxK0vqV5CWx3EWVVbAF1KFTplN_O6g",
+      "dstFileId": "1S24hsW4r_9zWnuVBP6jepdLUaBFvdipQ",
+      "size": 4027191,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:28:47.553Z"
+    },
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs2027/tdmzs13/đề tdmzs13_đề sưu tầm chọn lọc tháng 12f.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/3. KHOÁ TDMZ 2027 TINH HOA THỰC CHIẾN - TỔNG ÔN - VỀ ĐÍCH/TDMZS2027/TDMZS13/UNI ĐỀ TDMZS13_ĐỀ SƯU TẦM CHỌN LỌC THÁNG 12F.pdf",
+      "sourceFileId": "1QTAFzIwSltMcKZaV97Iv8xaON38qUrqL",
+      "dstFileId": "1ZUAQ0uRr3c0usJyTD_D9pFHAeN6HN-bs",
+      "size": 3025396,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:29:33.675Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/bản tin từ vựng/4. one sentence, two languages/[4. one sentence, two languages] – 2. [giải chi tiết] one sentence, two languages.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/BẢN TIN TỪ VỰNG/4. One Sentence, Two Languages/UNI [4. One Sentence, Two Languages] – 2. [Giải chi tiết] One Sentence, Two Languages.pdf",
+      "sourceFileId": "1A_MwgGwU8qMNzos4a0twXkOIxV2QBajs",
+      "dstFileId": "1rJaEIb4eYZPAlbxunk7Ssncrqqbptg3X",
+      "size": 3692460,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:35:38.354Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn ngữ pháp/3. cấu tạo từ – word formation/[3. cấu tạo từ] – 4. [giải chi tiết] cấu tạo từ – word formation.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN NGỮ PHÁP/3. Cấu tạo từ – Word formation/UNI [3. Cấu tạo từ] – 4. [Giải chi tiết] Cấu tạo từ – Word formation.pdf",
+      "sourceFileId": "1zqolkDPW9NoB13wrCFpUlXZ_ftVGRTft",
+      "dstFileId": "17lR47eVCmCK7u8dDdKNTE7KPduMIdNXt",
+      "size": 4775427,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:35:46.033Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/3.2. career & employment – test 2/[3.2. test 2] – 2. [giải chi tiết] career & employment – test 2.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/3.2. Career & Employment – Test 2/UNI [3.2. Test 2] – 2. [Giải chi tiết] Career & Employment – Test 2.pdf",
+      "sourceFileId": "1JNxA4PQCmc0tgu7b_PSxsqNpVa1hGlZ2",
+      "dstFileId": "1PT2QSGFUl1nG5YoIRhydkwQksBXRs4ZW",
+      "size": 7702306,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:35:55.376Z"
+    },
+    "vật lý/lý thầy nguyễn đăng ái tdm 2k9/1. tdpx2027 bản chất và nền tảng vận dụng vật lý thpt/chương 4_hạt nhân/tdpx41_cấu trúc hạt nhân/bvt_tdpxx41_fcd_cấu trúc của hạt nhân_pb1.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY NGUYỄN ĐĂNG ÁI TDM 2k9/1. TDPX2027 BẢN CHẤT VÀ NỀN TẢNG VẬN DỤNG VẬT LÝ THPT/Chương 4_HẠT NHÂN/TDPX41_Cấu trúc hạt nhân/UNI BVT_TDPXX41_FCD_CẤU TRÚC CỦA HẠT NHÂN_PB1.pdf",
+      "sourceFileId": "1n68K62vNxkWz1wADH2Uav9vNCvNiGQFf",
+      "dstFileId": "1FixDuiPmgFLgyuIvF5dTZNh9SsJ57z3n",
+      "size": 17981564,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:40:20.241Z"
+    },
+    "vật lý/lý thầy nguyễn đăng ái tdm 2k9/1. tdpx2027 bản chất và nền tảng vận dụng vật lý thpt/chương 4_hạt nhân/tdpx41_cấu trúc hạt nhân/đề tdpx41_đtl_cấu trúc của hạt nhân.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY NGUYỄN ĐĂNG ÁI TDM 2k9/1. TDPX2027 BẢN CHẤT VÀ NỀN TẢNG VẬN DỤNG VẬT LÝ THPT/Chương 4_HẠT NHÂN/TDPX41_Cấu trúc hạt nhân/UNI ĐỀ TDPX41_ĐTL_CẤU TRÚC CỦA HẠT NHÂN.pdf",
+      "sourceFileId": "1ocv2hlNhFPam2P439BJp6QGq1II3Lh7f",
+      "dstFileId": "1kOn5ZrZRJYEXeJmjyRZYYaDptFABagaN",
+      "size": 4375037,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:40:31.152Z"
+    },
+    "vật lý/lý thầy nguyễn đăng ái tdm 2k9/1. tdpx2027 bản chất và nền tảng vận dụng vật lý thpt/chương 4_hạt nhân/tdpx41_cấu trúc hạt nhân/tdpx41_fgc_cấu trúc của hạt nhân.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY NGUYỄN ĐĂNG ÁI TDM 2k9/1. TDPX2027 BẢN CHẤT VÀ NỀN TẢNG VẬN DỤNG VẬT LÝ THPT/Chương 4_HẠT NHÂN/TDPX41_Cấu trúc hạt nhân/UNI TDPX41_FGC_CẤU TRÚC CỦA HẠT NHÂN.pdf",
+      "sourceFileId": "1qYDUHrfv8S2yAr_HonoUbANnyPbOGTVt",
+      "dstFileId": "1K8hgPVZ3u0d45d_LvVC3zJQGB385KSYQ",
+      "size": 14033814,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:40:51.813Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene/[3. bài 3] – 1. [tài liệu thi online] tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/3. Bài 3 – Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene/UNI [3. Bài 3] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "sourceFileId": "1yh7nFVmcwMQueD00l1sBSuyi933wJ5Md",
+      "dstFileId": "14sZ9nj21Mz3aaoF2VE4P29lRPOyKhx8U",
+      "size": 2031235,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:43:13.325Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene/[3. bài 3] – 4. [bản viết tay] tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/3. Bài 3 – Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene/UNI [3. Bài 3] – 4. [Bản viết tay] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "sourceFileId": "104b71kpEzZwtpLNnnSN-93LvkZ6Od6V9",
+      "dstFileId": "1NrOGUlV_PTiLWY81fvI34UVLXQkmtyTU",
+      "size": 3083096,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:43:21.208Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/3. bài 3 – tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene/[3. bài 3] – 5. [tài liệu btvn] tổng ôn căn bản về điều hòa hoạt động gene và công nghệ gene.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/3. Bài 3 – Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene/UNI [3. Bài 3] – 5. [Tài liệu BTVN] Tổng ôn căn bản về Điều hòa hoạt động gene và công nghệ gene.pdf",
+      "sourceFileId": "1z_1TXDKS52h7ntaxC94vKbQO8byhJjUb",
+      "dstFileId": "1chOSneBkO_rXL0C0syPZmaaNnPwIbYxP",
+      "size": 2443328,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:43:26.514Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/4. bài 4 – tổng ôn căn bản về đột biến gene/[4. bài 4] – 4. [bản viết tay] tổng ôn căn bản về đột biến gene.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/4. Bài 4 – Tổng ôn căn bản về Đột biến gene/UNI [4. Bài 4] – 4. [Bản viết tay] Tổng ôn căn bản về Đột biến gene.pdf",
+      "sourceFileId": "1tMZkB9GjMzt5ZG9Up3UixvJCMmCeyZNK",
+      "dstFileId": "1J33aRtTH6e0axX_-JfvPtUlQHBw8DCyB",
+      "size": 3145277,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:43:39.430Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/03 - chữa đề kscl lần 3/đề khảo sát 2k9 (bản dùng để viết tay).pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/03 - CHỮA ĐỀ KSCL LẦN 3/UNI ĐỀ KHẢO SÁT 2K9 (BẢN DÙNG ĐỂ VIẾT TAY).pdf",
+      "sourceFileId": "1nVbGTic4rXaGnehEbNQTRDxQYnsxNnWm",
+      "dstFileId": "1ne2-3EVVk8r8VfoojSeUgNufxcCBBTqd",
+      "size": 6729748,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:44:38.876Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/03 - chữa đề kscl lần 3/đề khảo sát 2k9.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/03 - CHỮA ĐỀ KSCL LẦN 3/UNI ĐỀ KHẢO SÁT 2K9.pdf",
+      "sourceFileId": "1T-v_I0elAZRtL-NC9sH3G8adelbKKGv4",
+      "dstFileId": "1NSw3s70nk226tZEv5Ajm0upb0Qr5IMaR",
+      "size": 461099,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:44:42.990Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/05 - chữa đề ôn tập cuối học kỳ i - đề số 1/đề số 1 cuối kì 1 sinh học 12 - đề chép tay.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/05 - CHỮA ĐỀ ÔN TẬP CUỐI HỌC KỲ I - ĐỀ SỐ 1/UNI ĐỀ SỐ 1 CUỐI KÌ 1 SINH HỌC 12 - Đề chép tay.pdf",
+      "sourceFileId": "1wzCgPmTKIGj1VRuItoBbBmQyQn_QjYC-",
+      "dstFileId": "13fsfwj1zsdpxLn4wmgp6O65AsIL0Fm6h",
+      "size": 8567490,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:44:51.781Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/05 - chữa đề ôn tập cuối học kỳ i - đề số 1/đề số 1 cuối kì 1 sinh học 12 - đề.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/05 - CHỮA ĐỀ ÔN TẬP CUỐI HỌC KỲ I - ĐỀ SỐ 1/UNI ĐỀ SỐ 1 CUỐI KÌ 1 SINH HỌC 12 - Đề.pdf",
+      "sourceFileId": "1WDMUEHpzQndMWX06Hv4x9DUSn8Kc5KtS",
+      "dstFileId": "1IGSGT6SI-Sv_NGOXNNtPzmWTvl_-mXTL",
+      "size": 1747382,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:44:57.198Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/01 - chữa đề kscl lần 1/kscl đầu năm 2k9 ctay.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/01 - CHỮA ĐỀ KSCL LẦN 1/UNI KSCL ĐẦU NĂM 2K9 ctay.pdf",
+      "sourceFileId": "1Rj3I4epyHK7MvYiLYDhlYndIlLakUkWv",
+      "dstFileId": "1CKYY88qgjYbe_DLi1b-pxeQHeVhisgh8",
+      "size": 7436839,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:08.505Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/02 - chữa đề kscl lần 2/kscl đầu năm 2k9 xps (1).pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/02 - CHỮA ĐỀ KSCL LẦN 2/UNI KSCL ĐẦU NĂM 2K9 XPS (1).pdf",
+      "sourceFileId": "1vKpUDKhSmLztxRWrfaUVkMFnL5PhRnel",
+      "dstFileId": "1cPlZ79x75OxVqMUBM3TrCYDYB4-LZpOs",
+      "size": 398106,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:13.061Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/02 - chữa đề kscl lần 2/kscl đầu năm 2k9 xps lần 2.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/02 - CHỮA ĐỀ KSCL LẦN 2/UNI KSCL ĐẦU NĂM 2K9 XPS lần 2.pdf",
+      "sourceFileId": "1fdhPohqNSB5hEw_vg4P3IZTLPxm0v2zL",
+      "dstFileId": "15k5wpZKo2W0XvkhZQ9RpzVeh03xw7HlI",
+      "size": 2324445,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:20.575Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/01 - chữa đề kscl lần 1/kscl đầu năm 2k9.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/01 - CHỮA ĐỀ KSCL LẦN 1/UNI KSCL ĐẦU NĂM 2K9.pdf",
+      "sourceFileId": "1ahDeZwEtxbU0g07DnZ0uXd7pVSVV4xRH",
+      "dstFileId": "1-erQXcsp-P4jQ_2AFoG6VegmrZ2hE17B",
+      "size": 562334,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:24.840Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/04 - chữa đề thi thử/tck - thi thử tháng 7 chép tay.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/04 - CHỮA ĐỀ THI THỬ/UNI TCK - THI THỬ THÁNG 7 CHÉP TAY.pdf",
+      "sourceFileId": "1vS47B7I53c8g3gbtcuhVVfdheiF2kyie",
+      "dstFileId": "1u2r4QyL2hDVXI0p0SJ5rDrqxmX9p5arO",
+      "size": 11145196,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:41.038Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/04 - chữa đề thi thử/tck - thi thử tháng 7.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/04 - CHỮA ĐỀ THI THỬ/UNI TCK - THI THỬ THÁNG 7.pdf",
+      "sourceFileId": "1JjUtewP_YFUX7nm82MZbvtpJ1YP-8Fc3",
+      "dstFileId": "1XptypYEvPdvYLxRwOqopsoP58Ao_NEwB",
+      "size": 2050649,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:45:46.850Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/07 - thi thử cuối kỳ i - đề 1/đề kiểm tra cuối kì 1 sinh học 12 - 12.12 chép tay.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/07 - THI THỬ CUỐI KỲ I - ĐỀ 1/UNI ĐỀ KIỂM TRA CUỐI KÌ 1 SINH HỌC 12 - 12.12 CHÉP TAY.pdf",
+      "sourceFileId": "1X2IpYfdEhOUcukIGA_ryKpPybI0EaScR",
+      "dstFileId": "1ankp-MypOff8EWLr8LQhdRbdR278J3Z3",
+      "size": 5731289,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:46:01.381Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/06 - chữa đề ôn tập cuối học kỳ i - đề số 2/đề số 2 cuối kì 1 sinh học 12 - đề chép tay.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/06 - CHỮA ĐỀ ÔN TẬP CUỐI HỌC KỲ I - ĐỀ SỐ 2/UNI ĐỀ SỐ 2 CUỐI KÌ 1 SINH HỌC 12 - Đề chép tay.pdf",
+      "sourceFileId": "1GuRC9QwMUPDIT5R7EwEg86m7st3uuU9Z",
+      "dstFileId": "1lSOETYhACp4W27WQd333dyZKH6bs2D9x",
+      "size": 3871005,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:46:09.414Z"
+    },
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/06 - chữa đề ôn tập cuối học kỳ i - đề số 2/đề số 2 cuối kì 1 sinh học 12 - đề.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY TRƯƠNG CÔNG KIÊN QANDA 2K9/1. GIAI ĐOẠN 1: XUẤT PHÁT SỚM/CHỮA ĐỀ KIỂM TRA KHẢO SÁT/06 - CHỮA ĐỀ ÔN TẬP CUỐI HỌC KỲ I - ĐỀ SỐ 2/UNI ĐỀ SỐ 2 CUỐI KÌ 1 SINH HỌC 12 - Đề.pdf",
+      "sourceFileId": "1pQq_z-AL0KwVSthRUfce5w5BecGyj-Ga",
+      "dstFileId": "1w9Bdw8Q_kl4vrEEWg7Bk7iGpkXVP80eN",
+      "size": 1281120,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:46:14.937Z"
+    },
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 32. khí quyển, thủy quyển/04 - file pdf bài tập/file pdf bài tập.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/CHỦ ĐỀ 32. KHÍ QUYỂN, THỦY QUYỂN/04 - File PDF bài tập/UNI File PDF bài tập.pdf",
+      "sourceFileId": "1ITh3jXkvYmJW_ER04AMxDlwMl0Llehj-",
+      "dstFileId": "1VpcIc5fDZXMDC8eDIiudHGX0fJvE-MzO",
+      "size": 8087355,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:47:09.953Z"
+    },
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 33 - sinh quyển, các quy luật của vỏ địa lí/04 - file pdf bài tập/file pdf bài tập.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/CHỦ ĐỀ 33 - SINH QUYỂN, CÁC QUY LUẬT CỦA VỎ ĐỊA LÍ/04 - File PDF bài tập/UNI File PDF bài tập.pdf",
+      "sourceFileId": "1GDoS2DQ6gR7JUawNO03HGeFqrbheoh7X",
+      "dstFileId": "1MGwRogzLFHS4LMJGPRfvyTimT-yc_KcW",
+      "size": 57865444,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:47:51.188Z"
+    },
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 32. khí quyển, thủy quyển/04 - file pdf bài tập/hs - chủ đề 32. khí quyển, thủy quyển.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/CHỦ ĐỀ 32. KHÍ QUYỂN, THỦY QUYỂN/04 - File PDF bài tập/UNI HS - CHỦ ĐỀ 32. KHÍ QUYỂN, THỦY QUYỂN.pdf",
+      "sourceFileId": "1zmBqXJNjxul3C578ROezFak1ciI5RbxX",
+      "dstFileId": "1yPjBNz341G03GUXkmcxqZENQUwktZ_1D",
+      "size": 8087355,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:47:58.499Z"
+    },
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 33 - sinh quyển, các quy luật của vỏ địa lí/04 - file pdf bài tập/hs - chủ đề 33. sinh quyển, các quy luật của vỏ địa lí.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ THẦY TÀI QANDA 2K9/2. Live - Địa lí 12 - Khóa 2K9 Tổng ôn chuyên sâu 2027 - Thầy Trần Văn Tài/CHỦ ĐỀ 33 - SINH QUYỂN, CÁC QUY LUẬT CỦA VỎ ĐỊA LÍ/04 - File PDF bài tập/UNI HS - CHỦ ĐỀ 33. SINH QUYỂN, CÁC QUY LUẬT CỦA VỎ ĐỊA LÍ.pdf",
+      "sourceFileId": "1wrZgA6-gLFhZC3Ff2BnT6eFgOmrqvCCh",
+      "dstFileId": "1oh4F8Xky2hOoLwYUKuM54YSy7GSbadi1",
+      "size": 57865444,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:48:36.171Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/1. luyện đề hq - oa - phần ngôn ngữ - văn học/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/1. Luyện đề HQ - OA - Phần Ngôn ngữ - Văn học/UNI Tài liệu live.pdf",
+      "sourceFileId": "1JwMYRr2mWNsex3g-v45zPuU0-qcphlrp",
+      "dstFileId": "1DgLfzd_jSGVYkOeqVHOP2T1PlmwAgYr8",
+      "size": 935472,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:50:54.351Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/1. luyện đề hq - oa - phần toán học và xử lí số liệu - p1/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/1. Luyện đề HQ - OA - Phần Toán học và Xử lí số liệu - P1/UNI Tài liệu live.pdf",
+      "sourceFileId": "12KiNmvAv2YOxAuiCIwi8pPU0-7kn7-bK",
+      "dstFileId": "1sa6aP1FEB_T_XuTLKiUmdq-7MtgHQk75",
+      "size": 1476649,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:51:00.295Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa/1. tháng 12 - 2026/1. luyện đề hq - oa - môn hóa học/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. HÓA/1. THÁNG 12 - 2026/1. Luyện đề HQ - OA - Môn Hóa học/UNI Tài liệu.pdf",
+      "sourceFileId": "1UA1LogyUcuzIJopdrAAOSHMw0xVnZm_Y",
+      "dstFileId": "1QBN9efe4C01nSEXGabf_2qHTwjOBt4gv",
+      "size": 4942825,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:51:06.680Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh/1. tháng 12 - 2026/1. luyện đề hq - oa - môn sinh học/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/5. SINH/1. THÁNG 12 - 2026/1. Luyện đề HQ - OA - Môn Sinh học/UNI Tài liệu.pdf",
+      "sourceFileId": "1-ARTVR45XBE-GHsNFq6Wfj_ko8WEOKAy",
+      "dstFileId": "1nhjrKxP7YpX6fZY-_RydDpOMM9Q4mWVU",
+      "size": 664519,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:51:11.480Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý/1. tháng 12 - 2026/1. luyện đề hq - oa - môn vật lý/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. LÝ/1. THÁNG 12 - 2026/1. Luyện đề HQ - OA - Môn Vật Lý/UNI Tài liệu.pdf",
+      "sourceFileId": "1cb1G1ttfUILKADGjiuCZ5Wd6QXCo2ehW",
+      "dstFileId": "10BVFoH7nyRpAeUQeAime1p5Fh3xL2fpT",
+      "size": 724068,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:51:16.179Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/2. luyện đề hq - oa - phần toán học và xử lí số liệu - p2/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/2. Luyện đề HQ - OA - Phần Toán học và Xử lí số liệu - P2/UNI Tài liệu live.pdf",
+      "sourceFileId": "1vUENviFuPxa1rCaw6wj-n-6B-gREUw-E",
+      "dstFileId": "12PdGFLrkoHj4fymzugkbgxgHKs5X5V2a",
+      "size": 1476649,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:52:01.425Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/2. luyện đề hq - ob - phần ngôn ngữ - văn học/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/2. Luyện đề HQ - OB - Phần Ngôn ngữ - Văn học/UNI Tài liệu live.pdf",
+      "sourceFileId": "1X40Q757Xa7rGnKNddtWWdqWtvGmPNSII",
+      "dstFileId": "1EVYcGIO6zXwon8OaB_Ey8YRdQ2CUQ7DU",
+      "size": 4611362,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:52:08.926Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa/1. tháng 12 - 2026/2. luyện đề hq - ob - môn hóa học/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. HÓA/1. THÁNG 12 - 2026/2. Luyện đề HQ - OB - Môn Hóa học/UNI Tài liệu.pdf",
+      "sourceFileId": "17AMhpKgcOHR669EnDK_XvzIyzfjdVszq",
+      "dstFileId": "1KEBPtQ3Sl7laRA6mvsIXebYIESgsCutF",
+      "size": 4678765,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:52:15.742Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh/1. tháng 12 - 2026/2. luyện đề hq - ob - môn sinh học/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/5. SINH/1. THÁNG 12 - 2026/2. Luyện đề HQ - OB - Môn Sinh học/UNI Tài liệu.pdf",
+      "sourceFileId": "1nXKkM1RVIp2-qNI1GNu4tCu8Jk08dB0d",
+      "dstFileId": "1aDnGXOhkdKOryzaQ9K4waTIW_bSa0y_b",
+      "size": 677630,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:52:21.278Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý/1. tháng 12 - 2026/2. luyện đề hq - ob - môn vật lý/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. LÝ/1. THÁNG 12 - 2026/2. Luyện đề HQ - OB - Môn Vật Lý/UNI Tài liệu.pdf",
+      "sourceFileId": "12veQyWuy8h-TTgsRGP5NPienixCJanqk",
+      "dstFileId": "1u8C_QJTsIK0hgedsqpmaTKznC6KA7TwP",
+      "size": 785966,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:52:27.028Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/3. luyện đề hq - ob - phần toán học và xử lí số liệu - p1/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/3. Luyện đề HQ - OB - Phần Toán học và Xử lí số liệu - P1/UNI Tài liệu live.pdf",
+      "sourceFileId": "1eV0op1iNTgPbjR8ex4jWkdiyiZ_j5lQR",
+      "dstFileId": "1jI3nDebqM9hkpNIcIzTq6tWdxt42shcn",
+      "size": 1856484,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:16.211Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/3. luyện đề hq - oc - phần ngôn ngữ - văn học/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Phần Ngôn ngữ - Văn học/UNI Tài liệu live.pdf",
+      "sourceFileId": "1YPQRA_Cqa5enAhXNnofOons6RTfjGQpQ",
+      "dstFileId": "1bWMUQtK7_n3Nlmb9IipcbkpzJ1NJ_MVA",
+      "size": 993089,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:21.797Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa/1. tháng 12 - 2026/3. luyện đề hq - oc - môn hóa học/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. HÓA/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Môn Hóa học/UNI Tài liệu.pdf",
+      "sourceFileId": "1ToTTQsESwMWwp3UmZOL2t0XZP-dR87m7",
+      "dstFileId": "14muVI8Uh_tzAcR5PrYULWXr0q6oInLBB",
+      "size": 4744511,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:28.798Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh/1. tháng 12 - 2026/3. luyện đề hq - oc - môn sinh học/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/5. SINH/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Môn Sinh học/UNI Tài liệu.pdf",
+      "sourceFileId": "1nqyrO1LRWWmE2CbYTdyzBzuVUd1_mWcn",
+      "dstFileId": "1gINvqipFvSlEFdU2LjvaV0gcTUioHaFt",
+      "size": 788932,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:33.929Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý/1. tháng 12 - 2026/3. luyện đề hq - oc - môn vật lý/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. LÝ/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Môn Vật Lý/UNI Tài liệu.pdf",
+      "sourceFileId": "17r65Ob1qlpEv4Dfe_zBGrge41SLvyb8d",
+      "dstFileId": "11j72YY6xD4XW2F6aJSGQDSfpTfhB5r1X",
+      "size": 809730,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:38.866Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/4. luyện đề hq - ob - phần toán học và xử lí số liệu - p2/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/4. Luyện đề HQ - OB - Phần Toán học và Xử lí số liệu - P2/UNI Tài liệu live.pdf",
+      "sourceFileId": "1RCtRw33IlAbQhuX-NWez_8LNh7j6TCIh",
+      "dstFileId": "1nDDnCKlvMU4n8YXH9xtQJcHjBHgMrcbP",
+      "size": 1856484,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:53:55.018Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/5. luyện đề hq - oc - phần toán học và xử lí số liệu - p1/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/5. Luyện đề HQ - OC - Phần Toán học và Xử lí số liệu - P1/UNI Tài liệu live.pdf",
+      "sourceFileId": "1Y_1GgEC2BLaV90c_2rrpmmIwEVKqrXa-",
+      "dstFileId": "15lcvrDUmmQ7zQpY_lacAWefMOBToyDhi",
+      "size": 1754298,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:54:11.115Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/2. đại cương hữu cơ và hydrocacbon/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/2. Đại cương Hữu cơ và Hydrocacbon/UNI Bài tập.pdf",
+      "sourceFileId": "10nOwVExqzI7WP3OYV5PYwtwB4zYI8kbp",
+      "dstFileId": "1edN4Rv_2NOL2SzZLpFWP0vJZTUlPc1VB",
+      "size": 529580,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:57:04.342Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/2. đại cương hữu cơ và hydrocacbon/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/2. Đại cương Hữu cơ và Hydrocacbon/UNI Đáp án.pdf",
+      "sourceFileId": "1qD-EZEitgheqpJWowffV5Ar5rFCab4IC",
+      "dstFileId": "1LIHaLEeu8T2vc6lvqK4nHkfKzZPVvANu",
+      "size": 544394,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:57:09.950Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/2. đại cương hữu cơ và hydrocacbon/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/2. Đại cương Hữu cơ và Hydrocacbon/UNI Tài liệu live.pdf",
+      "sourceFileId": "1v7AvP2X0U1GsjPrn8g5IIqLrw0DzWS_Z",
+      "dstFileId": "14-5KZk5IqIRY-uso1CEDtJTx131Z92Wy",
+      "size": 4954874,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:57:18.139Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/3. từ trường và cảm ứng điện từ/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/3. Từ trường và cảm ứng điện từ/UNI Bài tập.pdf",
+      "sourceFileId": "1oOvs7Y4G4Hl1Kh23oekIIG23ZR4_VKzR",
+      "dstFileId": "1NWtg0nA1TqUeMwNwAG8mgFsnGr0iTVME",
+      "size": 854524,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:57:51.672Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/4. cơ sở của sự di truyền và biến dị/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/4. Cơ sở của sự di truyền và biến dị/UNI Bài tập.pdf",
+      "sourceFileId": "1SsebMXL04rqD94nT7kK_qeHRSYSzAx6_",
+      "dstFileId": "15eKGribXgAUEQcofBZsWg-bQSP7P3Y8_",
+      "size": 543352,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:57:56.104Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/4. phương trình lượng giác/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/4. Phương trình lượng giác/UNI Bài tập.pdf",
+      "sourceFileId": "1U60JQI01BR-d6FrBd6Zaf3qAnDQiTo82",
+      "dstFileId": "1gQWG7QHYskJhk2WLCk7wp6HXyvPL73VS",
+      "size": 508792,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:01.156Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/3. từ trường và cảm ứng điện từ/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/3. Từ trường và cảm ứng điện từ/UNI Đáp án.pdf",
+      "sourceFileId": "1ixZt7Ojl6Uu7cUBObqkL8Hz2e2dbIjXO",
+      "dstFileId": "1wuqbta7GinJa_FO0EjklhW2j0nqltb_Z",
+      "size": 870173,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:07.036Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/4. cơ sở của sự di truyền và biến dị/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/4. Cơ sở của sự di truyền và biến dị/UNI Đáp án.pdf",
+      "sourceFileId": "1yViV9YsG2u53EVCDEUo_4gGobSNbhiMw",
+      "dstFileId": "1ahLI3qlwnLGzFZ0K0cYQfIjEpFod-e8a",
+      "size": 556733,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:11.692Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/4. phương trình lượng giác/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/4. Phương trình lượng giác/UNI Đáp án.pdf",
+      "sourceFileId": "12TDJakwi8P2NPIXBjgN0okw_GGt2Z1ce",
+      "dstFileId": "1yYlPAqa7csoJy_Qog5QGazwi-PnG4PM6",
+      "size": 526590,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:16.331Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/4. phương trình lượng giác/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/4. Phương trình lượng giác/UNI Tài liệu live.pdf",
+      "sourceFileId": "1r_MjShwOWf217YtVybOqSRGOe9ZLqrf6",
+      "dstFileId": "1XkT0OY6MPQ6MDO8sgtyxvxUI9lk8Qi5w",
+      "size": 1407968,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:21.695Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/3. từ trường và cảm ứng điện từ/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/3. Từ trường và cảm ứng điện từ/UNI Tài liệu.pdf",
+      "sourceFileId": "1wnSIBoY5MCe6-lOaBMMHBN6x4P81Z7UE",
+      "dstFileId": "12UBSEMoY7z7wR6KnyHaFl_TQ4D-8Z-c4",
+      "size": 1389639,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:27.307Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/4. cơ sở của sự di truyền và biến dị/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/3. Tổng ôn TSA - Phần Tư duy Khoa học - Lớp 2 - Thầy Ngọc, Cô Dung/4. THÁNG 12 - 2026/4. Cơ sở của sự di truyền và biến dị/UNI Tài liệu.pdf",
+      "sourceFileId": "1XfKFcrlaxXonLSaCoWJ7OWCoBdrRpxmw",
+      "dstFileId": "1fOQDsTGjRpAAXU-Yx4f7o-HAXsrUB89U",
+      "size": 8789928,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:36.740Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/5. nguyên hàm, tích phân và phương pháp tính/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/5. Nguyên hàm, tích phân và phương pháp tính/UNI Bài tập.pdf",
+      "sourceFileId": "1uCUssOkaKMj8E0aD_7a_4BwUGM1OHWaR",
+      "dstFileId": "1VECQAQGQ7wiTgXquhBVX5uaJ4L4V_aQ0",
+      "size": 506294,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:52.816Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/5. nguyên hàm, tích phân và phương pháp tính/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/5. Nguyên hàm, tích phân và phương pháp tính/UNI Đáp án.pdf",
+      "sourceFileId": "1x2kkn5OFsERDdtoi3zIn6Bxm2otj80bN",
+      "dstFileId": "1UulO3C1rmCOXLFi3OShSlQcktpgLsq-2",
+      "size": 535499,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:58:57.145Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/5. nguyên hàm, tích phân và phương pháp tính/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/1. Tổng ôn TSA - Phần Tư duy Toán học - Lớp 2 - Thầy Tùng/4. THÁNG 12 - 2026/5. Nguyên hàm, tích phân và phương pháp tính/UNI Tài liệu.pdf",
+      "sourceFileId": "1PnYU8SUEIdhTHpWWhnQBsPvyF0YLzexU",
+      "dstFileId": "11G8V3FtRqSIJHpIOJK0ogVh_UG6elNap",
+      "size": 1802010,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:59:02.938Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/bổ trợ tsa - hsa - vact tdmu 2027/tdmux08_hai phương pháp tính nguyên hàm/bvt_tdmux08_phương pháp tính nguyên hàm đổi biến - viết tay.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/BỔ TRỢ TSA - HSA - VACT TDMU 2027/TDMUX08_Hai phương pháp tính nguyên hàm/UNI BVT_TDMUX08_PHƯƠNG PHÁP TÍNH NGUYÊN HÀM ĐỔI BIẾN - VIẾT TAY.pdf",
+      "sourceFileId": "1o3JrXRlOgar95kpYpzTz6e10IfWZB9o1",
+      "dstFileId": "1dS1lz-2eqvocgso0yhpCpzNqOzZ-hh8D",
+      "size": 26337405,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:59:22.727Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/bổ trợ tsa - hsa - vact tdmu 2027/tdmux09_phương pháp nguyên hàm từng phần/đề tdmux09_đtl_pp tính nguyên hàm từng phần.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/BỔ TRỢ TSA - HSA - VACT TDMU 2027/TDMUX09_Phương pháp nguyên hàm từng phần/UNI ĐỀ TDMUX09_ĐTL_PP TÍNH NGUYÊN HÀM TỪNG PHẦN.pdf",
+      "sourceFileId": "19zeGMkjlku7UqredTjyMdCAx-utSvSDq",
+      "dstFileId": "1o_eWRld2FMdDH20jVPy0x7oihZA2LL8_",
+      "size": 1415424,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:59:26.118Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/bổ trợ tsa - hsa - vact tdmu 2027/tdmux09_phương pháp nguyên hàm từng phần/tdmux09_fgc_pp tính nguyên hàm từng phần.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/BỔ TRỢ TSA - HSA - VACT TDMU 2027/TDMUX09_Phương pháp nguyên hàm từng phần/UNI TDMUX09_FGC_PP TÍNH NGUYÊN HÀM TỪNG PHẦN.pdf",
+      "sourceFileId": "1OxF7gK2q1AnCxwLIQTuyOFlnExtQon7H",
+      "dstFileId": "1TydwTdqmYqqLt_hxX-MFa3-jRVitAY-W",
+      "size": 6082472,
+      "isUni": true,
+      "syncedAt": "2026-12-20T23:59:27.623Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3/1. đề số 2.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/3. LUYỆN ĐỀ/ĐỀ SỐ 3/UNI 1. ĐỀ SỐ 2.pdf",
+      "sourceFileId": "1vghsmVfRQy9BX9re3VyfObYK7zoPeA4v",
+      "dstFileId": "1ME8C8JjTBx32Y4Uf3uhBfV4V9zqWB7Hu",
+      "size": 8950386,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:00:11.818Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3/2. đề số 2- cách dòng.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/3. LUYỆN ĐỀ/ĐỀ SỐ 3/UNI 2. ĐỀ SỐ 2- Cách dòng.pdf",
+      "sourceFileId": "11mG-59SYl2SKxjzLmQVeWW3AN9UTDn-z",
+      "dstFileId": "1N_f8VPW_5GSfL_1HvJVvuqN6O9IvZPvL",
+      "size": 968183,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:00:17.088Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3/3. file viết tay - buổi 2 - đề số 1&2.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/SPT HN1 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM HÀ NỘI 1 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/3. LUYỆN ĐỀ/ĐỀ SỐ 3/UNI 3. File viết tay - Buổi 2 - Đề số 1&2.pdf",
+      "sourceFileId": "1MWSMXSwQe1c57j0KjElHPzWPZCR34Y0C",
+      "dstFileId": "14NhlYT-ooR62ee2C2VD4bngYhV5UD7yX",
+      "size": 5394413,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:00:24.056Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/3. anh/1. phần tiếng anh_tháng 12-2026/1. phương pháp và kĩ năng xử lí phần ngôn ngữ tiếng anh/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. ANH/1. PHẦN TIẾNG ANH_THÁNG 12-2026/1. Phương pháp và kĩ năng xử lí phần Ngôn ngữ Tiếng Anh/UNI Bài tập.pdf",
+      "sourceFileId": "198MXN_Gz_PGnoL6zrZ-J8sAz3w7uGoPx",
+      "dstFileId": "1NCyH5Og8ZWMByYhUtfdIhZw8cP1TsRex",
+      "size": 427783,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:01:55.111Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/4. khoa học/1. suy luận khoa học_tháng 12 - 2026/1. phương pháp xử lý phần suy luận khoa học/bài tập.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. KHOA HỌC/1. SUY LUẬN KHOA HỌC_THÁNG 12 - 2026/1. Phương pháp xử lý phần Suy luận Khoa học/UNI Bài tập.pdf",
+      "sourceFileId": "1km_OJEBvx27DlcsEPjbMViMzxYrLP3jZ",
+      "dstFileId": "15Kkkg9-ui0Q7DGkwKYp-Skp5kfGHOXg6",
+      "size": 467288,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:01:59.886Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/3. anh/1. phần tiếng anh_tháng 12-2026/1. phương pháp và kĩ năng xử lí phần ngôn ngữ tiếng anh/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. ANH/1. PHẦN TIẾNG ANH_THÁNG 12-2026/1. Phương pháp và kĩ năng xử lí phần Ngôn ngữ Tiếng Anh/UNI Đáp án.pdf",
+      "sourceFileId": "1qN5o3pI5TdMeR-hcA0e4mFOtmi1SlpKf",
+      "dstFileId": "1Nx7ZvSN35OmpyBF5L7Trd5Oib_8wGwOj",
+      "size": 437214,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:04.415Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/4. khoa học/1. suy luận khoa học_tháng 12 - 2026/1. phương pháp xử lý phần suy luận khoa học/đáp án.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. KHOA HỌC/1. SUY LUẬN KHOA HỌC_THÁNG 12 - 2026/1. Phương pháp xử lý phần Suy luận Khoa học/UNI Đáp án.pdf",
+      "sourceFileId": "14tr-drLYFOEG3oWeiSQUAR0DCBzRrwS8",
+      "dstFileId": "19rNrz3ag_51DdF5ElvYFawAhtJOqX9Dj",
+      "size": 475127,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:08.925Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/1. toán/1. phần toán - logic & pysl_tháng 12-2026/1. phương pháp và kĩ năng xủ lý phần toán - p1/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. TOÁN/1. PHẦN TOÁN - LOGIC & PYSL_THÁNG 12-2026/1. Phương pháp và kĩ năng xủ lý phần Toán - P1/UNI Tài liệu.pdf",
+      "sourceFileId": "1zcxLOTLr6BzJZG4YWdOLc3UxkLUarEp0",
+      "dstFileId": "1IOpTnnLEIRZpmn7-9J8eFeuZKA3uLlgC",
+      "size": 5257740,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:15.260Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/3. anh/1. phần tiếng anh_tháng 12-2026/1. phương pháp và kĩ năng xử lí phần ngôn ngữ tiếng anh/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/3. ANH/1. PHẦN TIẾNG ANH_THÁNG 12-2026/1. Phương pháp và kĩ năng xử lí phần Ngôn ngữ Tiếng Anh/UNI Tài liệu.pdf",
+      "sourceFileId": "1jSVI0cU1KROfUDSLTE6uwLHG4yEv1Lq6",
+      "dstFileId": "1mQ3NVoLer-KFqUfMzKNpxLymeZ7oQk6J",
+      "size": 4717694,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:21.279Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/2. văn/1. tiếng việt - tháng 12 - 2026/1. phương pháp và kĩ năng xử lí phần ngôn ngữ tiếng việt/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. VĂN/1. TIẾNG VIỆT - THÁNG 12 - 2026/1. Phương pháp và kĩ năng xử lí phần Ngôn ngữ Tiếng việt/UNI Tài liệu.pdf",
+      "sourceFileId": "1b34UtMgnPHSJnvFNEnCUCkEUp5m0i7tA",
+      "dstFileId": "1GXy3ZYtPjdUPu1QysgAsESsLfX9RZiSI",
+      "size": 444274,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:26.177Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/4. khoa học/1. suy luận khoa học_tháng 12 - 2026/1. phương pháp xử lý phần suy luận khoa học/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/4. KHOA HỌC/1. SUY LUẬN KHOA HỌC_THÁNG 12 - 2026/1. Phương pháp xử lý phần Suy luận Khoa học/UNI Tài liệu.pdf",
+      "sourceFileId": "1Hu-Fb2tV1r_Ltcngd6Pkjq2UC8xFNjpN",
+      "dstFileId": "1S5SSY6HA65zkizNxdZcc1uwMW3McT2xt",
+      "size": 4713311,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:32.631Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/1. toán/1. phần toán - logic & pysl_tháng 12-2026/2. phương pháp và kĩ năng xủ lý phần toán - p2/tài liệu.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT HOCMAI 2K9 LUYỆN THI ĐGNL TP.HCM 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. TOÁN/1. PHẦN TOÁN - LOGIC & PYSL_THÁNG 12-2026/2. Phương pháp và kĩ năng xủ lý phần Toán - P2/UNI Tài liệu.pdf",
+      "sourceFileId": "19zUh_K_J-HUGe1TS-VpjbkLLZfNayhAz",
+      "dstFileId": "1GrwvmSgwCDezpFt6YgBz6WII7DfTfWcm",
+      "size": 5228752,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:02:47.721Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3/1. đề số 2.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/3. LUYỆN ĐỀ/ĐỀ SỐ 3/UNI 1. ĐỀ SỐ 2.pdf",
+      "sourceFileId": "1vghsmVfRQy9BX9re3VyfObYK7zoPeA4v",
+      "dstFileId": "1zgQ8WIEwfo8KIYL8lvVIrTSNTgydESMy",
+      "size": 8950386,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:04:57.626Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3/2. đề số 2- cách dòng.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/3. LUYỆN ĐỀ/ĐỀ SỐ 3/UNI 2. ĐỀ SỐ 2- Cách dòng.pdf",
+      "sourceFileId": "11mG-59SYl2SKxjzLmQVeWW3AN9UTDn-z",
+      "dstFileId": "1jJM0RVn-mbnMasqoQsJDXLiMIYJBs-7P",
+      "size": 968183,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:04:59.222Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3/3. file viết tay - buổi 2 - đề số 1&2.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/H-SCA HCM 2K9 PEDA EDU LUYỆN THI ĐGNL SƯ PHẠM TP.HCM 2027/1. GIAI ĐOẠN 1: HỌC NỀN TẢNG LÝ THUYẾT THEO CÁC CHUYÊN ĐỀ/1. TOÁN XPS ĐGNL SP K9/3. LUYỆN ĐỀ/ĐỀ SỐ 3/UNI 3. File viết tay - Buổi 2 - Đề số 1&2.pdf",
+      "sourceFileId": "1MWSMXSwQe1c57j0KjElHPzWPZCR34Y0C",
+      "dstFileId": "1GXTbPXiKdy3UuNTPcBGvHKJGhtFjE8IL",
+      "size": 5394413,
+      "isUni": true,
+      "syncedAt": "2026-12-21T00:05:00.783Z"
     }
   },
   "dstFolderCache": {
@@ -501551,7 +503316,90 @@
     "địa lý/địa lý thầy đàm thanh tùng atschool 2k9/khoá a1 tổng ôn chuyên sâu địa lý 2027/2. địa lý 10/12. chương 9, 10 - live 34 video lý thuyết": "14rmx37H_T_OgzR-TrfWvBpzd7B5uY1h5",
     "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/32. bài 24: bắc trung bộ": "1xshG7LOEPZR6IoqC24T9jZWIC465nCeL",
     "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/4. đề thi thử kiểm tra cuối hk1": "10UMoTZr9wAueRWEtY8lhm7BYbMPDu2qp",
-    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/3. chữa đề 03": "1xXhaWAPhHL359807bknyxOFMNXZm8EEh"
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/3. chữa đề 03": "1xXhaWAPhHL359807bknyxOFMNXZm8EEh",
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$10 - ứng dụng tích phân tính thể tích vật thể qua diện tích mặt cắt": "1vBRNR7MZe7Sas4JR41VpW-AGnP3z3kt9",
+    "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu": "1EXVkNQgPmrekhaGNC6ZaUS27rzu0xDbP",
+    "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e1 - phương trình mặt phẳng": "1xuOHvSGtrW7d3iFtFC1-_nowjuycQ6gx",
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất": "1bcm7i7bz6fKMUu9hcCAKCEuRvbucB1ih",
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f1 - xác suất có điều kiện": "1XsRHD0DJFi6Ks5nMcueTmFGyAaaojkmH",
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f2 - công thức xác suất toàn phần, công thức bayes": "10Q55RymeYyi8JihXCvmqYZ48T33xIV8v",
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 2 - hành trình chinh phục toán 12 tập 2/book2 - mã f - xác suất/book2f3 - biến ngẫu nhiên rời rạc và các số đặc trưng": "1-OL8lScUhAzsFUpiOUMFWivnNKi9EzgP",
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.8 - đề thi hk1 toán 12 sở quảng ninh": "1oKTP1Mv10Hf_eXT2DPSlg-Cgqj6Atk40",
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.9 - đề thi hk1 toán 12 sở hà nội": "1dACI2aOkLVFO_mRKf0MFaJ_LdoMPLSSr",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/bổ trợ tsa - hsa - vact tdmu 2027 - tư duy mở/tdmux09_phương pháp nguyên hàm từng phần": "1DuCKGljbICAFttzerFXyy79zm-QgTI55",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/4. khoá tdmt 2027 kscl và ôn giữa kì - ôn học kì toán lý chất lượng cao/toán 11/tdm11t202706": "16V-nCZSWUO42kEYkZ1X_ot-_2us0QTUS",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/2. khoá tdmy 2027 chinh phục tinh hoa vận dụng cao toán 9+/2.2 tdmyv2027 - vdc thxs/tdmyv23_kĩ năng tô màu tdm": "1DT3u2cTXOlqy3wokxlPRm5kfRwL75nMK",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmza2027": "1PGaclZ4tNViu2RSnCYrOhX-3HZXS7lIB",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmza2027/tdmza01": "19QjHjrYWpk98SUPpgVaV53NzaXBhX4E-",
+    "toán/toán thầy nguyễn đăng ái tdm 2k9/3. khoá tdmz 2027 tinh hoa thực chiến - tổng ôn - về đích/tdmzs2027/tdmzs13": "18DZ4Vu9bb0FfWMFyWhoLnl-QauKXSdtB",
+    "vật lý/lý thầy nguyễn đăng ái tdm 2k9/1. tdpx2027 bản chất và nền tảng vận dụng vật lý thpt/chương 4_hạt nhân": "15Q96w5BNNwrcGwGMvCawHsBC5fU0i4QK",
+    "vật lý/lý thầy nguyễn đăng ái tdm 2k9/1. tdpx2027 bản chất và nền tảng vận dụng vật lý thpt/chương 4_hạt nhân/tdpx41_cấu trúc hạt nhân": "1_eipdZS9fIqkH5JqWxWzY4geDbreGOy0",
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát": "1h1c5K3i9R2yxyyB2_VnwOG0p-ONX7qu7",
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/01 - chữa đề kscl lần 1": "1B6zeLxdZVn1ZbmJHfFzxw9wkkkyyB7LN",
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/02 - chữa đề kscl lần 2": "1ztWlgPz9HUhYyh9bjUyAM8da73CBHxxH",
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/03 - chữa đề kscl lần 3": "1J2etRjUce8hM4kSgRXPWpkATJgFWzUYw",
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/05 - chữa đề ôn tập cuối học kỳ i - đề số 1": "1zvsRQs44RXPLsNMxDFE3HirSPicx7GBS",
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/04 - chữa đề thi thử": "1IdQPez0HxO7OI95e03ioEkoWbinIzO_N",
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/06 - chữa đề ôn tập cuối học kỳ i - đề số 2": "1f9JVOp0i-e_BTFrHcyGBO8P9IhrvKPAC",
+    "sinh học/sinh thầy trương công kiên qanda 2k9/1. giai đoạn 1: xuất phát sớm/chữa đề kiểm tra khảo sát/07 - thi thử cuối kỳ i - đề 1": "1MCNjBiUvQRmOjTY_wWtKIwIlrqq_Z3dY",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 32. khí quyển, thủy quyển": "1sSKafxtZnSfRgvkvrfA7atTeV9N6bYQf",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 32. khí quyển, thủy quyển/04 - file pdf bài tập": "11oXIvnGZ10AhgDIhjSi82_depI46rA5T",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 33 - sinh quyển, các quy luật của vỏ địa lí": "1LYffpmSRGbW5xdGpZNBfLcBcse6tIHL8",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 33 - sinh quyển, các quy luật của vỏ địa lí/04 - file pdf bài tập": "1xYQiKXJz5loGsvMOQa_o7xjfoAGLeWVC",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 32. khí quyển, thủy quyển/01 - video bài giảng phần 1": "1fBhjdJfYJz-d0IgAwpHp0RibE1pcQiqr",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 33 - sinh quyển, các quy luật của vỏ địa lí/01 - video bài giảng phần 1": "1ckiWnkVijsKtK1uIe-bEHmYd4w8e0fSa",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 32. khí quyển, thủy quyển/02 - video bài giảng phần 2": "1PPN_oOvWeFUxTRZq-3ZFw4io8pN39dE1",
+    "địa lý/địa lý thầy tài qanda 2k9/2. live - địa lí 12 - khóa 2k9 tổng ôn chuyên sâu 2027 - thầy trần văn tài/chủ đề 33 - sinh quyển, các quy luật của vỏ địa lí/02 - video bài giảng phần 2": "1f3WR2cIrDeaihcdGmF1KQ5giEOysX7oM",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề": "1VlZW0K3G-fwtKWq00TFiOSv1i65D0zn8",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa": "1BuFX19SK2izrYorCdLpF8fAm6ZTyIXfF",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa/1. tháng 12 - 2026": "1apmGErjf_1OMlOs2yhqQqsba6FbmKwB5",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa/1. tháng 12 - 2026/1. luyện đề hq - oa - môn hóa học": "1-72pKss9pSSi6eVylx2NLt8EpyhaHHmJ",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh": "11OWb7nj79QYvjOrY6SDOWSF0bhXROTZC",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh/1. tháng 12 - 2026": "1zKjiIxCUmlHZGHwfZfE11r9buM_4Fckl",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh/1. tháng 12 - 2026/1. luyện đề hq - oa - môn sinh học": "17A_TgyVjwEkAJfbCAaLtQ6DFK-0CJjjb",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý": "1XHLY6gmUtDfd9EB03UEu5CaR_Ti4i2np",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý/1. tháng 12 - 2026": "1xjCBoh4Fsts0dGZYBaw0HaJ8qmpaokY-",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý/1. tháng 12 - 2026/1. luyện đề hq - oa - môn vật lý": "1QeZPKbrCd-sg3ibDkTexX9Z-nquHHp5S",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn": "1_qQpFv9YiOkgbqsgwDbUbR3DFSa_KVjt",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026": "1qnpfTpTbfBFXDpYs5t1duvBESDEVwA2L",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/1. luyện đề hq - oa - phần ngôn ngữ - văn học": "1a4FkSRQEqSnfr6DvZBG5P9aGvZ11vhGZ",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán": "1JTVb1g9wfn19yodami-vrGC9vzrZmFlW",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026": "1CfW-YRhZTNpdjJ7YAXSQD1xzGWIwziPr",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/1. luyện đề hq - oa - phần toán học và xử lí số liệu - p1": "1gEGzM3MMdXz-rhkQHBsLzOgf5CwpicqO",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/2. luyện đề hq - oa - phần toán học và xử lí số liệu - p2": "1dwcCwdp0WWSPHtG4wNho-Ioc4M9QgMSm",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa/1. tháng 12 - 2026/2. luyện đề hq - ob - môn hóa học": "1K0uIXgkIuIWMc0cyOsYJr1kOJueNS3z-",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh/1. tháng 12 - 2026/2. luyện đề hq - ob - môn sinh học": "1dKqCKyNL-yLjjdDkCeNjCsKuUpD6vnum",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý/1. tháng 12 - 2026/2. luyện đề hq - ob - môn vật lý": "1sST8AvN2SiK8PP5dtRaGmoK1uZ-F2vI1",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/2. luyện đề hq - ob - phần ngôn ngữ - văn học": "1wd-VVCvhG4mOjOte9pnzpZZ82iJcIfqo",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/3. luyện đề hq - ob - phần toán học và xử lí số liệu - p1": "1WeWPww0CMQM_tLLrjBH5Ep1OLAztu8L8",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/4. hóa/1. tháng 12 - 2026/3. luyện đề hq - oc - môn hóa học": "1uTOycr0K6LsFgLsa-pFhXpEehOu8EZoc",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/5. sinh/1. tháng 12 - 2026/3. luyện đề hq - oc - môn sinh học": "1VgSdrgDVF9HW-N0vhPbwqE4TmicxkNwN",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/3. lý/1. tháng 12 - 2026/3. luyện đề hq - oc - môn vật lý": "1lEwWIQ3n_XqkAxb-wRfvvXrdkEvf0F39",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/3. luyện đề hq - oc - phần ngôn ngữ - văn học": "1lfe21SvW3pqUkLHgly20jXpaadKHAEuv",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/4. luyện đề hq - ob - phần toán học và xử lí số liệu - p2": "1mzE9ZcA7nbPsrBbFrQdD-c8R2BtQr7zj",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/5. luyện đề hq - oc - phần toán học và xử lí số liệu - p1": "1e1ZFCCRqXHRYXCMrRooDslIjeH77WZV3",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/2. đại cương hữu cơ và hydrocacbon": "1P-ysed5grq0xmQHj4J7gCHYW5PHWixov",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/3. từ trường và cảm ứng điện từ": "1YeT_hgTsbaLpjtTXz6ueAeLFHb3pSevZ",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/3. tổng ôn tsa - phần tư duy khoa học - lớp 2 - thầy ngọc, cô dung/4. tháng 12 - 2026/4. cơ sở của sự di truyền và biến dị": "1ZnVfydmCaCbtGwybMfA1YmXHiGFueXXD",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/4. phương trình lượng giác": "1j8mAdYXKVrmaJp3OeTx9FGz0aXm9wurC",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/tsa hocmai 2k9 luyện thi đánh giá tư duy đhbk hà nội 2027/2. giai đoạn 2: topuni tổng ôn tsa/1. lớp 2 (lớp mới học từ tháng 9)/1. tổng ôn tsa - phần tư duy toán học - lớp 2 - thầy tùng/4. tháng 12 - 2026/5. nguyên hàm, tích phân và phương pháp tính": "1N5ONlKHgFnLvys8CUIEEfJB9ysHVcsmN",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/bổ trợ tsa - hsa - vact tdmu 2027/tdmux09_phương pháp nguyên hàm từng phần": "1l-Dkv099Lk6LW1msphUCPTqKa4MFaLTT",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/spt hn1 2k9 peda edu luyện thi đgnl sư phạm hà nội 1 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3": "1V2EgbuyGy5gwv1uAnVh9VTFwKqZxHkJ5",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề": "1gpTeFgWWIAKNzJDrMRTCpX7uJvwTkelM",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/1. toán": "1SUsA0huGd0KPC3dhSBZbtov9HTKY-QCv",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/1. toán/1. phần toán - logic & pysl_tháng 12-2026": "1dFb-ZcCgekxXAMucufcBeZlxia_U9q73",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/1. toán/1. phần toán - logic & pysl_tháng 12-2026/1. phương pháp và kĩ năng xủ lý phần toán - p1": "13BSZQlZZnCH4rggIEwEFxFKn4tNjBc-G",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/3. anh": "1YIpf0O1X-B6McDg6BILeKgOotcVFm9EU",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/3. anh/1. phần tiếng anh_tháng 12-2026": "1x_xSOdwZjwzC9XfLmvG58ziM5wkpZMe5",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/3. anh/1. phần tiếng anh_tháng 12-2026/1. phương pháp và kĩ năng xử lí phần ngôn ngữ tiếng anh": "1Fx6KUCgMZitzuxKuMScLaUjbnoK2xIBf",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/2. văn": "13pdYpxlFI51EW2XJkVTbPZ25QFYdeYnL",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/2. văn/1. tiếng việt - tháng 12 - 2026": "1kyrShSF_IzZxo7mF2lYCDEI5_s3mvRaa",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/2. văn/1. tiếng việt - tháng 12 - 2026/1. phương pháp và kĩ năng xử lí phần ngôn ngữ tiếng việt": "1lNXymLrTAAQ4DbZgTGzpsg71Vv-xpRL6",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/4. khoa học": "1NramkEk-rfKcqanI1kh6uNY8oM8Gz5gT",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/4. khoa học/1. suy luận khoa học_tháng 12 - 2026": "1LU-vhroECiUuum9zUZcHHluaEh1RbQrf",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/4. khoa học/1. suy luận khoa học_tháng 12 - 2026/1. phương pháp xử lý phần suy luận khoa học": "1Pw05edYYIiitY4mu8FEqcKl6Zgzv22lm",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act hocmai 2k9 luyện thi đgnl tp.hcm 2027/3. giai đoạn 3: topuni luyện đề/1. toán/1. phần toán - logic & pysl_tháng 12-2026/2. phương pháp và kĩ năng xủ lý phần toán - p2": "1VFgDvehK7aumH5W4Ah5JI6oKvkq2o7Hm",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/1. toán xps đgnl sp k9/3. luyện đề/đề số 3": "1NS2PJ0idi5rh81qudk9Q7sUlbLSyUMQ4"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
