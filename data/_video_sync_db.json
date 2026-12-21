@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T00:05:37.787Z",
+  "updatedAt": "2026-12-21T23:53:38.149Z",
   "syncedFileIds": {
     "1uPSv4e6so8n3mp5YeBt_H8wYfLvIr1xF": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN QUỐC CHÍ THAYCHI 2K9/1. KHÓA KIẾN THỨC NỀN TẢNG LỚP 12 - 2009/ÔN TẬP GIỮA HỌC KÌ I/6.ĐỀ THI GIỮA HỌC KÌ 1 - ĐỀ SỐ 6/CHỮA ĐỀ ÔN TẬP GIỮA HK1 SỐ 6.mp4",
@@ -195177,6 +195177,574 @@
       "size": 393742312,
       "dstFileId": "1lRgOngAtl0IJnTwu1tfCIUIupYFCoUef",
       "syncedAt": "2026-12-21T00:02:40.853Z"
+    },
+    "1iVUbGqb8dSEjUul6POwGNxFcIl9iphWH": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/29. Theme 20. Tư duy xử lí câu hỏi đúng sai kết hợp công thức xác suất có điều kiện, công thức xác suất toàn phần và công thức Bayes - Buổi 1/Theme 20 - Buổi 1.mp4",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/29. theme 20. tư duy xử lí câu hỏi đúng sai kết hợp công thức xác suất có điều kiện, công thức xác suất toàn phần và công thức bayes - buổi 1/theme 20 - buổi 1.mp4",
+      "title": "Theme 20 - Buổi 1.mp4",
+      "size": 1358477284,
+      "dstFileId": "1SyP_ziHUXwXdOjn7EOSb6jcPZd4fSZcz",
+      "syncedAt": "2026-12-21T23:04:31.197Z"
+    },
+    "1LrWtFCxaIDYXJmeUarrqzc_kwaJe_SX7": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/30. Theme 20. Tư duy xử lí câu hỏi đúng sai kết hợp công thức xác suất có điều kiện, công thức xác suất toàn phần và công thức Bayes - Buổi 2/Theme 20 - Buổi 2.mp4",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/30. theme 20. tư duy xử lí câu hỏi đúng sai kết hợp công thức xác suất có điều kiện, công thức xác suất toàn phần và công thức bayes - buổi 2/theme 20 - buổi 2.mp4",
+      "title": "Theme 20 - Buổi 2.mp4",
+      "size": 897116636,
+      "dstFileId": "1DuTYca-mn7DTFXwLkF0X2W20A-g6Z0O1",
+      "syncedAt": "2026-12-21T23:04:33.151Z"
+    },
+    "1zHNNAx6E3YydZWeqHlHfgHFRNc9Yo5OV": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/4. Cuộc chiến số 3 ( đề sở Lạng Sơn sách tổng hợp đề trường sở năm 2026 )/Cuộc chiến số 3 ( đề sở Lạng Sơn).mp4",
+      "normRelPath": "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/4. cuộc chiến số 3 ( đề sở lạng sơn sách tổng hợp đề trường sở năm 2026 )/cuộc chiến số 3 ( đề sở lạng sơn).mp4",
+      "title": "Cuộc chiến số 3 ( đề sở Lạng Sơn).mp4",
+      "size": 1485748184,
+      "dstFileId": "1x9xo1dR6dRH-Ja5ojgsQncVAdShTcYiW",
+      "syncedAt": "2026-12-21T23:09:12.381Z"
+    },
+    "1Y6Od0UH4zhrFFSTLdL-6XYgwAdBjdNUe": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/ĐỀ CƠ BẢN/ĐỀ CƠ BẢN – Đề số 04/[Đề số 04] – 2. [Live chữa] ĐỀ CƠ BẢN – Đề số 04.mp4",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/đề cơ bản/đề cơ bản – đề số 04/[đề số 04] – 2. [live chữa] đề cơ bản – đề số 04.mp4",
+      "title": "[Đề số 04] – 2. [Live chữa] ĐỀ CƠ BẢN – Đề số 04.mp4",
+      "size": 1865199066,
+      "dstFileId": "1EybI3X-wSHzMhIlxJdMNR95sUwH12NO8",
+      "syncedAt": "2026-12-21T23:19:31.273Z"
+    },
+    "1SJFnvT1ivLmZ-Wms93gz-RCltrOO_ruH": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/7. Bài 4: Phóng xạ P3/Bài 4. Phóng xạ - p3.mp4",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/7. bài 4: phóng xạ p3/bài 4. phóng xạ - p3.mp4",
+      "title": "Bài 4. Phóng xạ - p3.mp4",
+      "size": 489145225,
+      "dstFileId": "11tW7aGREet_dWP-Of15fiPi-zQhWLyT4",
+      "syncedAt": "2026-12-21T23:22:15.039Z"
+    },
+    "1ErIqYkwNTbeLyGCevrOdOHVQtvORcSMD": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2.1 BỔ TRỢ LIVE C/CHƯƠNG 1: VẬT LÍ NHIỆT/37. CHỮA ĐỀ ÔN THI CUỐI HK1- ĐỀ 04/CHỮA ĐỀ ÔN THI CUỐI HK1- ĐỀ 04.mp4",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2.1 bổ trợ live c/chương 1: vật lí nhiệt/37. chữa đề ôn thi cuối hk1- đề 04/chữa đề ôn thi cuối hk1- đề 04.mp4",
+      "title": "CHỮA ĐỀ ÔN THI CUỐI HK1- ĐỀ 04.mp4",
+      "size": 421586402,
+      "dstFileId": "1MjBYYyXB-ZeFbd-dulRs9RPbPlJYEAyy",
+      "syncedAt": "2026-12-21T23:22:55.862Z"
+    },
+    "143IPrc7tPaYlFBqpGIO0eUGGtrJhR7rG": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1005. THÍ NGHIỆM XÁC ĐỊNH NHIỆT NÓNG CHẢY RIÊNG/E1005. THÍ NGHIỆM ĐO NHIỆT NÓNG CHẢY RIÊNG - P2.mp4",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1005. thí nghiệm xác định nhiệt nóng chảy riêng/e1005. thí nghiệm đo nhiệt nóng chảy riêng - p2.mp4",
+      "title": "E1005. THÍ NGHIỆM ĐO NHIỆT NÓNG CHẢY RIÊNG - P2.mp4",
+      "size": 56416242,
+      "dstFileId": "1DvuVWtwQBiQKMUzPdnaoJ_Kv-smgbkK9",
+      "syncedAt": "2026-12-21T23:24:13.414Z"
+    },
+    "13EHSDD8Kk-xNVVRwyHZxNBfwew628jMA": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1007. THÍ NGHIỆM KIỂM CHỨNG ĐỊNH LUẬT ĐẲNG NHIỆT/E1007. THÍ NGHIỆM KIỂM CHỨNG ĐỊNH LUẬT ĐẲNG NHIỆT.mp4",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1007. thí nghiệm kiểm chứng định luật đẳng nhiệt/e1007. thí nghiệm kiểm chứng định luật đẳng nhiệt.mp4",
+      "title": "E1007. THÍ NGHIỆM KIỂM CHỨNG ĐỊNH LUẬT ĐẲNG NHIỆT.mp4",
+      "size": 186312959,
+      "dstFileId": "11idacibvhEtnEeRP1ZixAtEh959rR8NN",
+      "syncedAt": "2026-12-21T23:24:24.363Z"
+    },
+    "17Iblo_sWSP1WVzEg5RiqFMr87CXmTxYN": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1009. THÍ NGHIỆM VỀ TƯƠNG TÁC TỪ/E1009. THÍ NGHIỆM VỀ LỰC TỪ - P1.mp4",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1009. thí nghiệm về tương tác từ/e1009. thí nghiệm về lực từ - p1.mp4",
+      "title": "E1009. THÍ NGHIỆM VỀ LỰC TỪ - P1.mp4",
+      "size": 84383851,
+      "dstFileId": "1BG1QQRT0i6vlN0MgXQsB5hBnbb-CrDpy",
+      "syncedAt": "2026-12-21T23:24:35.972Z"
+    },
+    "1fOJYd-FWXE7EQzLLZ_M3f3P-Ikw2Iz3s": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1008. THÍ NGHIỆM KIẾM CHỨNG ĐỊNH LUẬT ĐẲNG ÁP VÀ ĐẲNG TÍCH/ET008. THÍ NGHIỆM KIỂM CHỨNG ĐỊNH LUẬT ĐẲNG ÁP VÀ ĐẲNG TÍCH.mp4",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1008. thí nghiệm kiếm chứng định luật đẳng áp và đẳng tích/et008. thí nghiệm kiểm chứng định luật đẳng áp và đẳng tích.mp4",
+      "title": "ET008. THÍ NGHIỆM KIỂM CHỨNG ĐỊNH LUẬT ĐẲNG ÁP VÀ ĐẲNG TÍCH.mp4",
+      "size": 219770320,
+      "dstFileId": "1eTSMDAOC9HNe20BdSJ0LaVx_tf0NYcPB",
+      "syncedAt": "2026-12-21T23:24:48.765Z"
+    },
+    "1ZxYxsQMtUj0Wb9wSxMUfVqKv7gfoRoBd": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/3. KHOÁ N THỰC CHIẾN LUYỆN ĐỀ/CHỮA 40 ĐỀ - SÁCH THỰC CHIẾN LUYỆN ĐỀ/Đề số 02/N1002. ĐỀ SỐ 02.mp4",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/3. khoá n thực chiến luyện đề/chữa 40 đề - sách thực chiến luyện đề/đề số 02/n1002. đề số 02.mp4",
+      "title": "N1002. ĐỀ SỐ 02.mp4",
+      "size": 76647840,
+      "dstFileId": "1EwUQ6ojcbWrVw7ND4y3EUyDeRQZTVeGX",
+      "syncedAt": "2026-12-21T23:25:30.924Z"
+    },
+    "1Hilf6ZpxtKgBqaNqTeRXJSKsfphX_NO4": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/3. KHOÁ N THỰC CHIẾN LUYỆN ĐỀ/CHỮA 40 ĐỀ - SÁCH THỰC CHIẾN LUYỆN ĐỀ/ĐỀ SỐ 03/N1003. ĐỀ 03.mp4",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/3. khoá n thực chiến luyện đề/chữa 40 đề - sách thực chiến luyện đề/đề số 03/n1003. đề 03.mp4",
+      "title": "N1003. ĐỀ 03.mp4",
+      "size": 49366796,
+      "dstFileId": "1mGQvjTJhlxa-eJj-10ypLVcFHfHlceBl",
+      "syncedAt": "2026-12-21T23:25:33.017Z"
+    },
+    "1dPt5fT4aCzehXyGYfpL53AO6VMyJeXdY": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/3. KHOÁ N THỰC CHIẾN LUYỆN ĐỀ/CHỮA 40 ĐỀ - SÁCH THỰC CHIẾN LUYỆN ĐỀ/ĐỀ SỐ 04/N1004. ĐỀ 04.mp4",
+      "normRelPath": "vật lý/lý thầy lê tùng ưng tens 2k9/3. khoá n thực chiến luyện đề/chữa 40 đề - sách thực chiến luyện đề/đề số 04/n1004. đề 04.mp4",
+      "title": "N1004. ĐỀ 04.mp4",
+      "size": 57178517,
+      "dstFileId": "1BE_DNFJ_Uk1Fn7Spc87hAA7aYbYNrhz9",
+      "syncedAt": "2026-12-21T23:25:34.646Z"
+    },
+    "1YWGq3ezv1fCE-pli-pN_oQ03mV_Eji2S": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/10. BÀI TOÁN BÌNH GAS-ĐUN SÔI NƯỚC/BÀI TOÁN BÌNH GAS, ĐUN SÔI NƯỚC.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/10. bài toán bình gas-đun sôi nước/bài toán bình gas, đun sôi nước.mp4",
+      "title": "BÀI TOÁN BÌNH GAS, ĐUN SÔI NƯỚC.mp4",
+      "size": 159436063,
+      "dstFileId": "11YLgeQg-CEpi4t7s72F4Ax2nsu-o-MDg",
+      "syncedAt": "2026-12-21T23:28:46.247Z"
+    },
+    "1j7JaGhkPlUMIjfN387i2xTdE1-PSw6n8": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/8. CHƯƠNG 8- KIM LOẠI CHUYỂN TIẾP DÃY THỨ NHẤT VÀ PHỨC CHẤT/10. ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 01/HÓA 12-CHƯƠNG 8-ĐỀ 01- LUYỆN TẬP HÓA HỌC LỚP 12.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/8. chương 8- kim loại chuyển tiếp dãy thứ nhất và phức chất/10. đề luyện tập chương 8 số 01/hóa 12-chương 8-đề 01- luyện tập hóa học lớp 12.mp4",
+      "title": "HÓA 12-CHƯƠNG 8-ĐỀ 01- LUYỆN TẬP HÓA HỌC LỚP 12.mp4",
+      "size": 61447758,
+      "dstFileId": "1ZMwVTEoVD5Xzuw7eciA9i5xV8K3P6rBh",
+      "syncedAt": "2026-12-21T23:28:48.360Z"
+    },
+    "1YGHpnbL3_BB0X7usIa2FTTB-Ke9HV2P5": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/11. BÀI TOÁN NHIỆT LƯỢNG 01/BÀI TẬP NHIỆT LƯỢNG 01.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/11. bài toán nhiệt lượng 01/bài tập nhiệt lượng 01.mp4",
+      "title": "BÀI TẬP NHIỆT LƯỢNG 01.mp4",
+      "size": 139865593,
+      "dstFileId": "1Co_Vt9qaacQFQbJX4Iu5C0PXXdcipoht",
+      "syncedAt": "2026-12-21T23:29:18.984Z"
+    },
+    "1vu5vsKVqV3nRzLRi7v6iutG8Z88FvHkL": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/12. BÀI TOÁN NHIỆT LƯỢNG 02/BÀI TẬP NHIỆT LƯỢNG 02.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/12. bài toán nhiệt lượng 02/bài tập nhiệt lượng 02.mp4",
+      "title": "BÀI TẬP NHIỆT LƯỢNG 02.mp4",
+      "size": 94778314,
+      "dstFileId": "13BCKNWO9SJP1uCtWvang3vGpvwBU6OKg",
+      "syncedAt": "2026-12-21T23:29:20.848Z"
+    },
+    "1juML4q0PKwtR765SK4CmHrDl_8--loRe": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/8. CHƯƠNG 8- KIM LOẠI CHUYỂN TIẾP DÃY THỨ NHẤT VÀ PHỨC CHẤT/11. ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 02/HÓA 12-CHƯƠNG 8-ĐỀ 02- LUYỆN TẬP HÓA HỌC LỚP 12.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/8. chương 8- kim loại chuyển tiếp dãy thứ nhất và phức chất/11. đề luyện tập chương 8 số 02/hóa 12-chương 8-đề 02- luyện tập hóa học lớp 12.mp4",
+      "title": "HÓA 12-CHƯƠNG 8-ĐỀ 02- LUYỆN TẬP HÓA HỌC LỚP 12.mp4",
+      "size": 53895419,
+      "dstFileId": "1jI6GrC1jGpVrUkrMSuxEjYzumePQhRgs",
+      "syncedAt": "2026-12-21T23:29:34.844Z"
+    },
+    "1VOzaob2SVadY02qnNPNPlJoN457INTjr": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/13. BÀI TOÁN VDC VỀ NHIỆT ĐỐT CHÁY HYDROCARBON-ALCOHOL/BÀI TOÁN NHIỆT LƯỢNG HYDROCARBON ALCOHOL FULL.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/13. bài toán vdc về nhiệt đốt cháy hydrocarbon-alcohol/bài toán nhiệt lượng hydrocarbon alcohol full.mp4",
+      "title": "BÀI TOÁN NHIỆT LƯỢNG HYDROCARBON ALCOHOL FULL.mp4",
+      "size": 312265138,
+      "dstFileId": "1s1UlXSsysFjYG1TuUBRbyxB0ErRxNQiM",
+      "syncedAt": "2026-12-21T23:30:07.525Z"
+    },
+    "1zKkA7ifceaNFI7xCr4N-tmFrWzFrrcB4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/14. BÀI TẬP VDC VỀ NĂNG LƯỢNG/BÀI TOÁN VẬN DỤNG CAO NĂNG LƯỢNG HÓA HỌC.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/14. bài tập vdc về năng lượng/bài toán vận dụng cao năng lượng hóa học.mp4",
+      "title": "BÀI TOÁN VẬN DỤNG CAO NĂNG LƯỢNG HÓA HỌC.mp4",
+      "size": 244925083,
+      "dstFileId": "1rMRVPUQkvo0gx4norDlflivaDLFWxdoD",
+      "syncedAt": "2026-12-21T23:30:22.131Z"
+    },
+    "12fs9I7LZGJfkVatj2vrfwxMBaGucO6Hh": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/15. BÀI TẬP NÂNG CAO TỔNG HỢP AMMONIA/CHUỖI LIVE BÀI TẬP VDC SỐ 09.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/15. bài tập nâng cao tổng hợp ammonia/chuỗi live bài tập vdc số 09.mp4",
+      "title": "CHUỖI LIVE BÀI TẬP VDC SỐ 09.mp4",
+      "size": 364828297,
+      "dstFileId": "1yZGpFVHYY11XQQUg6ghrCTnwlBfhFi33",
+      "syncedAt": "2026-12-21T23:30:23.804Z"
+    },
+    "1VJO_D2Gp9INIlI9_WXZjSzvsuCMcMaOu": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/17. BÀI TOÁN OLEUM NÂNG CAO/BÀI TẬP VẬN DỤNG CAO VỀ OLEUM.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/17. bài toán oleum nâng cao/bài tập vận dụng cao về oleum.mp4",
+      "title": "BÀI TẬP VẬN DỤNG CAO VỀ OLEUM.mp4",
+      "size": 928025932,
+      "dstFileId": "1U2EFl4k41Ax8-7G2um4jtlgpmc3VDYu8",
+      "syncedAt": "2026-12-21T23:30:49.448Z"
+    },
+    "1RY-I4ubppUUxyxX8wMxKSS8RfzZpJV7n": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/16. BÀI TOÁN OLEUM BỔ SUNG/BÀI TOÁN OLEUM-SẢN XUẤT H2SO4.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/16. bài toán oleum bổ sung/bài toán oleum-sản xuất h2so4.mp4",
+      "title": "BÀI TOÁN OLEUM-SẢN XUẤT H2SO4.mp4",
+      "size": 1458423119,
+      "dstFileId": "1Y3gaX8cY0goVbqGzIDbioT0jzivzNRwB",
+      "syncedAt": "2026-12-21T23:30:57.737Z"
+    },
+    "1yKkcnj3uZ4njLMvz0eUURpcOF22mGCAZ": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/18. BÀI TOÁN NÂNG CAO VỀ XỬ LÝ NƯỚC NHIỄM AMMONIUM/BÀI TẬP VDC XỬ LÝ NƯỚC NHIỄM AMMONIUM.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/18. bài toán nâng cao về xử lý nước nhiễm ammonium/bài tập vdc xử lý nước nhiễm ammonium.mp4",
+      "title": "BÀI TẬP VDC XỬ LÝ NƯỚC NHIỄM AMMONIUM.mp4",
+      "size": 177059275,
+      "dstFileId": "1Kh3TAkoYfvZU9tXO8aCaz13BT5N-kUe3",
+      "syncedAt": "2026-12-21T23:31:18.905Z"
+    },
+    "1vGMfS0wD4hXaAb4eegEw3ylZXyPNaMc3": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/19. BỔ SUNG BÀI TOÁN HIỆU SUẤT TỔNG HỢP SO3, NH3 (PHẦN 1) - (PHẦN 2)/BÀI TOÁN HIỆU SUẤT TỔNG HỢP NH3, SO3-B1.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/19. bổ sung bài toán hiệu suất tổng hợp so3, nh3 (phần 1) - (phần 2)/bài toán hiệu suất tổng hợp nh3, so3-b1.mp4",
+      "title": "BÀI TOÁN HIỆU SUẤT TỔNG HỢP NH3, SO3-B1.mp4",
+      "size": 733275518,
+      "dstFileId": "1oiyhyy82Vq3QHQeX-wF7p4jZu0cutgXA",
+      "syncedAt": "2026-12-21T23:31:20.590Z"
+    },
+    "1VFeIClBEo2u_LpdUf1_KXd6PWUJcYzcg": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/19. BỔ SUNG BÀI TOÁN HIỆU SUẤT TỔNG HỢP SO3, NH3 (PHẦN 1) - (PHẦN 2)/BÀI TOÁN HIỆU SUẤT TỔNG HỢP NH3, SO3-B2.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/19. bổ sung bài toán hiệu suất tổng hợp so3, nh3 (phần 1) - (phần 2)/bài toán hiệu suất tổng hợp nh3, so3-b2.mp4",
+      "title": "BÀI TOÁN HIỆU SUẤT TỔNG HỢP NH3, SO3-B2.mp4",
+      "size": 688891020,
+      "dstFileId": "1oC4KNipkwgmwiCDuXT4DaUKIZpyCk0Jg",
+      "syncedAt": "2026-12-21T23:31:22.268Z"
+    },
+    "1qst_B_ZuX-ZZAG1ZviG5ZPEQ-G6qqXDN": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/32. ĐỀ THI THAM KHẢO MÔN HÓA SPT-ĐHSPHN 2026-2027/ĐỀ THI THAM KHẢO MÔN HÓA SPT-ĐHSPHN 2026-2027.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/32. đề thi tham khảo môn hóa spt-đhsphn 2026-2027/đề thi tham khảo môn hóa spt-đhsphn 2026-2027.mp4",
+      "title": "ĐỀ THI THAM KHẢO MÔN HÓA SPT-ĐHSPHN 2026-2027.mp4",
+      "size": 220216564,
+      "dstFileId": "1KLJK59EPnECCWUJuYc6NXIZc55bjpl9Q",
+      "syncedAt": "2026-12-21T23:31:40.132Z"
+    },
+    "1ZHL_XT1nV_TcLfYEqXAi3HDLDqwGirS7": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/31. ĐỀ CHUYÊN PHAN BỘI CHÂU NGHỆ AN 2026-2027/ĐỀ THI THỬ THPT CHUYÊN PHAN BỘI CHÂU NGHỆ AN 2026-2027.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/31. đề chuyên phan bội châu nghệ an 2026-2027/đề thi thử thpt chuyên phan bội châu nghệ an 2026-2027.mp4",
+      "title": "ĐỀ THI THỬ THPT CHUYÊN PHAN BỘI CHÂU NGHỆ AN 2026-2027.mp4",
+      "size": 216997505,
+      "dstFileId": "1TBx65nRY5sDk0bjkHW_ak2X4RZMcmc8K",
+      "syncedAt": "2026-12-21T23:32:07.931Z"
+    },
+    "1lNjJx8HI1mor4TdkALJv2He9W0THDzQS": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/44. ĐỀ HSG LỚP 12 MÔN HÓA SỞ TUYÊN QUANG 2025-2026/50. ĐỀ HSG LỚP 12 MÔN HÓA SỞ TUYÊN QUANG 2026-2027.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/44. đề hsg lớp 12 môn hóa sở tuyên quang 2025-2026/50. đề hsg lớp 12 môn hóa sở tuyên quang 2026-2027.mp4",
+      "title": "50. ĐỀ HSG LỚP 12 MÔN HÓA SỞ TUYÊN QUANG 2026-2027.mp4",
+      "size": 298238528,
+      "dstFileId": "1-fllDGdsHnHvm7i5kKaXmQp9Gjq6dhIw",
+      "syncedAt": "2026-12-21T23:32:11.793Z"
+    },
+    "1aIXOTI9ePH8Lz_Vv9t3a-879ABPMzd5r": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/45. ĐỀ HSG THPT GIAO THỦY NINH BÌNH 2026-2027/38. ĐỀ HSG THPT GIAO THỦY NINH BÌNH 2026-2027.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/45. đề hsg thpt giao thủy ninh bình 2026-2027/38. đề hsg thpt giao thủy ninh bình 2026-2027.mp4",
+      "title": "38. ĐỀ HSG THPT GIAO THỦY NINH BÌNH 2026-2027.mp4",
+      "size": 252168336,
+      "dstFileId": "1jmndsTBeOZcQ7ICe2Y9LAzEOCV6R5qIC",
+      "syncedAt": "2026-12-21T23:32:45.470Z"
+    },
+    "1hwizpdGdqEBnhaNxnzbhAK-nbPXde6QV": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/1. SERIES 100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ/100 CÂU HỎI HÓA HỮU CƠ SỐ 04/ĐỀ 4-100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi hóa hữu cơ số 04/đề 4-100 câu hỏi chuyên biệt hóa hữu cơ.mp4",
+      "title": "ĐỀ 4-100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ.mp4",
+      "size": 381817729,
+      "dstFileId": "1i9MX21QDCKQAjGMmW7J_rrcOsmRFxcWb",
+      "syncedAt": "2026-12-21T23:33:37.346Z"
+    },
+    "1P5aUBJ5lKF_ly5_UhH9BoDOuXmqASj55": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 7-8 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 11-BỘ ĐỀ 7-8 ĐIỂM 2026-2037 - ĐỀ 12/ĐỀ 11+12 BỘ ĐỀ 7-8 ĐIỂM.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 11-bộ đề 7-8 điểm 2026-2037 - đề 12/đề 11+12 bộ đề 7-8 điểm.mp4",
+      "title": "ĐỀ 11+12 BỘ ĐỀ 7-8 ĐIỂM.mp4",
+      "size": 285360440,
+      "dstFileId": "1Hl6cx8qSs7uKYGwXohdEZMBXGztug529",
+      "syncedAt": "2026-12-21T23:33:39.057Z"
+    },
+    "1FM0EvwIXKXOHcKvealse9uPMsFqZwoYK": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 7-8 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 13-BỘ ĐỀ 7-8 ĐIỂM 2026-2027 - ĐỀ 14/ĐỀ 13-14 BỘ ĐỀ 7-8 ĐIỂM.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 13-bộ đề 7-8 điểm 2026-2027 - đề 14/đề 13-14 bộ đề 7-8 điểm.mp4",
+      "title": "ĐỀ 13-14 BỘ ĐỀ 7-8 ĐIỂM.mp4",
+      "size": 272585820,
+      "dstFileId": "1mfoWcDq9I0sBeONIaYgI06rfP2qbedps",
+      "syncedAt": "2026-12-21T23:33:40.838Z"
+    },
+    "1GCkt-KD0gkuUkcrZy4tyGETdz__YKIQv": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/SÁCH THỰC CHIẾN LUYỆN ĐỀ 2026-2027 (40 ĐỀ)/ĐỀ 06-SÁCH THỰC CHIẾN LUYỆN ĐỀ/ĐỀ SỐ 06 SÁCH TCLĐ.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/sách thực chiến luyện đề 2026-2027 (40 đề)/đề 06-sách thực chiến luyện đề/đề số 06 sách tclđ.mp4",
+      "title": "ĐỀ SỐ 06 SÁCH TCLĐ.mp4",
+      "size": 177705029,
+      "dstFileId": "1b_01eeZ_Uqbos606HbVHsIp-HlVpzxqs",
+      "syncedAt": "2026-12-21T23:33:57.395Z"
+    },
+    "1Ixrq1IlSs5krYrWCX3njjpQDY7EP98Z6": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 7-8 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 15-BỘ ĐỀ 7-8 ĐIỂM 2026-2027/ĐỀ 15 BỘ ĐỀ 7-8 ĐIỂM.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 15-bộ đề 7-8 điểm 2026-2027/đề 15 bộ đề 7-8 điểm.mp4",
+      "title": "ĐỀ 15 BỘ ĐỀ 7-8 ĐIỂM.mp4",
+      "size": 116831971,
+      "dstFileId": "1Z66brW05LMoj2r0d02zc_wQ4QnukyoWr",
+      "syncedAt": "2026-12-21T23:34:11.231Z"
+    },
+    "1ljnl6qZN7ahb1REfndd0FwwqQPatCWAh": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/8. BỘ ĐỀ ÔN THI HỌC KỲ 1-HÓA 12/ĐỀ 16, 17, 18-BỘ ĐỀ ÔN THI HỌC KỲ 1 NĂM HỌC 2026-2027/ĐỀ 16-17-18 BỘ ĐỀ ÔN THI HỌC KỲ 1 HÓA 12.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/8. bộ đề ôn thi học kỳ 1-hóa 12/đề 16, 17, 18-bộ đề ôn thi học kỳ 1 năm học 2026-2027/đề 16-17-18 bộ đề ôn thi học kỳ 1 hóa 12.mp4",
+      "title": "ĐỀ 16-17-18 BỘ ĐỀ ÔN THI HỌC KỲ 1 HÓA 12.mp4",
+      "size": 300903370,
+      "dstFileId": "1T5DYWPohg1Lu5meQQKfM8RuUpucs2zXS",
+      "syncedAt": "2026-12-21T23:34:15.018Z"
+    },
+    "1KBX2HeHlFZTMtSiw82SxYcFHdvYFzI_e": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 6 - [SÁCH] - 10 NGÀY CHINH PHỤC ĐẠI CƯƠNG KIM LOẠI/LIVE 4 - HỢP KIM & ĂN MÒN KIM LOẠI/2. LIVE 42.mp4",
+      "normRelPath": "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 6 - [sách] - 10 ngày chinh phục đại cương kim loại/live 4 - hợp kim & ăn mòn kim loại/2. live 42.mp4",
+      "title": "2. LIVE 42.mp4",
+      "size": 498338744,
+      "dstFileId": "1hID5JfACnTMOJyv11BWlLsyN_wq4IlB8",
+      "syncedAt": "2026-12-21T23:34:52.934Z"
+    },
+    "1zmESzC97__vsZp5B-Ez206UnL3rMMtzb": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/1. Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01/[Đề chuẩn cấu trúc TN THPT 2027 – Số 01] – 3. [Livestream] Chữa Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01.mp4",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/1. đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01/[đề chuẩn cấu trúc tn thpt 2027 – số 01] – 3. [livestream] chữa đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01.mp4",
+      "title": "[Đề chuẩn cấu trúc TN THPT 2027 – Số 01] – 3. [Livestream] Chữa Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01.mp4",
+      "size": 861468399,
+      "dstFileId": "1yg1UDU1l4ZOrApLcEDXcNP4KYw1-XDzk",
+      "syncedAt": "2026-12-21T23:35:24.921Z"
+    },
+    "1LwpGA_DfMz4C8nT7KWXvl9japv44MQ8u": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/6. Buổi 45 – Ôn tập cuối kì 1 (buổi 2)/[Buổi 45] – 7.1. [Video chữa BTVN] 01. Phần I – Câu 1 – 9.mp4",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/6. buổi 45 – ôn tập cuối kì 1 (buổi 2)/[buổi 45] – 7.1. [video chữa btvn] 01. phần i – câu 1 – 9.mp4",
+      "title": "[Buổi 45] – 7.1. [Video chữa BTVN] 01. Phần I – Câu 1 – 9.mp4",
+      "size": 304712508,
+      "dstFileId": "1RbWjMkcufIEywe1tvhRbftlLYYfClpM7",
+      "syncedAt": "2026-12-21T23:35:33.412Z"
+    },
+    "1oLoHuFg6tX_Fk5sQO75A-_frTZEMfry5": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/6. Buổi 45 – Ôn tập cuối kì 1 (buổi 2)/[Buổi 45] – 7.2. [Video chữa BTVN] 02. Phần II – Câu 1 – 2.mp4",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/6. buổi 45 – ôn tập cuối kì 1 (buổi 2)/[buổi 45] – 7.2. [video chữa btvn] 02. phần ii – câu 1 – 2.mp4",
+      "title": "[Buổi 45] – 7.2. [Video chữa BTVN] 02. Phần II – Câu 1 – 2.mp4",
+      "size": 129245303,
+      "dstFileId": "1syBz5WYinVh5IQybv1AiyOQB-zrqSLhN",
+      "syncedAt": "2026-12-21T23:35:35.181Z"
+    },
+    "1ZoTT0B8qNMGXXDH4Iv3T4GHdo_9glByO": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/6. Buổi 45 – Ôn tập cuối kì 1 (buổi 2)/[Buổi 45] – 7.3. [Video chữa BTVN] 03. Phần III – Câu 1 – 3.mp4",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/6. buổi 45 – ôn tập cuối kì 1 (buổi 2)/[buổi 45] – 7.3. [video chữa btvn] 03. phần iii – câu 1 – 3.mp4",
+      "title": "[Buổi 45] – 7.3. [Video chữa BTVN] 03. Phần III – Câu 1 – 3.mp4",
+      "size": 120548571,
+      "dstFileId": "1EdDw-7aOzKdqt2M-7j-pDNbYRYGewA7L",
+      "syncedAt": "2026-12-21T23:35:36.928Z"
+    },
+    "1R62sOBrRQkcJva7aElXf1hqD9ghr3mty": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/31. BÀI 23: ĐỒNG BẰNG SÔNG HỒNG/Video chữa BT BÀI 23.mp4",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/31. bài 23: đồng bằng sông hồng/video chữa bt bài 23.mp4",
+      "title": "Video chữa BT BÀI 23.mp4",
+      "size": 292550402,
+      "dstFileId": "1gmE0d7ail_JBpZ686AAUMmVf3sPj4ONk",
+      "syncedAt": "2026-12-21T23:37:09.971Z"
+    },
+    "1eR7HEyPB_h4ibTMA7RNW1cBp-YyQecQX": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/32. BÀI 24: BẮC TRUNG BỘ/Video chữa BT BÀI 24.mp4",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/32. bài 24: bắc trung bộ/video chữa bt bài 24.mp4",
+      "title": "Video chữa BT BÀI 24.mp4",
+      "size": 233461635,
+      "dstFileId": "1AH_jPKx36MdaTVS--ZMCe3zv9vZcD3R5",
+      "syncedAt": "2026-12-21T23:37:49.466Z"
+    },
+    "1sF5BJPYv-VJYQlnbI4Mj3lDgHsAM89Io": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Phần Ngôn ngữ - Văn học/3. Phần 3.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/3. luyện đề hq - oc - phần ngôn ngữ - văn học/3. phần 3.mp4",
+      "title": "3. Phần 3.mp4",
+      "size": 166329974,
+      "dstFileId": "1f40mPQsig1KusTW02alURVgezhbur73B",
+      "syncedAt": "2026-12-21T23:38:55.649Z"
+    },
+    "1BYitMyDK-FECo2ozP1cEQmtlNY25ere2": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Phần Ngôn ngữ - Văn học/4. Phần 4.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/3. luyện đề hq - oc - phần ngôn ngữ - văn học/4. phần 4.mp4",
+      "title": "4. Phần 4.mp4",
+      "size": 158539382,
+      "dstFileId": "1Bo51N_92Io0jWuypDu2amDKaDD3nxLos",
+      "syncedAt": "2026-12-21T23:39:23.633Z"
+    },
+    "1msN3K9_YURgQetM70JVSw_3g3JZDP38U": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Phần Ngôn ngữ - Văn học/5 Phần 5.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/3. luyện đề hq - oc - phần ngôn ngữ - văn học/5 phần 5.mp4",
+      "title": "5 Phần 5.mp4",
+      "size": 58865950,
+      "dstFileId": "1JcxWaT6mTPvn6xQVOrLkIICiKMLNq1DD",
+      "syncedAt": "2026-12-21T23:39:44.681Z"
+    },
+    "1otD3SYqmbZjL6TDAij3hH6Mto0vh1IQe": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 10. GÓC VÀ KHOẢNG CÁCH/Chuyên đề 10 góc và khoảng cách buổi 2 - đề luyện tập số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 10. góc và khoảng cách/chuyên đề 10 góc và khoảng cách buổi 2 - đề luyện tập số 1.mp4",
+      "title": "Chuyên đề 10 góc và khoảng cách buổi 2 - đề luyện tập số 1.mp4",
+      "size": 323263577,
+      "dstFileId": "17FxmVRFiuCBxrb0wm9Zz6QykW1t1L3aO",
+      "syncedAt": "2026-12-21T23:41:32.772Z"
+    },
+    "1t-LjDmYF-FDUuggT6Mn-KXXdfOXEQFX_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 18. XÁC SUẤT CỔ ĐIỂN/(16.12) Chuyên đề 18 xác suất cổ điển buổi 1 - lý thuyết.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 18. xác suất cổ điển/(16.12) chuyên đề 18 xác suất cổ điển buổi 1 - lý thuyết.mp4",
+      "title": "(16.12) Chuyên đề 18 xác suất cổ điển buổi 1 - lý thuyết.mp4",
+      "size": 217339684,
+      "dstFileId": "1nbguB_bIEXI1XMn_m3eRdxgdp6GyCsii",
+      "syncedAt": "2026-12-21T23:41:39.771Z"
+    },
+    "1xqbnb_TasYi2OAxJIWKSguN_2zfjU9xf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 19. XÁC SUẤT CÓ ĐIỀU KIỆN/(17.12) Chuyên đề 19 xác suất có điều kiện buổi 1 - lý thuyết.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 19. xác suất có điều kiện/(17.12) chuyên đề 19 xác suất có điều kiện buổi 1 - lý thuyết.mp4",
+      "title": "(17.12) Chuyên đề 19 xác suất có điều kiện buổi 1 - lý thuyết.mp4",
+      "size": 234914453,
+      "dstFileId": "1SbvFw6kSpR7yCY7jgeznLmSXr4S__WLB",
+      "syncedAt": "2026-12-21T23:41:43.779Z"
+    },
+    "1gMHG4yd3RUffd0B3wb5CV-mjrV_E7kTk": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 20. THỐNG KÊ MẪU SỐ LIỆU KHÔNG GHÉP NHÓM VÀ MẪU SỐ LIỆU GHÉP NHÓM/(20.12) Chuyên đề 20 thống kê mẫu số liệu không ghép nhóm và mẫu số liệu ghép nhóm buổi 1 - lý thuyết.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 20. thống kê mẫu số liệu không ghép nhóm và mẫu số liệu ghép nhóm/(20.12) chuyên đề 20 thống kê mẫu số liệu không ghép nhóm và mẫu số liệu ghép nhóm buổi 1 - lý thuyết.mp4",
+      "title": "(20.12) Chuyên đề 20 thống kê mẫu số liệu không ghép nhóm và mẫu số liệu ghép nhóm buổi 1 - lý thuyết.mp4",
+      "size": 438216753,
+      "dstFileId": "1fxgDhLTg7s08ctMoSOowzobI9JPTddPz",
+      "syncedAt": "2026-12-21T23:41:48.425Z"
+    },
+    "1YPdoNiUVoFJnOhKqZdNdxzhbJGRC0Z68": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 19. XÁC SUẤT CÓ ĐIỀU KIỆN/Chuyên đề 19 xác suất có điều kiện buổi 2 - đề luyện tập số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 19. xác suất có điều kiện/chuyên đề 19 xác suất có điều kiện buổi 2 - đề luyện tập số 1.mp4",
+      "title": "Chuyên đề 19 xác suất có điều kiện buổi 2 - đề luyện tập số 1.mp4",
+      "size": 724320528,
+      "dstFileId": "1i_z9AaDoCpsIjv7QCcYePi9tDaUMT-a6",
+      "syncedAt": "2026-12-21T23:41:50.913Z"
+    },
+    "1CQSvqLsZjvO_qUpwwVDbsbyuqT2pLtVt": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 19. XÁC SUẤT CÓ ĐIỀU KIỆN/Chuyên đề 19 xác suất có điều kiện buổi 3 - đề luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 19. xác suất có điều kiện/chuyên đề 19 xác suất có điều kiện buổi 3 - đề luyện tập số 2.mp4",
+      "title": "Chuyên đề 19 xác suất có điều kiện buổi 3 - đề luyện tập số 2.mp4",
+      "size": 979749281,
+      "dstFileId": "1SCeYKeGxsIK9jupsosBnHGit1FSiA8ES",
+      "syncedAt": "2026-12-21T23:41:52.900Z"
+    },
+    "1MX5Aq0p7dFEDlqcoXwHH5uivc9ZHbf-A": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/1. TƯ DUY ĐỊNH TÍNH (Văn học - Ngôn ngữ)/Z. CÁC BUỔI TIỀN GIẢI ĐỀ TƯ DUY ĐỊNH TÍNH/DẠNG 3. TÌM SAI/(15.12) Kỹ năng làm bài dạng tìm sai.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/1. tư duy định tính (văn học - ngôn ngữ)/z. các buổi tiền giải đề tư duy định tính/dạng 3. tìm sai/(15.12) kỹ năng làm bài dạng tìm sai.mp4",
+      "title": "(15.12) Kỹ năng làm bài dạng tìm sai.mp4",
+      "size": 253443148,
+      "dstFileId": "1fIwJNCL4j4YG6a5yfXAP9ea4uyTKbB6U",
+      "syncedAt": "2026-12-21T23:41:58.275Z"
+    },
+    "1aDMVcwrs6PDcJaAiDq4EDl_85tMg5iuz": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/1. TƯ DUY ĐỊNH TÍNH (Văn học - Ngôn ngữ)/Z. CÁC BUỔI TIỀN GIẢI ĐỀ TƯ DUY ĐỊNH TÍNH/ĐỂ LUYỆN TẬP TỔNG HỢP/(18.12) Đề luyện tập tổng hợp - đề số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/1. tư duy định tính (văn học - ngôn ngữ)/z. các buổi tiền giải đề tư duy định tính/để luyện tập tổng hợp/(18.12) đề luyện tập tổng hợp - đề số 1.mp4",
+      "title": "(18.12) Đề luyện tập tổng hợp - đề số 1.mp4",
+      "size": 308169330,
+      "dstFileId": "1RY7sdSupbrZ-VRyr30LhgeWTPHiEPDcG",
+      "syncedAt": "2026-12-21T23:42:02.202Z"
+    },
+    "1QsAp1z2azFqTDuzcHxbCyD_oSk8wJLKs": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.1 LUYỆN ĐỀ ĐỊNH LƯỢNG HSA/B03- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 02/B03- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 02.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.1 luyện đề định lượng hsa/b03- hsa.2k9.lđ.toán - luyện đề số 02/b03- hsa.2k9.lđ.toán - luyện đề số 02.mp4",
+      "title": "B03- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 02.mp4",
+      "size": 271302743,
+      "dstFileId": "12JAk7x-FQczQctw13lNu4EMVZqMMRx3B",
+      "syncedAt": "2026-12-21T23:45:09.467Z"
+    },
+    "1u8UJr7QT084OOEp9L0q8f83O0jbpKbPu": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.1 LUYỆN ĐỀ ĐỊNH LƯỢNG HSA/B04 - HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 02 (P2)/B04 - HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 02 (P2).mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.1 luyện đề định lượng hsa/b04 - hsa.2k9.lđ.toán - luyện đề số 02 (p2)/b04 - hsa.2k9.lđ.toán - luyện đề số 02 (p2).mp4",
+      "title": "B04 - HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 02 (P2).mp4",
+      "size": 270947355,
+      "dstFileId": "1LR9V7zGLgVVCasSPWBMKsolVt05XgSF7",
+      "syncedAt": "2026-12-21T23:45:13.342Z"
+    },
+    "1bhCyjTF5o0-DBQiSIW6Wp3hpZSDNfhb4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.1 LUYỆN ĐỀ ĐỊNH LƯỢNG HSA/B05- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 03 (P1)/B05- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 03.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.1 luyện đề định lượng hsa/b05- hsa.2k9.lđ.toán - luyện đề số 03 (p1)/b05- hsa.2k9.lđ.toán - luyện đề số 03.mp4",
+      "title": "B05- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 03.mp4",
+      "size": 231961886,
+      "dstFileId": "1YS1ik7rzanD34WIQz20Qc1PWFbopMwGO",
+      "syncedAt": "2026-12-21T23:45:22.636Z"
+    },
+    "1vOnevqHpvovRMh8M7ZKJ9lQgPCbRrCwM": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.1 LUYỆN ĐỀ ĐỊNH LƯỢNG HSA/B06- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 03 (P2)/B06- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 03 (p2).mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.1 luyện đề định lượng hsa/b06- hsa.2k9.lđ.toán - luyện đề số 03 (p2)/b06- hsa.2k9.lđ.toán - luyện đề số 03 (p2).mp4",
+      "title": "B06- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 03 (p2).mp4",
+      "size": 290058526,
+      "dstFileId": "1nent-4QUcKkbI9xckkDANzqbZCnzEQU5",
+      "syncedAt": "2026-12-21T23:45:46.696Z"
+    },
+    "1JXLZdwMd-nAocou4LTvSiEZ2p32-uDQa": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA THI THỬ V-ACT/1. THI THỬ ĐỊNH KỲ/ĐỀ THI THỬ V-ACT SỐ 3/Chữa đề thi thử v-act số 3.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa thi thử v-act/1. thi thử định kỳ/đề thi thử v-act số 3/chữa đề thi thử v-act số 3.mp4",
+      "title": "Chữa đề thi thử v-act số 3.mp4",
+      "size": 674460743,
+      "dstFileId": "1bLRE37IoKFEd5pryVQmR0u6pUY-HEPsl",
+      "syncedAt": "2026-12-21T23:48:35.649Z"
+    },
+    "15P3wJ8CGDEhT1AG9KC1U7VDnDy3TgU0_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA THI THỬ V-ACT/1. THI THỬ ĐỊNH KỲ/ĐỀ THI THỬ V-ACT SỐ 4/Chữa đề thi thử v-act số 4.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa thi thử v-act/1. thi thử định kỳ/đề thi thử v-act số 4/chữa đề thi thử v-act số 4.mp4",
+      "title": "Chữa đề thi thử v-act số 4.mp4",
+      "size": 799102810,
+      "dstFileId": "1li0lOdKiH2QBZlL_0e3Mpbol2nMROq-I",
+      "syncedAt": "2026-12-21T23:48:39.657Z"
+    },
+    "1Li724D4Wz-ENFJxGQPK90e15Fv4kon9u": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/TỔNG ÔN TIỀN GIẢI ĐỀ/(19.12) Tổng ôn tiền giải đề tiếng việt buổi 4.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/tổng ôn tiền giải đề/(19.12) tổng ôn tiền giải đề tiếng việt buổi 4.mp4",
+      "title": "(19.12) Tổng ôn tiền giải đề tiếng việt buổi 4.mp4",
+      "size": 341568393,
+      "dstFileId": "159TtDUXx5Mllhf4rApnjummCaH4ivwTh",
+      "syncedAt": "2026-12-21T23:49:30.231Z"
+    },
+    "1ArQGVp7ccKKXXEvxxoSmK7wWedTtIUgx": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/TỔNG ÔN TIỀN GIẢI ĐỀ/(20.12) Tổng ôn tiền giải đề tiếng việt buổi 5.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/tổng ôn tiền giải đề/(20.12) tổng ôn tiền giải đề tiếng việt buổi 5.mp4",
+      "title": "(20.12) Tổng ôn tiền giải đề tiếng việt buổi 5.mp4",
+      "size": 398686789,
+      "dstFileId": "1nPWskvqsRjhxY9Ry_TKVBd1ZPp3ga3al",
+      "syncedAt": "2026-12-21T23:49:32.325Z"
+    },
+    "1Mfc6FubO2fj5SlS_jobP9mZtSSOHbAyr": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 15. MIN MAX VÀ TIỆM CẬN/(17.12) Chuyên đề 15 min max và tiệm cận buổi 1 - lý thuyết.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 15. min max và tiệm cận/(17.12) chuyên đề 15 min max và tiệm cận buổi 1 - lý thuyết.mp4",
+      "title": "(17.12) Chuyên đề 15 min max và tiệm cận buổi 1 - lý thuyết.mp4",
+      "size": 321803507,
+      "dstFileId": "1u_szTOq9hT5ZNLP1Ji1AE-IDdXaQN0hf",
+      "syncedAt": "2026-12-21T23:49:36.030Z"
+    },
+    "1KHeNSO9qwE-F_kvKs2V4T-g867Y_vJHb": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 14. HÀM SỐ ĐƠN ĐIỆU, CỰC TRỊ/Chuyên đề 14 hàm số đơn điệu, cực trị buổi 2 - đề luyện tập số 1.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 14. hàm số đơn điệu, cực trị/chuyên đề 14 hàm số đơn điệu, cực trị buổi 2 - đề luyện tập số 1.mp4",
+      "title": "Chuyên đề 14 hàm số đơn điệu, cực trị buổi 2 - đề luyện tập số 1.mp4",
+      "size": 595428413,
+      "dstFileId": "1J2tPzhB5NxYUBcXWr38okE-cqu97dOSI",
+      "syncedAt": "2026-12-21T23:49:38.010Z"
+    },
+    "16Eb6epx-ukUqK7uPxKYEDpIFKO62ej8Y": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 4 URBANIZATION/Chủ đề 4 urbanization buổi 1 bài luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 4 urbanization/chủ đề 4 urbanization buổi 1 bài luyện tập số 2.mp4",
+      "title": "Chủ đề 4 urbanization buổi 1 bài luyện tập số 2.mp4",
+      "size": 267534120,
+      "dstFileId": "1yAqQ9NnY6P3ObRU7dhgGVwiLfaEzDLIB",
+      "syncedAt": "2026-12-21T23:49:39.883Z"
+    },
+    "13ZFa-JVcm40q86NEvBAwiPJgXv9-1ZZZ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 5 THE WORLD OF WORK/Chủ đề 5 the world of work buổi 2 bài luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 5 the world of work/chủ đề 5 the world of work buổi 2 bài luyện tập số 2.mp4",
+      "title": "Chủ đề 5 the world of work buổi 2 bài luyện tập số 2.mp4",
+      "size": 269003296,
+      "dstFileId": "1gIDsX58ga3izj-SbRQGhqni5I91nadPH",
+      "syncedAt": "2026-12-21T23:49:41.696Z"
+    },
+    "1Iek0p_6E7g3ns_xLx_xRvvxfmUp_oQGO": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 6 ARTIFICIAL INTELLIGENCE/Chủ đề 6 artificial intelligence buổi 2 bài luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 6 artificial intelligence/chủ đề 6 artificial intelligence buổi 2 bài luyện tập số 2.mp4",
+      "title": "Chủ đề 6 artificial intelligence buổi 2 bài luyện tập số 2.mp4",
+      "size": 379823804,
+      "dstFileId": "1aiJRCVOy1IWDwQuvl5BGlOSJvqhRbNY0",
+      "syncedAt": "2026-12-21T23:49:43.501Z"
+    },
+    "1i_wJmPRW8uJb-l5JMZiQ7A5T2B-UIgwj": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 7 THE WORLD OF MASS MEDIA/Chủ đề 7 the world of mass media buổi 2 bài luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 7 the world of mass media/chủ đề 7 the world of mass media buổi 2 bài luyện tập số 2.mp4",
+      "title": "Chủ đề 7 the world of mass media buổi 2 bài luyện tập số 2.mp4",
+      "size": 289572431,
+      "dstFileId": "1EdD2kBwFLpLtTNIBkRkZAA_BB8uxc7mi",
+      "syncedAt": "2026-12-21T23:49:46.219Z"
+    },
+    "1ksStvEaszU2BLbmJqiB7Ncc46WnRFFpF": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 8 WILDLIFE CONSERVATION/Chủ đề 8 wildlife conservation buổi 2 bài luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 8 wildlife conservation/chủ đề 8 wildlife conservation buổi 2 bài luyện tập số 2.mp4",
+      "title": "Chủ đề 8 wildlife conservation buổi 2 bài luyện tập số 2.mp4",
+      "size": 198914893,
+      "dstFileId": "1Y09IKp9NbXTvesSt-AdzOUU6jg8ucx4R",
+      "syncedAt": "2026-12-21T23:49:48.129Z"
+    },
+    "1-gx_OjvRPAdDHC3dHzThYxiLk3y5LNBK": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 9 CAREER PATHS/Chủ đề 9 career paths buổi 2 bài luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 9 career paths/chủ đề 9 career paths buổi 2 bài luyện tập số 2.mp4",
+      "title": "Chủ đề 9 career paths buổi 2 bài luyện tập số 2.mp4",
+      "size": 235661947,
+      "dstFileId": "1M7RmWtLamFcaxgqKQnnu_T4HjMKNnFOS",
+      "syncedAt": "2026-12-21T23:49:50.103Z"
+    },
+    "1rQ2nz33sLbvvZYDWwSu9P9pDozYiBsaP": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 10 LIFELONG LEARNING/Chủ đề 10 lifelong learning buổi 2 bài luyện tập số 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 10 lifelong learning/chủ đề 10 lifelong learning buổi 2 bài luyện tập số 2.mp4",
+      "title": "Chủ đề 10 lifelong learning buổi 2 bài luyện tập số 2.mp4",
+      "size": 255399730,
+      "dstFileId": "1a5NVCPXkYGyYg2x_ngYdvOtv5ZuHdkO9",
+      "syncedAt": "2026-12-21T23:49:52.365Z"
     }
   },
   "syncedNormPaths": {
@@ -412816,6 +413384,503 @@
       "dstFileId": "1E7wbI5bm5dxPBe4J7zqgiz3jD4JLUaB5",
       "size": 264885272,
       "syncedAt": "2026-12-21T00:05:02.708Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/29. theme 20. tư duy xử lí câu hỏi đúng sai kết hợp công thức xác suất có điều kiện, công thức xác suất toàn phần và công thức bayes - buổi 1/theme 20 - buổi 1.mp4": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/29. Theme 20. Tư duy xử lí câu hỏi đúng sai kết hợp công thức xác suất có điều kiện, công thức xác suất toàn phần và công thức Bayes - Buổi 1/Theme 20 - Buổi 1.mp4",
+      "sourceFileId": "1iVUbGqb8dSEjUul6POwGNxFcIl9iphWH",
+      "dstFileId": "1SyP_ziHUXwXdOjn7EOSb6jcPZd4fSZcz",
+      "size": 1358477284,
+      "syncedAt": "2026-12-21T23:04:31.198Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/2. step 2 2027 | vận dụng toán 12/chapter 2. nguyên hàm và tích phân/30. theme 20. tư duy xử lí câu hỏi đúng sai kết hợp công thức xác suất có điều kiện, công thức xác suất toàn phần và công thức bayes - buổi 2/theme 20 - buổi 2.mp4": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/2. STEP 2 2027 | Vận dụng Toán 12/Chapter 2. Nguyên hàm và tích phân/30. Theme 20. Tư duy xử lí câu hỏi đúng sai kết hợp công thức xác suất có điều kiện, công thức xác suất toàn phần và công thức Bayes - Buổi 2/Theme 20 - Buổi 2.mp4",
+      "sourceFileId": "1LrWtFCxaIDYXJmeUarrqzc_kwaJe_SX7",
+      "dstFileId": "1DuTYca-mn7DTFXwLkF0X2W20A-g6Z0O1",
+      "size": 897116636,
+      "syncedAt": "2026-12-21T23:04:33.151Z"
+    },
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/4. cuộc chiến số 3 ( đề sở lạng sơn sách tổng hợp đề trường sở năm 2026 )/cuộc chiến số 3 ( đề sở lạng sơn).mp4": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/4. Cuộc chiến số 3 ( đề sở Lạng Sơn sách tổng hợp đề trường sở năm 2026 )/Cuộc chiến số 3 ( đề sở Lạng Sơn).mp4",
+      "sourceFileId": "1zHNNAx6E3YydZWeqHlHfgHFRNc9Yo5OV",
+      "dstFileId": "1x9xo1dR6dRH-Ja5ojgsQncVAdShTcYiW",
+      "size": 1485748184,
+      "syncedAt": "2026-12-21T23:09:12.381Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/đề cơ bản/đề cơ bản – đề số 04/[đề số 04] – 2. [live chữa] đề cơ bản – đề số 04.mp4": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/ĐỀ CƠ BẢN/ĐỀ CƠ BẢN – Đề số 04/[Đề số 04] – 2. [Live chữa] ĐỀ CƠ BẢN – Đề số 04.mp4",
+      "sourceFileId": "1Y6Od0UH4zhrFFSTLdL-6XYgwAdBjdNUe",
+      "dstFileId": "1EybI3X-wSHzMhIlxJdMNR95sUwH12NO8",
+      "size": 1865199066,
+      "syncedAt": "2026-12-21T23:19:31.273Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2. live c - luyện thi chuyên đề - lí 12 2k9 - vta/4. chương 4: vật lí hạt nhân/7. bài 4: phóng xạ p3/bài 4. phóng xạ - p3.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Lí 12 2K9 - VTA/4. CHƯƠNG 4: VẬT LÍ HẠT NHÂN/7. Bài 4: Phóng xạ P3/Bài 4. Phóng xạ - p3.mp4",
+      "sourceFileId": "1SJFnvT1ivLmZ-Wms93gz-RCltrOO_ruH",
+      "dstFileId": "11tW7aGREet_dWP-Of15fiPi-zQhWLyT4",
+      "size": 489145225,
+      "syncedAt": "2026-12-21T23:22:15.039Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/2.1 bổ trợ live c/chương 1: vật lí nhiệt/37. chữa đề ôn thi cuối hk1- đề 04/chữa đề ôn thi cuối hk1- đề 04.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/2.1 BỔ TRỢ LIVE C/CHƯƠNG 1: VẬT LÍ NHIỆT/37. CHỮA ĐỀ ÔN THI CUỐI HK1- ĐỀ 04/CHỮA ĐỀ ÔN THI CUỐI HK1- ĐỀ 04.mp4",
+      "sourceFileId": "1ErIqYkwNTbeLyGCevrOdOHVQtvORcSMD",
+      "dstFileId": "1MjBYYyXB-ZeFbd-dulRs9RPbPlJYEAyy",
+      "size": 421586402,
+      "syncedAt": "2026-12-21T23:22:55.862Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1005. thí nghiệm xác định nhiệt nóng chảy riêng/e1005. thí nghiệm đo nhiệt nóng chảy riêng - p2.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1005. THÍ NGHIỆM XÁC ĐỊNH NHIỆT NÓNG CHẢY RIÊNG/E1005. THÍ NGHIỆM ĐO NHIỆT NÓNG CHẢY RIÊNG - P2.mp4",
+      "sourceFileId": "143IPrc7tPaYlFBqpGIO0eUGGtrJhR7rG",
+      "dstFileId": "1DvuVWtwQBiQKMUzPdnaoJ_Kv-smgbkK9",
+      "size": 56416242,
+      "syncedAt": "2026-12-21T23:24:13.414Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1007. thí nghiệm kiểm chứng định luật đẳng nhiệt/e1007. thí nghiệm kiểm chứng định luật đẳng nhiệt.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1007. THÍ NGHIỆM KIỂM CHỨNG ĐỊNH LUẬT ĐẲNG NHIỆT/E1007. THÍ NGHIỆM KIỂM CHỨNG ĐỊNH LUẬT ĐẲNG NHIỆT.mp4",
+      "sourceFileId": "13EHSDD8Kk-xNVVRwyHZxNBfwew628jMA",
+      "dstFileId": "11idacibvhEtnEeRP1ZixAtEh959rR8NN",
+      "size": 186312959,
+      "syncedAt": "2026-12-21T23:24:24.363Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1009. thí nghiệm về tương tác từ/e1009. thí nghiệm về lực từ - p1.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1009. THÍ NGHIỆM VỀ TƯƠNG TÁC TỪ/E1009. THÍ NGHIỆM VỀ LỰC TỪ - P1.mp4",
+      "sourceFileId": "17Iblo_sWSP1WVzEg5RiqFMr87CXmTxYN",
+      "dstFileId": "1BG1QQRT0i6vlN0MgXQsB5hBnbb-CrDpy",
+      "size": 84383851,
+      "syncedAt": "2026-12-21T23:24:35.972Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/2. khoá e mô hình thực tế và bài tập nâng cao/e1008. thí nghiệm kiếm chứng định luật đẳng áp và đẳng tích/et008. thí nghiệm kiểm chứng định luật đẳng áp và đẳng tích.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/2. KHOÁ E MÔ HÌNH THỰC TẾ VÀ BÀI TẬP NÂNG CAO/E1008. THÍ NGHIỆM KIẾM CHỨNG ĐỊNH LUẬT ĐẲNG ÁP VÀ ĐẲNG TÍCH/ET008. THÍ NGHIỆM KIỂM CHỨNG ĐỊNH LUẬT ĐẲNG ÁP VÀ ĐẲNG TÍCH.mp4",
+      "sourceFileId": "1fOJYd-FWXE7EQzLLZ_M3f3P-Ikw2Iz3s",
+      "dstFileId": "1eTSMDAOC9HNe20BdSJ0LaVx_tf0NYcPB",
+      "size": 219770320,
+      "syncedAt": "2026-12-21T23:24:48.765Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/3. khoá n thực chiến luyện đề/chữa 40 đề - sách thực chiến luyện đề/đề số 02/n1002. đề số 02.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/3. KHOÁ N THỰC CHIẾN LUYỆN ĐỀ/CHỮA 40 ĐỀ - SÁCH THỰC CHIẾN LUYỆN ĐỀ/Đề số 02/N1002. ĐỀ SỐ 02.mp4",
+      "sourceFileId": "1ZxYxsQMtUj0Wb9wSxMUfVqKv7gfoRoBd",
+      "dstFileId": "1EwUQ6ojcbWrVw7ND4y3EUyDeRQZTVeGX",
+      "size": 76647840,
+      "syncedAt": "2026-12-21T23:25:30.924Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/3. khoá n thực chiến luyện đề/chữa 40 đề - sách thực chiến luyện đề/đề số 03/n1003. đề 03.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/3. KHOÁ N THỰC CHIẾN LUYỆN ĐỀ/CHỮA 40 ĐỀ - SÁCH THỰC CHIẾN LUYỆN ĐỀ/ĐỀ SỐ 03/N1003. ĐỀ 03.mp4",
+      "sourceFileId": "1Hilf6ZpxtKgBqaNqTeRXJSKsfphX_NO4",
+      "dstFileId": "1mGQvjTJhlxa-eJj-10ypLVcFHfHlceBl",
+      "size": 49366796,
+      "syncedAt": "2026-12-21T23:25:33.017Z"
+    },
+    "vật lý/lý thầy lê tùng ưng tens 2k9/3. khoá n thực chiến luyện đề/chữa 40 đề - sách thực chiến luyện đề/đề số 04/n1004. đề 04.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY LÊ TÙNG ƯNG TENS 2k9/3. KHOÁ N THỰC CHIẾN LUYỆN ĐỀ/CHỮA 40 ĐỀ - SÁCH THỰC CHIẾN LUYỆN ĐỀ/ĐỀ SỐ 04/N1004. ĐỀ 04.mp4",
+      "sourceFileId": "1dPt5fT4aCzehXyGYfpL53AO6VMyJeXdY",
+      "dstFileId": "1BE_DNFJ_Uk1Fn7Spc87hAA7aYbYNrhz9",
+      "size": 57178517,
+      "syncedAt": "2026-12-21T23:25:34.646Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/10. bài toán bình gas-đun sôi nước/bài toán bình gas, đun sôi nước.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/10. BÀI TOÁN BÌNH GAS-ĐUN SÔI NƯỚC/BÀI TOÁN BÌNH GAS, ĐUN SÔI NƯỚC.mp4",
+      "sourceFileId": "1YWGq3ezv1fCE-pli-pN_oQ03mV_Eji2S",
+      "dstFileId": "11YLgeQg-CEpi4t7s72F4Ax2nsu-o-MDg",
+      "size": 159436063,
+      "syncedAt": "2026-12-21T23:28:46.247Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/8. chương 8- kim loại chuyển tiếp dãy thứ nhất và phức chất/10. đề luyện tập chương 8 số 01/hóa 12-chương 8-đề 01- luyện tập hóa học lớp 12.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/8. CHƯƠNG 8- KIM LOẠI CHUYỂN TIẾP DÃY THỨ NHẤT VÀ PHỨC CHẤT/10. ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 01/HÓA 12-CHƯƠNG 8-ĐỀ 01- LUYỆN TẬP HÓA HỌC LỚP 12.mp4",
+      "sourceFileId": "1j7JaGhkPlUMIjfN387i2xTdE1-PSw6n8",
+      "dstFileId": "1ZMwVTEoVD5Xzuw7eciA9i5xV8K3P6rBh",
+      "size": 61447758,
+      "syncedAt": "2026-12-21T23:28:48.360Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/11. bài toán nhiệt lượng 01/bài tập nhiệt lượng 01.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/11. BÀI TOÁN NHIỆT LƯỢNG 01/BÀI TẬP NHIỆT LƯỢNG 01.mp4",
+      "sourceFileId": "1YGHpnbL3_BB0X7usIa2FTTB-Ke9HV2P5",
+      "dstFileId": "1Co_Vt9qaacQFQbJX4Iu5C0PXXdcipoht",
+      "size": 139865593,
+      "syncedAt": "2026-12-21T23:29:18.984Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/12. bài toán nhiệt lượng 02/bài tập nhiệt lượng 02.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/12. BÀI TOÁN NHIỆT LƯỢNG 02/BÀI TẬP NHIỆT LƯỢNG 02.mp4",
+      "sourceFileId": "1vu5vsKVqV3nRzLRi7v6iutG8Z88FvHkL",
+      "dstFileId": "13BCKNWO9SJP1uCtWvang3vGpvwBU6OKg",
+      "size": 94778314,
+      "syncedAt": "2026-12-21T23:29:20.848Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1. khoá t nền tảng/8. chương 8- kim loại chuyển tiếp dãy thứ nhất và phức chất/11. đề luyện tập chương 8 số 02/hóa 12-chương 8-đề 02- luyện tập hóa học lớp 12.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1. KHOÁ T NỀN TẢNG/8. CHƯƠNG 8- KIM LOẠI CHUYỂN TIẾP DÃY THỨ NHẤT VÀ PHỨC CHẤT/11. ĐỀ LUYỆN TẬP CHƯƠNG 8 SỐ 02/HÓA 12-CHƯƠNG 8-ĐỀ 02- LUYỆN TẬP HÓA HỌC LỚP 12.mp4",
+      "sourceFileId": "1juML4q0PKwtR765SK4CmHrDl_8--loRe",
+      "dstFileId": "1jI6GrC1jGpVrUkrMSuxEjYzumePQhRgs",
+      "size": 53895419,
+      "syncedAt": "2026-12-21T23:29:34.844Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/13. bài toán vdc về nhiệt đốt cháy hydrocarbon-alcohol/bài toán nhiệt lượng hydrocarbon alcohol full.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/13. BÀI TOÁN VDC VỀ NHIỆT ĐỐT CHÁY HYDROCARBON-ALCOHOL/BÀI TOÁN NHIỆT LƯỢNG HYDROCARBON ALCOHOL FULL.mp4",
+      "sourceFileId": "1VOzaob2SVadY02qnNPNPlJoN457INTjr",
+      "dstFileId": "1s1UlXSsysFjYG1TuUBRbyxB0ErRxNQiM",
+      "size": 312265138,
+      "syncedAt": "2026-12-21T23:30:07.525Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/14. bài tập vdc về năng lượng/bài toán vận dụng cao năng lượng hóa học.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/14. BÀI TẬP VDC VỀ NĂNG LƯỢNG/BÀI TOÁN VẬN DỤNG CAO NĂNG LƯỢNG HÓA HỌC.mp4",
+      "sourceFileId": "1zKkA7ifceaNFI7xCr4N-tmFrWzFrrcB4",
+      "dstFileId": "1rMRVPUQkvo0gx4norDlflivaDLFWxdoD",
+      "size": 244925083,
+      "syncedAt": "2026-12-21T23:30:22.131Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/15. bài tập nâng cao tổng hợp ammonia/chuỗi live bài tập vdc số 09.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/15. BÀI TẬP NÂNG CAO TỔNG HỢP AMMONIA/CHUỖI LIVE BÀI TẬP VDC SỐ 09.mp4",
+      "sourceFileId": "12fs9I7LZGJfkVatj2vrfwxMBaGucO6Hh",
+      "dstFileId": "1yZGpFVHYY11XQQUg6ghrCTnwlBfhFi33",
+      "size": 364828297,
+      "syncedAt": "2026-12-21T23:30:23.804Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/17. bài toán oleum nâng cao/bài tập vận dụng cao về oleum.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/17. BÀI TOÁN OLEUM NÂNG CAO/BÀI TẬP VẬN DỤNG CAO VỀ OLEUM.mp4",
+      "sourceFileId": "1VJO_D2Gp9INIlI9_WXZjSzvsuCMcMaOu",
+      "dstFileId": "1U2EFl4k41Ax8-7G2um4jtlgpmc3VDYu8",
+      "size": 928025932,
+      "syncedAt": "2026-12-21T23:30:49.448Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/16. bài toán oleum bổ sung/bài toán oleum-sản xuất h2so4.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/16. BÀI TOÁN OLEUM BỔ SUNG/BÀI TOÁN OLEUM-SẢN XUẤT H2SO4.mp4",
+      "sourceFileId": "1RY-I4ubppUUxyxX8wMxKSS8RfzZpJV7n",
+      "dstFileId": "1Y3gaX8cY0goVbqGzIDbioT0jzivzNRwB",
+      "size": 1458423119,
+      "syncedAt": "2026-12-21T23:30:57.738Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/18. bài toán nâng cao về xử lý nước nhiễm ammonium/bài tập vdc xử lý nước nhiễm ammonium.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/18. BÀI TOÁN NÂNG CAO VỀ XỬ LÝ NƯỚC NHIỄM AMMONIUM/BÀI TẬP VDC XỬ LÝ NƯỚC NHIỄM AMMONIUM.mp4",
+      "sourceFileId": "1yKkcnj3uZ4njLMvz0eUURpcOF22mGCAZ",
+      "dstFileId": "1Kh3TAkoYfvZU9tXO8aCaz13BT5N-kUe3",
+      "size": 177059275,
+      "syncedAt": "2026-12-21T23:31:18.905Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/19. bổ sung bài toán hiệu suất tổng hợp so3, nh3 (phần 1) - (phần 2)/bài toán hiệu suất tổng hợp nh3, so3-b1.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/19. BỔ SUNG BÀI TOÁN HIỆU SUẤT TỔNG HỢP SO3, NH3 (PHẦN 1) - (PHẦN 2)/BÀI TOÁN HIỆU SUẤT TỔNG HỢP NH3, SO3-B1.mp4",
+      "sourceFileId": "1vGMfS0wD4hXaAb4eegEw3ylZXyPNaMc3",
+      "dstFileId": "1oiyhyy82Vq3QHQeX-wF7p4jZu0cutgXA",
+      "size": 733275518,
+      "syncedAt": "2026-12-21T23:31:20.590Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/7. các dạng toán quan trọng/19. bổ sung bài toán hiệu suất tổng hợp so3, nh3 (phần 1) - (phần 2)/bài toán hiệu suất tổng hợp nh3, so3-b2.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/7. CÁC DẠNG TOÁN QUAN TRỌNG/19. BỔ SUNG BÀI TOÁN HIỆU SUẤT TỔNG HỢP SO3, NH3 (PHẦN 1) - (PHẦN 2)/BÀI TOÁN HIỆU SUẤT TỔNG HỢP NH3, SO3-B2.mp4",
+      "sourceFileId": "1VFeIClBEo2u_LpdUf1_KXd6PWUJcYzcg",
+      "dstFileId": "1oC4KNipkwgmwiCDuXT4DaUKIZpyCk0Jg",
+      "size": 688891020,
+      "syncedAt": "2026-12-21T23:31:22.268Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/32. đề thi tham khảo môn hóa spt-đhsphn 2026-2027/đề thi tham khảo môn hóa spt-đhsphn 2026-2027.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/32. ĐỀ THI THAM KHẢO MÔN HÓA SPT-ĐHSPHN 2026-2027/ĐỀ THI THAM KHẢO MÔN HÓA SPT-ĐHSPHN 2026-2027.mp4",
+      "sourceFileId": "1qst_B_ZuX-ZZAG1ZviG5ZPEQ-G6qqXDN",
+      "dstFileId": "1KLJK59EPnECCWUJuYc6NXIZc55bjpl9Q",
+      "size": 220216564,
+      "syncedAt": "2026-12-21T23:31:40.132Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/31. đề chuyên phan bội châu nghệ an 2026-2027/đề thi thử thpt chuyên phan bội châu nghệ an 2026-2027.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/31. ĐỀ CHUYÊN PHAN BỘI CHÂU NGHỆ AN 2026-2027/ĐỀ THI THỬ THPT CHUYÊN PHAN BỘI CHÂU NGHỆ AN 2026-2027.mp4",
+      "sourceFileId": "1ZHL_XT1nV_TcLfYEqXAi3HDLDqwGirS7",
+      "dstFileId": "1TBx65nRY5sDk0bjkHW_ak2X4RZMcmc8K",
+      "size": 216997505,
+      "syncedAt": "2026-12-21T23:32:07.931Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/44. đề hsg lớp 12 môn hóa sở tuyên quang 2025-2026/50. đề hsg lớp 12 môn hóa sở tuyên quang 2026-2027.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/44. ĐỀ HSG LỚP 12 MÔN HÓA SỞ TUYÊN QUANG 2025-2026/50. ĐỀ HSG LỚP 12 MÔN HÓA SỞ TUYÊN QUANG 2026-2027.mp4",
+      "sourceFileId": "1lNjJx8HI1mor4TdkALJv2He9W0THDzQS",
+      "dstFileId": "1-fllDGdsHnHvm7i5kKaXmQp9Gjq6dhIw",
+      "size": 298238528,
+      "syncedAt": "2026-12-21T23:32:11.793Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/2. đề học sinh giỏi môn hóa mới nhất 2026-2027/45. đề hsg thpt giao thủy ninh bình 2026-2027/38. đề hsg thpt giao thủy ninh bình 2026-2027.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/2. ĐỀ HỌC SINH GIỎI MÔN HÓA MỚI NHẤT 2026-2027/45. ĐỀ HSG THPT GIAO THỦY NINH BÌNH 2026-2027/38. ĐỀ HSG THPT GIAO THỦY NINH BÌNH 2026-2027.mp4",
+      "sourceFileId": "1aIXOTI9ePH8Lz_Vv9t3a-879ABPMzd5r",
+      "dstFileId": "1jmndsTBeOZcQ7ICe2Y9LAzEOCV6R5qIC",
+      "size": 252168336,
+      "syncedAt": "2026-12-21T23:32:45.470Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi hóa hữu cơ số 04/đề 4-100 câu hỏi chuyên biệt hóa hữu cơ.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/1. SERIES 100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ/100 CÂU HỎI HÓA HỮU CƠ SỐ 04/ĐỀ 4-100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ.mp4",
+      "sourceFileId": "1hwizpdGdqEBnhaNxnzbhAK-nbPXde6QV",
+      "dstFileId": "1i9MX21QDCKQAjGMmW7J_rrcOsmRFxcWb",
+      "size": 381817729,
+      "syncedAt": "2026-12-21T23:33:37.346Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 11-bộ đề 7-8 điểm 2026-2037 - đề 12/đề 11+12 bộ đề 7-8 điểm.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 7-8 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 11-BỘ ĐỀ 7-8 ĐIỂM 2026-2037 - ĐỀ 12/ĐỀ 11+12 BỘ ĐỀ 7-8 ĐIỂM.mp4",
+      "sourceFileId": "1P5aUBJ5lKF_ly5_UhH9BoDOuXmqASj55",
+      "dstFileId": "1Hl6cx8qSs7uKYGwXohdEZMBXGztug529",
+      "size": 285360440,
+      "syncedAt": "2026-12-21T23:33:39.057Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 13-bộ đề 7-8 điểm 2026-2027 - đề 14/đề 13-14 bộ đề 7-8 điểm.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 7-8 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 13-BỘ ĐỀ 7-8 ĐIỂM 2026-2027 - ĐỀ 14/ĐỀ 13-14 BỘ ĐỀ 7-8 ĐIỂM.mp4",
+      "sourceFileId": "1FM0EvwIXKXOHcKvealse9uPMsFqZwoYK",
+      "dstFileId": "1mfoWcDq9I0sBeONIaYgI06rfP2qbedps",
+      "size": 272585820,
+      "syncedAt": "2026-12-21T23:33:40.838Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/sách thực chiến luyện đề 2026-2027 (40 đề)/đề 06-sách thực chiến luyện đề/đề số 06 sách tclđ.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/SÁCH THỰC CHIẾN LUYỆN ĐỀ 2026-2027 (40 ĐỀ)/ĐỀ 06-SÁCH THỰC CHIẾN LUYỆN ĐỀ/ĐỀ SỐ 06 SÁCH TCLĐ.mp4",
+      "sourceFileId": "1GCkt-KD0gkuUkcrZy4tyGETdz__YKIQv",
+      "dstFileId": "1b_01eeZ_Uqbos606HbVHsIp-HlVpzxqs",
+      "size": 177705029,
+      "syncedAt": "2026-12-21T23:33:57.395Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 7-8 điểm 2026-2027 (15 đề)/đề 15-bộ đề 7-8 điểm 2026-2027/đề 15 bộ đề 7-8 điểm.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 7-8 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 15-BỘ ĐỀ 7-8 ĐIỂM 2026-2027/ĐỀ 15 BỘ ĐỀ 7-8 ĐIỂM.mp4",
+      "sourceFileId": "1Ixrq1IlSs5krYrWCX3njjpQDY7EP98Z6",
+      "dstFileId": "1Z66brW05LMoj2r0d02zc_wQ4QnukyoWr",
+      "size": 116831971,
+      "syncedAt": "2026-12-21T23:34:11.231Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/8. bộ đề ôn thi học kỳ 1-hóa 12/đề 16, 17, 18-bộ đề ôn thi học kỳ 1 năm học 2026-2027/đề 16-17-18 bộ đề ôn thi học kỳ 1 hóa 12.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/8. BỘ ĐỀ ÔN THI HỌC KỲ 1-HÓA 12/ĐỀ 16, 17, 18-BỘ ĐỀ ÔN THI HỌC KỲ 1 NĂM HỌC 2026-2027/ĐỀ 16-17-18 BỘ ĐỀ ÔN THI HỌC KỲ 1 HÓA 12.mp4",
+      "sourceFileId": "1ljnl6qZN7ahb1REfndd0FwwqQPatCWAh",
+      "dstFileId": "1T5DYWPohg1Lu5meQQKfM8RuUpucs2zXS",
+      "size": 300903370,
+      "syncedAt": "2026-12-21T23:34:15.018Z"
+    },
+    "hóa học/hoá thầy phạm thắng tyhh 2k9/1. khoá live t - chuyên đề (nền tảng hoá 12)/chuyên đề 6 - [sách] - 10 ngày chinh phục đại cương kim loại/live 4 - hợp kim & ăn mòn kim loại/2. live 42.mp4": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM THẮNG TYHH 2K9/1. KHOÁ LIVE T - CHUYÊN ĐỀ (NỀN TẢNG HOÁ 12)/CHUYÊN ĐỀ 6 - [SÁCH] - 10 NGÀY CHINH PHỤC ĐẠI CƯƠNG KIM LOẠI/LIVE 4 - HỢP KIM & ĂN MÒN KIM LOẠI/2. LIVE 42.mp4",
+      "sourceFileId": "1KBX2HeHlFZTMtSiw82SxYcFHdvYFzI_e",
+      "dstFileId": "1hID5JfACnTMOJyv11BWlLsyN_wq4IlB8",
+      "size": 498338744,
+      "syncedAt": "2026-12-21T23:34:52.934Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/1. đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01/[đề chuẩn cấu trúc tn thpt 2027 – số 01] – 3. [livestream] chữa đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 01.mp4": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/1. Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01/[Đề chuẩn cấu trúc TN THPT 2027 – Số 01] – 3. [Livestream] Chữa Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 01.mp4",
+      "sourceFileId": "1zmESzC97__vsZp5B-Ez206UnL3rMMtzb",
+      "dstFileId": "1yg1UDU1l4ZOrApLcEDXcNP4KYw1-XDzk",
+      "size": 861468399,
+      "syncedAt": "2026-12-21T23:35:24.921Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/6. buổi 45 – ôn tập cuối kì 1 (buổi 2)/[buổi 45] – 7.1. [video chữa btvn] 01. phần i – câu 1 – 9.mp4": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/6. Buổi 45 – Ôn tập cuối kì 1 (buổi 2)/[Buổi 45] – 7.1. [Video chữa BTVN] 01. Phần I – Câu 1 – 9.mp4",
+      "sourceFileId": "1LwpGA_DfMz4C8nT7KWXvl9japv44MQ8u",
+      "dstFileId": "1RbWjMkcufIEywe1tvhRbftlLYYfClpM7",
+      "size": 304712508,
+      "syncedAt": "2026-12-21T23:35:33.412Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/6. buổi 45 – ôn tập cuối kì 1 (buổi 2)/[buổi 45] – 7.2. [video chữa btvn] 02. phần ii – câu 1 – 2.mp4": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/6. Buổi 45 – Ôn tập cuối kì 1 (buổi 2)/[Buổi 45] – 7.2. [Video chữa BTVN] 02. Phần II – Câu 1 – 2.mp4",
+      "sourceFileId": "1oLoHuFg6tX_Fk5sQO75A-_frTZEMfry5",
+      "dstFileId": "1syBz5WYinVh5IQybv1AiyOQB-zrqSLhN",
+      "size": 129245303,
+      "syncedAt": "2026-12-21T23:35:35.181Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/1. giai đoạn 1: tổng ôn tn thpt 2027/2. moon - tnpt: live tổng ôn sinh học thầy phan khắc nghệ/chương 7: sinh học lớp 11/6. buổi 45 – ôn tập cuối kì 1 (buổi 2)/[buổi 45] – 7.3. [video chữa btvn] 03. phần iii – câu 1 – 3.mp4": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/1. GIAI ĐOẠN 1: TỔNG ÔN TN THPT 2027/2. MOON - TNPT: LIVE TỔNG ÔN SINH HỌC THẦY PHAN KHẮC NGHỆ/CHƯƠNG 7: SINH HỌC LỚP 11/6. Buổi 45 – Ôn tập cuối kì 1 (buổi 2)/[Buổi 45] – 7.3. [Video chữa BTVN] 03. Phần III – Câu 1 – 3.mp4",
+      "sourceFileId": "1ZoTT0B8qNMGXXDH4Iv3T4GHdo_9glByO",
+      "dstFileId": "1EdDw-7aOzKdqt2M-7j-pDNbYRYGewA7L",
+      "size": 120548571,
+      "syncedAt": "2026-12-21T23:35:36.928Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/31. bài 23: đồng bằng sông hồng/video chữa bt bài 23.mp4": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/31. BÀI 23: ĐỒNG BẰNG SÔNG HỒNG/Video chữa BT BÀI 23.mp4",
+      "sourceFileId": "1R62sOBrRQkcJva7aElXf1hqD9ghr3mty",
+      "dstFileId": "1gmE0d7ail_JBpZ686AAUMmVf3sPj4ONk",
+      "size": 292550402,
+      "syncedAt": "2026-12-21T23:37:09.971Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/32. bài 24: bắc trung bộ/video chữa bt bài 24.mp4": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/32. BÀI 24: BẮC TRUNG BỘ/Video chữa BT BÀI 24.mp4",
+      "sourceFileId": "1eR7HEyPB_h4ibTMA7RNW1cBp-YyQecQX",
+      "dstFileId": "1AH_jPKx36MdaTVS--ZMCe3zv9vZcD3R5",
+      "size": 233461635,
+      "syncedAt": "2026-12-21T23:37:49.466Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/3. luyện đề hq - oc - phần ngôn ngữ - văn học/3. phần 3.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Phần Ngôn ngữ - Văn học/3. Phần 3.mp4",
+      "sourceFileId": "1sF5BJPYv-VJYQlnbI4Mj3lDgHsAM89Io",
+      "dstFileId": "1f40mPQsig1KusTW02alURVgezhbur73B",
+      "size": 166329974,
+      "syncedAt": "2026-12-21T23:38:55.650Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/3. luyện đề hq - oc - phần ngôn ngữ - văn học/4. phần 4.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Phần Ngôn ngữ - Văn học/4. Phần 4.mp4",
+      "sourceFileId": "1BYitMyDK-FECo2ozP1cEQmtlNY25ere2",
+      "dstFileId": "1Bo51N_92Io0jWuypDu2amDKaDD3nxLos",
+      "size": 158539382,
+      "syncedAt": "2026-12-21T23:39:23.633Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/2. định tính - văn/1. tháng 12 - 2026/3. luyện đề hq - oc - phần ngôn ngữ - văn học/5 phần 5.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/2. ĐỊNH TÍNH - VĂN/1. THÁNG 12 - 2026/3. Luyện đề HQ - OC - Phần Ngôn ngữ - Văn học/5 Phần 5.mp4",
+      "sourceFileId": "1msN3K9_YURgQetM70JVSw_3g3JZDP38U",
+      "dstFileId": "1JcxWaT6mTPvn6xQVOrLkIICiKMLNq1DD",
+      "size": 58865950,
+      "syncedAt": "2026-12-21T23:39:44.681Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 10. góc và khoảng cách/chuyên đề 10 góc và khoảng cách buổi 2 - đề luyện tập số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 10. GÓC VÀ KHOẢNG CÁCH/Chuyên đề 10 góc và khoảng cách buổi 2 - đề luyện tập số 1.mp4",
+      "sourceFileId": "1otD3SYqmbZjL6TDAij3hH6Mto0vh1IQe",
+      "dstFileId": "17FxmVRFiuCBxrb0wm9Zz6QykW1t1L3aO",
+      "size": 323263577,
+      "syncedAt": "2026-12-21T23:41:32.772Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 18. xác suất cổ điển/(16.12) chuyên đề 18 xác suất cổ điển buổi 1 - lý thuyết.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 18. XÁC SUẤT CỔ ĐIỂN/(16.12) Chuyên đề 18 xác suất cổ điển buổi 1 - lý thuyết.mp4",
+      "sourceFileId": "1t-LjDmYF-FDUuggT6Mn-KXXdfOXEQFX_",
+      "dstFileId": "1nbguB_bIEXI1XMn_m3eRdxgdp6GyCsii",
+      "size": 217339684,
+      "syncedAt": "2026-12-21T23:41:39.771Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 19. xác suất có điều kiện/(17.12) chuyên đề 19 xác suất có điều kiện buổi 1 - lý thuyết.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 19. XÁC SUẤT CÓ ĐIỀU KIỆN/(17.12) Chuyên đề 19 xác suất có điều kiện buổi 1 - lý thuyết.mp4",
+      "sourceFileId": "1xqbnb_TasYi2OAxJIWKSguN_2zfjU9xf",
+      "dstFileId": "1SbvFw6kSpR7yCY7jgeznLmSXr4S__WLB",
+      "size": 234914453,
+      "syncedAt": "2026-12-21T23:41:43.779Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 20. thống kê mẫu số liệu không ghép nhóm và mẫu số liệu ghép nhóm/(20.12) chuyên đề 20 thống kê mẫu số liệu không ghép nhóm và mẫu số liệu ghép nhóm buổi 1 - lý thuyết.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 20. THỐNG KÊ MẪU SỐ LIỆU KHÔNG GHÉP NHÓM VÀ MẪU SỐ LIỆU GHÉP NHÓM/(20.12) Chuyên đề 20 thống kê mẫu số liệu không ghép nhóm và mẫu số liệu ghép nhóm buổi 1 - lý thuyết.mp4",
+      "sourceFileId": "1gMHG4yd3RUffd0B3wb5CV-mjrV_E7kTk",
+      "dstFileId": "1fxgDhLTg7s08ctMoSOowzobI9JPTddPz",
+      "size": 438216753,
+      "syncedAt": "2026-12-21T23:41:48.425Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 19. xác suất có điều kiện/chuyên đề 19 xác suất có điều kiện buổi 2 - đề luyện tập số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 19. XÁC SUẤT CÓ ĐIỀU KIỆN/Chuyên đề 19 xác suất có điều kiện buổi 2 - đề luyện tập số 1.mp4",
+      "sourceFileId": "1YPdoNiUVoFJnOhKqZdNdxzhbJGRC0Z68",
+      "dstFileId": "1i_z9AaDoCpsIjv7QCcYePi9tDaUMT-a6",
+      "size": 724320528,
+      "syncedAt": "2026-12-21T23:41:50.913Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 19. xác suất có điều kiện/chuyên đề 19 xác suất có điều kiện buổi 3 - đề luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 19. XÁC SUẤT CÓ ĐIỀU KIỆN/Chuyên đề 19 xác suất có điều kiện buổi 3 - đề luyện tập số 2.mp4",
+      "sourceFileId": "1CQSvqLsZjvO_qUpwwVDbsbyuqT2pLtVt",
+      "dstFileId": "1SCeYKeGxsIK9jupsosBnHGit1FSiA8ES",
+      "size": 979749281,
+      "syncedAt": "2026-12-21T23:41:52.901Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/1. tư duy định tính (văn học - ngôn ngữ)/z. các buổi tiền giải đề tư duy định tính/dạng 3. tìm sai/(15.12) kỹ năng làm bài dạng tìm sai.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/1. TƯ DUY ĐỊNH TÍNH (Văn học - Ngôn ngữ)/Z. CÁC BUỔI TIỀN GIẢI ĐỀ TƯ DUY ĐỊNH TÍNH/DẠNG 3. TÌM SAI/(15.12) Kỹ năng làm bài dạng tìm sai.mp4",
+      "sourceFileId": "1MX5Aq0p7dFEDlqcoXwHH5uivc9ZHbf-A",
+      "dstFileId": "1fIwJNCL4j4YG6a5yfXAP9ea4uyTKbB6U",
+      "size": 253443148,
+      "syncedAt": "2026-12-21T23:41:58.275Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/1. tư duy định tính (văn học - ngôn ngữ)/z. các buổi tiền giải đề tư duy định tính/để luyện tập tổng hợp/(18.12) đề luyện tập tổng hợp - đề số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/1. TƯ DUY ĐỊNH TÍNH (Văn học - Ngôn ngữ)/Z. CÁC BUỔI TIỀN GIẢI ĐỀ TƯ DUY ĐỊNH TÍNH/ĐỂ LUYỆN TẬP TỔNG HỢP/(18.12) Đề luyện tập tổng hợp - đề số 1.mp4",
+      "sourceFileId": "1aDMVcwrs6PDcJaAiDq4EDl_85tMg5iuz",
+      "dstFileId": "1RY7sdSupbrZ-VRyr30LhgeWTPHiEPDcG",
+      "size": 308169330,
+      "syncedAt": "2026-12-21T23:42:02.202Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.1 luyện đề định lượng hsa/b03- hsa.2k9.lđ.toán - luyện đề số 02/b03- hsa.2k9.lđ.toán - luyện đề số 02.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.1 LUYỆN ĐỀ ĐỊNH LƯỢNG HSA/B03- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 02/B03- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 02.mp4",
+      "sourceFileId": "1QsAp1z2azFqTDuzcHxbCyD_oSk8wJLKs",
+      "dstFileId": "12JAk7x-FQczQctw13lNu4EMVZqMMRx3B",
+      "size": 271302743,
+      "syncedAt": "2026-12-21T23:45:09.467Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.1 luyện đề định lượng hsa/b04 - hsa.2k9.lđ.toán - luyện đề số 02 (p2)/b04 - hsa.2k9.lđ.toán - luyện đề số 02 (p2).mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.1 LUYỆN ĐỀ ĐỊNH LƯỢNG HSA/B04 - HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 02 (P2)/B04 - HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 02 (P2).mp4",
+      "sourceFileId": "1u8UJr7QT084OOEp9L0q8f83O0jbpKbPu",
+      "dstFileId": "1LR9V7zGLgVVCasSPWBMKsolVt05XgSF7",
+      "size": 270947355,
+      "syncedAt": "2026-12-21T23:45:13.343Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.1 luyện đề định lượng hsa/b05- hsa.2k9.lđ.toán - luyện đề số 03 (p1)/b05- hsa.2k9.lđ.toán - luyện đề số 03.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.1 LUYỆN ĐỀ ĐỊNH LƯỢNG HSA/B05- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 03 (P1)/B05- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 03.mp4",
+      "sourceFileId": "1bhCyjTF5o0-DBQiSIW6Wp3hpZSDNfhb4",
+      "dstFileId": "1YS1ik7rzanD34WIQz20Qc1PWFbopMwGO",
+      "size": 231961886,
+      "syncedAt": "2026-12-21T23:45:22.636Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.1 luyện đề định lượng hsa/b06- hsa.2k9.lđ.toán - luyện đề số 03 (p2)/b06- hsa.2k9.lđ.toán - luyện đề số 03 (p2).mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.1 LUYỆN ĐỀ ĐỊNH LƯỢNG HSA/B06- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 03 (P2)/B06- HSA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 03 (p2).mp4",
+      "sourceFileId": "1vOnevqHpvovRMh8M7ZKJ9lQgPCbRrCwM",
+      "dstFileId": "1nent-4QUcKkbI9xckkDANzqbZCnzEQU5",
+      "size": 290058526,
+      "syncedAt": "2026-12-21T23:45:46.696Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa thi thử v-act/1. thi thử định kỳ/đề thi thử v-act số 3/chữa đề thi thử v-act số 3.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA THI THỬ V-ACT/1. THI THỬ ĐỊNH KỲ/ĐỀ THI THỬ V-ACT SỐ 3/Chữa đề thi thử v-act số 3.mp4",
+      "sourceFileId": "1JXLZdwMd-nAocou4LTvSiEZ2p32-uDQa",
+      "dstFileId": "1bLRE37IoKFEd5pryVQmR0u6pUY-HEPsl",
+      "size": 674460743,
+      "syncedAt": "2026-12-21T23:48:35.649Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa thi thử v-act/1. thi thử định kỳ/đề thi thử v-act số 4/chữa đề thi thử v-act số 4.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA THI THỬ V-ACT/1. THI THỬ ĐỊNH KỲ/ĐỀ THI THỬ V-ACT SỐ 4/Chữa đề thi thử v-act số 4.mp4",
+      "sourceFileId": "15P3wJ8CGDEhT1AG9KC1U7VDnDy3TgU0_",
+      "dstFileId": "1li0lOdKiH2QBZlL_0e3Mpbol2nMROq-I",
+      "size": 799102810,
+      "syncedAt": "2026-12-21T23:48:39.657Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/tổng ôn tiền giải đề/(19.12) tổng ôn tiền giải đề tiếng việt buổi 4.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/TỔNG ÔN TIỀN GIẢI ĐỀ/(19.12) Tổng ôn tiền giải đề tiếng việt buổi 4.mp4",
+      "sourceFileId": "1Li724D4Wz-ENFJxGQPK90e15Fv4kon9u",
+      "dstFileId": "159TtDUXx5Mllhf4rApnjummCaH4ivwTh",
+      "size": 341568393,
+      "syncedAt": "2026-12-21T23:49:30.231Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/tổng ôn tiền giải đề/(20.12) tổng ôn tiền giải đề tiếng việt buổi 5.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/TỔNG ÔN TIỀN GIẢI ĐỀ/(20.12) Tổng ôn tiền giải đề tiếng việt buổi 5.mp4",
+      "sourceFileId": "1ArQGVp7ccKKXXEvxxoSmK7wWedTtIUgx",
+      "dstFileId": "1nPWskvqsRjhxY9Ry_TKVBd1ZPp3ga3al",
+      "size": 398686789,
+      "syncedAt": "2026-12-21T23:49:32.325Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 15. min max và tiệm cận/(17.12) chuyên đề 15 min max và tiệm cận buổi 1 - lý thuyết.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 15. MIN MAX VÀ TIỆM CẬN/(17.12) Chuyên đề 15 min max và tiệm cận buổi 1 - lý thuyết.mp4",
+      "sourceFileId": "1Mfc6FubO2fj5SlS_jobP9mZtSSOHbAyr",
+      "dstFileId": "1u_szTOq9hT5ZNLP1Ji1AE-IDdXaQN0hf",
+      "size": 321803507,
+      "syncedAt": "2026-12-21T23:49:36.030Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/3. toán/2. 25 chuyên đề trọng tâm toán v-act/chuyên đề 14. hàm số đơn điệu, cực trị/chuyên đề 14 hàm số đơn điệu, cực trị buổi 2 - đề luyện tập số 1.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/3. TOÁN/2. 25 CHUYÊN ĐỀ TRỌNG TÂM TOÁN V-ACT/CHUYÊN ĐỀ 14. HÀM SỐ ĐƠN ĐIỆU, CỰC TRỊ/Chuyên đề 14 hàm số đơn điệu, cực trị buổi 2 - đề luyện tập số 1.mp4",
+      "sourceFileId": "1KHeNSO9qwE-F_kvKs2V4T-g867Y_vJHb",
+      "dstFileId": "1J2tPzhB5NxYUBcXWr38okE-cqu97dOSI",
+      "size": 595428413,
+      "syncedAt": "2026-12-21T23:49:38.010Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 4 urbanization/chủ đề 4 urbanization buổi 1 bài luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 4 URBANIZATION/Chủ đề 4 urbanization buổi 1 bài luyện tập số 2.mp4",
+      "sourceFileId": "16Eb6epx-ukUqK7uPxKYEDpIFKO62ej8Y",
+      "dstFileId": "1yAqQ9NnY6P3ObRU7dhgGVwiLfaEzDLIB",
+      "size": 267534120,
+      "syncedAt": "2026-12-21T23:49:39.883Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 5 the world of work/chủ đề 5 the world of work buổi 2 bài luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 5 THE WORLD OF WORK/Chủ đề 5 the world of work buổi 2 bài luyện tập số 2.mp4",
+      "sourceFileId": "13ZFa-JVcm40q86NEvBAwiPJgXv9-1ZZZ",
+      "dstFileId": "1gIDsX58ga3izj-SbRQGhqni5I91nadPH",
+      "size": 269003296,
+      "syncedAt": "2026-12-21T23:49:41.696Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 6 artificial intelligence/chủ đề 6 artificial intelligence buổi 2 bài luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 6 ARTIFICIAL INTELLIGENCE/Chủ đề 6 artificial intelligence buổi 2 bài luyện tập số 2.mp4",
+      "sourceFileId": "1Iek0p_6E7g3ns_xLx_xRvvxfmUp_oQGO",
+      "dstFileId": "1aiJRCVOy1IWDwQuvl5BGlOSJvqhRbNY0",
+      "size": 379823804,
+      "syncedAt": "2026-12-21T23:49:43.501Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 7 the world of mass media/chủ đề 7 the world of mass media buổi 2 bài luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 7 THE WORLD OF MASS MEDIA/Chủ đề 7 the world of mass media buổi 2 bài luyện tập số 2.mp4",
+      "sourceFileId": "1i_wJmPRW8uJb-l5JMZiQ7A5T2B-UIgwj",
+      "dstFileId": "1EdD2kBwFLpLtTNIBkRkZAA_BB8uxc7mi",
+      "size": 289572431,
+      "syncedAt": "2026-12-21T23:49:46.219Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 8 wildlife conservation/chủ đề 8 wildlife conservation buổi 2 bài luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 8 WILDLIFE CONSERVATION/Chủ đề 8 wildlife conservation buổi 2 bài luyện tập số 2.mp4",
+      "sourceFileId": "1ksStvEaszU2BLbmJqiB7Ncc46WnRFFpF",
+      "dstFileId": "1Y09IKp9NbXTvesSt-AdzOUU6jg8ucx4R",
+      "size": 198914893,
+      "syncedAt": "2026-12-21T23:49:48.129Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 9 career paths/chủ đề 9 career paths buổi 2 bài luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 9 CAREER PATHS/Chủ đề 9 career paths buổi 2 bài luyện tập số 2.mp4",
+      "sourceFileId": "1-gx_OjvRPAdDHC3dHzThYxiLk3y5LNBK",
+      "dstFileId": "1M7RmWtLamFcaxgqKQnnu_T4HjMKNnFOS",
+      "size": 235661947,
+      "syncedAt": "2026-12-21T23:49:50.103Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/2. chuyên đề từ vựng/chủ đề 10 lifelong learning/chủ đề 10 lifelong learning buổi 2 bài luyện tập số 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/2. CHUYÊN ĐỀ TỪ VỰNG/CHỦ ĐỀ 10 LIFELONG LEARNING/Chủ đề 10 lifelong learning buổi 2 bài luyện tập số 2.mp4",
+      "sourceFileId": "1rQ2nz33sLbvvZYDWwSu9P9pDozYiBsaP",
+      "dstFileId": "1a5NVCPXkYGyYg2x_ngYdvOtv5ZuHdkO9",
+      "size": 255399730,
+      "syncedAt": "2026-12-21T23:49:52.365Z"
     }
   }
 }
