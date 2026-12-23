@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:56:39.811Z",
+  "updatedAt": "2026-12-23T23:29:40.794Z",
   "syncedFileIds": {
     "1uPSv4e6so8n3mp5YeBt_H8wYfLvIr1xF": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN QUỐC CHÍ THAYCHI 2K9/1. KHÓA KIẾN THỨC NỀN TẢNG LỚP 12 - 2009/ÔN TẬP GIỮA HỌC KÌ I/6.ĐỀ THI GIỮA HỌC KÌ 1 - ĐỀ SỐ 6/CHỮA ĐỀ ÔN TẬP GIỮA HK1 SỐ 6.mp4",
@@ -196377,6 +196377,30 @@
       "size": 299582261,
       "dstFileId": "1CTKbyeTvSX08PUmGkVk9gYYWHOINsL_V",
       "syncedAt": "2026-12-22T23:48:05.246Z"
+    },
+    "1bImGPFqmSlY1fl5MAWCxozgoK4HEkllg": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 80 Trả lời Câu 5 - Đọc hiểu/Buổi 80 Trả lời Câu 5 - Đọc hiểu.mp4",
+      "normRelPath": "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 80 trả lời câu 5 - đọc hiểu/buổi 80 trả lời câu 5 - đọc hiểu.mp4",
+      "title": "Buổi 80 Trả lời Câu 5 - Đọc hiểu.mp4",
+      "size": 621385534,
+      "dstFileId": "1nGqbxmvMmaYv4xNF8VJ3mkuhESC1Ks7o",
+      "syncedAt": "2026-12-23T23:11:17.320Z"
+    },
+    "1tJMnHjYSGaS9ktlsrZBy3inr61w38zyR": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Văn 2K9 - PMN/65. Lý luận văn học B3/Lý luận văn học B3.mp4",
+      "normRelPath": "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/2. live c - luyện thi chuyên đề - văn 2k9 - pmn/65. lý luận văn học b3/lý luận văn học b3.mp4",
+      "title": "Lý luận văn học B3.mp4",
+      "size": 1287392577,
+      "dstFileId": "1_Vhem93sq5p6RBE9_v9yS3yRP1z1f4qe",
+      "syncedAt": "2026-12-23T23:13:08.719Z"
+    },
+    "1y13kRFDKlHPeHAohZ_jvKY5sfd14ufnE": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/3. LIVE T - Luyện đề - Vật Lí 12 2K9 - VTA/4. KHAI GIẢNG LIVE T: ĐỀ THPT QG 2026/BUỔI 1 KHAI GIẢNG LIVE T ĐỀ THPT QG 2026.mp4",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/3. live t - luyện đề - vật lí 12 2k9 - vta/4. khai giảng live t: đề thpt qg 2026/buổi 1 khai giảng live t đề thpt qg 2026.mp4",
+      "title": "BUỔI 1 KHAI GIẢNG LIVE T ĐỀ THPT QG 2026.mp4",
+      "size": 661218237,
+      "dstFileId": "1GxDEtvl4yOnUZ8BoN3HfjYv_uUVQAQz7",
+      "syncedAt": "2026-12-23T23:18:29.957Z"
     }
   },
   "syncedNormPaths": {
@@ -415206,6 +415230,27 @@
       "dstFileId": "1CCFl_3TrJMobHZuizHoYWYWJNFbd7VAq",
       "size": 183032906,
       "syncedAt": "2026-12-22T23:55:05.095Z"
+    },
+    "ngữ văn/văn cô trần thuỳ dương qanda 2k9/1. phần 1 nền tảng - live/buổi 80 trả lời câu 5 - đọc hiểu/buổi 80 trả lời câu 5 - đọc hiểu.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ TRẦN THUỲ DƯƠNG QANDA 2K9/1. PHẦN 1 NỀN TẢNG - Live/Buổi 80 Trả lời Câu 5 - Đọc hiểu/Buổi 80 Trả lời Câu 5 - Đọc hiểu.mp4",
+      "sourceFileId": "1bImGPFqmSlY1fl5MAWCxozgoK4HEkllg",
+      "dstFileId": "1nGqbxmvMmaYv4xNF8VJ3mkuhESC1Ks7o",
+      "size": 621385534,
+      "syncedAt": "2026-12-23T23:11:17.320Z"
+    },
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/2. live c - luyện thi chuyên đề - văn 2k9 - pmn/65. lý luận văn học b3/lý luận văn học b3.mp4": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/2. LIVE C - Luyện Thi Chuyên Đề - Văn 2K9 - PMN/65. Lý luận văn học B3/Lý luận văn học B3.mp4",
+      "sourceFileId": "1tJMnHjYSGaS9ktlsrZBy3inr61w38zyR",
+      "dstFileId": "1_Vhem93sq5p6RBE9_v9yS3yRP1z1f4qe",
+      "size": 1287392577,
+      "syncedAt": "2026-12-23T23:13:08.719Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/3. live t - luyện đề - vật lí 12 2k9 - vta/4. khai giảng live t: đề thpt qg 2026/buổi 1 khai giảng live t đề thpt qg 2026.mp4": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/3. LIVE T - Luyện đề - Vật Lí 12 2K9 - VTA/4. KHAI GIẢNG LIVE T: ĐỀ THPT QG 2026/BUỔI 1 KHAI GIẢNG LIVE T ĐỀ THPT QG 2026.mp4",
+      "sourceFileId": "1y13kRFDKlHPeHAohZ_jvKY5sfd14ufnE",
+      "dstFileId": "1GxDEtvl4yOnUZ8BoN3HfjYv_uUVQAQz7",
+      "size": 661218237,
+      "syncedAt": "2026-12-23T23:18:29.957Z"
     }
   }
 }
