@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T23:29:40.794Z",
+  "updatedAt": "2026-12-24T23:57:02.055Z",
   "syncedFileIds": {
     "1uPSv4e6so8n3mp5YeBt_H8wYfLvIr1xF": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN QUỐC CHÍ THAYCHI 2K9/1. KHÓA KIẾN THỨC NỀN TẢNG LỚP 12 - 2009/ÔN TẬP GIỮA HỌC KÌ I/6.ĐỀ THI GIỮA HỌC KÌ 1 - ĐỀ SỐ 6/CHỮA ĐỀ ÔN TẬP GIỮA HK1 SỐ 6.mp4",
@@ -189611,12 +189611,12 @@
       "syncedAt": "2026-12-14T00:05:13.886Z"
     },
     "13RNBYNQo20-DQsbDB7MGopp1DnP1hQ7X": {
-      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.2 LUYỆN ĐỀ ĐỊA LÝ QDA/QDA - BUỔI 1 (ĐỊA LÍ) - ĐỀ 1/LĐ QĐA.Địa lý (Cô Phương) LUYỆN ĐỀ 01.mp4",
-      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.2 luyện đề địa lý qda/qda - buổi 1 (địa lí) - đề 1/lđ qđa.địa lý (cô phương) luyện đề 01.mp4",
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.2 LUYỆN ĐỀ ĐỊA LÝ QDA/QDA.2K9.LĐ - ĐỊA LÍ - (Cô Phương) - Luyện đề số 01/LĐ QĐA.Địa lý (Cô Phương) LUYỆN ĐỀ 01.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.2 luyện đề địa lý qda/qda.2k9.lđ - địa lí - (cô phương) - luyện đề số 01/lđ qđa.địa lý (cô phương) luyện đề 01.mp4",
       "title": "LĐ QĐA.Địa lý (Cô Phương) LUYỆN ĐỀ 01.mp4",
       "size": 221473887,
-      "dstFileId": "1i3eHTRZKj5PFlT1pP7MAe1X6uukSNY0e",
-      "syncedAt": "2026-12-14T00:05:43.522Z"
+      "dstFileId": "1tdsDdC0Y5YJwPbMaroHfzuaIUFouiNqC",
+      "syncedAt": "2026-12-24T23:51:51.112Z"
     },
     "1mn9Jm4-Xxl83-koyEKkkuvmXcgZwrikQ": {
       "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/03. SINH HỌC/1.1 LUYỆN ĐỀ SINH HỌC HSA/LUYỆN ĐỀ SỐ 2/LUYỆN ĐỀ SỐ 2 (P1).mp4",
@@ -196401,6 +196401,486 @@
       "size": 661218237,
       "dstFileId": "1GxDEtvl4yOnUZ8BoN3HfjYv_uUVQAQz7",
       "syncedAt": "2026-12-23T23:18:29.957Z"
+    },
+    "1z0HolEVqB6CU6TQCW1ZB9Jvuq8awqgMA": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG II. VECTO VÀ HỆ TRỤC TỌA ĐỘ TRONG KHÔNG GIAN/Phương Pháp Gắn Trục Tọa Độ/Toán 12 - Phương Pháp Gán Trục Tọa Độ (Còn C6).mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương ii. vecto và hệ trục tọa độ trong không gian/phương pháp gắn trục tọa độ/toán 12 - phương pháp gán trục tọa độ (còn c6).mp4",
+      "title": "Toán 12 - Phương Pháp Gán Trục Tọa Độ (Còn C6).mp4",
+      "size": 694271460,
+      "dstFileId": "1tMwTnf_LmWbKJvV-eLj2006-yJLRe034",
+      "syncedAt": "2026-12-24T23:05:55.869Z"
+    },
+    "1k0pKF2mOmCd_4YenM9zWW72TPF09E7uH": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Toán Thực Tế Tính Diện Tích Hình Phẳng- Phần 2 Đường Tròn/BTVN Tính Diện Tích Đường Tròn.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/toán thực tế tính diện tích hình phẳng- phần 2 đường tròn/btvn tính diện tích đường tròn.mp4",
+      "title": "BTVN Tính Diện Tích Đường Tròn.mp4",
+      "size": 232210359,
+      "dstFileId": "1l6vmrNabx1Sy72a15tB2jNRe0NUtb7Bz",
+      "syncedAt": "2026-12-24T23:06:28.353Z"
+    },
+    "1_MVdn4naigZyRkU1z3TJaRdiatr7Rl-6": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Toán Thực Tế - Tính Diện Tích Hình Phẳng- Phần 1 Parabol/BTVN - Toán Thực Tế Diện Tích Hình Phẳng - Phần 1.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/toán thực tế - tính diện tích hình phẳng- phần 1 parabol/btvn - toán thực tế diện tích hình phẳng - phần 1.mp4",
+      "title": "BTVN - Toán Thực Tế Diện Tích Hình Phẳng - Phần 1.mp4",
+      "size": 312582197,
+      "dstFileId": "1NNmJd1iwpPt4hJQ5l5xUYjga8WD0DIAL",
+      "syncedAt": "2026-12-24T23:07:05.781Z"
+    },
+    "1Sx8EG6Wxx6ta8-qJg8QkfLHROrLdL4jL": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Chủ Đề 1. Bài Toán Chuyển Động (Quãng Đường, Vận Tốc, Gia Tốc)/Toán 12 - Toán Thực Tế - Bài Toán Chuyển Động SVA.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/chủ đề 1. bài toán chuyển động (quãng đường, vận tốc, gia tốc)/toán 12 - toán thực tế - bài toán chuyển động sva.mp4",
+      "title": "Toán 12 - Toán Thực Tế - Bài Toán Chuyển Động SVA.mp4",
+      "size": 627422462,
+      "dstFileId": "19Z38RzbjpwVeMqBqYtrfcJFY6tDn6xBw",
+      "syncedAt": "2026-12-24T23:08:37.971Z"
+    },
+    "1V8SJGxfojuWCiNsZKY-7RwYDNAXOiSZE": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Toán Thực Tế - Tính Diện Tích Hình Phẳng- Phần 1 Parabol/Toán Thực Tế - Tính diện Tích - Parabol OK.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/toán thực tế - tính diện tích hình phẳng- phần 1 parabol/toán thực tế - tính diện tích - parabol ok.mp4",
+      "title": "Toán Thực Tế - Tính diện Tích - Parabol OK.mp4",
+      "size": 725968644,
+      "dstFileId": "1VdUJ-f88Ua7eiHwz-OoV9rZz_4stuIv7",
+      "syncedAt": "2026-12-24T23:09:29.371Z"
+    },
+    "15v8COtE_xBr7V72XY4AYuD9GKJk3dzFR": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Toán Thực Tế Tính Diện Tích Hình Phẳng- Phần 2 Đường Tròn/Toán Thực Tế - Tính diện tích_ Đường tròn.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/toán thực tế tính diện tích hình phẳng- phần 2 đường tròn/toán thực tế - tính diện tích_ đường tròn.mp4",
+      "title": "Toán Thực Tế - Tính diện tích_ Đường tròn.mp4",
+      "size": 447572725,
+      "dstFileId": "1O-uEEmcaIzrlq3XIAkLUPgaS4EfFvSGC",
+      "syncedAt": "2026-12-24T23:10:07.735Z"
+    },
+    "1M077qHOAj0v3KDt_hVQ1Juxp4HM4Du72": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Chủ Đề 1. Bài Toán Chuyển Động (Quãng Đường, Vận Tốc, Gia Tốc)/BTVN - Test 1 - Phần 1 Bài Toán SVA/BTVN Test Phần 2 - bài toán chuyển động sva.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/chủ đề 1. bài toán chuyển động (quãng đường, vận tốc, gia tốc)/btvn - test 1 - phần 1 bài toán sva/btvn test phần 2 - bài toán chuyển động sva.mp4",
+      "title": "BTVN Test Phần 2 - bài toán chuyển động sva.mp4",
+      "size": 216002541,
+      "dstFileId": "13hn0nWLd6S7p6m5LnIQQRaqlrFuezJ5p",
+      "syncedAt": "2026-12-24T23:11:25.017Z"
+    },
+    "1pyz4qKRJpiDmnjbBQguWWZNL-uT6YZUY": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Chủ Đề 1. Bài Toán Chuyển Động (Quãng Đường, Vận Tốc, Gia Tốc)/BTVN - Test 1 - Phần 1 Bài Toán SVA/BTVN Test Phần 1_ Bài Toán Chuyển Động SVA.mp4",
+      "normRelPath": "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/chủ đề 1. bài toán chuyển động (quãng đường, vận tốc, gia tốc)/btvn - test 1 - phần 1 bài toán sva/btvn test phần 1_ bài toán chuyển động sva.mp4",
+      "title": "BTVN Test Phần 1_ Bài Toán Chuyển Động SVA.mp4",
+      "size": 312398793,
+      "dstFileId": "1-swfHc-M-MMCt38bjp2rAP8G8lINzQBW",
+      "syncedAt": "2026-12-24T23:12:01.028Z"
+    },
+    "1PxpbDgYxNWMLladejkHuvfinz9RYrAm0": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/2. LIVE M VẬN DỤNG VÀ VẬN DỤNG CAO MÔN TOÁN/M3 - NGUYÊN HÀM TÍCH PHÂN/#3. M303 - Ứng dụng thực tế tích phân tính thể tích khối tròn xoay/1. Video lí thuyết Ứng dụng thực tế tích phân tính thể tích khối tròn xoay.mp4",
+      "normRelPath": "toán/toán tổ toán mapstudy 2k9/2. live m vận dụng và vận dụng cao môn toán/m3 - nguyên hàm tích phân/#3. m303 - ứng dụng thực tế tích phân tính thể tích khối tròn xoay/1. video lí thuyết ứng dụng thực tế tích phân tính thể tích khối tròn xoay.mp4",
+      "title": "1. Video lí thuyết Ứng dụng thực tế tích phân tính thể tích khối tròn xoay.mp4",
+      "size": 404085508,
+      "dstFileId": "1megdMKbu2k_S5_smRPKqGd3SDpXCUer4",
+      "syncedAt": "2026-12-24T23:12:39.749Z"
+    },
+    "1KyN5ggV29gjmH7KxjDOHPylOfQ7gmIHD": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/2. LIVE M VẬN DỤNG VÀ VẬN DỤNG CAO MÔN TOÁN/M3 - NGUYÊN HÀM TÍCH PHÂN/#3. M303 - Ứng dụng thực tế tích phân tính thể tích khối tròn xoay/2. Video lí thuyết Ứng dụng thực tế tích phân tính thể tích khối tròn xoay (Phần 2).mp4",
+      "normRelPath": "toán/toán tổ toán mapstudy 2k9/2. live m vận dụng và vận dụng cao môn toán/m3 - nguyên hàm tích phân/#3. m303 - ứng dụng thực tế tích phân tính thể tích khối tròn xoay/2. video lí thuyết ứng dụng thực tế tích phân tính thể tích khối tròn xoay (phần 2).mp4",
+      "title": "2. Video lí thuyết Ứng dụng thực tế tích phân tính thể tích khối tròn xoay (Phần 2).mp4",
+      "size": 408555020,
+      "dstFileId": "1VoOpW6r4TbAWko0u-IFjNGnc4e_BtCuj",
+      "syncedAt": "2026-12-24T23:12:46.846Z"
+    },
+    "1NE6JX-YBsKS9KKmi9uDRavbxt9Qiu2A8": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/07. CHUYÊN ĐỀ KÍ/04. KỸ NĂNG NLVH VỚI VĂN BẢN KÝ/Phần 1.mp4",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/07. chuyên đề kí/04. kỹ năng nlvh với văn bản ký/phần 1.mp4",
+      "title": "Phần 1.mp4",
+      "size": 356669199,
+      "dstFileId": "1ps2cpOLqAGI0yeFE5SLYOLFdQu2IHM7W",
+      "syncedAt": "2026-12-24T23:14:07.531Z"
+    },
+    "14g_MCa3L3-BqNqBmu2OXgh6p-c0UMOA5": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/07. CHUYÊN ĐỀ KÍ/04. KỸ NĂNG NLVH VỚI VĂN BẢN KÝ/Phần 2.mp4",
+      "normRelPath": "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/07. chuyên đề kí/04. kỹ năng nlvh với văn bản ký/phần 2.mp4",
+      "title": "Phần 2.mp4",
+      "size": 64553522,
+      "dstFileId": "1hsoHSHmPZVB_td-MONZSGnX-pIlgUGTQ",
+      "syncedAt": "2026-12-24T23:14:25.812Z"
+    },
+    "1vmXQcROfBdveEkgynOVqrRfEw4VGTS3U": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 7: NGUYÊN TỐ NHÓM IA, IIA/Buổi 10. ÔN THI CUỐI HK1 - ĐỀ 5/GIẢI ĐỀ ÔN THI CUỐI HK1 SỐ 5.mp4",
+      "normRelPath": "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia/buổi 10. ôn thi cuối hk1 - đề 5/giải đề ôn thi cuối hk1 số 5.mp4",
+      "title": "GIẢI ĐỀ ÔN THI CUỐI HK1 SỐ 5.mp4",
+      "size": 235126423,
+      "dstFileId": "1Trtula8ytibchK7hEnSjRsBqRN3whmNl",
+      "syncedAt": "2026-12-24T23:30:11.041Z"
+    },
+    "10xKvN7Z6DDJ2BGuKXAY1XaMQ8KuJkBBH": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN CUỐI HỌC KÌ 1/Buổi 1. Tổng ôn di truyền phân tử (Phần 1)/Buổi 1_ Tổng ôn di truyền phân tử P1.mp4",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn cuối học kì 1/buổi 1. tổng ôn di truyền phân tử (phần 1)/buổi 1_ tổng ôn di truyền phân tử p1.mp4",
+      "title": "Buổi 1_ Tổng ôn di truyền phân tử P1.mp4",
+      "size": 1035445956,
+      "dstFileId": "1revkyJRMCQKeMN4hKGfpEiFKzXadxN6I",
+      "syncedAt": "2026-12-24T23:32:05.851Z"
+    },
+    "1f59J8eA1F3LZ6GHT7FwPTiYtuHrWelMN": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN CUỐI HỌC KÌ 1/Buổi 2. Tổng ôn di truyền phân tử (Phần 2)/Buổi 2_ Tổng ôn di truyền phân tử P2.mp4",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn cuối học kì 1/buổi 2. tổng ôn di truyền phân tử (phần 2)/buổi 2_ tổng ôn di truyền phân tử p2.mp4",
+      "title": "Buổi 2_ Tổng ôn di truyền phân tử P2.mp4",
+      "size": 595274700,
+      "dstFileId": "1HlHwL3K2d9HOCrpmyWt6J711IehY2Epk",
+      "syncedAt": "2026-12-24T23:36:22.737Z"
+    },
+    "1Y143595QNFa_-YIWhmGdWacmj70eUu7w": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN CUỐI HỌC KÌ 1/Buổi 3. Tổng ôn Nhiễm sắc thể - Giao tử/Buổi 3 _ Tổng ôn Nhiễm sắc thể - Giao tử.mp4",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn cuối học kì 1/buổi 3. tổng ôn nhiễm sắc thể - giao tử/buổi 3 _ tổng ôn nhiễm sắc thể - giao tử.mp4",
+      "title": "Buổi 3 _ Tổng ôn Nhiễm sắc thể - Giao tử.mp4",
+      "size": 731792913,
+      "dstFileId": "1mz3ENaGb1WlWC1W1J6uZRQeZ_Ii3YGDz",
+      "syncedAt": "2026-12-24T23:37:31.614Z"
+    },
+    "1IYo3crN7ZgwH_I6SHJp7pdH1YbWSJI00": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN CUỐI HỌC KÌ 1/Buổi 4. Tổng ôn Quy luật di truyền/BUỔI 4_ TỔNG ÔN QUY LUẬT DI TRUYỀN.mp4",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn cuối học kì 1/buổi 4. tổng ôn quy luật di truyền/buổi 4_ tổng ôn quy luật di truyền.mp4",
+      "title": "BUỔI 4_ TỔNG ÔN QUY LUẬT DI TRUYỀN.mp4",
+      "size": 587734431,
+      "dstFileId": "15CLPD2mSTKg0odnplQXCuDYG4pFOq3ep",
+      "syncedAt": "2026-12-24T23:38:17.248Z"
+    },
+    "1v9riCOjteC9mTQFnzsbNC4ZX9SkhXQXj": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN CUỐI HỌC KÌ 1/Buổi 5. Tổng ôn Di truyền quần thể - Ứng dụng di truyền học/Buổi 5. Tổng ôn Di truyền quần thể - Ứng dụng di truyền học.mp4",
+      "normRelPath": "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn cuối học kì 1/buổi 5. tổng ôn di truyền quần thể - ứng dụng di truyền học/buổi 5. tổng ôn di truyền quần thể - ứng dụng di truyền học.mp4",
+      "title": "Buổi 5. Tổng ôn Di truyền quần thể - Ứng dụng di truyền học.mp4",
+      "size": 644400918,
+      "dstFileId": "1Et0_vEDRq39PTWkU8aUt3kaRV7mjNQpq",
+      "syncedAt": "2026-12-24T23:39:08.647Z"
+    },
+    "1awKzgsdm5T7733Csn7QgHGUls0W6O8Pv": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - ĐẠI SỐ.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - đại số.mp4",
+      "title": "CHỮA ĐỀ KSCL HSA THÁNG 11 - ĐẠI SỐ.mp4",
+      "size": 362304256,
+      "dstFileId": "119RKuFShJsa_Kt7Q1Bqa6EDwyZ87lL_3",
+      "syncedAt": "2026-12-24T23:42:45.898Z"
+    },
+    "1AyXlnDFYyKLmio3pogWx57EKQD-1GuSl": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - ĐỊNH TÍNH.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - định tính.mp4",
+      "title": "CHỮA ĐỀ KSCL HSA THÁNG 11 - ĐỊNH TÍNH.mp4",
+      "size": 144376620,
+      "dstFileId": "1W2UOitvgOnNVF4gbo85sqUDSFxMH5JMt",
+      "syncedAt": "2026-12-24T23:42:47.887Z"
+    },
+    "1IY9XJDrg_zOOSBJk1SR2JnZHL1u6sMlb": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - HÌNH HỌC.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - hình học.mp4",
+      "title": "CHỮA ĐỀ KSCL HSA THÁNG 11 - HÌNH HỌC.mp4",
+      "size": 374408035,
+      "dstFileId": "1HuoiLCWKIJN1pIRR4cxwODCiSwY_lizy",
+      "syncedAt": "2026-12-24T23:42:49.863Z"
+    },
+    "1_nHjyG0f3UIs8r-jbkrzk4IfAES1i656": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - HÓA HỌC.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - hóa học.mp4",
+      "title": "CHỮA ĐỀ KSCL HSA THÁNG 11 - HÓA HỌC.mp4",
+      "size": 118765586,
+      "dstFileId": "1xDR1TOWDYga0F6H3TrQjqIJkXxh6E34H",
+      "syncedAt": "2026-12-24T23:42:51.696Z"
+    },
+    "1XpnnrcR0BCr1lbay-9N6dKda6h2S_-xs": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - LỊCH SỬ.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - lịch sử.mp4",
+      "title": "CHỮA ĐỀ KSCL HSA THÁNG 11 - LỊCH SỬ.mp4",
+      "size": 55211128,
+      "dstFileId": "1bn0tagacIqGW5RdxfS-TmrenrjC8PQCJ",
+      "syncedAt": "2026-12-24T23:42:53.668Z"
+    },
+    "1sYlKerk3b1Ruwvb7t-vkLX2w1kjhsuVR": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - TIẾNG ANH.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - tiếng anh.mp4",
+      "title": "CHỮA ĐỀ KSCL HSA THÁNG 11 - TIẾNG ANH.mp4",
+      "size": 289748935,
+      "dstFileId": "1CnVSyeEPdE9GX3PoGORJKJodT1Vcmrju",
+      "syncedAt": "2026-12-24T23:42:55.584Z"
+    },
+    "1GUNhl-oJcniqFolo_oEUeO7iYil9HTR_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - VẬT LÍ.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - vật lí.mp4",
+      "title": "CHỮA ĐỀ KSCL HSA THÁNG 11 - VẬT LÍ.mp4",
+      "size": 129675102,
+      "dstFileId": "1mF5zv2isCBMmyGffyyDyk2ECkr4TFvp3",
+      "syncedAt": "2026-12-24T23:42:57.378Z"
+    },
+    "1Cl5NzJUQsWMdA4JS5YOkDVSLRaif1Otk": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.1 LUYỆN ĐỀ ĐỊNH TÍNH HSA/4.HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 3 (P2)/HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 3 (P2).mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.1 luyện đề định tính hsa/4.hsa.2k9. lđ. định tính (thầy linh). luyện đề 3 (p2)/hsa.2k9. lđ. định tính (thầy linh). luyện đề 3 (p2).mp4",
+      "title": "HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 3 (P2).mp4",
+      "size": 280630116,
+      "dstFileId": "1GtZ_Th2E7ww8VuA5WsqwUXwkyMmxzEF7",
+      "syncedAt": "2026-12-24T23:43:38.730Z"
+    },
+    "13Y0c8WfjvsnAmirT9_r3vN2F5qFNPfmU": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.1 LUYỆN ĐỀ ĐỊNH TÍNH HSA/5.HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 4/HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 4.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.1 luyện đề định tính hsa/5.hsa.2k9. lđ. định tính (thầy linh). luyện đề 4/hsa.2k9. lđ. định tính (thầy linh). luyện đề 4.mp4",
+      "title": "HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 4.mp4",
+      "size": 288246680,
+      "dstFileId": "13X9aSo7WPm80Ujths9mzPgYJvc7mtV83",
+      "syncedAt": "2026-12-24T23:43:40.714Z"
+    },
+    "14vJ_Cuy-wrswqtzGclS5LIcJvyfoeP3W": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.1 LUYỆN ĐỀ ĐỊNH TÍNH HSA/6.HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 5/HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 5.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.1 luyện đề định tính hsa/6.hsa.2k9. lđ. định tính (thầy linh). luyện đề 5/hsa.2k9. lđ. định tính (thầy linh). luyện đề 5.mp4",
+      "title": "HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 5.mp4",
+      "size": 282799654,
+      "dstFileId": "1F-z4cFG9JWkOTH02LlowjVT1Z2Dcnf_O",
+      "syncedAt": "2026-12-24T23:43:42.734Z"
+    },
+    "1RGoC4nYBX2sw6jIpkXlEZw1KHf6hTdTy": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.1 LUYỆN ĐỀ ĐỊNH TÍNH HSA/7. HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 6/HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 6 (Tiếp).mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.1 luyện đề định tính hsa/7. hsa.2k9. lđ. định tính (thầy linh). luyện đề 6/hsa.2k9. lđ. định tính (thầy linh). luyện đề 6 (tiếp).mp4",
+      "title": "HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 6 (Tiếp).mp4",
+      "size": 253888618,
+      "dstFileId": "1FW7s5TfMw-iC96fWADIuI73OUVMBTiyh",
+      "syncedAt": "2026-12-24T23:43:44.475Z"
+    },
+    "1IRPenhqj5OaGomwOaFAuzddMmvtdf14P": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.1 LUYỆN ĐỀ ĐỊNH TÍNH HSA/7. HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 6/HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 6.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.1 luyện đề định tính hsa/7. hsa.2k9. lđ. định tính (thầy linh). luyện đề 6/hsa.2k9. lđ. định tính (thầy linh). luyện đề 6.mp4",
+      "title": "HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 6.mp4",
+      "size": 311592820,
+      "dstFileId": "1Ct39ah72VsJnToXl4WjovLIgF582PHJI",
+      "syncedAt": "2026-12-24T23:43:46.483Z"
+    },
+    "19b-aX0Mu1DGKYXxtOtS8Vd0i6OgJxoeA": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.2 LUYỆN ĐỀ ĐỊNH LƯỢNG QDA/B01- QDA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 01/LĐ QDA.2K9.Toán (Thầy Quỳnh) Luyện đề số 01 (tiếp).mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.2 luyện đề định lượng qda/b01- qda.2k9.lđ.toán - luyện đề số 01/lđ qda.2k9.toán (thầy quỳnh) luyện đề số 01 (tiếp).mp4",
+      "title": "LĐ QDA.2K9.Toán (Thầy Quỳnh) Luyện đề số 01 (tiếp).mp4",
+      "size": 178271564,
+      "dstFileId": "1X0pG9GiaQsoSljokFlV507YTmJdcPEhd",
+      "syncedAt": "2026-12-24T23:44:14.596Z"
+    },
+    "1LG8hrCpfC3N86L-IgarwRrET3LFrSmG7": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.2 LUYỆN ĐỀ ĐỊNH LƯỢNG QDA/B01- QDA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 01/LĐ QDA.Định lượng (Thầy Quỳnh) Luyện đề số 01 (Tiếp 2) (P1).mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.2 luyện đề định lượng qda/b01- qda.2k9.lđ.toán - luyện đề số 01/lđ qda.định lượng (thầy quỳnh) luyện đề số 01 (tiếp 2) (p1).mp4",
+      "title": "LĐ QDA.Định lượng (Thầy Quỳnh) Luyện đề số 01 (Tiếp 2) (P1).mp4",
+      "size": 309163552,
+      "dstFileId": "1HH5XiKXuorhgzrQqv7ZkoffHrEXZLtp2",
+      "syncedAt": "2026-12-24T23:44:17.048Z"
+    },
+    "1NaWUt5mO7Hs7qjVtgRlaxse10IuM9wQc": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.2 LUYỆN ĐỀ ĐỊNH LƯỢNG QDA/B01- QDA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 01/LĐ QDA.Định lượng (Thầy Quỳnh) Luyện đề số 01 (Tiếp 2) (P2).mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.2 luyện đề định lượng qda/b01- qda.2k9.lđ.toán - luyện đề số 01/lđ qda.định lượng (thầy quỳnh) luyện đề số 01 (tiếp 2) (p2).mp4",
+      "title": "LĐ QDA.Định lượng (Thầy Quỳnh) Luyện đề số 01 (Tiếp 2) (P2).mp4",
+      "size": 29709111,
+      "dstFileId": "1Nw-pFHnYkPsVLzGskqwytoOXgi075Ofx",
+      "syncedAt": "2026-12-24T23:44:19.067Z"
+    },
+    "1RBHuJoVZaFUNu3iy2cshOa0GVwMaaDXu": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 3. TIẾNG ANH/1.2 LUYỆN ĐỀ TIẾNG ANH QDA/BUỔI 3. ĐỀ LUYỆN SỐ 03/LD QDA.2K9.Tiếng Anh (Thầy Vũ Anh) Luyện đề số 03.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 3. tiếng anh/1.2 luyện đề tiếng anh qda/buổi 3. đề luyện số 03/ld qda.2k9.tiếng anh (thầy vũ anh) luyện đề số 03.mp4",
+      "title": "LD QDA.2K9.Tiếng Anh (Thầy Vũ Anh) Luyện đề số 03.mp4",
+      "size": 267134259,
+      "dstFileId": "1wa8MiDoCDG8vzjGRCxV7j6VLmJjmjm7L",
+      "syncedAt": "2026-12-24T23:44:51.038Z"
+    },
+    "11CDpnvF22jzNWOC2eYVA20cqN2Ubc2cR": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 3. TIẾNG ANH/1.2 LUYỆN ĐỀ TIẾNG ANH QDA/BUỔI 2. ĐỀ LUYỆN SỐ 02/LĐ QDA.2K9.Tiếng Anh (Thầy Vũ Anh) Luyện đề số 02.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 3. tiếng anh/1.2 luyện đề tiếng anh qda/buổi 2. đề luyện số 02/lđ qda.2k9.tiếng anh (thầy vũ anh) luyện đề số 02.mp4",
+      "title": "LĐ QDA.2K9.Tiếng Anh (Thầy Vũ Anh) Luyện đề số 02.mp4",
+      "size": 239424482,
+      "dstFileId": "1iwWwkKGWcFqXPkFAqSdRJbrxhrO6H3JK",
+      "syncedAt": "2026-12-24T23:44:53.332Z"
+    },
+    "1p8Nzo6ePCSt2mu_WtaoIrMq1be8jLlWV": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 3. TIẾNG ANH/1.1 LUYỆN ĐỀ TIẾNG ANH HSA/HSA.2K9. Tiếng Anh (Thầy Đức) LĐ - ĐỀ LUYỆN SỐ 02/HSA.2K9. Tiếng Anh (Thầy Đức) LĐ - ĐỀ LUYỆN SỐ 02 (TIẾP).mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 3. tiếng anh/1.1 luyện đề tiếng anh hsa/hsa.2k9. tiếng anh (thầy đức) lđ - đề luyện số 02/hsa.2k9. tiếng anh (thầy đức) lđ - đề luyện số 02 (tiếp).mp4",
+      "title": "HSA.2K9. Tiếng Anh (Thầy Đức) LĐ - ĐỀ LUYỆN SỐ 02 (TIẾP).mp4",
+      "size": 290980044,
+      "dstFileId": "1FTDl75gODnk10Pdias2U7BbokP9_B9xY",
+      "syncedAt": "2026-12-24T23:46:08.907Z"
+    },
+    "1q96SiLqSDXjZNKH9f96lTXbVSby3aGom": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 3. TIẾNG ANH/1.1 LUYỆN ĐỀ TIẾNG ANH HSA/HSA.2K9. Tiếng Anh (Thầy Đức) LĐ - ĐỀ LUYỆN SỐ 03/HSA.2K9.LĐ.TIẾNG ANH (THẦY ĐỨC) - BUỔI 4 - LUYỆN ĐỀ SỐ 03.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 3. tiếng anh/1.1 luyện đề tiếng anh hsa/hsa.2k9. tiếng anh (thầy đức) lđ - đề luyện số 03/hsa.2k9.lđ.tiếng anh (thầy đức) - buổi 4 - luyện đề số 03.mp4",
+      "title": "HSA.2K9.LĐ.TIẾNG ANH (THẦY ĐỨC) - BUỔI 4 - LUYỆN ĐỀ SỐ 03.mp4",
+      "size": 242411754,
+      "dstFileId": "1aVXXu8NAY93n-bRkJxqeS_g1y0H41Txo",
+      "syncedAt": "2026-12-24T23:46:10.851Z"
+    },
+    "1Tza9uq5am5Sy7hPctYpSQ9RpgWQHh7hG": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 3. TIẾNG ANH/1.1 LUYỆN ĐỀ TIẾNG ANH HSA/HSA.2K9. Tiếng Anh (Thầy Đức) LĐ - ĐỀ LUYỆN SỐ 02/LĐ HSA.2K9.Tiếng Anh (Thầy Đức) Luyện đề số 02.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 3. tiếng anh/1.1 luyện đề tiếng anh hsa/hsa.2k9. tiếng anh (thầy đức) lđ - đề luyện số 02/lđ hsa.2k9.tiếng anh (thầy đức) luyện đề số 02.mp4",
+      "title": "LĐ HSA.2K9.Tiếng Anh (Thầy Đức) Luyện đề số 02.mp4",
+      "size": 287354727,
+      "dstFileId": "1f_mJvS6XJIIya3O1Q0GQI0ftBCjH_a2S",
+      "syncedAt": "2026-12-24T23:46:12.620Z"
+    },
+    "1UiA6O7qogub4hbOPFtr2S9q0GFCNhD1_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.2 LUYỆN ĐỀ ĐỊNH TÍNH QDA/QDA.2K9.LĐ.ĐỊNH TÍNH (THẦY TÂM) - LUYỆN ĐỀ 4/LĐ QDA.2K9.Định tính (Thầy Tâm) Luyện đề số 04.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.2 luyện đề định tính qda/qda.2k9.lđ.định tính (thầy tâm) - luyện đề 4/lđ qda.2k9.định tính (thầy tâm) luyện đề số 04.mp4",
+      "title": "LĐ QDA.2K9.Định tính (Thầy Tâm) Luyện đề số 04.mp4",
+      "size": 306973705,
+      "dstFileId": "1iSknbGdlGHgzTyXe-A04-39xooARCWMt",
+      "syncedAt": "2026-12-24T23:46:14.485Z"
+    },
+    "13_eRLAg7brS_bdmlGSBhMUtCCHOs3wip": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.2 LUYỆN ĐỀ ĐỊNH TÍNH QDA/QDA.2K9.LĐ.ĐỊNH TÍNH (THẦY TÂM) - LUYỆN ĐỀ 3/LĐ QDA.Định tính (Thầy Tâm) Luyện đề số 03.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.2 luyện đề định tính qda/qda.2k9.lđ.định tính (thầy tâm) - luyện đề 3/lđ qda.định tính (thầy tâm) luyện đề số 03.mp4",
+      "title": "LĐ QDA.Định tính (Thầy Tâm) Luyện đề số 03.mp4",
+      "size": 291487635,
+      "dstFileId": "1htnfXlyfkSbrrdVPlBRIyYloDqi9JP8J",
+      "syncedAt": "2026-12-24T23:46:16.756Z"
+    },
+    "16X-nPb6MUMVw-UvTX3v0xO1v04cCr0ZW": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/01. VẬT LÝ/1.2 LUYỆN ĐỀ VẬT LÝ QDA/B02 - QDA.2K9.LĐ.VẬT LÝ 12 (THẦY TIẾN ANH) - ĐỀ 02/LĐ QDA.2K9.VẬT LÝ (THẦY TIẾN ANH) Đề số 02.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/01. vật lý/1.2 luyện đề vật lý qda/b02 - qda.2k9.lđ.vật lý 12 (thầy tiến anh) - đề 02/lđ qda.2k9.vật lý (thầy tiến anh) đề số 02.mp4",
+      "title": "LĐ QDA.2K9.VẬT LÝ (THẦY TIẾN ANH) Đề số 02.mp4",
+      "size": 219214115,
+      "dstFileId": "1x9t3GzKc5fn8NNe5LkNOYLZLQHG3KOaM",
+      "syncedAt": "2026-12-24T23:46:40.522Z"
+    },
+    "1xbP6aiVR3_teVJNekQSD1GCCXZ9s8xzm": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/01. VẬT LÝ/1.1 LUYỆN ĐỀ VẬT LÝ HSA/B03+4 - HSA.2K9.LĐ.VẬT LÝ 12 (CÔ YẾN) - ĐỀ 03/B03 - HSA.2K9.LĐ.VẬT LÝ 12 (CÔ YẾN) - ĐỀ 03.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/01. vật lý/1.1 luyện đề vật lý hsa/b03+4 - hsa.2k9.lđ.vật lý 12 (cô yến) - đề 03/b03 - hsa.2k9.lđ.vật lý 12 (cô yến) - đề 03.mp4",
+      "title": "B03 - HSA.2K9.LĐ.VẬT LÝ 12 (CÔ YẾN) - ĐỀ 03.mp4",
+      "size": 183486619,
+      "dstFileId": "1eZvrmRZzYY9rtPK2UHM_wqArJVFF70ZS",
+      "syncedAt": "2026-12-24T23:48:08.094Z"
+    },
+    "1Pvjk91jvGZ7SjhpFLHUZYVDVQ_e3KEVs": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/04. LỊCH SỬ/1.1 LUYỆN ĐỀ LỊCH SỬ HSA/B03-HSA.2K9.Lịch sử (Cô Hiền)- LUYỆN ĐỀ - ĐỀ 3/B03-HSA.2K9.Lịch sử (Cô Hiền)- LUYỆN ĐỀ - ĐỀ 3.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/04. lịch sử/1.1 luyện đề lịch sử hsa/b03-hsa.2k9.lịch sử (cô hiền)- luyện đề - đề 3/b03-hsa.2k9.lịch sử (cô hiền)- luyện đề - đề 3.mp4",
+      "title": "B03-HSA.2K9.Lịch sử (Cô Hiền)- LUYỆN ĐỀ - ĐỀ 3.mp4",
+      "size": 201707980,
+      "dstFileId": "1zrx-tsTDQOF4AO1F4f-EkqIyl4u18EZe",
+      "syncedAt": "2026-12-24T23:48:10.031Z"
+    },
+    "1Y7rtMvkfrx-8PsPQ78h9UQMUnERjkgSK": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/02. HÓA HỌC/1.1 LUYỆN ĐỀ HÓA HỌC HSA/B03.HSA.2K9. HÓA HỌC.LĐ - ĐỀ 03/B03.HSA.2K9. HÓA HỌC.LĐ - ĐỀ 03.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/02. hóa học/1.1 luyện đề hóa học hsa/b03.hsa.2k9. hóa học.lđ - đề 03/b03.hsa.2k9. hóa học.lđ - đề 03.mp4",
+      "title": "B03.HSA.2K9. HÓA HỌC.LĐ - ĐỀ 03.mp4",
+      "size": 226946459,
+      "dstFileId": "1S41XwEpi7UgqZ662CbZc7YSk3-SVngE-",
+      "syncedAt": "2026-12-24T23:48:11.808Z"
+    },
+    "1rbxY_C4YVlYGgV4u1ROA3faViCKXl_h6": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/01. VẬT LÝ/1.1 LUYỆN ĐỀ VẬT LÝ HSA/B03+4 - HSA.2K9.LĐ.VẬT LÝ 12 (CÔ YẾN) - ĐỀ 03/B04 - HSA.2K9.LĐ.VẬT LÝ 12 (CÔ YẾN) - ĐỀ 03 (TIẾP).mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/01. vật lý/1.1 luyện đề vật lý hsa/b03+4 - hsa.2k9.lđ.vật lý 12 (cô yến) - đề 03/b04 - hsa.2k9.lđ.vật lý 12 (cô yến) - đề 03 (tiếp).mp4",
+      "title": "B04 - HSA.2K9.LĐ.VẬT LÝ 12 (CÔ YẾN) - ĐỀ 03 (TIẾP).mp4",
+      "size": 211132683,
+      "dstFileId": "1Ejzu0Yw_eo5WUURG_E8JL3c2FILl9Ij1",
+      "syncedAt": "2026-12-24T23:48:13.732Z"
+    },
+    "12lcVwlAuPnP6PtjReEkItYVivjteRLly": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/04. LỊCH SỬ/1.2 LUYỆN ĐỀ LỊCH SỬ QDA/B04.QDA.2K9.LĐ LỊCH SỬ (THẦY QUANG) - ĐỀ 4 (chữa đề thi thử 01) + 11/LĐ QDA.2K9.Sử (thầy Quang) Luyện đề số 04 & 11.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/04. lịch sử/1.2 luyện đề lịch sử qda/b04.qda.2k9.lđ lịch sử (thầy quang) - đề 4 (chữa đề thi thử 01) + 11/lđ qda.2k9.sử (thầy quang) luyện đề số 04 & 11.mp4",
+      "title": "LĐ QDA.2K9.Sử (thầy Quang) Luyện đề số 04 & 11.mp4",
+      "size": 213352565,
+      "dstFileId": "1XDWLdawNle6Fja6Lo3ztlL--xFCsBPEN",
+      "syncedAt": "2026-12-24T23:48:32.983Z"
+    },
+    "1EKRumZXDrsKtRBPf3IYLpbpSxxtJA2QF": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/01. VẬT LÝ/1.2 LUYỆN ĐỀ VẬT LÝ QDA/B04 - QDA.2K9.LĐ.VẬT LÝ 12 (THẦY TIẾN ANH) - ĐỀ 04/LĐ QDA.2K9.VẬT LÝ (THẦY TIẾN ANH) Luyện đề số 04.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/01. vật lý/1.2 luyện đề vật lý qda/b04 - qda.2k9.lđ.vật lý 12 (thầy tiến anh) - đề 04/lđ qda.2k9.vật lý (thầy tiến anh) luyện đề số 04.mp4",
+      "title": "LĐ QDA.2K9.VẬT LÝ (THẦY TIẾN ANH) Luyện đề số 04.mp4",
+      "size": 198700499,
+      "dstFileId": "16jFF7d-OiQ324X9bXU_KH7XBuLfvnYwh",
+      "syncedAt": "2026-12-24T23:48:34.966Z"
+    },
+    "1RjSStEWvLH7tZlzicfKjJHYPjYpuqRB4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/04. LỊCH SỬ/1.2 LUYỆN ĐỀ LỊCH SỬ QDA/B03.QDA01.2K9.LĐ LỊCH SỬ (THẦY QUANG) - ĐỀ 7 + 9/LĐ QDA.SỬ (Thầy Quang) Luyện đề số 7 & 9.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/04. lịch sử/1.2 luyện đề lịch sử qda/b03.qda01.2k9.lđ lịch sử (thầy quang) - đề 7 + 9/lđ qda.sử (thầy quang) luyện đề số 7 & 9.mp4",
+      "title": "LĐ QDA.SỬ (Thầy Quang) Luyện đề số 7 & 9.mp4",
+      "size": 231531639,
+      "dstFileId": "1n7hKAFqvXUuwHP-s5_iDUB_b5udOtjkH",
+      "syncedAt": "2026-12-24T23:48:37.089Z"
+    },
+    "1quHnHJ8LMjnczEgfS5l4FVWsmt638m-Q": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.1 LUYỆN ĐỀ ĐỊA LÝ HSA/HSA - BUỔI 2 - ĐỀ 2/HSA - BUỔI 2 - ĐỀ 2.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.1 luyện đề địa lý hsa/hsa - buổi 2 - đề 2/hsa - buổi 2 - đề 2.mp4",
+      "title": "HSA - BUỔI 2 - ĐỀ 2.mp4",
+      "size": 222346360,
+      "dstFileId": "1GrMZu0VtGYPZMCd6ll_8rn8S2WC8My_n",
+      "syncedAt": "2026-12-24T23:49:33.358Z"
+    },
+    "1WTWsuQe6V7C6gaVezOdMOpaq2xCqrZE_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.1 LUYỆN ĐỀ ĐỊA LÝ HSA/HSA - BUỔI 3 - ĐỀ 3/HSA.2K9.LĐ - ĐỊA LÍ - (Cô Phương) - Luyện đề số 03.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.1 luyện đề địa lý hsa/hsa - buổi 3 - đề 3/hsa.2k9.lđ - địa lí - (cô phương) - luyện đề số 03.mp4",
+      "title": "HSA.2K9.LĐ - ĐỊA LÍ - (Cô Phương) - Luyện đề số 03.mp4",
+      "size": 239618397,
+      "dstFileId": "1JeDW7l-rg2Np5-Nah7MP1MMZRBYpQvE2",
+      "syncedAt": "2026-12-24T23:49:35.410Z"
+    },
+    "1byfT0KgMehQ7Wc6aoaQ-V9AQhqeNX_RM": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/03. SINH HỌC/1.2 LUYỆN ĐỀ SINH HỌC QDA/Chữa đề thi thử số 3/LĐ QDA.2K9.Sinh (Thầy Kiên) Luyện đề số 03.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/03. sinh học/1.2 luyện đề sinh học qda/chữa đề thi thử số 3/lđ qda.2k9.sinh (thầy kiên) luyện đề số 03.mp4",
+      "title": "LĐ QDA.2K9.Sinh (Thầy Kiên) Luyện đề số 03.mp4",
+      "size": 219083547,
+      "dstFileId": "1S_0NTV60xGgH1AF8tGfYmsBfBEewDUFP",
+      "syncedAt": "2026-12-24T23:49:37.283Z"
+    },
+    "1DdwkBF1FWTQ7GFPK_Tg4QKhkkqYy2YNa": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/03. SINH HỌC/1.1 LUYỆN ĐỀ SINH HỌC HSA/LUYỆN ĐỀ SỐ 4/HSA.2K9.LĐ. Sinh học (Cô Dung) - Luyện đề số 04.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/03. sinh học/1.1 luyện đề sinh học hsa/luyện đề số 4/hsa.2k9.lđ. sinh học (cô dung) - luyện đề số 04.mp4",
+      "title": "HSA.2K9.LĐ. Sinh học (Cô Dung) - Luyện đề số 04.mp4",
+      "size": 221251511,
+      "dstFileId": "1lchfcCfS77Lx9s9NPsxkvPyYcEHCUV9W",
+      "syncedAt": "2026-12-24T23:51:43.930Z"
+    },
+    "18h7TXNGDBWBvOZL_sbKr485IdFvl9z62": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.2 LUYỆN ĐỀ ĐỊA LÝ QDA/QDA.2K9.LĐ - ĐỊA LÍ - (Cô Phương) - Luyện đề số 03/LĐ QDA.2K9.Địa (Cô Phương) Luyện đề số 03.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.2 luyện đề địa lý qda/qda.2k9.lđ - địa lí - (cô phương) - luyện đề số 03/lđ qda.2k9.địa (cô phương) luyện đề số 03.mp4",
+      "title": "LĐ QDA.2K9.Địa (Cô Phương) Luyện đề số 03.mp4",
+      "size": 235060244,
+      "dstFileId": "1l6YYIFoeOb-cDRacjZ8dhoVi_OY7JO4T",
+      "syncedAt": "2026-12-24T23:51:45.861Z"
+    },
+    "1ke3KMMgeVzXIAmCSL2t3kiLaIcx1P7u8": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.2 LUYỆN ĐỀ ĐỊA LÝ QDA/QDA.2K9.LĐ - ĐỊA LÍ - (Cô Phương) - Luyện đề số 02/LĐ QDA.2K9.Địa lý (Cô Phương) Luyện đề số 02.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.2 luyện đề địa lý qda/qda.2k9.lđ - địa lí - (cô phương) - luyện đề số 02/lđ qda.2k9.địa lý (cô phương) luyện đề số 02.mp4",
+      "title": "LĐ QDA.2K9.Địa lý (Cô Phương) Luyện đề số 02.mp4",
+      "size": 231732425,
+      "dstFileId": "1Wa8QV4Rpd3tiP5x4WGcAnsV0QL0WfkqG",
+      "syncedAt": "2026-12-24T23:51:47.787Z"
+    },
+    "1sG--DjlFDncyRGbmr3KfMCXjEYsLs1b4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/02. HÓA HỌC/1.2 LUYỆN ĐỀ HÓA HỌC QDA/QDA.2K9.HÓA HỌC.LĐ - LUYỆN ĐỀ 03/LĐ QDA.2K9.Hóa học (Thầy Bình) Luyện đề số 03.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/02. hóa học/1.2 luyện đề hóa học qda/qda.2k9.hóa học.lđ - luyện đề 03/lđ qda.2k9.hóa học (thầy bình) luyện đề số 03.mp4",
+      "title": "LĐ QDA.2K9.Hóa học (Thầy Bình) Luyện đề số 03.mp4",
+      "size": 239801296,
+      "dstFileId": "1yMZKHGVS0nC_8E8eHS0NBx2HcjghLncx",
+      "syncedAt": "2026-12-24T23:51:49.592Z"
+    },
+    "1V5phIE9dP_q-QYT1hz007LgBQErsK6lx": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/03. SINH HỌC/1.1 LUYỆN ĐỀ SINH HỌC HSA/LUYỆN ĐỀ SỐ 3/LUYỆN ĐỀ SỐ 3.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/03. sinh học/1.1 luyện đề sinh học hsa/luyện đề số 3/luyện đề số 3.mp4",
+      "title": "LUYỆN ĐỀ SỐ 3.mp4",
+      "size": 210005046,
+      "dstFileId": "1vUhASfRkMptEFTiBaRM8xgJfmduP3vDz",
+      "syncedAt": "2026-12-24T23:51:52.962Z"
+    },
+    "1amjEgNcKDo-xubqjzj_VlQbMPhaQ3iSi": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT MAPSTUDY 2K9 LUYỆN THI ĐÁNH GIÁ NĂNG LỰC TP.HCM 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG TP.HCM (V-ACT) - 2027/1. SÁCH TỔNG LỰC LUYỆN ĐỀ V-ACT - TOÁN/#4. Buổi 4/TOÁN ĐỀ 4.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act mapstudy 2k9 luyện thi đánh giá năng lực tp.hcm 2027/3. luyện đề đgnl đhqg tp.hcm (v-act) - 2027/1. sách tổng lực luyện đề v-act - toán/#4. buổi 4/toán đề 4.mp4",
+      "title": "TOÁN ĐỀ 4.mp4",
+      "size": 610659344,
+      "dstFileId": "1VREpYpAV7YIsiHKvb8sZS82a4lwBJml-",
+      "syncedAt": "2026-12-24T23:55:31.675Z"
+    },
+    "11YQcFRt5MGfuYGVgsVER798BXi5A7KpO": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT MAPSTUDY 2K9 LUYỆN THI ĐÁNH GIÁ NĂNG LỰC TP.HCM 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG TP.HCM (V-ACT) - 2027/3. SÁCH TỔNG LỰC LUYỆN ĐỀ V-ACT - TIẾNG ANH/#5. Buổi 5/TIẾNG ANH ĐỀ 5.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act mapstudy 2k9 luyện thi đánh giá năng lực tp.hcm 2027/3. luyện đề đgnl đhqg tp.hcm (v-act) - 2027/3. sách tổng lực luyện đề v-act - tiếng anh/#5. buổi 5/tiếng anh đề 5.mp4",
+      "title": "TIẾNG ANH ĐỀ 5.mp4",
+      "size": 564321668,
+      "dstFileId": "1dnolAYJ-eMZVBExh5bjdcSqAhoi3g8EM",
+      "syncedAt": "2026-12-24T23:55:51.828Z"
+    },
+    "1PuylM5TeH5D32Fmj9rlmQogHkfj0TZ-d": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT MAPSTUDY 2K9 LUYỆN THI ĐÁNH GIÁ NĂNG LỰC TP.HCM 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG TP.HCM (V-ACT) - 2027/2. SÁCH TỔNG LỰC LUYỆN ĐỀ V-ACT - TIẾNG VIỆT/#5. Buổi 5/TIẾNG VIỆT ĐỀ 5.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act mapstudy 2k9 luyện thi đánh giá năng lực tp.hcm 2027/3. luyện đề đgnl đhqg tp.hcm (v-act) - 2027/2. sách tổng lực luyện đề v-act - tiếng việt/#5. buổi 5/tiếng việt đề 5.mp4",
+      "title": "TIẾNG VIỆT ĐỀ 5.mp4",
+      "size": 560449620,
+      "dstFileId": "1pKIqGGUTgwvyY4GyM3nh4cOW2dEYu9wa",
+      "syncedAt": "2026-12-24T23:55:53.819Z"
+    },
+    "1yjw5qX561M_ERd3j-oiGTCFfYNXzkOLZ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT MAPSTUDY 2K9 LUYỆN THI ĐÁNH GIÁ NĂNG LỰC TP.HCM 2027/2. ĐỢT 2 - LIVE P/2. TIẾNG VIỆT/#15. Buổi 15: Tổng ôn Kỹ năng, Tâm lý & Chiến thuật làm bài/1. Buổi 15 Tổng ôn Kỹ năng, Tâm lý & Chiến thuật làm bài.mp4",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act mapstudy 2k9 luyện thi đánh giá năng lực tp.hcm 2027/2. đợt 2 - live p/2. tiếng việt/#15. buổi 15: tổng ôn kỹ năng, tâm lý & chiến thuật làm bài/1. buổi 15 tổng ôn kỹ năng, tâm lý & chiến thuật làm bài.mp4",
+      "title": "1. Buổi 15 Tổng ôn Kỹ năng, Tâm lý & Chiến thuật làm bài.mp4",
+      "size": 528848136,
+      "dstFileId": "11Nu3BMfBFpbBa2uHaSEKj_nkWyE-k1IX",
+      "syncedAt": "2026-12-24T23:55:57.602Z"
     }
   },
   "syncedNormPaths": {
@@ -415251,6 +415731,433 @@
       "dstFileId": "1GxDEtvl4yOnUZ8BoN3HfjYv_uUVQAQz7",
       "size": 661218237,
       "syncedAt": "2026-12-23T23:18:29.957Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương ii. vecto và hệ trục tọa độ trong không gian/phương pháp gắn trục tọa độ/toán 12 - phương pháp gán trục tọa độ (còn c6).mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG II. VECTO VÀ HỆ TRỤC TỌA ĐỘ TRONG KHÔNG GIAN/Phương Pháp Gắn Trục Tọa Độ/Toán 12 - Phương Pháp Gán Trục Tọa Độ (Còn C6).mp4",
+      "sourceFileId": "1z0HolEVqB6CU6TQCW1ZB9Jvuq8awqgMA",
+      "dstFileId": "1tMwTnf_LmWbKJvV-eLj2006-yJLRe034",
+      "size": 694271460,
+      "syncedAt": "2026-12-24T23:05:55.869Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/toán thực tế tính diện tích hình phẳng- phần 2 đường tròn/btvn tính diện tích đường tròn.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Toán Thực Tế Tính Diện Tích Hình Phẳng- Phần 2 Đường Tròn/BTVN Tính Diện Tích Đường Tròn.mp4",
+      "sourceFileId": "1k0pKF2mOmCd_4YenM9zWW72TPF09E7uH",
+      "dstFileId": "1l6vmrNabx1Sy72a15tB2jNRe0NUtb7Bz",
+      "size": 232210359,
+      "syncedAt": "2026-12-24T23:06:28.353Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/toán thực tế - tính diện tích hình phẳng- phần 1 parabol/btvn - toán thực tế diện tích hình phẳng - phần 1.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Toán Thực Tế - Tính Diện Tích Hình Phẳng- Phần 1 Parabol/BTVN - Toán Thực Tế Diện Tích Hình Phẳng - Phần 1.mp4",
+      "sourceFileId": "1_MVdn4naigZyRkU1z3TJaRdiatr7Rl-6",
+      "dstFileId": "1NNmJd1iwpPt4hJQ5l5xUYjga8WD0DIAL",
+      "size": 312582197,
+      "syncedAt": "2026-12-24T23:07:05.781Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/chủ đề 1. bài toán chuyển động (quãng đường, vận tốc, gia tốc)/toán 12 - toán thực tế - bài toán chuyển động sva.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Chủ Đề 1. Bài Toán Chuyển Động (Quãng Đường, Vận Tốc, Gia Tốc)/Toán 12 - Toán Thực Tế - Bài Toán Chuyển Động SVA.mp4",
+      "sourceFileId": "1Sx8EG6Wxx6ta8-qJg8QkfLHROrLdL4jL",
+      "dstFileId": "19Z38RzbjpwVeMqBqYtrfcJFY6tDn6xBw",
+      "size": 627422462,
+      "syncedAt": "2026-12-24T23:08:37.971Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/toán thực tế - tính diện tích hình phẳng- phần 1 parabol/toán thực tế - tính diện tích - parabol ok.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Toán Thực Tế - Tính Diện Tích Hình Phẳng- Phần 1 Parabol/Toán Thực Tế - Tính diện Tích - Parabol OK.mp4",
+      "sourceFileId": "1V8SJGxfojuWCiNsZKY-7RwYDNAXOiSZE",
+      "dstFileId": "1VdUJ-f88Ua7eiHwz-OoV9rZz_4stuIv7",
+      "size": 725968644,
+      "syncedAt": "2026-12-24T23:09:29.372Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/toán thực tế tính diện tích hình phẳng- phần 2 đường tròn/toán thực tế - tính diện tích_ đường tròn.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Toán Thực Tế Tính Diện Tích Hình Phẳng- Phần 2 Đường Tròn/Toán Thực Tế - Tính diện tích_ Đường tròn.mp4",
+      "sourceFileId": "15v8COtE_xBr7V72XY4AYuD9GKJk3dzFR",
+      "dstFileId": "1O-uEEmcaIzrlq3XIAkLUPgaS4EfFvSGC",
+      "size": 447572725,
+      "syncedAt": "2026-12-24T23:10:07.735Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/chủ đề 1. bài toán chuyển động (quãng đường, vận tốc, gia tốc)/btvn - test 1 - phần 1 bài toán sva/btvn test phần 2 - bài toán chuyển động sva.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Chủ Đề 1. Bài Toán Chuyển Động (Quãng Đường, Vận Tốc, Gia Tốc)/BTVN - Test 1 - Phần 1 Bài Toán SVA/BTVN Test Phần 2 - bài toán chuyển động sva.mp4",
+      "sourceFileId": "1M077qHOAj0v3KDt_hVQ1Juxp4HM4Du72",
+      "dstFileId": "13hn0nWLd6S7p6m5LnIQQRaqlrFuezJ5p",
+      "size": 216002541,
+      "syncedAt": "2026-12-24T23:11:25.017Z"
+    },
+    "toán/toán thầy nguyễn phan tiến 2k9/3. khóa a: live chuyên đề (kg: tháng 5.2026)/chương v. nguyên hàm - tích phân/toán thực tế - nguyên hàm & tích phân/chủ đề 1. bài toán chuyển động (quãng đường, vận tốc, gia tốc)/btvn - test 1 - phần 1 bài toán sva/btvn test phần 1_ bài toán chuyển động sva.mp4": {
+      "relPath": "TOÁN/TOÁN THẦY NGUYỄN PHAN TIẾN 2K9/3. KHÓA A: LIVE CHUYÊN ĐỀ (KG: THÁNG 5.2026)/CHƯƠNG V. NGUYÊN HÀM - TÍCH PHÂN/Toán Thực Tế - Nguyên Hàm & Tích Phân/Chủ Đề 1. Bài Toán Chuyển Động (Quãng Đường, Vận Tốc, Gia Tốc)/BTVN - Test 1 - Phần 1 Bài Toán SVA/BTVN Test Phần 1_ Bài Toán Chuyển Động SVA.mp4",
+      "sourceFileId": "1pyz4qKRJpiDmnjbBQguWWZNL-uT6YZUY",
+      "dstFileId": "1-swfHc-M-MMCt38bjp2rAP8G8lINzQBW",
+      "size": 312398793,
+      "syncedAt": "2026-12-24T23:12:01.028Z"
+    },
+    "toán/toán tổ toán mapstudy 2k9/2. live m vận dụng và vận dụng cao môn toán/m3 - nguyên hàm tích phân/#3. m303 - ứng dụng thực tế tích phân tính thể tích khối tròn xoay/1. video lí thuyết ứng dụng thực tế tích phân tính thể tích khối tròn xoay.mp4": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/2. LIVE M VẬN DỤNG VÀ VẬN DỤNG CAO MÔN TOÁN/M3 - NGUYÊN HÀM TÍCH PHÂN/#3. M303 - Ứng dụng thực tế tích phân tính thể tích khối tròn xoay/1. Video lí thuyết Ứng dụng thực tế tích phân tính thể tích khối tròn xoay.mp4",
+      "sourceFileId": "1PxpbDgYxNWMLladejkHuvfinz9RYrAm0",
+      "dstFileId": "1megdMKbu2k_S5_smRPKqGd3SDpXCUer4",
+      "size": 404085508,
+      "syncedAt": "2026-12-24T23:12:39.749Z"
+    },
+    "toán/toán tổ toán mapstudy 2k9/2. live m vận dụng và vận dụng cao môn toán/m3 - nguyên hàm tích phân/#3. m303 - ứng dụng thực tế tích phân tính thể tích khối tròn xoay/2. video lí thuyết ứng dụng thực tế tích phân tính thể tích khối tròn xoay (phần 2).mp4": {
+      "relPath": "TOÁN/TOÁN TỔ TOÁN MAPSTUDY 2K9/2. LIVE M VẬN DỤNG VÀ VẬN DỤNG CAO MÔN TOÁN/M3 - NGUYÊN HÀM TÍCH PHÂN/#3. M303 - Ứng dụng thực tế tích phân tính thể tích khối tròn xoay/2. Video lí thuyết Ứng dụng thực tế tích phân tính thể tích khối tròn xoay (Phần 2).mp4",
+      "sourceFileId": "1KyN5ggV29gjmH7KxjDOHPylOfQ7gmIHD",
+      "dstFileId": "1VoOpW6r4TbAWko0u-IFjNGnc4e_BtCuj",
+      "size": 408555020,
+      "syncedAt": "2026-12-24T23:12:46.846Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/07. chuyên đề kí/04. kỹ năng nlvh với văn bản ký/phần 1.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/07. CHUYÊN ĐỀ KÍ/04. KỸ NĂNG NLVH VỚI VĂN BẢN KÝ/Phần 1.mp4",
+      "sourceFileId": "1NE6JX-YBsKS9KKmi9uDRavbxt9Qiu2A8",
+      "dstFileId": "1ps2cpOLqAGI0yeFE5SLYOLFdQu2IHM7W",
+      "size": 356669199,
+      "syncedAt": "2026-12-24T23:14:07.531Z"
+    },
+    "ngữ văn/văn cô sương mai qanda 2k9/2. livestream - bài giảng chính khóa/07. chuyên đề kí/04. kỹ năng nlvh với văn bản ký/phần 2.mp4": {
+      "relPath": "NGỮ VĂN/VĂN CÔ SƯƠNG MAI QANDA 2K9/2. LIVESTREAM - BÀI GIẢNG CHÍNH KHÓA/07. CHUYÊN ĐỀ KÍ/04. KỸ NĂNG NLVH VỚI VĂN BẢN KÝ/Phần 2.mp4",
+      "sourceFileId": "14g_MCa3L3-BqNqBmu2OXgh6p-c0UMOA5",
+      "dstFileId": "1hsoHSHmPZVB_td-MONZSGnX-pIlgUGTQ",
+      "size": 64553522,
+      "syncedAt": "2026-12-24T23:14:25.812Z"
+    },
+    "hóa học/hoá cô thân thị liên 2k9/1. khóa live nền tảng hoá 12/chương 7: nguyên tố nhóm ia, iia/buổi 10. ôn thi cuối hk1 - đề 5/giải đề ôn thi cuối hk1 số 5.mp4": {
+      "relPath": "HÓA HỌC/HOÁ CÔ THÂN THỊ LIÊN 2K9/1. KHÓA LIVE NỀN TẢNG HOÁ 12/CHƯƠNG 7: NGUYÊN TỐ NHÓM IA, IIA/Buổi 10. ÔN THI CUỐI HK1 - ĐỀ 5/GIẢI ĐỀ ÔN THI CUỐI HK1 SỐ 5.mp4",
+      "sourceFileId": "1vmXQcROfBdveEkgynOVqrRfEw4VGTS3U",
+      "dstFileId": "1Trtula8ytibchK7hEnSjRsBqRN3whmNl",
+      "size": 235126423,
+      "syncedAt": "2026-12-24T23:30:11.041Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn cuối học kì 1/buổi 1. tổng ôn di truyền phân tử (phần 1)/buổi 1_ tổng ôn di truyền phân tử p1.mp4": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN CUỐI HỌC KÌ 1/Buổi 1. Tổng ôn di truyền phân tử (Phần 1)/Buổi 1_ Tổng ôn di truyền phân tử P1.mp4",
+      "sourceFileId": "10xKvN7Z6DDJ2BGuKXAY1XaMQ8KuJkBBH",
+      "dstFileId": "1revkyJRMCQKeMN4hKGfpEiFKzXadxN6I",
+      "size": 1035445956,
+      "syncedAt": "2026-12-24T23:32:05.851Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn cuối học kì 1/buổi 2. tổng ôn di truyền phân tử (phần 2)/buổi 2_ tổng ôn di truyền phân tử p2.mp4": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN CUỐI HỌC KÌ 1/Buổi 2. Tổng ôn di truyền phân tử (Phần 2)/Buổi 2_ Tổng ôn di truyền phân tử P2.mp4",
+      "sourceFileId": "1f59J8eA1F3LZ6GHT7FwPTiYtuHrWelMN",
+      "dstFileId": "1HlHwL3K2d9HOCrpmyWt6J711IehY2Epk",
+      "size": 595274700,
+      "syncedAt": "2026-12-24T23:36:22.738Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn cuối học kì 1/buổi 3. tổng ôn nhiễm sắc thể - giao tử/buổi 3 _ tổng ôn nhiễm sắc thể - giao tử.mp4": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN CUỐI HỌC KÌ 1/Buổi 3. Tổng ôn Nhiễm sắc thể - Giao tử/Buổi 3 _ Tổng ôn Nhiễm sắc thể - Giao tử.mp4",
+      "sourceFileId": "1Y143595QNFa_-YIWhmGdWacmj70eUu7w",
+      "dstFileId": "1mz3ENaGb1WlWC1W1J6uZRQeZ_Ii3YGDz",
+      "size": 731792913,
+      "syncedAt": "2026-12-24T23:37:31.614Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn cuối học kì 1/buổi 4. tổng ôn quy luật di truyền/buổi 4_ tổng ôn quy luật di truyền.mp4": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN CUỐI HỌC KÌ 1/Buổi 4. Tổng ôn Quy luật di truyền/BUỔI 4_ TỔNG ÔN QUY LUẬT DI TRUYỀN.mp4",
+      "sourceFileId": "1IYo3crN7ZgwH_I6SHJp7pdH1YbWSJI00",
+      "dstFileId": "15CLPD2mSTKg0odnplQXCuDYG4pFOq3ep",
+      "size": 587734431,
+      "syncedAt": "2026-12-24T23:38:17.248Z"
+    },
+    "sinh học/sinh cô trà my qanda 2k9/1. 2k9 - step 1&2 - chinh phục chuyên đề - sinh học trà my/[livestream] tổng ôn cuối học kì 1/buổi 5. tổng ôn di truyền quần thể - ứng dụng di truyền học/buổi 5. tổng ôn di truyền quần thể - ứng dụng di truyền học.mp4": {
+      "relPath": "SINH HỌC/SINH CÔ TRÀ MY QANDA 2k9/1. 2K9 - STEP 1&2 - CHINH PHỤC CHUYÊN ĐỀ - SINH HỌC TRÀ MY/[LIVESTREAM] TỔNG ÔN CUỐI HỌC KÌ 1/Buổi 5. Tổng ôn Di truyền quần thể - Ứng dụng di truyền học/Buổi 5. Tổng ôn Di truyền quần thể - Ứng dụng di truyền học.mp4",
+      "sourceFileId": "1v9riCOjteC9mTQFnzsbNC4ZX9SkhXQXj",
+      "dstFileId": "1Et0_vEDRq39PTWkU8aUt3kaRV7mjNQpq",
+      "size": 644400918,
+      "syncedAt": "2026-12-24T23:39:08.647Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - đại số.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - ĐẠI SỐ.mp4",
+      "sourceFileId": "1awKzgsdm5T7733Csn7QgHGUls0W6O8Pv",
+      "dstFileId": "119RKuFShJsa_Kt7Q1Bqa6EDwyZ87lL_3",
+      "size": 362304256,
+      "syncedAt": "2026-12-24T23:42:45.898Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - định tính.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - ĐỊNH TÍNH.mp4",
+      "sourceFileId": "1AyXlnDFYyKLmio3pogWx57EKQD-1GuSl",
+      "dstFileId": "1W2UOitvgOnNVF4gbo85sqUDSFxMH5JMt",
+      "size": 144376620,
+      "syncedAt": "2026-12-24T23:42:47.887Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - hình học.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - HÌNH HỌC.mp4",
+      "sourceFileId": "1IY9XJDrg_zOOSBJk1SR2JnZHL1u6sMlb",
+      "dstFileId": "1HuoiLCWKIJN1pIRR4cxwODCiSwY_lizy",
+      "size": 374408035,
+      "syncedAt": "2026-12-24T23:42:49.863Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - hóa học.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - HÓA HỌC.mp4",
+      "sourceFileId": "1_nHjyG0f3UIs8r-jbkrzk4IfAES1i656",
+      "dstFileId": "1xDR1TOWDYga0F6H3TrQjqIJkXxh6E34H",
+      "size": 118765586,
+      "syncedAt": "2026-12-24T23:42:51.696Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - lịch sử.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - LỊCH SỬ.mp4",
+      "sourceFileId": "1XpnnrcR0BCr1lbay-9N6dKda6h2S_-xs",
+      "dstFileId": "1bn0tagacIqGW5RdxfS-TmrenrjC8PQCJ",
+      "size": 55211128,
+      "syncedAt": "2026-12-24T23:42:53.668Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - tiếng anh.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - TIẾNG ANH.mp4",
+      "sourceFileId": "1sYlKerk3b1Ruwvb7t-vkLX2w1kjhsuVR",
+      "dstFileId": "1CnVSyeEPdE9GX3PoGORJKJodT1Vcmrju",
+      "size": 289748935,
+      "syncedAt": "2026-12-24T23:42:55.584Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/1. giai đoạn 1: học lý thuyết các chuyên đề trọng tâm/đề thi khảo sát chất lượng hàng tháng/đề thi kscl tháng 11/chữa đề kscl hsa tháng 11 - vật lí.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/1. GIAI ĐOẠN 1: HỌC LÝ THUYẾT CÁC CHUYÊN ĐỀ TRỌNG TÂM/ĐỀ THI KHẢO SÁT CHẤT LƯỢNG HÀNG THÁNG/ĐỀ THI KSCL THÁNG 11/CHỮA ĐỀ KSCL HSA THÁNG 11 - VẬT LÍ.mp4",
+      "sourceFileId": "1GUNhl-oJcniqFolo_oEUeO7iYil9HTR_",
+      "dstFileId": "1mF5zv2isCBMmyGffyyDyk2ECkr4TFvp3",
+      "size": 129675102,
+      "syncedAt": "2026-12-24T23:42:57.378Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.1 luyện đề định tính hsa/4.hsa.2k9. lđ. định tính (thầy linh). luyện đề 3 (p2)/hsa.2k9. lđ. định tính (thầy linh). luyện đề 3 (p2).mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.1 LUYỆN ĐỀ ĐỊNH TÍNH HSA/4.HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 3 (P2)/HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 3 (P2).mp4",
+      "sourceFileId": "1Cl5NzJUQsWMdA4JS5YOkDVSLRaif1Otk",
+      "dstFileId": "1GtZ_Th2E7ww8VuA5WsqwUXwkyMmxzEF7",
+      "size": 280630116,
+      "syncedAt": "2026-12-24T23:43:38.730Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.1 luyện đề định tính hsa/5.hsa.2k9. lđ. định tính (thầy linh). luyện đề 4/hsa.2k9. lđ. định tính (thầy linh). luyện đề 4.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.1 LUYỆN ĐỀ ĐỊNH TÍNH HSA/5.HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 4/HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 4.mp4",
+      "sourceFileId": "13Y0c8WfjvsnAmirT9_r3vN2F5qFNPfmU",
+      "dstFileId": "13X9aSo7WPm80Ujths9mzPgYJvc7mtV83",
+      "size": 288246680,
+      "syncedAt": "2026-12-24T23:43:40.714Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.1 luyện đề định tính hsa/6.hsa.2k9. lđ. định tính (thầy linh). luyện đề 5/hsa.2k9. lđ. định tính (thầy linh). luyện đề 5.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.1 LUYỆN ĐỀ ĐỊNH TÍNH HSA/6.HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 5/HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 5.mp4",
+      "sourceFileId": "14vJ_Cuy-wrswqtzGclS5LIcJvyfoeP3W",
+      "dstFileId": "1F-z4cFG9JWkOTH02LlowjVT1Z2Dcnf_O",
+      "size": 282799654,
+      "syncedAt": "2026-12-24T23:43:42.734Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.1 luyện đề định tính hsa/7. hsa.2k9. lđ. định tính (thầy linh). luyện đề 6/hsa.2k9. lđ. định tính (thầy linh). luyện đề 6 (tiếp).mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.1 LUYỆN ĐỀ ĐỊNH TÍNH HSA/7. HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 6/HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 6 (Tiếp).mp4",
+      "sourceFileId": "1RGoC4nYBX2sw6jIpkXlEZw1KHf6hTdTy",
+      "dstFileId": "1FW7s5TfMw-iC96fWADIuI73OUVMBTiyh",
+      "size": 253888618,
+      "syncedAt": "2026-12-24T23:43:44.475Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.1 luyện đề định tính hsa/7. hsa.2k9. lđ. định tính (thầy linh). luyện đề 6/hsa.2k9. lđ. định tính (thầy linh). luyện đề 6.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.1 LUYỆN ĐỀ ĐỊNH TÍNH HSA/7. HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 6/HSA.2K9. LĐ. ĐỊNH TÍNH (THẦY LINH). LUYỆN ĐỀ 6.mp4",
+      "sourceFileId": "1IRPenhqj5OaGomwOaFAuzddMmvtdf14P",
+      "dstFileId": "1Ct39ah72VsJnToXl4WjovLIgF582PHJI",
+      "size": 311592820,
+      "syncedAt": "2026-12-24T23:43:46.483Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.2 luyện đề định lượng qda/b01- qda.2k9.lđ.toán - luyện đề số 01/lđ qda.2k9.toán (thầy quỳnh) luyện đề số 01 (tiếp).mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.2 LUYỆN ĐỀ ĐỊNH LƯỢNG QDA/B01- QDA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 01/LĐ QDA.2K9.Toán (Thầy Quỳnh) Luyện đề số 01 (tiếp).mp4",
+      "sourceFileId": "19b-aX0Mu1DGKYXxtOtS8Vd0i6OgJxoeA",
+      "dstFileId": "1X0pG9GiaQsoSljokFlV507YTmJdcPEhd",
+      "size": 178271564,
+      "syncedAt": "2026-12-24T23:44:14.596Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.2 luyện đề định lượng qda/b01- qda.2k9.lđ.toán - luyện đề số 01/lđ qda.định lượng (thầy quỳnh) luyện đề số 01 (tiếp 2) (p1).mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.2 LUYỆN ĐỀ ĐỊNH LƯỢNG QDA/B01- QDA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 01/LĐ QDA.Định lượng (Thầy Quỳnh) Luyện đề số 01 (Tiếp 2) (P1).mp4",
+      "sourceFileId": "1LG8hrCpfC3N86L-IgarwRrET3LFrSmG7",
+      "dstFileId": "1HH5XiKXuorhgzrQqv7ZkoffHrEXZLtp2",
+      "size": 309163552,
+      "syncedAt": "2026-12-24T23:44:17.048Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 1. toán học (định lượng)/1.2 luyện đề định lượng qda/b01- qda.2k9.lđ.toán - luyện đề số 01/lđ qda.định lượng (thầy quỳnh) luyện đề số 01 (tiếp 2) (p2).mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 1. TOÁN HỌC (ĐỊNH LƯỢNG)/1.2 LUYỆN ĐỀ ĐỊNH LƯỢNG QDA/B01- QDA.2K9.LĐ.TOÁN - LUYỆN ĐỀ SỐ 01/LĐ QDA.Định lượng (Thầy Quỳnh) Luyện đề số 01 (Tiếp 2) (P2).mp4",
+      "sourceFileId": "1NaWUt5mO7Hs7qjVtgRlaxse10IuM9wQc",
+      "dstFileId": "1Nw-pFHnYkPsVLzGskqwytoOXgi075Ofx",
+      "size": 29709111,
+      "syncedAt": "2026-12-24T23:44:19.067Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 3. tiếng anh/1.2 luyện đề tiếng anh qda/buổi 3. đề luyện số 03/ld qda.2k9.tiếng anh (thầy vũ anh) luyện đề số 03.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 3. TIẾNG ANH/1.2 LUYỆN ĐỀ TIẾNG ANH QDA/BUỔI 3. ĐỀ LUYỆN SỐ 03/LD QDA.2K9.Tiếng Anh (Thầy Vũ Anh) Luyện đề số 03.mp4",
+      "sourceFileId": "1RBHuJoVZaFUNu3iy2cshOa0GVwMaaDXu",
+      "dstFileId": "1wa8MiDoCDG8vzjGRCxV7j6VLmJjmjm7L",
+      "size": 267134259,
+      "syncedAt": "2026-12-24T23:44:51.038Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 3. tiếng anh/1.2 luyện đề tiếng anh qda/buổi 2. đề luyện số 02/lđ qda.2k9.tiếng anh (thầy vũ anh) luyện đề số 02.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 3. TIẾNG ANH/1.2 LUYỆN ĐỀ TIẾNG ANH QDA/BUỔI 2. ĐỀ LUYỆN SỐ 02/LĐ QDA.2K9.Tiếng Anh (Thầy Vũ Anh) Luyện đề số 02.mp4",
+      "sourceFileId": "11CDpnvF22jzNWOC2eYVA20cqN2Ubc2cR",
+      "dstFileId": "1iwWwkKGWcFqXPkFAqSdRJbrxhrO6H3JK",
+      "size": 239424482,
+      "syncedAt": "2026-12-24T23:44:53.332Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 3. tiếng anh/1.1 luyện đề tiếng anh hsa/hsa.2k9. tiếng anh (thầy đức) lđ - đề luyện số 02/hsa.2k9. tiếng anh (thầy đức) lđ - đề luyện số 02 (tiếp).mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 3. TIẾNG ANH/1.1 LUYỆN ĐỀ TIẾNG ANH HSA/HSA.2K9. Tiếng Anh (Thầy Đức) LĐ - ĐỀ LUYỆN SỐ 02/HSA.2K9. Tiếng Anh (Thầy Đức) LĐ - ĐỀ LUYỆN SỐ 02 (TIẾP).mp4",
+      "sourceFileId": "1p8Nzo6ePCSt2mu_WtaoIrMq1be8jLlWV",
+      "dstFileId": "1FTDl75gODnk10Pdias2U7BbokP9_B9xY",
+      "size": 290980044,
+      "syncedAt": "2026-12-24T23:46:08.907Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 3. tiếng anh/1.1 luyện đề tiếng anh hsa/hsa.2k9. tiếng anh (thầy đức) lđ - đề luyện số 03/hsa.2k9.lđ.tiếng anh (thầy đức) - buổi 4 - luyện đề số 03.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 3. TIẾNG ANH/1.1 LUYỆN ĐỀ TIẾNG ANH HSA/HSA.2K9. Tiếng Anh (Thầy Đức) LĐ - ĐỀ LUYỆN SỐ 03/HSA.2K9.LĐ.TIẾNG ANH (THẦY ĐỨC) - BUỔI 4 - LUYỆN ĐỀ SỐ 03.mp4",
+      "sourceFileId": "1q96SiLqSDXjZNKH9f96lTXbVSby3aGom",
+      "dstFileId": "1aVXXu8NAY93n-bRkJxqeS_g1y0H41Txo",
+      "size": 242411754,
+      "syncedAt": "2026-12-24T23:46:10.851Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 3. tiếng anh/1.1 luyện đề tiếng anh hsa/hsa.2k9. tiếng anh (thầy đức) lđ - đề luyện số 02/lđ hsa.2k9.tiếng anh (thầy đức) luyện đề số 02.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 3. TIẾNG ANH/1.1 LUYỆN ĐỀ TIẾNG ANH HSA/HSA.2K9. Tiếng Anh (Thầy Đức) LĐ - ĐỀ LUYỆN SỐ 02/LĐ HSA.2K9.Tiếng Anh (Thầy Đức) Luyện đề số 02.mp4",
+      "sourceFileId": "1Tza9uq5am5Sy7hPctYpSQ9RpgWQHh7hG",
+      "dstFileId": "1f_mJvS6XJIIya3O1Q0GQI0ftBCjH_a2S",
+      "size": 287354727,
+      "syncedAt": "2026-12-24T23:46:12.620Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.2 luyện đề định tính qda/qda.2k9.lđ.định tính (thầy tâm) - luyện đề 4/lđ qda.2k9.định tính (thầy tâm) luyện đề số 04.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.2 LUYỆN ĐỀ ĐỊNH TÍNH QDA/QDA.2K9.LĐ.ĐỊNH TÍNH (THẦY TÂM) - LUYỆN ĐỀ 4/LĐ QDA.2K9.Định tính (Thầy Tâm) Luyện đề số 04.mp4",
+      "sourceFileId": "1UiA6O7qogub4hbOPFtr2S9q0GFCNhD1_",
+      "dstFileId": "1iSknbGdlGHgzTyXe-A04-39xooARCWMt",
+      "size": 306973705,
+      "syncedAt": "2026-12-24T23:46:14.485Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 2. ngữ văn (định tính)/1.2 luyện đề định tính qda/qda.2k9.lđ.định tính (thầy tâm) - luyện đề 3/lđ qda.định tính (thầy tâm) luyện đề số 03.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 2. NGỮ VĂN (ĐỊNH TÍNH)/1.2 LUYỆN ĐỀ ĐỊNH TÍNH QDA/QDA.2K9.LĐ.ĐỊNH TÍNH (THẦY TÂM) - LUYỆN ĐỀ 3/LĐ QDA.Định tính (Thầy Tâm) Luyện đề số 03.mp4",
+      "sourceFileId": "13_eRLAg7brS_bdmlGSBhMUtCCHOs3wip",
+      "dstFileId": "1htnfXlyfkSbrrdVPlBRIyYloDqi9JP8J",
+      "size": 291487635,
+      "syncedAt": "2026-12-24T23:46:16.756Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/01. vật lý/1.2 luyện đề vật lý qda/b02 - qda.2k9.lđ.vật lý 12 (thầy tiến anh) - đề 02/lđ qda.2k9.vật lý (thầy tiến anh) đề số 02.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/01. VẬT LÝ/1.2 LUYỆN ĐỀ VẬT LÝ QDA/B02 - QDA.2K9.LĐ.VẬT LÝ 12 (THẦY TIẾN ANH) - ĐỀ 02/LĐ QDA.2K9.VẬT LÝ (THẦY TIẾN ANH) Đề số 02.mp4",
+      "sourceFileId": "16X-nPb6MUMVw-UvTX3v0xO1v04cCr0ZW",
+      "dstFileId": "1x9t3GzKc5fn8NNe5LkNOYLZLQHG3KOaM",
+      "size": 219214115,
+      "syncedAt": "2026-12-24T23:46:40.522Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/01. vật lý/1.1 luyện đề vật lý hsa/b03+4 - hsa.2k9.lđ.vật lý 12 (cô yến) - đề 03/b03 - hsa.2k9.lđ.vật lý 12 (cô yến) - đề 03.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/01. VẬT LÝ/1.1 LUYỆN ĐỀ VẬT LÝ HSA/B03+4 - HSA.2K9.LĐ.VẬT LÝ 12 (CÔ YẾN) - ĐỀ 03/B03 - HSA.2K9.LĐ.VẬT LÝ 12 (CÔ YẾN) - ĐỀ 03.mp4",
+      "sourceFileId": "1xbP6aiVR3_teVJNekQSD1GCCXZ9s8xzm",
+      "dstFileId": "1eZvrmRZzYY9rtPK2UHM_wqArJVFF70ZS",
+      "size": 183486619,
+      "syncedAt": "2026-12-24T23:48:08.094Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/04. lịch sử/1.1 luyện đề lịch sử hsa/b03-hsa.2k9.lịch sử (cô hiền)- luyện đề - đề 3/b03-hsa.2k9.lịch sử (cô hiền)- luyện đề - đề 3.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/04. LỊCH SỬ/1.1 LUYỆN ĐỀ LỊCH SỬ HSA/B03-HSA.2K9.Lịch sử (Cô Hiền)- LUYỆN ĐỀ - ĐỀ 3/B03-HSA.2K9.Lịch sử (Cô Hiền)- LUYỆN ĐỀ - ĐỀ 3.mp4",
+      "sourceFileId": "1Pvjk91jvGZ7SjhpFLHUZYVDVQ_e3KEVs",
+      "dstFileId": "1zrx-tsTDQOF4AO1F4f-EkqIyl4u18EZe",
+      "size": 201707980,
+      "syncedAt": "2026-12-24T23:48:10.031Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/02. hóa học/1.1 luyện đề hóa học hsa/b03.hsa.2k9. hóa học.lđ - đề 03/b03.hsa.2k9. hóa học.lđ - đề 03.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/02. HÓA HỌC/1.1 LUYỆN ĐỀ HÓA HỌC HSA/B03.HSA.2K9. HÓA HỌC.LĐ - ĐỀ 03/B03.HSA.2K9. HÓA HỌC.LĐ - ĐỀ 03.mp4",
+      "sourceFileId": "1Y7rtMvkfrx-8PsPQ78h9UQMUnERjkgSK",
+      "dstFileId": "1S41XwEpi7UgqZ662CbZc7YSk3-SVngE-",
+      "size": 226946459,
+      "syncedAt": "2026-12-24T23:48:11.808Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/01. vật lý/1.1 luyện đề vật lý hsa/b03+4 - hsa.2k9.lđ.vật lý 12 (cô yến) - đề 03/b04 - hsa.2k9.lđ.vật lý 12 (cô yến) - đề 03 (tiếp).mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/01. VẬT LÝ/1.1 LUYỆN ĐỀ VẬT LÝ HSA/B03+4 - HSA.2K9.LĐ.VẬT LÝ 12 (CÔ YẾN) - ĐỀ 03/B04 - HSA.2K9.LĐ.VẬT LÝ 12 (CÔ YẾN) - ĐỀ 03 (TIẾP).mp4",
+      "sourceFileId": "1rbxY_C4YVlYGgV4u1ROA3faViCKXl_h6",
+      "dstFileId": "1Ejzu0Yw_eo5WUURG_E8JL3c2FILl9Ij1",
+      "size": 211132683,
+      "syncedAt": "2026-12-24T23:48:13.732Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/04. lịch sử/1.2 luyện đề lịch sử qda/b04.qda.2k9.lđ lịch sử (thầy quang) - đề 4 (chữa đề thi thử 01) + 11/lđ qda.2k9.sử (thầy quang) luyện đề số 04 & 11.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/04. LỊCH SỬ/1.2 LUYỆN ĐỀ LỊCH SỬ QDA/B04.QDA.2K9.LĐ LỊCH SỬ (THẦY QUANG) - ĐỀ 4 (chữa đề thi thử 01) + 11/LĐ QDA.2K9.Sử (thầy Quang) Luyện đề số 04 & 11.mp4",
+      "sourceFileId": "12lcVwlAuPnP6PtjReEkItYVivjteRLly",
+      "dstFileId": "1XDWLdawNle6Fja6Lo3ztlL--xFCsBPEN",
+      "size": 213352565,
+      "syncedAt": "2026-12-24T23:48:32.983Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/01. vật lý/1.2 luyện đề vật lý qda/b04 - qda.2k9.lđ.vật lý 12 (thầy tiến anh) - đề 04/lđ qda.2k9.vật lý (thầy tiến anh) luyện đề số 04.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/01. VẬT LÝ/1.2 LUYỆN ĐỀ VẬT LÝ QDA/B04 - QDA.2K9.LĐ.VẬT LÝ 12 (THẦY TIẾN ANH) - ĐỀ 04/LĐ QDA.2K9.VẬT LÝ (THẦY TIẾN ANH) Luyện đề số 04.mp4",
+      "sourceFileId": "1EKRumZXDrsKtRBPf3IYLpbpSxxtJA2QF",
+      "dstFileId": "16jFF7d-OiQ324X9bXU_KH7XBuLfvnYwh",
+      "size": 198700499,
+      "syncedAt": "2026-12-24T23:48:34.966Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/04. lịch sử/1.2 luyện đề lịch sử qda/b03.qda01.2k9.lđ lịch sử (thầy quang) - đề 7 + 9/lđ qda.sử (thầy quang) luyện đề số 7 & 9.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/04. LỊCH SỬ/1.2 LUYỆN ĐỀ LỊCH SỬ QDA/B03.QDA01.2K9.LĐ LỊCH SỬ (THẦY QUANG) - ĐỀ 7 + 9/LĐ QDA.SỬ (Thầy Quang) Luyện đề số 7 & 9.mp4",
+      "sourceFileId": "1RjSStEWvLH7tZlzicfKjJHYPjYpuqRB4",
+      "dstFileId": "1n7hKAFqvXUuwHP-s5_iDUB_b5udOtjkH",
+      "size": 231531639,
+      "syncedAt": "2026-12-24T23:48:37.089Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.1 luyện đề địa lý hsa/hsa - buổi 2 - đề 2/hsa - buổi 2 - đề 2.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.1 LUYỆN ĐỀ ĐỊA LÝ HSA/HSA - BUỔI 2 - ĐỀ 2/HSA - BUỔI 2 - ĐỀ 2.mp4",
+      "sourceFileId": "1quHnHJ8LMjnczEgfS5l4FVWsmt638m-Q",
+      "dstFileId": "1GrMZu0VtGYPZMCd6ll_8rn8S2WC8My_n",
+      "size": 222346360,
+      "syncedAt": "2026-12-24T23:49:33.358Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.1 luyện đề địa lý hsa/hsa - buổi 3 - đề 3/hsa.2k9.lđ - địa lí - (cô phương) - luyện đề số 03.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.1 LUYỆN ĐỀ ĐỊA LÝ HSA/HSA - BUỔI 3 - ĐỀ 3/HSA.2K9.LĐ - ĐỊA LÍ - (Cô Phương) - Luyện đề số 03.mp4",
+      "sourceFileId": "1WTWsuQe6V7C6gaVezOdMOpaq2xCqrZE_",
+      "dstFileId": "1JeDW7l-rg2Np5-Nah7MP1MMZRBYpQvE2",
+      "size": 239618397,
+      "syncedAt": "2026-12-24T23:49:35.410Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/03. sinh học/1.2 luyện đề sinh học qda/chữa đề thi thử số 3/lđ qda.2k9.sinh (thầy kiên) luyện đề số 03.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/03. SINH HỌC/1.2 LUYỆN ĐỀ SINH HỌC QDA/Chữa đề thi thử số 3/LĐ QDA.2K9.Sinh (Thầy Kiên) Luyện đề số 03.mp4",
+      "sourceFileId": "1byfT0KgMehQ7Wc6aoaQ-V9AQhqeNX_RM",
+      "dstFileId": "1S_0NTV60xGgH1AF8tGfYmsBfBEewDUFP",
+      "size": 219083547,
+      "syncedAt": "2026-12-24T23:49:37.283Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/03. sinh học/1.1 luyện đề sinh học hsa/luyện đề số 4/hsa.2k9.lđ. sinh học (cô dung) - luyện đề số 04.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/03. SINH HỌC/1.1 LUYỆN ĐỀ SINH HỌC HSA/LUYỆN ĐỀ SỐ 4/HSA.2K9.LĐ. Sinh học (Cô Dung) - Luyện đề số 04.mp4",
+      "sourceFileId": "1DdwkBF1FWTQ7GFPK_Tg4QKhkkqYy2YNa",
+      "dstFileId": "1lchfcCfS77Lx9s9NPsxkvPyYcEHCUV9W",
+      "size": 221251511,
+      "syncedAt": "2026-12-24T23:51:43.930Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.2 luyện đề địa lý qda/qda.2k9.lđ - địa lí - (cô phương) - luyện đề số 03/lđ qda.2k9.địa (cô phương) luyện đề số 03.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.2 LUYỆN ĐỀ ĐỊA LÝ QDA/QDA.2K9.LĐ - ĐỊA LÍ - (Cô Phương) - Luyện đề số 03/LĐ QDA.2K9.Địa (Cô Phương) Luyện đề số 03.mp4",
+      "sourceFileId": "18h7TXNGDBWBvOZL_sbKr485IdFvl9z62",
+      "dstFileId": "1l6YYIFoeOb-cDRacjZ8dhoVi_OY7JO4T",
+      "size": 235060244,
+      "syncedAt": "2026-12-24T23:51:45.861Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.2 luyện đề địa lý qda/qda.2k9.lđ - địa lí - (cô phương) - luyện đề số 02/lđ qda.2k9.địa lý (cô phương) luyện đề số 02.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.2 LUYỆN ĐỀ ĐỊA LÝ QDA/QDA.2K9.LĐ - ĐỊA LÍ - (Cô Phương) - Luyện đề số 02/LĐ QDA.2K9.Địa lý (Cô Phương) Luyện đề số 02.mp4",
+      "sourceFileId": "1ke3KMMgeVzXIAmCSL2t3kiLaIcx1P7u8",
+      "dstFileId": "1Wa8QV4Rpd3tiP5x4WGcAnsV0QL0WfkqG",
+      "size": 231732425,
+      "syncedAt": "2026-12-24T23:51:47.787Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/02. hóa học/1.2 luyện đề hóa học qda/qda.2k9.hóa học.lđ - luyện đề 03/lđ qda.2k9.hóa học (thầy bình) luyện đề số 03.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/02. HÓA HỌC/1.2 LUYỆN ĐỀ HÓA HỌC QDA/QDA.2K9.HÓA HỌC.LĐ - LUYỆN ĐỀ 03/LĐ QDA.2K9.Hóa học (Thầy Bình) Luyện đề số 03.mp4",
+      "sourceFileId": "1sG--DjlFDncyRGbmr3KfMCXjEYsLs1b4",
+      "dstFileId": "1yMZKHGVS0nC_8E8eHS0NBx2HcjghLncx",
+      "size": 239801296,
+      "syncedAt": "2026-12-24T23:51:49.592Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/05. địa lý/1.2 luyện đề địa lý qda/qda.2k9.lđ - địa lí - (cô phương) - luyện đề số 01/lđ qđa.địa lý (cô phương) luyện đề 01.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/05. ĐỊA LÝ/1.2 LUYỆN ĐỀ ĐỊA LÝ QDA/QDA.2K9.LĐ - ĐỊA LÍ - (Cô Phương) - Luyện đề số 01/LĐ QĐA.Địa lý (Cô Phương) LUYỆN ĐỀ 01.mp4",
+      "sourceFileId": "13RNBYNQo20-DQsbDB7MGopp1DnP1hQ7X",
+      "dstFileId": "1tdsDdC0Y5YJwPbMaroHfzuaIUFouiNqC",
+      "size": 221473887,
+      "syncedAt": "2026-12-24T23:51:51.112Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa 2k9 hsa edu luyện thi đgnl hà nội 2027/2. giai đoạn 2: luyện đề và thực chiến phòng thi/phần 4. tổ hợp khoa học/03. sinh học/1.1 luyện đề sinh học hsa/luyện đề số 3/luyện đề số 3.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA 2K9 HSA EDU LUYỆN THI ĐGNL HÀ NỘI 2027/2. GIAI ĐOẠN 2: LUYỆN ĐỀ VÀ THỰC CHIẾN PHÒNG THI/PHẦN 4. TỔ HỢP KHOA HỌC/03. SINH HỌC/1.1 LUYỆN ĐỀ SINH HỌC HSA/LUYỆN ĐỀ SỐ 3/LUYỆN ĐỀ SỐ 3.mp4",
+      "sourceFileId": "1V5phIE9dP_q-QYT1hz007LgBQErsK6lx",
+      "dstFileId": "1vUhASfRkMptEFTiBaRM8xgJfmduP3vDz",
+      "size": 210005046,
+      "syncedAt": "2026-12-24T23:51:52.962Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act mapstudy 2k9 luyện thi đánh giá năng lực tp.hcm 2027/3. luyện đề đgnl đhqg tp.hcm (v-act) - 2027/1. sách tổng lực luyện đề v-act - toán/#4. buổi 4/toán đề 4.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT MAPSTUDY 2K9 LUYỆN THI ĐÁNH GIÁ NĂNG LỰC TP.HCM 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG TP.HCM (V-ACT) - 2027/1. SÁCH TỔNG LỰC LUYỆN ĐỀ V-ACT - TOÁN/#4. Buổi 4/TOÁN ĐỀ 4.mp4",
+      "sourceFileId": "1amjEgNcKDo-xubqjzj_VlQbMPhaQ3iSi",
+      "dstFileId": "1VREpYpAV7YIsiHKvb8sZS82a4lwBJml-",
+      "size": 610659344,
+      "syncedAt": "2026-12-24T23:55:31.675Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act mapstudy 2k9 luyện thi đánh giá năng lực tp.hcm 2027/3. luyện đề đgnl đhqg tp.hcm (v-act) - 2027/3. sách tổng lực luyện đề v-act - tiếng anh/#5. buổi 5/tiếng anh đề 5.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT MAPSTUDY 2K9 LUYỆN THI ĐÁNH GIÁ NĂNG LỰC TP.HCM 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG TP.HCM (V-ACT) - 2027/3. SÁCH TỔNG LỰC LUYỆN ĐỀ V-ACT - TIẾNG ANH/#5. Buổi 5/TIẾNG ANH ĐỀ 5.mp4",
+      "sourceFileId": "11YQcFRt5MGfuYGVgsVER798BXi5A7KpO",
+      "dstFileId": "1dnolAYJ-eMZVBExh5bjdcSqAhoi3g8EM",
+      "size": 564321668,
+      "syncedAt": "2026-12-24T23:55:51.828Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act mapstudy 2k9 luyện thi đánh giá năng lực tp.hcm 2027/3. luyện đề đgnl đhqg tp.hcm (v-act) - 2027/2. sách tổng lực luyện đề v-act - tiếng việt/#5. buổi 5/tiếng việt đề 5.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT MAPSTUDY 2K9 LUYỆN THI ĐÁNH GIÁ NĂNG LỰC TP.HCM 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG TP.HCM (V-ACT) - 2027/2. SÁCH TỔNG LỰC LUYỆN ĐỀ V-ACT - TIẾNG VIỆT/#5. Buổi 5/TIẾNG VIỆT ĐỀ 5.mp4",
+      "sourceFileId": "1PuylM5TeH5D32Fmj9rlmQogHkfj0TZ-d",
+      "dstFileId": "1pKIqGGUTgwvyY4GyM3nh4cOW2dEYu9wa",
+      "size": 560449620,
+      "syncedAt": "2026-12-24T23:55:53.819Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act mapstudy 2k9 luyện thi đánh giá năng lực tp.hcm 2027/2. đợt 2 - live p/2. tiếng việt/#15. buổi 15: tổng ôn kỹ năng, tâm lý & chiến thuật làm bài/1. buổi 15 tổng ôn kỹ năng, tâm lý & chiến thuật làm bài.mp4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT MAPSTUDY 2K9 LUYỆN THI ĐÁNH GIÁ NĂNG LỰC TP.HCM 2027/2. ĐỢT 2 - LIVE P/2. TIẾNG VIỆT/#15. Buổi 15: Tổng ôn Kỹ năng, Tâm lý & Chiến thuật làm bài/1. Buổi 15 Tổng ôn Kỹ năng, Tâm lý & Chiến thuật làm bài.mp4",
+      "sourceFileId": "1yjw5qX561M_ERd3j-oiGTCFfYNXzkOLZ",
+      "dstFileId": "11Nu3BMfBFpbBa2uHaSEKj_nkWyE-k1IX",
+      "size": 528848136,
+      "syncedAt": "2026-12-24T23:55:57.602Z"
     }
   }
 }
