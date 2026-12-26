@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T23:41:20.440Z",
+  "updatedAt": "2026-12-26T23:40:37.579Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -194855,6 +194855,150 @@
       "dstFileId": "1IgbNivgxQHJAkYfQyWemcHIkTvSxZhBa",
       "isUni": true,
       "syncedAt": "2026-12-25T23:35:30.374Z"
+    },
+    "1GyX_Jd7XB9e7WVR4ZjGb3btor1zxFjpd": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/04. Ôn thi cuối học kì I - Buổi 4/[Ghi chép] Đề ôn thi cuối HKI - đề số 4.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/04. ôn thi cuối học kì i - buổi 4/[ghi chép] đề ôn thi cuối hki - đề số 4.pdf",
+      "title": "UNI [Ghi chép] Đề ôn thi cuối HKI - đề số 4.pdf",
+      "size": 22015449,
+      "dstFileId": "1KZ8EkGsVS1NVYG_5SENxKtPwgB-RPUe3",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:05:16.793Z"
+    },
+    "1TPjipOrnoAHwjBSRiRYPSgRzzcJg9upv": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/05. Ôn thi cuối học kì I - Buổi 5/[Ghi chép] Đề ôn thi cuối HKI - đề số 5.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/05. ôn thi cuối học kì i - buổi 5/[ghi chép] đề ôn thi cuối hki - đề số 5.pdf",
+      "title": "UNI [Ghi chép] Đề ôn thi cuối HKI - đề số 5.pdf",
+      "size": 24940616,
+      "dstFileId": "1mm_aE-_ccdfv-ZU_3g-pl_Tlf5vIGndE",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:05:56.328Z"
+    },
+    "1DQ3QUYBNEyVgNF7MIcyGw5vSM_giZWbY": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/04. Ôn thi cuối học kì I - Buổi 4/[Handout] Đề ôn thi cuối HKI - đề số 4.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/04. ôn thi cuối học kì i - buổi 4/[handout] đề ôn thi cuối hki - đề số 4.pdf",
+      "title": "UNI [Handout] Đề ôn thi cuối HKI - đề số 4.pdf",
+      "size": 70528226,
+      "dstFileId": "1Z8ww56T99yEiu1XiZpo6cq5IV--LvHCR",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:06:57.346Z"
+    },
+    "1N3pGVeW7wUjnXWgPNwIAWhkY6V92TdXy": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/05. Ôn thi cuối học kì I - Buổi 5/[Handout] Đề ôn thi cuối HKI - đề số 5.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/05. ôn thi cuối học kì i - buổi 5/[handout] đề ôn thi cuối hki - đề số 5.pdf",
+      "title": "UNI [Handout] Đề ôn thi cuối HKI - đề số 5.pdf",
+      "size": 73861827,
+      "dstFileId": "1XonICC1YCfllfKv-4VI_6zFw8p1Agt-X",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:08:05.297Z"
+    },
+    "1-vOkFQr8MGE3N-Hl0jiKEaIQAulwrQTx": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/04. Ôn thi cuối học kì I - Buổi 4/[Tài liệu] Đề ôn thi cuối HKI - đề số 4.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/04. ôn thi cuối học kì i - buổi 4/[tài liệu] đề ôn thi cuối hki - đề số 4.pdf",
+      "title": "UNI [Tài liệu] Đề ôn thi cuối HKI - đề số 4.pdf",
+      "size": 9753263,
+      "dstFileId": "16P_UyH5H0tmNVLSstrvVJKKWf_veFmXH",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:08:20.229Z"
+    },
+    "1VsYJtV08VyFhmTYwhyi3Iut-lOksVQXc": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/05. Ôn thi cuối học kì I - Buổi 5/[Tài liệu] Đề ôn thi cuối HKI - đề số 5.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/05. ôn thi cuối học kì i - buổi 5/[tài liệu] đề ôn thi cuối hki - đề số 5.pdf",
+      "title": "UNI [Tài liệu] Đề ôn thi cuối HKI - đề số 5.pdf",
+      "size": 11271757,
+      "dstFileId": "1elfJYmg03azI34tg01bomHyimoAEsFTt",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:08:36.683Z"
+    },
+    "1F45Tj1lgfYcSnVbQZHxZy8Cc45lNB0my": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/06. Ôn thi cuối học kì I - Buổi 6/[Ghi chép] Đề ôn thi cuối HKI - đề số 6.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/06. ôn thi cuối học kì i - buổi 6/[ghi chép] đề ôn thi cuối hki - đề số 6.pdf",
+      "title": "UNI [Ghi chép] Đề ôn thi cuối HKI - đề số 6.pdf",
+      "size": 24686683,
+      "dstFileId": "1glGJYOkD9xdhV1ylj6pGK7smXAzkXURG",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:09:15.469Z"
+    },
+    "1RAXEWVkthVr0yFnnkvT381J2T-dJPQoi": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/07. Ôn thi cuối học kì I - Buổi 7/[Ghi chép] Đề ôn thi cuối HKI - đề số 7.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/07. ôn thi cuối học kì i - buổi 7/[ghi chép] đề ôn thi cuối hki - đề số 7.pdf",
+      "title": "UNI [Ghi chép] Đề ôn thi cuối HKI - đề số 7.pdf",
+      "size": 24843365,
+      "dstFileId": "1EM36sHceCDmXc1ztVeV_q46uY_j_4jku",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:09:52.227Z"
+    },
+    "1H5RX6O6jkyfuT4iIHjqh9lKi1un6EqBZ": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/06. Ôn thi cuối học kì I - Buổi 6/[Handout] Đề ôn thi cuối HKI - đề số 6.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/06. ôn thi cuối học kì i - buổi 6/[handout] đề ôn thi cuối hki - đề số 6.pdf",
+      "title": "UNI [Handout] Đề ôn thi cuối HKI - đề số 6.pdf",
+      "size": 81631731,
+      "dstFileId": "1z330KihE2PnbgJWkFwfrfuhrtrMjGzQg",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:11:10.802Z"
+    },
+    "1UVI_09GOENmq54NWyk24e47UmyEl_Rrm": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/07. Ôn thi cuối học kì I - Buổi 7/[Handout] Đề ôn thi cuối HKI - đề số 7.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/07. ôn thi cuối học kì i - buổi 7/[handout] đề ôn thi cuối hki - đề số 7.pdf",
+      "title": "UNI [Handout] Đề ôn thi cuối HKI - đề số 7.pdf",
+      "size": 89692425,
+      "dstFileId": "10MhBYTt90BcZGNnKMoISZa4l2o4Ny-Xg",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:12:36.389Z"
+    },
+    "1N27bZCitZblCAIwPfn9lqHSvkcklRmGN": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/06. Ôn thi cuối học kì I - Buổi 6/[Tài liệu] Đề ôn thi cuối HKI - đề số 6.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/06. ôn thi cuối học kì i - buổi 6/[tài liệu] đề ôn thi cuối hki - đề số 6.pdf",
+      "title": "UNI [Tài liệu] Đề ôn thi cuối HKI - đề số 6.pdf",
+      "size": 9806058,
+      "dstFileId": "1i8-_XGnNTogYNDvauJ-KiHXIoJJCdH9b",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:12:53.212Z"
+    },
+    "1c7f-De1jbY8ey_nFvDL0GsVtof2VEFT2": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/07. Ôn thi cuối học kì I - Buổi 7/[Tài liệu] Đề ôn thi cuối HKI - đề số 7.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/07. ôn thi cuối học kì i - buổi 7/[tài liệu] đề ôn thi cuối hki - đề số 7.pdf",
+      "title": "UNI [Tài liệu] Đề ôn thi cuối HKI - đề số 7.pdf",
+      "size": 9908069,
+      "dstFileId": "1hSBbTVUzH2wO-Muu7-0y4fPrQMdniUbM",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:13:07.430Z"
+    },
+    "16L7xjK7qHNSdBzqRYhBPRnVOX6NHRJWK": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/MEGALIVE/Megalive 22/[Megalive 22] – 5. [File đề] TỔNG ÔN CUỐI KỲ 1 KHỐI 10,11,12 (PHẦN 5).pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/megalive/megalive 22/[megalive 22] – 5. [file đề] tổng ôn cuối kỳ 1 khối 10,11,12 (phần 5).pdf",
+      "title": "UNI [Megalive 22] – 5. [File đề] TỔNG ÔN CUỐI KỲ 1 KHỐI 10,11,12 (PHẦN 5).pdf",
+      "size": 1702817,
+      "dstFileId": "1djEEAgxp1uyAo5HClCHu9fqC_P-LJOGV",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:17:16.234Z"
+    },
+    "1Opl_a85VcGA3X0cBYBRtwzF1G4FqY8tz": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/MEGALIVE/Megalive 22/[Megalive 22] – 7. [File đề] TỔNG ÔN CUỐI KỲ 1 KHỐI 10,11,12 (PHẦN 6).pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/megalive/megalive 22/[megalive 22] – 7. [file đề] tổng ôn cuối kỳ 1 khối 10,11,12 (phần 6).pdf",
+      "title": "UNI [Megalive 22] – 7. [File đề] TỔNG ÔN CUỐI KỲ 1 KHỐI 10,11,12 (PHẦN 6).pdf",
+      "size": 2202230,
+      "dstFileId": "1SKI75rOyv2KjM2fTSgnuAjhudD-ZQkVa",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:17:24.430Z"
+    },
+    "11aO7b69ORVGQJRxPrZq7FVc_zz-HKzc8": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/MEGALIVE/Megalive 23/[Megalive 23] – 1. [File đề] Tổng ôn các dạng bài ĐGNL.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/megalive/megalive 23/[megalive 23] – 1. [file đề] tổng ôn các dạng bài đgnl.pdf",
+      "title": "UNI [Megalive 23] – 1. [File đề] Tổng ôn các dạng bài ĐGNL.pdf",
+      "size": 2242236,
+      "dstFileId": "19Jz8To3tZAIha2JvJEPPrsqwVEQTAZ1C",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:17:34.150Z"
+    },
+    "1BmP7G_bxWNAxhe5K4ljBDQraV3z9MfY1": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/MEGALIVE/Megalive 23/[Megalive 23] – 3. [File đề] ĐỀ KSCL HỌC KỲ 1 TIẾNG ANH 12 SỞ NINH BÌNH.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/megalive/megalive 23/[megalive 23] – 3. [file đề] đề kscl học kỳ 1 tiếng anh 12 sở ninh bình.pdf",
+      "title": "UNI [Megalive 23] – 3. [File đề] ĐỀ KSCL HỌC KỲ 1 TIẾNG ANH 12 SỞ NINH BÌNH.pdf",
+      "size": 5696483,
+      "dstFileId": "17-OSXi3mnz8pV8_dAIbfTFYQPUNHn8bt",
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:17:44.151Z"
     }
   },
   "syncedNormPaths": {
@@ -493578,6 +493722,134 @@
       "size": 1680414,
       "isUni": true,
       "syncedAt": "2026-12-25T23:35:30.374Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/04. ôn thi cuối học kì i - buổi 4/[ghi chép] đề ôn thi cuối hki - đề số 4.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/04. Ôn thi cuối học kì I - Buổi 4/UNI [Ghi chép] Đề ôn thi cuối HKI - đề số 4.pdf",
+      "sourceFileId": "1GyX_Jd7XB9e7WVR4ZjGb3btor1zxFjpd",
+      "dstFileId": "1KZ8EkGsVS1NVYG_5SENxKtPwgB-RPUe3",
+      "size": 22015449,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:05:16.793Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/05. ôn thi cuối học kì i - buổi 5/[ghi chép] đề ôn thi cuối hki - đề số 5.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/05. Ôn thi cuối học kì I - Buổi 5/UNI [Ghi chép] Đề ôn thi cuối HKI - đề số 5.pdf",
+      "sourceFileId": "1TPjipOrnoAHwjBSRiRYPSgRzzcJg9upv",
+      "dstFileId": "1mm_aE-_ccdfv-ZU_3g-pl_Tlf5vIGndE",
+      "size": 24940616,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:05:56.328Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/04. ôn thi cuối học kì i - buổi 4/[handout] đề ôn thi cuối hki - đề số 4.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/04. Ôn thi cuối học kì I - Buổi 4/UNI [Handout] Đề ôn thi cuối HKI - đề số 4.pdf",
+      "sourceFileId": "1DQ3QUYBNEyVgNF7MIcyGw5vSM_giZWbY",
+      "dstFileId": "1Z8ww56T99yEiu1XiZpo6cq5IV--LvHCR",
+      "size": 70528226,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:06:57.347Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/05. ôn thi cuối học kì i - buổi 5/[handout] đề ôn thi cuối hki - đề số 5.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/05. Ôn thi cuối học kì I - Buổi 5/UNI [Handout] Đề ôn thi cuối HKI - đề số 5.pdf",
+      "sourceFileId": "1N3pGVeW7wUjnXWgPNwIAWhkY6V92TdXy",
+      "dstFileId": "1XonICC1YCfllfKv-4VI_6zFw8p1Agt-X",
+      "size": 73861827,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:08:05.297Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/04. ôn thi cuối học kì i - buổi 4/[tài liệu] đề ôn thi cuối hki - đề số 4.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/04. Ôn thi cuối học kì I - Buổi 4/UNI [Tài liệu] Đề ôn thi cuối HKI - đề số 4.pdf",
+      "sourceFileId": "1-vOkFQr8MGE3N-Hl0jiKEaIQAulwrQTx",
+      "dstFileId": "16P_UyH5H0tmNVLSstrvVJKKWf_veFmXH",
+      "size": 9753263,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:08:20.229Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/05. ôn thi cuối học kì i - buổi 5/[tài liệu] đề ôn thi cuối hki - đề số 5.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/05. Ôn thi cuối học kì I - Buổi 5/UNI [Tài liệu] Đề ôn thi cuối HKI - đề số 5.pdf",
+      "sourceFileId": "1VsYJtV08VyFhmTYwhyi3Iut-lOksVQXc",
+      "dstFileId": "1elfJYmg03azI34tg01bomHyimoAEsFTt",
+      "size": 11271757,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:08:36.684Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/06. ôn thi cuối học kì i - buổi 6/[ghi chép] đề ôn thi cuối hki - đề số 6.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/06. Ôn thi cuối học kì I - Buổi 6/UNI [Ghi chép] Đề ôn thi cuối HKI - đề số 6.pdf",
+      "sourceFileId": "1F45Tj1lgfYcSnVbQZHxZy8Cc45lNB0my",
+      "dstFileId": "1glGJYOkD9xdhV1ylj6pGK7smXAzkXURG",
+      "size": 24686683,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:09:15.469Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/07. ôn thi cuối học kì i - buổi 7/[ghi chép] đề ôn thi cuối hki - đề số 7.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/07. Ôn thi cuối học kì I - Buổi 7/UNI [Ghi chép] Đề ôn thi cuối HKI - đề số 7.pdf",
+      "sourceFileId": "1RAXEWVkthVr0yFnnkvT381J2T-dJPQoi",
+      "dstFileId": "1EM36sHceCDmXc1ztVeV_q46uY_j_4jku",
+      "size": 24843365,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:09:52.227Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/06. ôn thi cuối học kì i - buổi 6/[handout] đề ôn thi cuối hki - đề số 6.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/06. Ôn thi cuối học kì I - Buổi 6/UNI [Handout] Đề ôn thi cuối HKI - đề số 6.pdf",
+      "sourceFileId": "1H5RX6O6jkyfuT4iIHjqh9lKi1un6EqBZ",
+      "dstFileId": "1z330KihE2PnbgJWkFwfrfuhrtrMjGzQg",
+      "size": 81631731,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:11:10.802Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/07. ôn thi cuối học kì i - buổi 7/[handout] đề ôn thi cuối hki - đề số 7.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/07. Ôn thi cuối học kì I - Buổi 7/UNI [Handout] Đề ôn thi cuối HKI - đề số 7.pdf",
+      "sourceFileId": "1UVI_09GOENmq54NWyk24e47UmyEl_Rrm",
+      "dstFileId": "10MhBYTt90BcZGNnKMoISZa4l2o4Ny-Xg",
+      "size": 89692425,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:12:36.389Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/06. ôn thi cuối học kì i - buổi 6/[tài liệu] đề ôn thi cuối hki - đề số 6.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/06. Ôn thi cuối học kì I - Buổi 6/UNI [Tài liệu] Đề ôn thi cuối HKI - đề số 6.pdf",
+      "sourceFileId": "1N27bZCitZblCAIwPfn9lqHSvkcklRmGN",
+      "dstFileId": "1i8-_XGnNTogYNDvauJ-KiHXIoJJCdH9b",
+      "size": 9806058,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:12:53.212Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/07. ôn thi cuối học kì i - buổi 7/[tài liệu] đề ôn thi cuối hki - đề số 7.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/07. Ôn thi cuối học kì I - Buổi 7/UNI [Tài liệu] Đề ôn thi cuối HKI - đề số 7.pdf",
+      "sourceFileId": "1c7f-De1jbY8ey_nFvDL0GsVtof2VEFT2",
+      "dstFileId": "1hSBbTVUzH2wO-Muu7-0y4fPrQMdniUbM",
+      "size": 9908069,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:13:07.431Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/megalive/megalive 22/[megalive 22] – 5. [file đề] tổng ôn cuối kỳ 1 khối 10,11,12 (phần 5).pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/MEGALIVE/Megalive 22/UNI [Megalive 22] – 5. [File đề] TỔNG ÔN CUỐI KỲ 1 KHỐI 10,11,12 (PHẦN 5).pdf",
+      "sourceFileId": "16L7xjK7qHNSdBzqRYhBPRnVOX6NHRJWK",
+      "dstFileId": "1djEEAgxp1uyAo5HClCHu9fqC_P-LJOGV",
+      "size": 1702817,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:17:16.234Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/megalive/megalive 22/[megalive 22] – 7. [file đề] tổng ôn cuối kỳ 1 khối 10,11,12 (phần 6).pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/MEGALIVE/Megalive 22/UNI [Megalive 22] – 7. [File đề] TỔNG ÔN CUỐI KỲ 1 KHỐI 10,11,12 (PHẦN 6).pdf",
+      "sourceFileId": "1Opl_a85VcGA3X0cBYBRtwzF1G4FqY8tz",
+      "dstFileId": "1SKI75rOyv2KjM2fTSgnuAjhudD-ZQkVa",
+      "size": 2202230,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:17:24.430Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/megalive/megalive 23/[megalive 23] – 1. [file đề] tổng ôn các dạng bài đgnl.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/MEGALIVE/Megalive 23/UNI [Megalive 23] – 1. [File đề] Tổng ôn các dạng bài ĐGNL.pdf",
+      "sourceFileId": "11aO7b69ORVGQJRxPrZq7FVc_zz-HKzc8",
+      "dstFileId": "19Jz8To3tZAIha2JvJEPPrsqwVEQTAZ1C",
+      "size": 2242236,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:17:34.150Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/megalive/megalive 23/[megalive 23] – 3. [file đề] đề kscl học kỳ 1 tiếng anh 12 sở ninh bình.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/MEGALIVE/Megalive 23/UNI [Megalive 23] – 3. [File đề] ĐỀ KSCL HỌC KỲ 1 TIẾNG ANH 12 SỞ NINH BÌNH.pdf",
+      "sourceFileId": "1BmP7G_bxWNAxhe5K4ljBDQraV3z9MfY1",
+      "dstFileId": "17-OSXi3mnz8pV8_dAIbfTFYQPUNHn8bt",
+      "size": 5696483,
+      "isUni": true,
+      "syncedAt": "2026-12-26T23:17:44.151Z"
     }
   },
   "dstFolderCache": {
@@ -511143,7 +511415,12 @@
     "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề tinh hoa 2026-2027 (30 đề)/đề 03-bộ đề tinh hoa 2026-2027": "1dqQv9yf1XrWIY9YKdQTCVaYt6Wz9gxJp",
     "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/5. bài 5 – tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào": "1wHjVjKulaWztxefVBW8EzZQWur32O-cY",
     "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/2. đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 02": "1rljoeJAn7nW-Y_3MbkXYq-GMYdwSVqkP",
-    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/33. bài 25 duyên hải nam trung bộ và tây nguyên": "1ZrhCcup4uDnBlHLQoYd1oAZ4WPPyw_z2"
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/33. bài 25 duyên hải nam trung bộ và tây nguyên": "1ZrhCcup4uDnBlHLQoYd1oAZ4WPPyw_z2",
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/04. ôn thi cuối học kì i - buổi 4": "1us5RPBOKoVbZu60JLwWIqtbpK3tsGX_H",
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/05. ôn thi cuối học kì i - buổi 5": "1dD6YsgelxHHFNIgzs-1Hv-_a2SqGY0vD",
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/06. ôn thi cuối học kì i - buổi 6": "14buAxp2NEj62c2QNNXILTE18hi2nts1V",
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/07. ôn thi cuối học kì i - buổi 7": "1OTtbHGZhgmd-5psqU__wGd5VwUrXPG_9",
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/megalive/megalive 23": "1tPuVN3zbtyN6maPsTivfIzJYQs0pe8k6"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
