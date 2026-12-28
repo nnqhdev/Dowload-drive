@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T00:29:07.701Z",
+  "updatedAt": "2026-12-28T23:48:02.662Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -195280,13 +195280,13 @@
       "syncedAt": "2026-12-27T23:42:59.306Z"
     },
     "1aMeXWuY_Wx6YHHNhrbYKCH2zRf4Iwe0I": {
-      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/6. Luyện đề HQ - OC - Phần Toán học và Xử lí số liệu - P1/Tài liệu live.pdf",
-      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/6. luyện đề hq - oc - phần toán học và xử lí số liệu - p1/tài liệu live.pdf",
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/6. Luyện đề HQ - OC - Phần Toán học và Xử lí số liệu - P2/Tài liệu live.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/6. luyện đề hq - oc - phần toán học và xử lí số liệu - p2/tài liệu live.pdf",
       "title": "UNI Tài liệu live.pdf",
       "size": 1754720,
-      "dstFileId": "1TPXfiuZojKS8Dwh6K5QqKyFAW7aiwudK",
+      "dstFileId": "17vxNMgQSnF6g62e6W_sqah2pqiHHzvkn",
       "isUni": true,
-      "syncedAt": "2026-12-27T23:43:22.388Z"
+      "syncedAt": "2026-12-28T23:33:15.215Z"
     },
     "1k8E7gkziKj8FEVCNKpOh82EDuMhcsMaj": {
       "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/TSA HOCMAI 2K9 LUYỆN THI ĐÁNH GIÁ TƯ DUY ĐHBK HÀ NỘI 2027/2. GIAI ĐOẠN 2: TOPUNI TỔNG ÔN TSA/1. LỚP 2 (Lớp mới học từ tháng 9)/2. Tổng ôn TSA - Phần Tư duy Đọc hiểu - Lớp 2 - Thầy Ngọc/4. THÁNG 12 - 2026/2. Hướng dẫn đọc hiểu văn bản khoa học - công nghệ/Bài tập.pdf",
@@ -195791,6 +195791,384 @@
       "dstFileId": "1fBB9PzK6MD95h5FeBUVuy8KRXcWBnrP5",
       "isUni": true,
       "syncedAt": "2026-12-28T00:10:07.668Z"
+    },
+    "1CmGQ9RQBa3KugP8_8hc_0bUZVtLQSs-v": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/08. Ôn thi cuối học kì I - Buổi 8/[Ghi chép] Đề ôn thi cuối HKI - đề số 8.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/08. ôn thi cuối học kì i - buổi 8/[ghi chép] đề ôn thi cuối hki - đề số 8.pdf",
+      "title": "UNI [Ghi chép] Đề ôn thi cuối HKI - đề số 8.pdf",
+      "size": 23094464,
+      "dstFileId": "13xRehG_hcTSD1KNTOOYgUoWJm_6QOPNi",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:05:34.333Z"
+    },
+    "1K2crNCnPtA26KS-jnF2UHEFSn9V_OT2m": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/08. Ôn thi cuối học kì I - Buổi 8/[Handout] Đề ôn thi cuối HKI - đề số 8.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/08. ôn thi cuối học kì i - buổi 8/[handout] đề ôn thi cuối hki - đề số 8.pdf",
+      "title": "UNI [Handout] Đề ôn thi cuối HKI - đề số 8.pdf",
+      "size": 81842545,
+      "dstFileId": "1MFU9Dz8K0oJjUHWtPmnTsWv-6m_CEv8a",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:06:38.883Z"
+    },
+    "1IrQ-ZxfThR7Vf5rv9nvqG70t3uYbM-5s": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/08. Ôn thi cuối học kì I - Buổi 8/[Tài liệu] Đề ôn thi cuối HKI - đề số 8.pdf",
+      "normRelPath": "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/08. ôn thi cuối học kì i - buổi 8/[tài liệu] đề ôn thi cuối hki - đề số 8.pdf",
+      "title": "UNI [Tài liệu] Đề ôn thi cuối HKI - đề số 8.pdf",
+      "size": 9431676,
+      "dstFileId": "1KTo6sVOQm6-jzYefRUX6pJg8YkbkjuCB",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:06:55.233Z"
+    },
+    "1wqiSBM_YMhMZPT6QKLZ6eMiebzn_RfqK": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/5. Cuộc chiến số 4 ( đề sở Thái Nguyên sách tổng hợp đề trường sở năm 2026 )/ĐÁP ÁN ĐỀ SỐ 4 LIVE T TỈNH THÁI NGUYÊN.pdf",
+      "normRelPath": "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/5. cuộc chiến số 4 ( đề sở thái nguyên sách tổng hợp đề trường sở năm 2026 )/đáp án đề số 4 live t tỉnh thái nguyên.pdf",
+      "title": "UNI ĐÁP ÁN ĐỀ SỐ 4 LIVE T TỈNH THÁI NGUYÊN.pdf",
+      "size": 307029,
+      "dstFileId": "1j4eCfmAGnWjEENBkEtN1jgoDEHKplm5n",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:11:08.137Z"
+    },
+    "1ZuSi-z0bvRSDX5k-HlDwWoHof_RRGFco": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/3. LIVE T - Luyện đề - Vật Lí 12 2K9 - VTA/5. CHỮA ĐỀ HK1 SỞ NINH BÌNH/[VTA] Đề thi khảo sát chất lượng HK1 - Sở Ninh Bình.pdf",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/3. live t - luyện đề - vật lí 12 2k9 - vta/5. chữa đề hk1 sở ninh bình/[vta] đề thi khảo sát chất lượng hk1 - sở ninh bình.pdf",
+      "title": "UNI [VTA] Đề thi khảo sát chất lượng HK1 - Sở Ninh Bình.pdf",
+      "size": 499967,
+      "dstFileId": "1_lOIOejRSWRjcCZGQiKfwKGCKk3R7T6w",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:14:56.663Z"
+    },
+    "1M7190m7jE0SRKiAcrlfJufbFGwXktQd1": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/3. LIVE T - Luyện đề - Vật Lí 12 2K9 - VTA/5. CHỮA ĐỀ HK1 SỞ NINH BÌNH/1. Đề HK1 sở Ninh Bình.pdf",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/3. live t - luyện đề - vật lí 12 2k9 - vta/5. chữa đề hk1 sở ninh bình/1. đề hk1 sở ninh bình.pdf",
+      "title": "UNI 1. Đề HK1 sở Ninh Bình.pdf",
+      "size": 6700153,
+      "dstFileId": "1tUGzeDJrmhbt8tNrpf32RZ7oz-ERqz68",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:15:05.319Z"
+    },
+    "1JjBkXalfh7zmgiuCf6NwymxTwizobbwW": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/3. LIVE T - Luyện đề - Vật Lí 12 2K9 - VTA/6. Chữa đề KSCL sở Hà Tĩnh/đề KSCL sở Hà Tĩnh.pdf",
+      "normRelPath": "vật lý/lý thầy vũ tuấn anh sangsang 2k9/3. live t - luyện đề - vật lí 12 2k9 - vta/6. chữa đề kscl sở hà tĩnh/đề kscl sở hà tĩnh.pdf",
+      "title": "UNI đề KSCL sở Hà Tĩnh.pdf",
+      "size": 6893389,
+      "dstFileId": "1x3DgMIeEOsoaBiadgYNb70eGnzhemmqj",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:15:18.332Z"
+    },
+    "1AULQ3itb1ffdLJvCaC2Me9moy77JTJR3": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 2 CARBOHYDRATE/BÀI TẬP CHINH PHỤC TOÀN DIỆN CHỦ ĐÈ 2/2.5. [Sách] - Cấu tạo phân tử, trạng thái tự nhiên và ứng dụng của Tinh bột và Cellulose/[VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 2.5.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 2 carbohydrate/bài tập chinh phục toàn diện chủ đè 2/2.5. [sách] - cấu tạo phân tử, trạng thái tự nhiên và ứng dụng của tinh bột và cellulose/[viết tay] - sách chinh phục lý thuyết 12 - 2.5.pdf",
+      "title": "UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 2.5.pdf",
+      "size": 10318559,
+      "dstFileId": "1_t6S6oGbT-U9TFQ3aRPWPvvzg_KKuGc2",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:18:11.872Z"
+    },
+    "1p8AIeVJHl8Tuy5DXTGofAYaveKtGKUSj": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 2 CARBOHYDRATE/BÀI TẬP CHINH PHỤC TOÀN DIỆN CHỦ ĐÈ 2/2.6. [Sách] - Tính chất hóa học của Tinh bột/[VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 2.6.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 2 carbohydrate/bài tập chinh phục toàn diện chủ đè 2/2.6. [sách] - tính chất hóa học của tinh bột/[viết tay] - sách chinh phục lý thuyết 12 - 2.6.pdf",
+      "title": "UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 2.6.pdf",
+      "size": 11941304,
+      "dstFileId": "1Q1_7PxOBVOl5JwmdVsoUurUF0-5SBpJL",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:18:25.745Z"
+    },
+    "1EK-bFLBn9tVDWG-1pVepF__oJFX8Kwlo": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 2 CARBOHYDRATE/BÀI TẬP CHINH PHỤC TOÀN DIỆN CHỦ ĐÈ 2/2.7. [Sách] - Tính chất hóa học của Cellulose/[VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 2.7.pdf",
+      "normRelPath": "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 2 carbohydrate/bài tập chinh phục toàn diện chủ đè 2/2.7. [sách] - tính chất hóa học của cellulose/[viết tay] - sách chinh phục lý thuyết 12 - 2.7.pdf",
+      "title": "UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 2.7.pdf",
+      "size": 14740824,
+      "dstFileId": "1PmfJc0ZwQADviMyJtmka6B1mVH_Lfelp",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:18:41.717Z"
+    },
+    "1-P8zvD9s4_s9Oe96KH-rre3QSPQE0nzu": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/LHĐL - ĐỀ SỐ 01.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/lhđl - đề số 01.pdf",
+      "title": "UNI LHĐL - ĐỀ SỐ 01.pdf",
+      "size": 2858337,
+      "dstFileId": "11pt_TNMuCTHQbUlFqijYTVGk8OSgcxiJ",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:30:59.094Z"
+    },
+    "1JoSE-kPyuQ1t3M4n6CIxMJ-7w8Tj9HOh": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/LHĐL - ĐỀ SỐ 02.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/lhđl - đề số 02.pdf",
+      "title": "UNI LHĐL - ĐỀ SỐ 02.pdf",
+      "size": 1419011,
+      "dstFileId": "1Tdo8VbBDBfjuhi1_MJcN8olVTz14gYTC",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:04.737Z"
+    },
+    "1nPINA0ZRzi4rnmae-vmqsAHzIjEVrgSv": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/LHĐL - ĐỀ SỐ 03.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/lhđl - đề số 03.pdf",
+      "title": "UNI LHĐL - ĐỀ SỐ 03.pdf",
+      "size": 3318485,
+      "dstFileId": "1lmQnHKIZqUnmz2AK2A3Yyu-P1T5rS5Oy",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:12.591Z"
+    },
+    "1YPOwOaGnNc02sefPvKQ0tkEgzLI7bf2v": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/LHĐL - ĐỀ SỐ 04.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/lhđl - đề số 04.pdf",
+      "title": "UNI LHĐL - ĐỀ SỐ 04.pdf",
+      "size": 1684571,
+      "dstFileId": "1DYe7BZ-ErJ2dQzFnMnXtBN1iPplNkruz",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:18.379Z"
+    },
+    "1a3QqY0dF6X57t6WnXCLFiSQZviF2A1o1": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/SỞ TRƯỜNG - ĐỀ SỐ 05.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 05.pdf",
+      "title": "UNI SỞ TRƯỜNG - ĐỀ SỐ 05.pdf",
+      "size": 592445,
+      "dstFileId": "1qZh1z6EOo_3PIur7VFgiSOzRyzVe17R6",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:23.321Z"
+    },
+    "1t1--0rnBPcYgTIqRcfWnk8-FrOUcqxH8": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/SỞ TRƯỜNG - ĐỀ SỐ 06.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 06.pdf",
+      "title": "UNI SỞ TRƯỜNG - ĐỀ SỐ 06.pdf",
+      "size": 503884,
+      "dstFileId": "1l0tFnqABIOp7AEGX3lwYPmc-a5ftlyqo",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:28.170Z"
+    },
+    "1PvA-sjyLa5eG2Q8wB2aNkgesF4Tc6NHK": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/SỞ TRƯỜNG - ĐỀ SỐ 07.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 07.pdf",
+      "title": "UNI SỞ TRƯỜNG - ĐỀ SỐ 07.pdf",
+      "size": 535213,
+      "dstFileId": "1U3Xo_KHvfwIuRC-UmkNbz-KCg8yVa4OB",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:32.665Z"
+    },
+    "1e_Z4hAaIO3txFMPuT1MIdYZNAhG303nx": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/SỞ TRƯỜNG - ĐỀ SỐ 08.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 08.pdf",
+      "title": "UNI SỞ TRƯỜNG - ĐỀ SỐ 08.pdf",
+      "size": 493615,
+      "dstFileId": "17xMCb8t8nYr1p_yeJqRqBXYIe3IDr1bQ",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:37.229Z"
+    },
+    "1-v6tlvug-gMVY6BuhF-SrbC0c76hWoq8": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/SỞ TRƯỜNG - ĐỀ SỐ 09.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 09.pdf",
+      "title": "UNI SỞ TRƯỜNG - ĐỀ SỐ 09.pdf",
+      "size": 450187,
+      "dstFileId": "1_H4H6kEzs_c-NdsfSpdNBIXuH6jxNkRX",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:42.061Z"
+    },
+    "1aTS8uQgDIvebsIUiPmR4hGcwLqraBOYo": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/SỞ TRƯỜNG - ĐỀ SỐ 10.pdf",
+      "normRelPath": "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 10.pdf",
+      "title": "UNI SỞ TRƯỜNG - ĐỀ SỐ 10.pdf",
+      "size": 534916,
+      "dstFileId": "1QhuL36xK_rVeFTAIk-pn1E7FZydXOS3q",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:46.616Z"
+    },
+    "1bzKmbk2T5Mi-gzJlPpv2fpPlQxtfVbD_": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/4. HÓA HỌC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/(21.12) - hóa học - Chữa bài tập toán điện phân dung dịch vận dụng cao - cô tuyền.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/4. hóa học/tổng ôn tiền giải đề/tài liệu/(21.12) - hóa học - chữa bài tập toán điện phân dung dịch vận dụng cao - cô tuyền.pdf",
+      "title": "UNI (21.12) - hóa học - Chữa bài tập toán điện phân dung dịch vận dụng cao - cô tuyền.pdf",
+      "size": 3669028,
+      "dstFileId": "1yf-q0CKiB1wSDraFys47sD-FaJQEedwM",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:01.835Z"
+    },
+    "1MhD0UrTY25kguPENe6iPNcxb5jAoCTsY": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/6. LỊCH SỬ/Z. 5 BUỔI TỔNG ÔN TRỌNG TÂM/TÀI LIỆU/(15.12) - lịch sử - Buổi 3 lịch sử Việt Nam dựng nước, giữ nước và cải cách - cô huệ.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/6. lịch sử/z. 5 buổi tổng ôn trọng tâm/tài liệu/(15.12) - lịch sử - buổi 3 lịch sử việt nam dựng nước, giữ nước và cải cách - cô huệ.pdf",
+      "title": "UNI (15.12) - lịch sử - Buổi 3 lịch sử Việt Nam dựng nước, giữ nước và cải cách - cô huệ.pdf",
+      "size": 3022394,
+      "dstFileId": "1bl658XIhfpnfxMScQEnAB4MAYPV7m9x7",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:14.477Z"
+    },
+    "1BElKC5feIopHX3X2C9mdEmreTdbkWRPM": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/5. SINH HỌC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/(17.12) - sinh học - Chữa bài tập di truyền học nâng cao - cô tuyền.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/5. sinh học/tổng ôn tiền giải đề/tài liệu/(17.12) - sinh học - chữa bài tập di truyền học nâng cao - cô tuyền.pdf",
+      "title": "UNI (17.12) - sinh học - Chữa bài tập di truyền học nâng cao - cô tuyền.pdf",
+      "size": 3528914,
+      "dstFileId": "1Bu6-2qVY_nAA9ZcRrUhEJHYhLMbMSatR",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:25.245Z"
+    },
+    "1Ul3gHR07rfZ3GAX-SAY7JCEAL1ie0uIJ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/5. SINH HỌC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/(20.12) - sinh học - Chữa bài tập toán di truyền nâng cao - cô tuyền.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/5. sinh học/tổng ôn tiền giải đề/tài liệu/(20.12) - sinh học - chữa bài tập toán di truyền nâng cao - cô tuyền.pdf",
+      "title": "UNI (20.12) - sinh học - Chữa bài tập toán di truyền nâng cao - cô tuyền.pdf",
+      "size": 4025960,
+      "dstFileId": "15bxHqAGo1ZQPrZEmsjQqHR8-olriN-Hi",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:32.876Z"
+    },
+    "1tAorx4O9AyWdkIW6Po5A0ELaILmiKoeX": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/6. LỊCH SỬ/Z. 5 BUỔI TỔNG ÔN TRỌNG TÂM/TÀI LIỆU/(22.12) - lịch sử - Buổi 5 lịch sử Việt Nam hiện đại và Hồ Chí Minh - cô huệ.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/6. lịch sử/z. 5 buổi tổng ôn trọng tâm/tài liệu/(22.12) - lịch sử - buổi 5 lịch sử việt nam hiện đại và hồ chí minh - cô huệ.pdf",
+      "title": "UNI (22.12) - lịch sử - Buổi 5 lịch sử Việt Nam hiện đại và Hồ Chí Minh - cô huệ.pdf",
+      "size": 6590328,
+      "dstFileId": "1VfVWCOxbJlClutPd-KpTI1ObGTvfGxao",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:42.296Z"
+    },
+    "1CQlcigZ2ZM1Pf0zzyGNtqakUAZJfZujv": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/5. SINH HỌC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/(27.12) - sinh học - Chữa bài tập động - thực vật lớp 11 nâng cao - cô tuyền.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/5. sinh học/tổng ôn tiền giải đề/tài liệu/(27.12) - sinh học - chữa bài tập động - thực vật lớp 11 nâng cao - cô tuyền.pdf",
+      "title": "UNI (27.12) - sinh học - Chữa bài tập động - thực vật lớp 11 nâng cao - cô tuyền.pdf",
+      "size": 3407173,
+      "dstFileId": "10imbq4NTjDzJOlRUt63bAiOlbIUq5sGr",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:51.142Z"
+    },
+    "1Pz4DOfXDl_1t0OlJkk9_pethYsSw3V2x": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN/TÀI LIỆU/(24.12) - định lượng - Chuyên đề 21 góc trong hình cổ điển buổi 1 - lý thuyết - thầy đỗ văn đức.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 21. góc trong hình cổ điển/tài liệu/(24.12) - định lượng - chuyên đề 21 góc trong hình cổ điển buổi 1 - lý thuyết - thầy đỗ văn đức.pdf",
+      "title": "UNI (24.12) - định lượng - Chuyên đề 21 góc trong hình cổ điển buổi 1 - lý thuyết - thầy đỗ văn đức.pdf",
+      "size": 6543874,
+      "dstFileId": "1iSuG-8O17uB0VR1IQwZFVyQiaKja0vi6",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:36:00.143Z"
+    },
+    "1RUmHsVe88s8-9BZP0mNCHVjcsQCuFUwR": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN/TÀI LIỆU/CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN - ĐỀ LUYỆN TẬP SỐ 2 - FILE HS IN.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 21. góc trong hình cổ điển/tài liệu/chuyên đề 21. góc trong hình cổ điển - đề luyện tập số 2 - file hs in.pdf",
+      "title": "UNI CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN - ĐỀ LUYỆN TẬP SỐ 2 - FILE HS IN.pdf",
+      "size": 951970,
+      "dstFileId": "1SgPoEVZYoWzpySbyH66OcFswgfHG-dXU",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:36:05.409Z"
+    },
+    "1qFiTJUAWjO4xrGcywoSsv4as3dGSX9PN": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN/TÀI LIỆU/CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN - ĐỀ LUYỆN TẬP SỐ 2 - HANDOUT HS GHI.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 21. góc trong hình cổ điển/tài liệu/chuyên đề 21. góc trong hình cổ điển - đề luyện tập số 2 - handout hs ghi.pdf",
+      "title": "UNI CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN - ĐỀ LUYỆN TẬP SỐ 2 - HANDOUT HS GHI.pdf",
+      "size": 4272766,
+      "dstFileId": "1SQTRDFLrdXUilQPttDbHMRqgx6wL2KEd",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:36:11.145Z"
+    },
+    "1t-MtMC8x-D0rbuFQnKYQyqtmJafIuGyb": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/1. TƯ DUY ĐỊNH TÍNH (Văn học - Ngôn ngữ)/Z. CÁC BUỔI TIỀN GIẢI ĐỀ TƯ DUY ĐỊNH TÍNH/ĐỂ LUYỆN TẬP TỔNG HỢP/TÀI LIỆU/(22.12) - định tính - Đề luyện tập tổng hợp - đề số 2 - cô phan thanh giang.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/1. tư duy định tính (văn học - ngôn ngữ)/z. các buổi tiền giải đề tư duy định tính/để luyện tập tổng hợp/tài liệu/(22.12) - định tính - đề luyện tập tổng hợp - đề số 2 - cô phan thanh giang.pdf",
+      "title": "UNI (22.12) - định tính - Đề luyện tập tổng hợp - đề số 2 - cô phan thanh giang.pdf",
+      "size": 1367770,
+      "dstFileId": "1q88xW3xIerImnWfDiv0_sJBc5oA-RQkA",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:36:27.925Z"
+    },
+    "1AnO-Mu5XJXsqQGcys2-29HD-3rYEN-4e": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/1. TƯ DUY ĐỊNH TÍNH (Văn học - Ngôn ngữ)/Z. CÁC BUỔI TIỀN GIẢI ĐỀ TƯ DUY ĐỊNH TÍNH/ĐỂ LUYỆN TẬP TỔNG HỢP/TÀI LIỆU/(25.12) - định tính - Đề luyện tập tổng hợp - đề số 3 - cô phan thanh giang.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/1. tư duy định tính (văn học - ngôn ngữ)/z. các buổi tiền giải đề tư duy định tính/để luyện tập tổng hợp/tài liệu/(25.12) - định tính - đề luyện tập tổng hợp - đề số 3 - cô phan thanh giang.pdf",
+      "title": "UNI (25.12) - định tính - Đề luyện tập tổng hợp - đề số 3 - cô phan thanh giang.pdf",
+      "size": 1493384,
+      "dstFileId": "1Q0AFfrhmIE6xv77YSvo_AyvPPIhiQm2a",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:36:34.938Z"
+    },
+    "1nSOZlnLtLkC9HGT3haHDsqBJwwSF93Xd": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA MAPSTUDY 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG HÀ NỘI (HSA) - 2027/2. SÁCH TỔNG LỰC LUYỆN ĐỀ HSA - ĐỊNH TÍNH/#3. Buổi 3/2. Tài liệu bài giảng - Đáp án 3.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/3. luyện đề đgnl đhqg hà nội (hsa) - 2027/2. sách tổng lực luyện đề hsa - định tính/#3. buổi 3/2. tài liệu bài giảng - đáp án 3.pdf",
+      "title": "UNI 2. Tài liệu bài giảng - Đáp án 3.pdf",
+      "size": 581625,
+      "dstFileId": "1zzGE1Z1lpRH5sKIkCvM-T2wFjdYtB77u",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:37:08.057Z"
+    },
+    "198JyYvp3_XelG0UR0bSVEHIeaL0LKi5w": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA MAPSTUDY 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG HÀ NỘI (HSA) - 2027/2. SÁCH TỔNG LỰC LUYỆN ĐỀ HSA - ĐỊNH TÍNH/#4. Buổi 4/2. Tài liệu bài giảng - Đáp án 4.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/3. luyện đề đgnl đhqg hà nội (hsa) - 2027/2. sách tổng lực luyện đề hsa - định tính/#4. buổi 4/2. tài liệu bài giảng - đáp án 4.pdf",
+      "title": "UNI 2. Tài liệu bài giảng - Đáp án 4.pdf",
+      "size": 460702,
+      "dstFileId": "1l3gNqr2d3Uje6qCTjS1nOhF1UIvixMiA",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:37:13.412Z"
+    },
+    "1UfhQxVd6RTwk7U6BsdqcDrfjoGIgCVOY": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA MAPSTUDY 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG HÀ NỘI (HSA) - 2027/2. SÁCH TỔNG LỰC LUYỆN ĐỀ HSA - ĐỊNH TÍNH/#3. Buổi 3/3. Tài liệu bài giảng - Bản viết tay 3.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/3. luyện đề đgnl đhqg hà nội (hsa) - 2027/2. sách tổng lực luyện đề hsa - định tính/#3. buổi 3/3. tài liệu bài giảng - bản viết tay 3.pdf",
+      "title": "UNI 3. Tài liệu bài giảng - Bản viết tay 3.pdf",
+      "size": 14876618,
+      "dstFileId": "1PigLvT90Py8HLz9bl7jjZtQWtM1q6Vlg",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:37:25.965Z"
+    },
+    "1n1AWfa7Z0YZOGd6CyAWYenfOSv158EQ4": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA MAPSTUDY 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG HÀ NỘI (HSA) - 2027/1. SÁCH TỔNG LỰC LUYỆN ĐỀ HSA - ĐỊNH LƯỢNG/#5. Buổi 5/2. Tài liệu bài giảng - Đáp án 5.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/3. luyện đề đgnl đhqg hà nội (hsa) - 2027/1. sách tổng lực luyện đề hsa - định lượng/#5. buổi 5/2. tài liệu bài giảng - đáp án 5.pdf",
+      "title": "UNI 2. Tài liệu bài giảng - Đáp án 5.pdf",
+      "size": 1600342,
+      "dstFileId": "1aaLfE_FvQe7G5RO1Q-DmNaKOa7FOSOUB",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:37:38.625Z"
+    },
+    "1UxHBYK3577UQFCVeGo58xcqmyIOzQiQx": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA MAPSTUDY 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG HÀ NỘI (HSA) - 2027/1. SÁCH TỔNG LỰC LUYỆN ĐỀ HSA - ĐỊNH LƯỢNG/#6. Buổi 6/2. Tài liệu bài giảng - Đáp án 6.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/3. luyện đề đgnl đhqg hà nội (hsa) - 2027/1. sách tổng lực luyện đề hsa - định lượng/#6. buổi 6/2. tài liệu bài giảng - đáp án 6.pdf",
+      "title": "UNI 2. Tài liệu bài giảng - Đáp án 6.pdf",
+      "size": 1348084,
+      "dstFileId": "1Vg1O4yRWdFRkwDqVOUChGRP0liqastgy",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:37:45.387Z"
+    },
+    "1XotfY5oTTOOX-_6C5E_hSCIRldhEZigc": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/3. 5 BUỔI TỔNG ÔN TRỌNG TÂM/3. CHINH PHỤC DẠNG CÂU HỎI VIẾT LẠI CÂU/(22.12) - tiếng anh - Chinh phục dạng câu hỏi viết lại câu buổi 2 - thầy phạm hoài sơn.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/3. 5 buổi tổng ôn trọng tâm/3. chinh phục dạng câu hỏi viết lại câu/(22.12) - tiếng anh - chinh phục dạng câu hỏi viết lại câu buổi 2 - thầy phạm hoài sơn.pdf",
+      "title": "UNI (22.12) - tiếng anh - Chinh phục dạng câu hỏi viết lại câu buổi 2 - thầy phạm hoài sơn.pdf",
+      "size": 12812385,
+      "dstFileId": "1Mx97td2hLqsljIseMDVWpBWqejO61qRn",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:44:19.266Z"
+    },
+    "19-0lcG-ehE24GWBldFHhFUGogBQprusQ": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU 36 DẠNG - 720 CÂU TIỀN GIẢI ĐỀ/(26.12) - tiếng việt - Tổng ôn tiền giải đề tiếng việt buổi 6 - PHAN QUỲNH.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/tổng ôn tiền giải đề/tài liệu 36 dạng - 720 câu tiền giải đề/(26.12) - tiếng việt - tổng ôn tiền giải đề tiếng việt buổi 6 - phan quỳnh.pdf",
+      "title": "UNI (26.12) - tiếng việt - Tổng ôn tiền giải đề tiếng việt buổi 6 - PHAN QUỲNH.pdf",
+      "size": 119478079,
+      "dstFileId": "1MDM6WdPFDNJSBqFAw_X4Iok_08JTzKYT",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:45:31.616Z"
+    },
+    "1uX6rBA8rWf4slrPfajJkWwCeEBmSaWtg": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/1. TOÁN LOGIC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/(4.12) - toán học - Tổng ôn tiền giải đề toán logic buổi 1 - cô phan quỳnh.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/1. toán logic/tổng ôn tiền giải đề/tài liệu/(4.12) - toán học - tổng ôn tiền giải đề toán logic buổi 1 - cô phan quỳnh.pdf",
+      "title": "UNI (4.12) - toán học - Tổng ôn tiền giải đề toán logic buổi 1 - cô phan quỳnh.pdf",
+      "size": 7927172,
+      "dstFileId": "1PDvz4FOt7PULk9VRB1glv6MZliJwYc3b",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:45:42.657Z"
+    },
+    "1vYf8Bf3izlqlzfJI0xPytew2AH-Tqwzs": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/1. TOÁN LOGIC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/(11.12) - toán học - Tổng ôn tiền giải đề toán logic buổi 2 - cô phan quỳnh.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/1. toán logic/tổng ôn tiền giải đề/tài liệu/(11.12) - toán học - tổng ôn tiền giải đề toán logic buổi 2 - cô phan quỳnh.pdf",
+      "title": "UNI (11.12) - toán học - Tổng ôn tiền giải đề toán logic buổi 2 - cô phan quỳnh.pdf",
+      "size": 12459842,
+      "dstFileId": "1m51zx5_vObvRMd369dkTs_rHyYQtB0nj",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:45:53.019Z"
+    },
+    "1EuGXOpCYnGN785dQ1BB2lun2ynFp3vEg": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/2. TOÁN PHÂN TÍCH SỐ LIỆU/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/(18.12) - toán ptsl - Tổng ôn tiền giải đề ptsl buổi 1 - cô phan quỳnh.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/2. toán phân tích số liệu/tổng ôn tiền giải đề/tài liệu/(18.12) - toán ptsl - tổng ôn tiền giải đề ptsl buổi 1 - cô phan quỳnh.pdf",
+      "title": "UNI (18.12) - toán ptsl - Tổng ôn tiền giải đề ptsl buổi 1 - cô phan quỳnh.pdf",
+      "size": 9415730,
+      "dstFileId": "1PBh8j18mThlxRdS4u78VL4st15CUJnYm",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:46:04.523Z"
+    },
+    "1nfpH18Rcqky_Uob4JUnlPCzLHqXEensY": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/2. TOÁN PHÂN TÍCH SỐ LIỆU/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/(25.12) - toán ptsl - Tổng ôn tiền giải đề ptsl buổi 2 - cô phan quỳnh.pdf",
+      "normRelPath": "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/2. toán phân tích số liệu/tổng ôn tiền giải đề/tài liệu/(25.12) - toán ptsl - tổng ôn tiền giải đề ptsl buổi 2 - cô phan quỳnh.pdf",
+      "title": "UNI (25.12) - toán ptsl - Tổng ôn tiền giải đề ptsl buổi 2 - cô phan quỳnh.pdf",
+      "size": 6720126,
+      "dstFileId": "11ShyaG8P1kncw_zEgy4hXnWtuCZ2Uyox",
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:46:12.900Z"
     }
   },
   "syncedNormPaths": {
@@ -500346,6 +500724,350 @@
       "size": 751399,
       "isUni": true,
       "syncedAt": "2026-12-28T00:28:20.763Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/08. ôn thi cuối học kì i - buổi 8/[ghi chép] đề ôn thi cuối hki - đề số 8.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/08. Ôn thi cuối học kì I - Buổi 8/UNI [Ghi chép] Đề ôn thi cuối HKI - đề số 8.pdf",
+      "sourceFileId": "1CmGQ9RQBa3KugP8_8hc_0bUZVtLQSs-v",
+      "dstFileId": "13xRehG_hcTSD1KNTOOYgUoWJm_6QOPNi",
+      "size": 23094464,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:05:34.333Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/08. ôn thi cuối học kì i - buổi 8/[handout] đề ôn thi cuối hki - đề số 8.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/08. Ôn thi cuối học kì I - Buổi 8/UNI [Handout] Đề ôn thi cuối HKI - đề số 8.pdf",
+      "sourceFileId": "1K2crNCnPtA26KS-jnF2UHEFSn9V_OT2m",
+      "dstFileId": "1MFU9Dz8K0oJjUHWtPmnTsWv-6m_CEv8a",
+      "size": 81842545,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:06:38.883Z"
+    },
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/08. ôn thi cuối học kì i - buổi 8/[tài liệu] đề ôn thi cuối hki - đề số 8.pdf": {
+      "relPath": "TOÁN/TOÁN CÔ NGỌC HUYỀN NGOCHUYENLB 2K9/PHỤ ĐẠO THÊM | Ôn thi giữa kì, Cuối kì, Chữa đề trường sở 2026 - 2027/ÔN THI CUỐI HỌC KÌ I/08. Ôn thi cuối học kì I - Buổi 8/UNI [Tài liệu] Đề ôn thi cuối HKI - đề số 8.pdf",
+      "sourceFileId": "1IrQ-ZxfThR7Vf5rv9nvqG70t3uYbM-5s",
+      "dstFileId": "1KTo6sVOQm6-jzYefRUX6pJg8YkbkjuCB",
+      "size": 9431676,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:06:55.233Z"
+    },
+    "ngữ văn/văn thầy phạm minh nhật sangsang 2k9/3. live t - luyện đề - văn học 2k9 - pmn/5. cuộc chiến số 4 ( đề sở thái nguyên sách tổng hợp đề trường sở năm 2026 )/đáp án đề số 4 live t tỉnh thái nguyên.pdf": {
+      "relPath": "NGỮ VĂN/VĂN THẦY PHẠM MINH NHẬT SANGSANG 2K9/3. LIVE T - Luyện đề - Văn học 2K9 - PMN/5. Cuộc chiến số 4 ( đề sở Thái Nguyên sách tổng hợp đề trường sở năm 2026 )/UNI ĐÁP ÁN ĐỀ SỐ 4 LIVE T TỈNH THÁI NGUYÊN.pdf",
+      "sourceFileId": "1wqiSBM_YMhMZPT6QKLZ6eMiebzn_RfqK",
+      "dstFileId": "1j4eCfmAGnWjEENBkEtN1jgoDEHKplm5n",
+      "size": 307029,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:11:08.137Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/3. live t - luyện đề - vật lí 12 2k9 - vta/5. chữa đề hk1 sở ninh bình/[vta] đề thi khảo sát chất lượng hk1 - sở ninh bình.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/3. LIVE T - Luyện đề - Vật Lí 12 2K9 - VTA/5. CHỮA ĐỀ HK1 SỞ NINH BÌNH/UNI [VTA] Đề thi khảo sát chất lượng HK1 - Sở Ninh Bình.pdf",
+      "sourceFileId": "1ZuSi-z0bvRSDX5k-HlDwWoHof_RRGFco",
+      "dstFileId": "1_lOIOejRSWRjcCZGQiKfwKGCKk3R7T6w",
+      "size": 499967,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:14:56.663Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/3. live t - luyện đề - vật lí 12 2k9 - vta/5. chữa đề hk1 sở ninh bình/1. đề hk1 sở ninh bình.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/3. LIVE T - Luyện đề - Vật Lí 12 2K9 - VTA/5. CHỮA ĐỀ HK1 SỞ NINH BÌNH/UNI 1. Đề HK1 sở Ninh Bình.pdf",
+      "sourceFileId": "1M7190m7jE0SRKiAcrlfJufbFGwXktQd1",
+      "dstFileId": "1tUGzeDJrmhbt8tNrpf32RZ7oz-ERqz68",
+      "size": 6700153,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:15:05.319Z"
+    },
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/3. live t - luyện đề - vật lí 12 2k9 - vta/6. chữa đề kscl sở hà tĩnh/đề kscl sở hà tĩnh.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ TUẤN ANH SANGSANG 2K9/3. LIVE T - Luyện đề - Vật Lí 12 2K9 - VTA/6. Chữa đề KSCL sở Hà Tĩnh/UNI đề KSCL sở Hà Tĩnh.pdf",
+      "sourceFileId": "1JjBkXalfh7zmgiuCf6NwymxTwizobbwW",
+      "dstFileId": "1x3DgMIeEOsoaBiadgYNb70eGnzhemmqj",
+      "size": 6893389,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:15:18.332Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 2 carbohydrate/bài tập chinh phục toàn diện chủ đè 2/2.5. [sách] - cấu tạo phân tử, trạng thái tự nhiên và ứng dụng của tinh bột và cellulose/[viết tay] - sách chinh phục lý thuyết 12 - 2.5.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 2 CARBOHYDRATE/BÀI TẬP CHINH PHỤC TOÀN DIỆN CHỦ ĐÈ 2/2.5. [Sách] - Cấu tạo phân tử, trạng thái tự nhiên và ứng dụng của Tinh bột và Cellulose/UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 2.5.pdf",
+      "sourceFileId": "1AULQ3itb1ffdLJvCaC2Me9moy77JTJR3",
+      "dstFileId": "1_t6S6oGbT-U9TFQ3aRPWPvvzg_KKuGc2",
+      "size": 10318559,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:18:11.872Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 2 carbohydrate/bài tập chinh phục toàn diện chủ đè 2/2.6. [sách] - tính chất hóa học của tinh bột/[viết tay] - sách chinh phục lý thuyết 12 - 2.6.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 2 CARBOHYDRATE/BÀI TẬP CHINH PHỤC TOÀN DIỆN CHỦ ĐÈ 2/2.6. [Sách] - Tính chất hóa học của Tinh bột/UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 2.6.pdf",
+      "sourceFileId": "1p8AIeVJHl8Tuy5DXTGofAYaveKtGKUSj",
+      "dstFileId": "1Q1_7PxOBVOl5JwmdVsoUurUF0-5SBpJL",
+      "size": 11941304,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:18:25.745Z"
+    },
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 2 carbohydrate/bài tập chinh phục toàn diện chủ đè 2/2.7. [sách] - tính chất hóa học của cellulose/[viết tay] - sách chinh phục lý thuyết 12 - 2.7.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY NGUYỄN ANH PHONG NAP 2K9/2. LIVE M CHINH PHỤC TOÀN DIỆN LÝ THUYẾT 12/HỌC LÝ THUYẾT TOÀN DIỆN THEO CHỦ ĐỀ/CHỦ ĐỀ 2 CARBOHYDRATE/BÀI TẬP CHINH PHỤC TOÀN DIỆN CHỦ ĐÈ 2/2.7. [Sách] - Tính chất hóa học của Cellulose/UNI [VIẾT TAY] - SÁCH CHINH PHỤC LÝ THUYẾT 12 - 2.7.pdf",
+      "sourceFileId": "1EK-bFLBn9tVDWG-1pVepF__oJFX8Kwlo",
+      "dstFileId": "1PmfJc0ZwQADviMyJtmka6B1mVH_Lfelp",
+      "size": 14740824,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:18:41.717Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/lhđl - đề số 01.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/UNI LHĐL - ĐỀ SỐ 01.pdf",
+      "sourceFileId": "1-P8zvD9s4_s9Oe96KH-rre3QSPQE0nzu",
+      "dstFileId": "11pt_TNMuCTHQbUlFqijYTVGk8OSgcxiJ",
+      "size": 2858337,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:30:59.094Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/lhđl - đề số 02.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/UNI LHĐL - ĐỀ SỐ 02.pdf",
+      "sourceFileId": "1JoSE-kPyuQ1t3M4n6CIxMJ-7w8Tj9HOh",
+      "dstFileId": "1Tdo8VbBDBfjuhi1_MJcN8olVTz14gYTC",
+      "size": 1419011,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:04.737Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/lhđl - đề số 03.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/UNI LHĐL - ĐỀ SỐ 03.pdf",
+      "sourceFileId": "1nPINA0ZRzi4rnmae-vmqsAHzIjEVrgSv",
+      "dstFileId": "1lmQnHKIZqUnmz2AK2A3Yyu-P1T5rS5Oy",
+      "size": 3318485,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:12.591Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/lhđl - đề số 04.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/UNI LHĐL - ĐỀ SỐ 04.pdf",
+      "sourceFileId": "1YPOwOaGnNc02sefPvKQ0tkEgzLI7bf2v",
+      "dstFileId": "1DYe7BZ-ErJ2dQzFnMnXtBN1iPplNkruz",
+      "size": 1684571,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:18.379Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 05.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/UNI SỞ TRƯỜNG - ĐỀ SỐ 05.pdf",
+      "sourceFileId": "1a3QqY0dF6X57t6WnXCLFiSQZviF2A1o1",
+      "dstFileId": "1qZh1z6EOo_3PIur7VFgiSOzRyzVe17R6",
+      "size": 592445,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:23.321Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 06.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/UNI SỞ TRƯỜNG - ĐỀ SỐ 06.pdf",
+      "sourceFileId": "1t1--0rnBPcYgTIqRcfWnk8-FrOUcqxH8",
+      "dstFileId": "1l0tFnqABIOp7AEGX3lwYPmc-a5ftlyqo",
+      "size": 503884,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:28.170Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 07.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/UNI SỞ TRƯỜNG - ĐỀ SỐ 07.pdf",
+      "sourceFileId": "1PvA-sjyLa5eG2Q8wB2aNkgesF4Tc6NHK",
+      "dstFileId": "1U3Xo_KHvfwIuRC-UmkNbz-KCg8yVa4OB",
+      "size": 535213,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:32.665Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 08.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/UNI SỞ TRƯỜNG - ĐỀ SỐ 08.pdf",
+      "sourceFileId": "1e_Z4hAaIO3txFMPuT1MIdYZNAhG303nx",
+      "dstFileId": "17xMCb8t8nYr1p_yeJqRqBXYIe3IDr1bQ",
+      "size": 493615,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:37.229Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 09.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/UNI SỞ TRƯỜNG - ĐỀ SỐ 09.pdf",
+      "sourceFileId": "1-v6tlvug-gMVY6BuhF-SrbC0c76hWoq8",
+      "dstFileId": "1_H4H6kEzs_c-NdsfSpdNBIXuH6jxNkRX",
+      "size": 450187,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:42.061Z"
+    },
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm/sở trường - đề số 10.pdf": {
+      "relPath": "ĐỊA LÝ/ĐỊA LÝ CÔ MAI ANH LỚP HỌC ĐỊA LÝ 2K9/2. CHẶNG 2: LIVE C - CHUYÊN ĐỀ CHUYÊN SÂU - Cô Mai Anh/0.1 ÔN TẬP KIỂM TRA CUỐI HK1/5. 10 đề trưởng sở luyện tập thêm/UNI SỞ TRƯỜNG - ĐỀ SỐ 10.pdf",
+      "sourceFileId": "1aTS8uQgDIvebsIUiPmR4hGcwLqraBOYo",
+      "dstFileId": "1QhuL36xK_rVeFTAIk-pn1E7FZydXOS3q",
+      "size": 534916,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:31:46.616Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/6. luyện đề hq - oc - phần toán học và xử lí số liệu - p2/tài liệu live.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA/QDA HOCMAI 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. GIAI ĐOẠN 3: TOPUNI LUYỆN ĐỀ/1. ĐỊNH LƯỢNG - TOÁN/1. THÁNG 12 - 2026/6. Luyện đề HQ - OC - Phần Toán học và Xử lí số liệu - P2/UNI Tài liệu live.pdf",
+      "sourceFileId": "1aMeXWuY_Wx6YHHNhrbYKCH2zRf4Iwe0I",
+      "dstFileId": "17vxNMgQSnF6g62e6W_sqah2pqiHHzvkn",
+      "size": 1754720,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:33:15.215Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/4. hóa học/tổng ôn tiền giải đề/tài liệu/(21.12) - hóa học - chữa bài tập toán điện phân dung dịch vận dụng cao - cô tuyền.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/4. HÓA HỌC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/UNI (21.12) - hóa học - Chữa bài tập toán điện phân dung dịch vận dụng cao - cô tuyền.pdf",
+      "sourceFileId": "1bzKmbk2T5Mi-gzJlPpv2fpPlQxtfVbD_",
+      "dstFileId": "1yf-q0CKiB1wSDraFys47sD-FaJQEedwM",
+      "size": 3669028,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:01.835Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/6. lịch sử/z. 5 buổi tổng ôn trọng tâm/tài liệu/(15.12) - lịch sử - buổi 3 lịch sử việt nam dựng nước, giữ nước và cải cách - cô huệ.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/6. LỊCH SỬ/Z. 5 BUỔI TỔNG ÔN TRỌNG TÂM/TÀI LIỆU/UNI (15.12) - lịch sử - Buổi 3 lịch sử Việt Nam dựng nước, giữ nước và cải cách - cô huệ.pdf",
+      "sourceFileId": "1MhD0UrTY25kguPENe6iPNcxb5jAoCTsY",
+      "dstFileId": "1bl658XIhfpnfxMScQEnAB4MAYPV7m9x7",
+      "size": 3022394,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:14.477Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/5. sinh học/tổng ôn tiền giải đề/tài liệu/(17.12) - sinh học - chữa bài tập di truyền học nâng cao - cô tuyền.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/5. SINH HỌC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/UNI (17.12) - sinh học - Chữa bài tập di truyền học nâng cao - cô tuyền.pdf",
+      "sourceFileId": "1BElKC5feIopHX3X2C9mdEmreTdbkWRPM",
+      "dstFileId": "1Bu6-2qVY_nAA9ZcRrUhEJHYhLMbMSatR",
+      "size": 3528914,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:25.246Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/5. sinh học/tổng ôn tiền giải đề/tài liệu/(20.12) - sinh học - chữa bài tập toán di truyền nâng cao - cô tuyền.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/5. SINH HỌC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/UNI (20.12) - sinh học - Chữa bài tập toán di truyền nâng cao - cô tuyền.pdf",
+      "sourceFileId": "1Ul3gHR07rfZ3GAX-SAY7JCEAL1ie0uIJ",
+      "dstFileId": "15bxHqAGo1ZQPrZEmsjQqHR8-olriN-Hi",
+      "size": 4025960,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:32.876Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/6. lịch sử/z. 5 buổi tổng ôn trọng tâm/tài liệu/(22.12) - lịch sử - buổi 5 lịch sử việt nam hiện đại và hồ chí minh - cô huệ.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/6. LỊCH SỬ/Z. 5 BUỔI TỔNG ÔN TRỌNG TÂM/TÀI LIỆU/UNI (22.12) - lịch sử - Buổi 5 lịch sử Việt Nam hiện đại và Hồ Chí Minh - cô huệ.pdf",
+      "sourceFileId": "1tAorx4O9AyWdkIW6Po5A0ELaILmiKoeX",
+      "dstFileId": "1VfVWCOxbJlClutPd-KpTI1ObGTvfGxao",
+      "size": 6590328,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:42.296Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/5. sinh học/tổng ôn tiền giải đề/tài liệu/(27.12) - sinh học - chữa bài tập động - thực vật lớp 11 nâng cao - cô tuyền.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/5. SINH HỌC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/UNI (27.12) - sinh học - Chữa bài tập động - thực vật lớp 11 nâng cao - cô tuyền.pdf",
+      "sourceFileId": "1CQlcigZ2ZM1Pf0zzyGNtqakUAZJfZujv",
+      "dstFileId": "10imbq4NTjDzJOlRUt63bAiOlbIUq5sGr",
+      "size": 3407173,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:35:51.142Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 21. góc trong hình cổ điển/tài liệu/(24.12) - định lượng - chuyên đề 21 góc trong hình cổ điển buổi 1 - lý thuyết - thầy đỗ văn đức.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN/TÀI LIỆU/UNI (24.12) - định lượng - Chuyên đề 21 góc trong hình cổ điển buổi 1 - lý thuyết - thầy đỗ văn đức.pdf",
+      "sourceFileId": "1Pz4DOfXDl_1t0OlJkk9_pethYsSw3V2x",
+      "dstFileId": "1iSuG-8O17uB0VR1IQwZFVyQiaKja0vi6",
+      "size": 6543874,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:36:00.143Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 21. góc trong hình cổ điển/tài liệu/chuyên đề 21. góc trong hình cổ điển - đề luyện tập số 2 - file hs in.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN/TÀI LIỆU/UNI CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN - ĐỀ LUYỆN TẬP SỐ 2 - FILE HS IN.pdf",
+      "sourceFileId": "1RUmHsVe88s8-9BZP0mNCHVjcsQCuFUwR",
+      "dstFileId": "1SgPoEVZYoWzpySbyH66OcFswgfHG-dXU",
+      "size": 951970,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:36:05.409Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 21. góc trong hình cổ điển/tài liệu/chuyên đề 21. góc trong hình cổ điển - đề luyện tập số 2 - handout hs ghi.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/2. TƯ DUY ĐỊNH LƯỢNG (Toán học và xử lý số liệu)/2. 36 CHUYÊN ĐỀ TRỌNG TÂM ĐỊNH LƯỢNG/CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN/TÀI LIỆU/UNI CHUYÊN ĐỀ 21. GÓC TRONG HÌNH CỔ ĐIỂN - ĐỀ LUYỆN TẬP SỐ 2 - HANDOUT HS GHI.pdf",
+      "sourceFileId": "1qFiTJUAWjO4xrGcywoSsv4as3dGSX9PN",
+      "dstFileId": "1SQTRDFLrdXUilQPttDbHMRqgx6wL2KEd",
+      "size": 4272766,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:36:11.146Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/1. tư duy định tính (văn học - ngôn ngữ)/z. các buổi tiền giải đề tư duy định tính/để luyện tập tổng hợp/tài liệu/(22.12) - định tính - đề luyện tập tổng hợp - đề số 2 - cô phan thanh giang.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/1. TƯ DUY ĐỊNH TÍNH (Văn học - Ngôn ngữ)/Z. CÁC BUỔI TIỀN GIẢI ĐỀ TƯ DUY ĐỊNH TÍNH/ĐỂ LUYỆN TẬP TỔNG HỢP/TÀI LIỆU/UNI (22.12) - định tính - Đề luyện tập tổng hợp - đề số 2 - cô phan thanh giang.pdf",
+      "sourceFileId": "1t-MtMC8x-D0rbuFQnKYQyqtmJafIuGyb",
+      "dstFileId": "1q88xW3xIerImnWfDiv0_sJBc5oA-RQkA",
+      "size": 1367770,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:36:27.925Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/1. tư duy định tính (văn học - ngôn ngữ)/z. các buổi tiền giải đề tư duy định tính/để luyện tập tổng hợp/tài liệu/(25.12) - định tính - đề luyện tập tổng hợp - đề số 3 - cô phan thanh giang.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA EMPIRE 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/KHÓA HỌC ĐGNL HSA 2K9 KHÓA 1 - TƯ DUY KHOA HỌC/1. CHUYÊN ĐỀ NỀN TẢNG/1. TƯ DUY ĐỊNH TÍNH (Văn học - Ngôn ngữ)/Z. CÁC BUỔI TIỀN GIẢI ĐỀ TƯ DUY ĐỊNH TÍNH/ĐỂ LUYỆN TẬP TỔNG HỢP/TÀI LIỆU/UNI (25.12) - định tính - Đề luyện tập tổng hợp - đề số 3 - cô phan thanh giang.pdf",
+      "sourceFileId": "1AnO-Mu5XJXsqQGcys2-29HD-3rYEN-4e",
+      "dstFileId": "1Q0AFfrhmIE6xv77YSvo_AyvPPIhiQm2a",
+      "size": 1493384,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:36:34.938Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/3. luyện đề đgnl đhqg hà nội (hsa) - 2027/2. sách tổng lực luyện đề hsa - định tính/#3. buổi 3/2. tài liệu bài giảng - đáp án 3.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA MAPSTUDY 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG HÀ NỘI (HSA) - 2027/2. SÁCH TỔNG LỰC LUYỆN ĐỀ HSA - ĐỊNH TÍNH/#3. Buổi 3/UNI 2. Tài liệu bài giảng - Đáp án 3.pdf",
+      "sourceFileId": "1nSOZlnLtLkC9HGT3haHDsqBJwwSF93Xd",
+      "dstFileId": "1zzGE1Z1lpRH5sKIkCvM-T2wFjdYtB77u",
+      "size": 581625,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:37:08.057Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/3. luyện đề đgnl đhqg hà nội (hsa) - 2027/2. sách tổng lực luyện đề hsa - định tính/#4. buổi 4/2. tài liệu bài giảng - đáp án 4.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA MAPSTUDY 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG HÀ NỘI (HSA) - 2027/2. SÁCH TỔNG LỰC LUYỆN ĐỀ HSA - ĐỊNH TÍNH/#4. Buổi 4/UNI 2. Tài liệu bài giảng - Đáp án 4.pdf",
+      "sourceFileId": "198JyYvp3_XelG0UR0bSVEHIeaL0LKi5w",
+      "dstFileId": "1l3gNqr2d3Uje6qCTjS1nOhF1UIvixMiA",
+      "size": 460702,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:37:13.412Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/3. luyện đề đgnl đhqg hà nội (hsa) - 2027/2. sách tổng lực luyện đề hsa - định tính/#3. buổi 3/3. tài liệu bài giảng - bản viết tay 3.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA MAPSTUDY 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG HÀ NỘI (HSA) - 2027/2. SÁCH TỔNG LỰC LUYỆN ĐỀ HSA - ĐỊNH TÍNH/#3. Buổi 3/UNI 3. Tài liệu bài giảng - Bản viết tay 3.pdf",
+      "sourceFileId": "1UfhQxVd6RTwk7U6BsdqcDrfjoGIgCVOY",
+      "dstFileId": "1PigLvT90Py8HLz9bl7jjZtQWtM1q6Vlg",
+      "size": 14876618,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:37:25.965Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/3. luyện đề đgnl đhqg hà nội (hsa) - 2027/1. sách tổng lực luyện đề hsa - định lượng/#5. buổi 5/2. tài liệu bài giảng - đáp án 5.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA MAPSTUDY 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG HÀ NỘI (HSA) - 2027/1. SÁCH TỔNG LỰC LUYỆN ĐỀ HSA - ĐỊNH LƯỢNG/#5. Buổi 5/UNI 2. Tài liệu bài giảng - Đáp án 5.pdf",
+      "sourceFileId": "1n1AWfa7Z0YZOGd6CyAWYenfOSv158EQ4",
+      "dstFileId": "1aaLfE_FvQe7G5RO1Q-DmNaKOa7FOSOUB",
+      "size": 1600342,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:37:38.625Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa mapstudy 2k9 luyện thi đgnl hà nội 2027/3. luyện đề đgnl đhqg hà nội (hsa) - 2027/1. sách tổng lực luyện đề hsa - định lượng/#6. buổi 6/2. tài liệu bài giảng - đáp án 6.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/HSA MAPSTUDY 2K9 LUYỆN THI ĐGNL HÀ NỘI 2027/3. LUYỆN ĐỀ ĐGNL ĐHQG HÀ NỘI (HSA) - 2027/1. SÁCH TỔNG LỰC LUYỆN ĐỀ HSA - ĐỊNH LƯỢNG/#6. Buổi 6/UNI 2. Tài liệu bài giảng - Đáp án 6.pdf",
+      "sourceFileId": "1UxHBYK3577UQFCVeGo58xcqmyIOzQiQx",
+      "dstFileId": "1Vg1O4yRWdFRkwDqVOUChGRP0liqastgy",
+      "size": 1348084,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:37:45.387Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/2. tiếng anh/3. 5 buổi tổng ôn trọng tâm/3. chinh phục dạng câu hỏi viết lại câu/(22.12) - tiếng anh - chinh phục dạng câu hỏi viết lại câu buổi 2 - thầy phạm hoài sơn.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/2. TIẾNG ANH/3. 5 BUỔI TỔNG ÔN TRỌNG TÂM/3. CHINH PHỤC DẠNG CÂU HỎI VIẾT LẠI CÂU/UNI (22.12) - tiếng anh - Chinh phục dạng câu hỏi viết lại câu buổi 2 - thầy phạm hoài sơn.pdf",
+      "sourceFileId": "1XotfY5oTTOOX-_6C5E_hSCIRldhEZigc",
+      "dstFileId": "1Mx97td2hLqsljIseMDVWpBWqejO61qRn",
+      "size": 12812385,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:44:19.266Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/1. tiếng việt/tổng ôn tiền giải đề/tài liệu 36 dạng - 720 câu tiền giải đề/(26.12) - tiếng việt - tổng ôn tiền giải đề tiếng việt buổi 6 - phan quỳnh.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/1. TIẾNG VIỆT/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU 36 DẠNG - 720 CÂU TIỀN GIẢI ĐỀ/UNI (26.12) - tiếng việt - Tổng ôn tiền giải đề tiếng việt buổi 6 - PHAN QUỲNH.pdf",
+      "sourceFileId": "19-0lcG-ehE24GWBldFHhFUGogBQprusQ",
+      "dstFileId": "1MDM6WdPFDNJSBqFAw_X4Iok_08JTzKYT",
+      "size": 119478079,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:45:31.616Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/1. toán logic/tổng ôn tiền giải đề/tài liệu/(4.12) - toán học - tổng ôn tiền giải đề toán logic buổi 1 - cô phan quỳnh.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/1. TOÁN LOGIC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/UNI (4.12) - toán học - Tổng ôn tiền giải đề toán logic buổi 1 - cô phan quỳnh.pdf",
+      "sourceFileId": "1uX6rBA8rWf4slrPfajJkWwCeEBmSaWtg",
+      "dstFileId": "1PDvz4FOt7PULk9VRB1glv6MZliJwYc3b",
+      "size": 7927172,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:45:42.657Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/1. toán logic/tổng ôn tiền giải đề/tài liệu/(11.12) - toán học - tổng ôn tiền giải đề toán logic buổi 2 - cô phan quỳnh.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/1. TOÁN LOGIC/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/UNI (11.12) - toán học - Tổng ôn tiền giải đề toán logic buổi 2 - cô phan quỳnh.pdf",
+      "sourceFileId": "1vYf8Bf3izlqlzfJI0xPytew2AH-Tqwzs",
+      "dstFileId": "1m51zx5_vObvRMd369dkTs_rHyYQtB0nj",
+      "size": 12459842,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:45:53.020Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/2. toán phân tích số liệu/tổng ôn tiền giải đề/tài liệu/(18.12) - toán ptsl - tổng ôn tiền giải đề ptsl buổi 1 - cô phan quỳnh.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/2. TOÁN PHÂN TÍCH SỐ LIỆU/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/UNI (18.12) - toán ptsl - Tổng ôn tiền giải đề ptsl buổi 1 - cô phan quỳnh.pdf",
+      "sourceFileId": "1EuGXOpCYnGN785dQ1BB2lun2ynFp3vEg",
+      "dstFileId": "1PBh8j18mThlxRdS4u78VL4st15CUJnYm",
+      "size": 9415730,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:46:04.523Z"
+    },
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/2. toán phân tích số liệu/tổng ôn tiền giải đề/tài liệu/(25.12) - toán ptsl - tổng ôn tiền giải đề ptsl buổi 2 - cô phan quỳnh.pdf": {
+      "relPath": "ĐGNL - ĐGTD (HSA, TSA, V-ACT, SPT)/V-ACT 2K9 EMPIRE TEAM LUYỆN THI ĐGNL TP.HCM 2027/KHÓA HỌC ĐGNL V-ACT 2K9 KHÓA 1/1. CHUYÊN ĐỀ NỀN TẢNG/4. TƯ DUY KHOA HỌC/2. TOÁN PHÂN TÍCH SỐ LIỆU/TỔNG ÔN TIỀN GIẢI ĐỀ/TÀI LIỆU/UNI (25.12) - toán ptsl - Tổng ôn tiền giải đề ptsl buổi 2 - cô phan quỳnh.pdf",
+      "sourceFileId": "1nfpH18Rcqky_Uob4JUnlPCzLHqXEensY",
+      "dstFileId": "11ShyaG8P1kncw_zEgy4hXnWtuCZ2Uyox",
+      "size": 6720126,
+      "isUni": true,
+      "syncedAt": "2026-12-28T23:46:12.900Z"
     }
   },
   "dstFolderCache": {
@@ -518207,7 +518929,26 @@
     "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/8. địa xps đgnl sp k9/10. luyện đề/luyện đề 02 (đề 02 cô dung)": "1I2dCnXlHhnIrZFNclz5Q-BkVvoMid0xB",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/luyện đề/buổi 2 - luyện đề số 02": "1uWt7Dpy-Yewt7URZzw04nUd0nyo0YHAG",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/luyện đề/buổi 3 - luyện đề số 03": "15nGKqFNb6wfOwkfJurHyT4QP0YYM2E4p",
-    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/luyện đề/chữa đề minh hoạ spt 2027": "1rpKhEc3LLkred1FGQ4dZIpBVtiMBk9qJ"
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/h-sca hcm 2k9 peda edu luyện thi đgnl sư phạm tp.hcm 2027/1. giai đoạn 1: học nền tảng lý thuyết theo các chuyên đề/6. sinh xps đgnl sp k9/luyện đề/chữa đề minh hoạ spt 2027": "1rpKhEc3LLkred1FGQ4dZIpBVtiMBk9qJ",
+    "toán/toán cô ngọc huyền ngochuyenlb 2k9/phụ đạo thêm | ôn thi giữa kì, cuối kì, chữa đề trường sở 2026 - 2027/ôn thi cuối học kì i/08. ôn thi cuối học kì i - buổi 8": "1-lBph1nSFYn_Vw8QY70xs_hb72sGbo14",
+    "vật lý/lý thầy vũ tuấn anh sangsang 2k9/3. live t - luyện đề - vật lí 12 2k9 - vta/6. chữa đề kscl sở hà tĩnh": "1obbwdgz2-ND_-DTKx9VVHdUW7hsdpQfA",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 2.6": "1FIyqWX4i6j0kZ97MDXkzpTlcwGFka9_T",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 2.7": "1p1EiXCaRxsGl0d_GYbvhQyirCJ_PWAmI",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 2.8": "1-ej_SOb461OdaeedM7ABebysdZ7W_GJk",
+    "vật lý/lý thầy thắng, thầy tiến ipclass 2k9/bổ trợ/bt 2.9": "1UPyICW0XlRXnThUKjUdz7PwF4ZvZbHeB",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 2 carbohydrate/bài tập chinh phục toàn diện chủ đè 2/2.5. [sách] - cấu tạo phân tử, trạng thái tự nhiên và ứng dụng của tinh bột và cellulose": "1gHSaoSq3lrC3ozZJJEtlinyvGkhN2AkZ",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 2 carbohydrate/bài tập chinh phục toàn diện chủ đè 2/2.6. [sách] - tính chất hóa học của tinh bột": "1l23J99Use7gB5L7hx8SPaNt3Ta-2ga9n",
+    "hóa học/hoá thầy nguyễn anh phong nap 2k9/2. live m chinh phục toàn diện lý thuyết 12/học lý thuyết toàn diện theo chủ đề/chủ đề 2 carbohydrate/bài tập chinh phục toàn diện chủ đè 2/2.7. [sách] - tính chất hóa học của cellulose": "1VG3S3ysBK-UFyvbad9U4dvS9WKEtPVGC",
+    "địa lý/địa lý cô mai anh lớp học địa lý 2k9/2. chặng 2: live c - chuyên đề chuyên sâu - cô mai anh/0.1 ôn tập kiểm tra cuối hk1/5. 10 đề trưởng sở luyện tập thêm": "1NH_eXuJnRta-_YXuBaXY3K37utnSOihE",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa/qda hocmai 2k9 luyện thi đgnl hà nội 2027/3. giai đoạn 3: topuni luyện đề/1. định lượng - toán/1. tháng 12 - 2026/6. luyện đề hq - oc - phần toán học và xử lí số liệu - p2": "1g42bKyG0zAVGq5mYLUvRXUGRelgkldiz",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/5. sinh học/tổng ôn tiền giải đề": "1UrkXXWoK6VEH-xlxNiHIPKovBdfaO6Lf",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 21. góc trong hình cổ điển": "1XqxQqO7LRctbg3ToesZ8eHE7Y1b-eM6k",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/5. sinh học/tổng ôn tiền giải đề/tài liệu": "1si_yobnGZsVJgnsbw1lBTcV9RFHk0ghJ",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/hsa empire 2k9 luyện thi đgnl hà nội 2027/khóa học đgnl hsa 2k9 khóa 1 - tư duy khoa học/1. chuyên đề nền tảng/2. tư duy định lượng (toán học và xử lý số liệu)/2. 36 chuyên đề trọng tâm định lượng/chuyên đề 21. góc trong hình cổ điển/tài liệu": "1V6Cu-ha1wJerpsBQehIm-BMvGKGa0_J_",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/1. toán logic/tổng ôn tiền giải đề": "1fbYH_Yn2WQp6babxLXuG4uBZ_1aK6FVs",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/2. toán phân tích số liệu/tổng ôn tiền giải đề": "1k_4kjPken2311UyJ1zJSrEolzAtk6JFW",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/1. toán logic/tổng ôn tiền giải đề/tài liệu": "1vnX8skJ2EnJEAAFNP-U3CcE9SQsSaiTa",
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/2. toán phân tích số liệu/tổng ôn tiền giải đề/tài liệu": "1kPILHbXgWZJ38Tqla9SXewTih0Ll9gRC"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
