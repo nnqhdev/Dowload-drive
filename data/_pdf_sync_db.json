@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-28T23:48:02.662Z",
+  "updatedAt": "2026-12-29T23:47:09.184Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -196169,6 +196169,699 @@
       "dstFileId": "11ShyaG8P1kncw_zEgy4hXnWtuCZ2Uyox",
       "isUni": true,
       "syncedAt": "2026-12-28T23:46:12.900Z"
+    },
+    "1X7GEtcKFwl3BwmWtnnIv0arn7xhTBDeE": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay/handover - T3$12 phần 1 - Ứng dụng tích phân tính thể tích khối tròn xoay.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay/handover - t3$12 phần 1 - ứng dụng tích phân tính thể tích khối tròn xoay.pdf",
+      "title": "UNI handover - T3$12 phần 1 - Ứng dụng tích phân tính thể tích khối tròn xoay.pdf",
+      "size": 5970565,
+      "dstFileId": "13KjSAljVFMg0Af-R4FGKenW3wVnGD19K",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:04:53.099Z"
+    },
+    "1ga45xFqzB2P9xe_lIXt3Q70rsNjNYQNU": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay/T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay - Bản cách dòng.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay - bản cách dòng.pdf",
+      "title": "UNI T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay - Bản cách dòng.pdf",
+      "size": 1392135,
+      "dstFileId": "13Kb5FCGCkxT5MHFyFAj4wMiNBbKlI0DH",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:04:58.566Z"
+    },
+    "1WxYj6KRhPQUtynVlEGZhz7pMMhbrToaQ": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay/T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay - Bản thường.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay - bản thường.pdf",
+      "title": "UNI T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay - Bản thường.pdf",
+      "size": 1228329,
+      "dstFileId": "1budlt_p49BIdLPivW8jywZ6tXSLgBTSU",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:05:04.284Z"
+    },
+    "1OYGkmEiQdjFgoY1vpv-3Syj6PyuCbrEM": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.1 LỘ TRÌNH T2 - THÔNG HIỂU VÀ VẬN DỤNG/5. CHƯƠNG 5 - PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG, MẶT CẦU/T2E2 - Phương trình đường thẳng/handover - T2E2 - Phương trình đường thẳng phần 1 và 2.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e2 - phương trình đường thẳng/handover - t2e2 - phương trình đường thẳng phần 1 và 2.pdf",
+      "title": "UNI handover - T2E2 - Phương trình đường thẳng phần 1 và 2.pdf",
+      "size": 15850032,
+      "dstFileId": "1gXXuD7LCX7kAqK6eq5hVOykQCcAPG2rX",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:05:21.493Z"
+    },
+    "1C7BvCcYfdQVQl0gDKAP2LOgruHwTNm_R": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.1 LỘ TRÌNH T2 - THÔNG HIỂU VÀ VẬN DỤNG/5. CHƯƠNG 5 - PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG, MẶT CẦU/T2E3 - Phương trình mặt cầu/handover - T2E3 - Phương trình mặt cầu.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e3 - phương trình mặt cầu/handover - t2e3 - phương trình mặt cầu.pdf",
+      "title": "UNI handover - T2E3 - Phương trình mặt cầu.pdf",
+      "size": 19512976,
+      "dstFileId": "1CXusuImvm-JBKeDyuhA-2F8k7i4bqBAf",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:05:32.392Z"
+    },
+    "1YlGcEbV_fj4Tp7Nf9dgb9epvbeJYTHCW": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.1 LỘ TRÌNH T2 - THÔNG HIỂU VÀ VẬN DỤNG/5. CHƯƠNG 5 - PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG, MẶT CẦU/T2E3 - Phương trình mặt cầu/T2E3 - Phương trình mặt cầu.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e3 - phương trình mặt cầu/t2e3 - phương trình mặt cầu.pdf",
+      "title": "UNI T2E3 - Phương trình mặt cầu.pdf",
+      "size": 4739008,
+      "dstFileId": "1NJ1OL84TKpgzbnGJBveA606iy-SN6jG0",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:05:39.695Z"
+    },
+    "1x_7fdhK2qOysKbc7qXxvO9WdPAR9sQ3W": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ B - KIẾN THỨC TOÁN 11/BOOK3B6 - Góc và khoảng cách/BOOK3B6 - Đáp án chi tiết kèm video AI - Câu 1-39 - trang 64-77.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã b - kiến thức toán 11/book3b6 - góc và khoảng cách/book3b6 - đáp án chi tiết kèm video ai - câu 1-39 - trang 64-77.pdf",
+      "title": "UNI BOOK3B6 - Đáp án chi tiết kèm video AI - Câu 1-39 - trang 64-77.pdf",
+      "size": 2011821,
+      "dstFileId": "1Jj07xxTM_ja0ur7G__MARA7st_He22ZF",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:06:56.702Z"
+    },
+    "16QxoJQghUjjB_bvp00abbk5NYsWS9lzp": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ B - KIẾN THỨC TOÁN 11/BOOK3B6 - Góc và khoảng cách/BOOK3B6 - Góc và khoảng cách.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã b - kiến thức toán 11/book3b6 - góc và khoảng cách/book3b6 - góc và khoảng cách.pdf",
+      "title": "UNI BOOK3B6 - Góc và khoảng cách.pdf",
+      "size": 1382452,
+      "dstFileId": "1UFgy_VfiL7g65lukdHhu-UmO06TWvgDH",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:07:01.765Z"
+    },
+    "15vlXFrWNACOEEjrQUTN11g9-5oOYz9Sk": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ C - KIẾN THỨC TOÁN 12/BOOK3C4 - Oxyz/BOOK3C4 - Đáp án chi tiết kèm video AI - Câu 8-80 - trang 150-175.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã c - kiến thức toán 12/book3c4 - oxyz/book3c4 - đáp án chi tiết kèm video ai - câu 8-80 - trang 150-175.pdf",
+      "title": "UNI BOOK3C4 - Đáp án chi tiết kèm video AI - Câu 8-80 - trang 150-175.pdf",
+      "size": 5076598,
+      "dstFileId": "1ip-hB4ytR6cmHg7Ns8K0NXXS3yteHZ3r",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:07:09.118Z"
+    },
+    "104t25if20HMSxVJfeRt5LvGfrOxJgIwo": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ B - KIẾN THỨC TOÁN 11/BOOK3B6 - Góc và khoảng cách/BTVN BOOK3BT6 - Góc và khoảng cách - bản cách dòng.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã b - kiến thức toán 11/book3b6 - góc và khoảng cách/btvn book3bt6 - góc và khoảng cách - bản cách dòng.pdf",
+      "title": "UNI BTVN BOOK3BT6 - Góc và khoảng cách - bản cách dòng.pdf",
+      "size": 942372,
+      "dstFileId": "19LBodeWtlvqL8qDTAZxieV74A29jdJF3",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:07:13.607Z"
+    },
+    "1WJqRPFhnh64FA65PpHz1cxn_eHNWK2jW": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ B - KIẾN THỨC TOÁN 11/BOOK3B6 - Góc và khoảng cách/BTVN BOOK3BT6 - Góc và khoảng cách - bản thường.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã b - kiến thức toán 11/book3b6 - góc và khoảng cách/btvn book3bt6 - góc và khoảng cách - bản thường.pdf",
+      "title": "UNI BTVN BOOK3BT6 - Góc và khoảng cách - bản thường.pdf",
+      "size": 911587,
+      "dstFileId": "1ZfBxO6r7vpjaf8P-mR2yknCEHv__dqsC",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:07:18.242Z"
+    },
+    "1ziPfgrZcrJmpHSxDbl6WW7N3TbC7TVVy": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/BOOK3D1 - Đáp án chi tiết - Đếm là một nghệ thuật.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/book3d1 - đáp án chi tiết - đếm là một nghệ thuật.pdf",
+      "title": "UNI BOOK3D1 - Đáp án chi tiết - Đếm là một nghệ thuật.pdf",
+      "size": 784003,
+      "dstFileId": "1fwb2ATI2pQ-i9G61QfzBU-jFsp-xrrLY",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:28.996Z"
+    },
+    "1Bqp_u0HE0IAJmJRfr3TxB0ibT4Sqtf-u": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/BOOK3D1 - Đáp án chi tiết kèm video AI - Câu 1-30 - trang 177-183.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/book3d1 - đáp án chi tiết kèm video ai - câu 1-30 - trang 177-183.pdf",
+      "title": "UNI BOOK3D1 - Đáp án chi tiết kèm video AI - Câu 1-30 - trang 177-183.pdf",
+      "size": 1046033,
+      "dstFileId": "1a0lqCd-ARAMBTz23VGNzb1QGlwS9iBOs",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:33.632Z"
+    },
+    "1hNsEuEaPuC119g0D4YXZHx41-LJ620DY": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/BOOK3D1 - Đếm là một nghệ thuật.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/book3d1 - đếm là một nghệ thuật.pdf",
+      "title": "UNI BOOK3D1 - Đếm là một nghệ thuật.pdf",
+      "size": 718193,
+      "dstFileId": "1mO-8gw3P-Xk_zCCu0x4dZtwV5pCjyYQS",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:38.117Z"
+    },
+    "1TWIQxMUFUoXccuOc2asnf_SzguJXWtMJ": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/BOOK3D2 - Đáp án chi tiết - Tính xác suất bằng phương pháp đếm.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/book3d2 - đáp án chi tiết - tính xác suất bằng phương pháp đếm.pdf",
+      "title": "UNI BOOK3D2 - Đáp án chi tiết - Tính xác suất bằng phương pháp đếm.pdf",
+      "size": 948322,
+      "dstFileId": "1k_2KPuR5ZfuoOk5bAebATat-xLH11fog",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:44.418Z"
+    },
+    "1OCo7fF8B7IzOIoWI-z00_ZKh0SMMEuEi": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/BOOK3D2 - Đáp án chi tiết kèm video AI - Câu 1-40 - trang 184-192.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/book3d2 - đáp án chi tiết kèm video ai - câu 1-40 - trang 184-192.pdf",
+      "title": "UNI BOOK3D2 - Đáp án chi tiết kèm video AI - Câu 1-40 - trang 184-192.pdf",
+      "size": 1286972,
+      "dstFileId": "1wZ7nJic1JlNyVCGR9BWqwmZCuYnRG6Ha",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:49.629Z"
+    },
+    "1Fm2B7A7FWQSQwzMxhbn57XXtZUV8FFj4": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/BOOK3D2 - Tính xác suất bằng phương pháp đếm - bản thường.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/book3d2 - tính xác suất bằng phương pháp đếm - bản thường.pdf",
+      "title": "UNI BOOK3D2 - Tính xác suất bằng phương pháp đếm - bản thường.pdf",
+      "size": 1008816,
+      "dstFileId": "1v0ANcGsS2crVG9E4DZJJXJHj-bC8Wo9y",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:54.041Z"
+    },
+    "1RDBCcKoYldpYd6t2hkHACrcaeLsVZO9V": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/BOOK3D3 - Các quy tắc tính xác suất.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/book3d3 - các quy tắc tính xác suất.pdf",
+      "title": "UNI BOOK3D3 - Các quy tắc tính xác suất.pdf",
+      "size": 792748,
+      "dstFileId": "1KEMtG2gaaPG3lyY7gvA0ZEHpjYBxWLi1",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:00.201Z"
+    },
+    "1OzAQEN810F1-0nX5OxJmXlcv9zvRI1Bj": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/BOOK3D3 - Đáp án chi tiết - Các quy tắc tính xác suất.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/book3d3 - đáp án chi tiết - các quy tắc tính xác suất.pdf",
+      "title": "UNI BOOK3D3 - Đáp án chi tiết - Các quy tắc tính xác suất.pdf",
+      "size": 867748,
+      "dstFileId": "1Gt1Q1CTY3F7GG7QXT0BKdxQtqlFKTg2S",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:04.693Z"
+    },
+    "18rfk_mlNPABJSiR4goxtSmSkb4WjZr1D": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/BOOK3D3 - Đáp án chi tiết kèm video AI - Câu 1-21 - trang 193-199.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/book3d3 - đáp án chi tiết kèm video ai - câu 1-21 - trang 193-199.pdf",
+      "title": "UNI BOOK3D3 - Đáp án chi tiết kèm video AI - Câu 1-21 - trang 193-199.pdf",
+      "size": 1009519,
+      "dstFileId": "18edSzZSqLah-4ZIGahV0hlJ3A9eUKaFq",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:09.255Z"
+    },
+    "1hQxcDa7Ki6hfIHQ1B6fAxd89YX5JFsU7": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/BOOK3D4 - Đáp án chi tiết - Xác suất có điều kiện.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/book3d4 - đáp án chi tiết - xác suất có điều kiện.pdf",
+      "title": "UNI BOOK3D4 - Đáp án chi tiết - Xác suất có điều kiện.pdf",
+      "size": 1126421,
+      "dstFileId": "1ju1JtcHOiI8siehq2Z-03V3RD3RDo92N",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:16.287Z"
+    },
+    "1xcCjpwuNY1B-f4wlHxaj9Z2Y5M11Xr5i": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/BOOK3D4 - Đáp án chi tiết kèm video AI - Câu 1-36 - trang 200-208.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/book3d4 - đáp án chi tiết kèm video ai - câu 1-36 - trang 200-208.pdf",
+      "title": "UNI BOOK3D4 - Đáp án chi tiết kèm video AI - Câu 1-36 - trang 200-208.pdf",
+      "size": 1679174,
+      "dstFileId": "1q429z7Hm4IK1jA04tNmfc45zeFUg8ImF",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:21.512Z"
+    },
+    "1nn-nEBNS7CfKblPCR-vjv8k6Egh8Ecgd": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/BOOK3D4 - Xác suất có điều kiện.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/book3d4 - xác suất có điều kiện.pdf",
+      "title": "UNI BOOK3D4 - Xác suất có điều kiện.pdf",
+      "size": 909163,
+      "dstFileId": "1I3YfUQ4KbPCJRRiXY8jI3qQbrflOgWhf",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:25.877Z"
+    },
+    "162Wlpqd-oXggEoIzhKjWN6RhMFqur5TQ": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/BTVN BOOK3D1 - Đáp án chi tiết - Đếm là một nghệ thuật.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/btvn book3d1 - đáp án chi tiết - đếm là một nghệ thuật.pdf",
+      "title": "UNI BTVN BOOK3D1 - Đáp án chi tiết - Đếm là một nghệ thuật.pdf",
+      "size": 701287,
+      "dstFileId": "1_14VD2IbFAPeKygCdxdHCy8rEc4FaQpZ",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:30.696Z"
+    },
+    "1bad7DqP7Tn291gsm9coGhaiTCebcTkpB": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/BTVN BOOK3D1 - Đếm là một nghệ thuật - bản cách dòng.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/btvn book3d1 - đếm là một nghệ thuật - bản cách dòng.pdf",
+      "title": "UNI BTVN BOOK3D1 - Đếm là một nghệ thuật - bản cách dòng.pdf",
+      "size": 698559,
+      "dstFileId": "19nJN9BI3LewL1OU4udWKispon5JQb13f",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:35.175Z"
+    },
+    "1RIh-glA10E2rH5iYJp-T75Oijwgm0zql": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/BTVN BOOK3D1 - Đếm là một nghệ thuật - bản thường.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/btvn book3d1 - đếm là một nghệ thuật - bản thường.pdf",
+      "title": "UNI BTVN BOOK3D1 - Đếm là một nghệ thuật - bản thường.pdf",
+      "size": 663460,
+      "dstFileId": "1M87Ps-NF9ZJu256xxeUtqkExak1x1CM-",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:39.222Z"
+    },
+    "180AgpDAIDoTwsRI4wKCtlESTAZ3Bm6_y": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/BTVN BOOK3D2 - Đáp án chi tiết - Tính xác suất bằng phương pháp đếm.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/btvn book3d2 - đáp án chi tiết - tính xác suất bằng phương pháp đếm.pdf",
+      "title": "UNI BTVN BOOK3D2 - Đáp án chi tiết - Tính xác suất bằng phương pháp đếm.pdf",
+      "size": 744211,
+      "dstFileId": "1Mussw5BkCSjRVrSHJPJtL_zaLCiEzS2f",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:43.215Z"
+    },
+    "1fmAEFOjOf7kd5DztiEUZBL9XivqmOgNv": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/BTVN BOOK3D2 - Tính xác suất bằng phương pháp đếm - bản cách dòng.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/btvn book3d2 - tính xác suất bằng phương pháp đếm - bản cách dòng.pdf",
+      "title": "UNI BTVN BOOK3D2 - Tính xác suất bằng phương pháp đếm - bản cách dòng.pdf",
+      "size": 713552,
+      "dstFileId": "1tjfKpoN1_Jf4Kig35_W9iqPSdYR8pGwd",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:47.810Z"
+    },
+    "1AzgvLh71VbTsJ1OyvSRTQJMO6jaFLbpx": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/BTVN BOOK3D2 - Tính xác suất bằng phương pháp đếm - bản thường.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/btvn book3d2 - tính xác suất bằng phương pháp đếm - bản thường.pdf",
+      "title": "UNI BTVN BOOK3D2 - Tính xác suất bằng phương pháp đếm - bản thường.pdf",
+      "size": 670157,
+      "dstFileId": "18QocMsJ0_FuPPFRYhQLTW8ACdxodLTQb",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:52.073Z"
+    },
+    "1iwEl4GXr8P1NSaJpjtW-i0Q5gt9ZQvCr": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/BTVN BOOK3D3 - Các quy tắc tính xác suất - Bản cách dòng.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/btvn book3d3 - các quy tắc tính xác suất - bản cách dòng.pdf",
+      "title": "UNI BTVN BOOK3D3 - Các quy tắc tính xác suất - Bản cách dòng.pdf",
+      "size": 802940,
+      "dstFileId": "1JCn9mTnMrNur1qWtncbt4Yo5x6OJnHY_",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:56.423Z"
+    },
+    "1WZh9VDezcABvSzkrIw7RUhRoHWhIo_N4": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/BTVN BOOK3D3 - Các quy tắc tính xác suất - Bản thường.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/btvn book3d3 - các quy tắc tính xác suất - bản thường.pdf",
+      "title": "UNI BTVN BOOK3D3 - Các quy tắc tính xác suất - Bản thường.pdf",
+      "size": 732939,
+      "dstFileId": "1-wzeNhM1bSysj96R7qfdKRz3eTZnf_xr",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:11:00.462Z"
+    },
+    "1eZCq2g0tQIvfwo0bOwpEmP3c0p60QzKB": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/BTVN BOOK3D3 - Đáp án chi tiết - Các quy tắc tính xác suất.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/btvn book3d3 - đáp án chi tiết - các quy tắc tính xác suất.pdf",
+      "title": "UNI BTVN BOOK3D3 - Đáp án chi tiết - Các quy tắc tính xác suất.pdf",
+      "size": 715654,
+      "dstFileId": "1r1OfpVSrDtQWahs9lWHK1piWzeodDtJT",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:11:05.128Z"
+    },
+    "1n1gV4uR_oMaKv-qYN8n7fLjowqPIHixz": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/BTVN BOOK3D4 - Đáp án chi tiết - Xác suất có điều kiện.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/btvn book3d4 - đáp án chi tiết - xác suất có điều kiện.pdf",
+      "title": "UNI BTVN BOOK3D4 - Đáp án chi tiết - Xác suất có điều kiện.pdf",
+      "size": 680612,
+      "dstFileId": "1zLwHRty01Ez8Bqu_UeYLJB2GN4Wpejhz",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:11:09.504Z"
+    },
+    "1GTIfNlg1s9NS87ss7hNTtoOpulZUXz3p": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/BTVN BOOK3D4 - Xác suất có điều kiện - Bản cách dòng.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/btvn book3d4 - xác suất có điều kiện - bản cách dòng.pdf",
+      "title": "UNI BTVN BOOK3D4 - Xác suất có điều kiện - Bản cách dòng.pdf",
+      "size": 918819,
+      "dstFileId": "1L5F48-khIILLSgsA7yn1tkeNNFcs6mYm",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:11:13.997Z"
+    },
+    "1oxWBJ96N6YjRug3XgPk_TfX5zXEvis2u": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/BTVN BOOK3D4 - Xác suất có điều kiện - Bản thường.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/btvn book3d4 - xác suất có điều kiện - bản thường.pdf",
+      "title": "UNI BTVN BOOK3D4 - Xác suất có điều kiện - Bản thường.pdf",
+      "size": 863927,
+      "dstFileId": "1-tOQvSAavjDm6j_1YxX_hx1eSKatFDwf",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:11:18.303Z"
+    },
+    "1KEvyb0uUd5BzXj_k5BVn4_4WMN9s2uam": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4C - BỔ TRỢ LUYỆN ĐỀ GIỮA KỲ 1/NS4C.9 - Đề KSCL giữa HK1 Toán 12 Sở Hưng Yên 2026-2027/handover - NS4C.9 - Đề KSCL giữa HK1 Toán 12 Sở Hưng Yên 2026-2027.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4c - bổ trợ luyện đề giữa kỳ 1/ns4c.9 - đề kscl giữa hk1 toán 12 sở hưng yên 2026-2027/handover - ns4c.9 - đề kscl giữa hk1 toán 12 sở hưng yên 2026-2027.pdf",
+      "title": "UNI handover - NS4C.9 - Đề KSCL giữa HK1 Toán 12 Sở Hưng Yên 2026-2027.pdf",
+      "size": 7198525,
+      "dstFileId": "1_FBMr5rk70mSGnS0jfCZHiU3boViCVJu",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:14:52.595Z"
+    },
+    "1Wk7nf0RG4_3_PeytfQIaopSyvV4U3sfb": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4C - BỔ TRỢ LUYỆN ĐỀ GIỮA KỲ 1/NS4C.9 - Đề KSCL giữa HK1 Toán 12 Sở Hưng Yên 2026-2027/NS4C.9 - Đề KSCL giữa HK1 Toán 12 Sở Hưng Yên 2026-2027.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4c - bổ trợ luyện đề giữa kỳ 1/ns4c.9 - đề kscl giữa hk1 toán 12 sở hưng yên 2026-2027/ns4c.9 - đề kscl giữa hk1 toán 12 sở hưng yên 2026-2027.pdf",
+      "title": "UNI NS4C.9 - Đề KSCL giữa HK1 Toán 12 Sở Hưng Yên 2026-2027.pdf",
+      "size": 4129320,
+      "dstFileId": "1hTqutw-CKEv26jWZJ9E3oUFUOqkStwgX",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:14:57.640Z"
+    },
+    "1eOMBr_EBDdeqkT3dhHqxWNBHo0LtKlZq": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4D - BỔ TRỢ LUYỆN ĐỀ CUỐI KỲ 1/NS4D.14 - Đề thi HK1 Toán 12 Sở Vĩnh Long/NS4D.14 - Đề thi HK1 Toán 12 Sở Vĩnh Long.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.14 - đề thi hk1 toán 12 sở vĩnh long/ns4d.14 - đề thi hk1 toán 12 sở vĩnh long.pdf",
+      "title": "UNI NS4D.14 - Đề thi HK1 Toán 12 Sở Vĩnh Long.pdf",
+      "size": 760376,
+      "dstFileId": "1IlMiK11n8QJJUf0bnE92TH1eVco5ZPer",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:15:03.889Z"
+    },
+    "1xWBLLrbuU7T08umOLusZqQAVulleh1fW": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4D - BỔ TRỢ LUYỆN ĐỀ CUỐI KỲ 1/NS4D.15 - Đề thi HK1 Toán 12 Sở Cà Mau/NS4D.15 - Đề thi HK1 Toán 12 Sở Cà Mau.pdf",
+      "normRelPath": "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.15 - đề thi hk1 toán 12 sở cà mau/ns4d.15 - đề thi hk1 toán 12 sở cà mau.pdf",
+      "title": "UNI NS4D.15 - Đề thi HK1 Toán 12 Sở Cà Mau.pdf",
+      "size": 924510,
+      "dstFileId": "1J9CbQrAkRNjph7VYtNhHjrLw7yfmBLJ9",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:15:10.048Z"
+    },
+    "11w0MhzxwkSlsRcFZee12_4pgOhMc51Iw": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/ĐỀ CƠ BẢN/ĐỀ CƠ BẢN – Đề số 06/[Đề số 06] – 1. [File đề] Đề số 06.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/đề cơ bản/đề cơ bản – đề số 06/[đề số 06] – 1. [file đề] đề số 06.pdf",
+      "title": "UNI [Đề số 06] – 1. [File đề] Đề số 06.pdf",
+      "size": 3373534,
+      "dstFileId": "14GeEqzaKsaOwANmpTuDVnYyEFotxkW7I",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:19:42.638Z"
+    },
+    "1-PtdLmiJx1QlGooc65mxw3CoAAiwyfpj": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/ĐỀ CƠ BẢN/ĐỀ CƠ BẢN – Đề số 06/[Đề số 06] – 3. [Bảng từ vựng] Đề số 06.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/đề cơ bản/đề cơ bản – đề số 06/[đề số 06] – 3. [bảng từ vựng] đề số 06.pdf",
+      "title": "UNI [Đề số 06] – 3. [Bảng từ vựng] Đề số 06.pdf",
+      "size": 1836331,
+      "dstFileId": "14go9PzOL4j8rT4Fg5AlI4Hh5axKBnFtd",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:19:47.640Z"
+    },
+    "1o_SHMiGO0NFDxwr_5I3yQ9H1ZKHMcioI": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN NGỮ PHÁP/5. Giới từ/[5. Giới từ] – 1. [File lý thuyết] Giới từ.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn ngữ pháp/5. giới từ/[5. giới từ] – 1. [file lý thuyết] giới từ.pdf",
+      "title": "UNI [5. Giới từ] – 1. [File lý thuyết] Giới từ.pdf",
+      "size": 8903937,
+      "dstFileId": "1cuD9SYjPW8fCWAIgL-MgmGCpicqEkXlU",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:19:57.017Z"
+    },
+    "1aH9Q-v1NrVTACSH5fcE881FAgui_Ewi9": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN NGỮ PHÁP/5. Giới từ/[5. Giới từ] – 3. [File PDF] Giới từ.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn ngữ pháp/5. giới từ/[5. giới từ] – 3. [file pdf] giới từ.pdf",
+      "title": "UNI [5. Giới từ] – 3. [File PDF] Giới từ.pdf",
+      "size": 1804398,
+      "dstFileId": "1wIbrj-wXJuomwYxf-kPYlFA2AsNjp25Y",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:03.718Z"
+    },
+    "11KpSudCZSLXEHMgKUazORgvmAgsXtyxA": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN NGỮ PHÁP/5. Giới từ/[5. Giới từ] – 4. [Giải chi tiết] Test mode – Giới từ.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn ngữ pháp/5. giới từ/[5. giới từ] – 4. [giải chi tiết] test mode – giới từ.pdf",
+      "title": "UNI [5. Giới từ] – 4. [Giải chi tiết] Test mode – Giới từ.pdf",
+      "size": 6175132,
+      "dstFileId": "1uqTammMCHH07HF7h-7o_hlrXJKm05URb",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:10.848Z"
+    },
+    "136UPK_5NRTFcOa6mCKmQrhh4XLvVe-t1": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/5.1. Culture and Society – Test 1/[5.1. Culture and Society – Test 1] – 1. [Bảng từ vựng] Test 1.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.1. culture and society – test 1/[5.1. culture and society – test 1] – 1. [bảng từ vựng] test 1.pdf",
+      "title": "UNI [5.1. Culture and Society – Test 1] – 1. [Bảng từ vựng] Test 1.pdf",
+      "size": 2706569,
+      "dstFileId": "1i8ShVycPUTOqpMsu4ifPA-ebQ6VF3BwW",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:17.702Z"
+    },
+    "1SNCGSqiSqPd4IoAo6PgXv3OeOeIbxBjK": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/5.1. Culture and Society – Test 1/[5.1. Culture and Society – Test 1] – 2. [File PDF] Test 1.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.1. culture and society – test 1/[5.1. culture and society – test 1] – 2. [file pdf] test 1.pdf",
+      "title": "UNI [5.1. Culture and Society – Test 1] – 2. [File PDF] Test 1.pdf",
+      "size": 2403684,
+      "dstFileId": "17pLoNPirUv7GQP4QAgKAtAak2oTQBVIo",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:22.533Z"
+    },
+    "1gKfYV4LICYl_xFJIP8yP29ZdZTxaMGKk": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/5.2. Culture and Society – Test 2/[5.2. Culture and Society – Test 2] – 1. [Bảng từ vựng] Test 2.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.2. culture and society – test 2/[5.2. culture and society – test 2] – 1. [bảng từ vựng] test 2.pdf",
+      "title": "UNI [5.2. Culture and Society – Test 2] – 1. [Bảng từ vựng] Test 2.pdf",
+      "size": 3023610,
+      "dstFileId": "1j144oz4QoOyA-Gi-T0x0vHE_wykQzLjn",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:31.874Z"
+    },
+    "1pWWL6_rAkOnB8bAqfz2nZDf2Y5z2kNnY": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/5.2. Culture and Society – Test 2/[5.2. Culture and Society – Test 2] – 2. [File PDF] Test 2.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.2. culture and society – test 2/[5.2. culture and society – test 2] – 2. [file pdf] test 2.pdf",
+      "title": "UNI [5.2. Culture and Society – Test 2] – 2. [File PDF] Test 2.pdf",
+      "size": 1689507,
+      "dstFileId": "1KP4JWY_I0wvNZTL4DlPX0by1y-Q-s_4E",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:36.635Z"
+    },
+    "1dRR9lXX9yD7-ELJigwKOazzVsW2ofqVl": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/5.2. Culture and Society – Test 2/[5.2. Culture and Society – Test 2] – 3. [Giải chi tiết] Test 2 – Test mode.pdf",
+      "normRelPath": "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.2. culture and society – test 2/[5.2. culture and society – test 2] – 3. [giải chi tiết] test 2 – test mode.pdf",
+      "title": "UNI [5.2. Culture and Society – Test 2] – 3. [Giải chi tiết] Test 2 – Test mode.pdf",
+      "size": 5842911,
+      "dstFileId": "1LzBhYq8NNCYbdY5AMuor5Op3bceCqKZJ",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:43.479Z"
+    },
+    "166D_7HNce7ierX-135u99CT2PgcWnsZ4": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/6. 0306 - Dòng điện xoay chiều và Máy điện xoay chiều/[0306] – 4. [Tài liệu] Bài tập máy phát điện và động cơ điện.pdf",
+      "normRelPath": "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/6. 0306 - dòng điện xoay chiều và máy điện xoay chiều/[0306] – 4. [tài liệu] bài tập máy phát điện và động cơ điện.pdf",
+      "title": "UNI [0306] – 4. [Tài liệu] Bài tập máy phát điện và động cơ điện.pdf",
+      "size": 981388,
+      "dstFileId": "1SYglPfXfEurxK7KmjCYupnmPv9QP4mnZ",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:22:16.579Z"
+    },
+    "1ZOLscMEA69E9qFQxG-df6MgbSw2e6tal": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/1. SERIES 100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ/100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02/100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi chuyên biệt về hydrocarbon số 02/100 câu hỏi chuyên biệt về hydrocarbon số 02-đề.pdf",
+      "title": "UNI 100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02-ĐỀ.pdf",
+      "size": 773597,
+      "dstFileId": "18ET90kJELw_pMHOIntVx7ku7RZnk9NSK",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:25:40.088Z"
+    },
+    "1Lu4VEu30ofkiBMQE5MgT9t9SHHavUh-_": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/1. SERIES 100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ/100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02/100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi chuyên biệt về hydrocarbon số 02/100 câu hỏi chuyên biệt về hydrocarbon số 02-viết tay.pdf",
+      "title": "UNI 100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02-VIẾT TAY.pdf",
+      "size": 17583378,
+      "dstFileId": "1oTeWwjdk9OuGTSslU_pQjJDfcFMrr-pr",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:25:51.605Z"
+    },
+    "1XUpNcFWihXucgbOkQEWDBRIUCuHI7T7G": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/SÁCH THỰC CHIẾN LUYỆN ĐỀ 2026-2027 (40 ĐỀ)/ĐỀ 07-SÁCH THỰC CHIẾN LUYỆN ĐỀ/[45-50] Đề số 07-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/sách thực chiến luyện đề 2026-2027 (40 đề)/đề 07-sách thực chiến luyện đề/[45-50] đề số 07-viết tay.pdf",
+      "title": "UNI [45-50] Đề số 07-VIẾT TAY.pdf",
+      "size": 7165323,
+      "dstFileId": "1TBZBvpCUROyvtarGsMrQTW-GQcXwq62F",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:01.977Z"
+    },
+    "1KQAOsxX0_YNx6K_TsQtrQsuoeYImyrM2": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/SÁCH THỰC CHIẾN LUYỆN ĐỀ 2026-2027 (40 ĐỀ)/ĐỀ 07-SÁCH THỰC CHIẾN LUYỆN ĐỀ/[45-50] Đề số 07.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/sách thực chiến luyện đề 2026-2027 (40 đề)/đề 07-sách thực chiến luyện đề/[45-50] đề số 07.pdf",
+      "title": "UNI [45-50] Đề số 07.pdf",
+      "size": 700052,
+      "dstFileId": "1xT7IpTIXr6Z-M6D2wMerPANyXEIDzsEP",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:06.203Z"
+    },
+    "1XSe870_irrnkEmnPjSCJi2Ie0LwPWUB-": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/1. SERIES 100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ/100 CÂU HỎI HÓA HỮU CƠ SỐ 05/100 CÂU LÝ THUYẾT CƠ BẢN HÓA HỮU CƠ SỐ 05-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi hóa hữu cơ số 05/100 câu lý thuyết cơ bản hóa hữu cơ số 05-đề.pdf",
+      "title": "UNI 100 CÂU LÝ THUYẾT CƠ BẢN HÓA HỮU CƠ SỐ 05-ĐỀ.pdf",
+      "size": 960463,
+      "dstFileId": "1CUk5-6HibrywyBCRhNYHw7SCmBtyFQFu",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:13.197Z"
+    },
+    "16Gk2vs9GqrOjS5uBHztBe5HX_sS0_52Y": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/1. SERIES 100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ/100 CÂU HỎI HÓA HỮU CƠ SỐ 05/100 CÂU LÝ THUYẾT CƠ BẢN HÓA HỮU CƠ SỐ 05-VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi hóa hữu cơ số 05/100 câu lý thuyết cơ bản hóa hữu cơ số 05-viết tay.pdf",
+      "title": "UNI 100 CÂU LÝ THUYẾT CƠ BẢN HÓA HỮU CƠ SỐ 05-VIẾT TAY.pdf",
+      "size": 17278485,
+      "dstFileId": "1PemXOAsiLc6ibSo2DvXOJNuA1J00hEBj",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:23.984Z"
+    },
+    "1l-jcoY0FJxLSkgtc3YSyeEv-8B7v5HAS": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 8-9 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 05-BỘ ĐỀ 8-9 ĐIỂM 2026-2027/BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 05- ĐÁP ÁN VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 8-9 điểm 2026-2027 (15 đề)/đề 05-bộ đề 8-9 điểm 2026-2027/bộ 15 đề ôn tập kiến thức 8-9 điểm - đề 05- đáp án viết tay.pdf",
+      "title": "UNI BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 05- ĐÁP ÁN VIẾT TAY.pdf",
+      "size": 4195309,
+      "dstFileId": "1Ky94cXBt98H-GztdOuvHQPXa5tEYZ9df",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:32.382Z"
+    },
+    "1eiuXsU0x1YiKCI8hkiqYXiP-x2f6-NQU": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 8-9 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 05-BỘ ĐỀ 8-9 ĐIỂM 2026-2027/BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 05- ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 8-9 điểm 2026-2027 (15 đề)/đề 05-bộ đề 8-9 điểm 2026-2027/bộ 15 đề ôn tập kiến thức 8-9 điểm - đề 05- đề.pdf",
+      "title": "UNI BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 05- ĐỀ.pdf",
+      "size": 902785,
+      "dstFileId": "1XGyhIQHv_Zau_Rt1Das7HXgzcXRpdpZQ",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:36.449Z"
+    },
+    "1mdaEfjm1PIzTsPWllWFK3mBb8lsGcyw8": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 8-9 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 06-BỘ ĐỀ 8-9 ĐIỂM 2026-2027/BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 06- ĐÁP ÁN VIẾT TAY.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 8-9 điểm 2026-2027 (15 đề)/đề 06-bộ đề 8-9 điểm 2026-2027/bộ 15 đề ôn tập kiến thức 8-9 điểm - đề 06- đáp án viết tay.pdf",
+      "title": "UNI BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 06- ĐÁP ÁN VIẾT TAY.pdf",
+      "size": 5037345,
+      "dstFileId": "1_Vam1ePKQ25BE2BBS6_RtdmTisur1ows",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:44.411Z"
+    },
+    "1sgsAQ9n5c9YMjFTHawcTIQsxH_K_I227": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 8-9 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 06-BỘ ĐỀ 8-9 ĐIỂM 2026-2027/BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 06- ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 8-9 điểm 2026-2027 (15 đề)/đề 06-bộ đề 8-9 điểm 2026-2027/bộ 15 đề ôn tập kiến thức 8-9 điểm - đề 06- đề.pdf",
+      "title": "UNI BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 06- ĐỀ.pdf",
+      "size": 796039,
+      "dstFileId": "1A0KxMjwhA5WSWqEIs4AcpLlQDiqe_MHx",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:48.598Z"
+    },
+    "1PSUOOL7ME3cevsGemNf5PYCzHw9RfFgt": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/5. Bài 5 – Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào/[Bài 5] – 4. [Bản viết tay] Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/5. bài 5 – tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào/[bài 5] – 4. [bản viết tay] tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào.pdf",
+      "title": "UNI [Bài 5] – 4. [Bản viết tay] Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào.pdf",
+      "size": 3273118,
+      "dstFileId": "1yFTDM5064S3DANWT6A2s3B281rBV9TbZ",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:27:49.575Z"
+    },
+    "1lVGE3xvpF63AqyURpFN484nHDwFcUN9a": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/5. Bài 5 – Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào/[Bài 5] – 5. [Tài liệu BTVN] Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/5. bài 5 – tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào/[bài 5] – 5. [tài liệu btvn] tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào.pdf",
+      "title": "UNI [Bài 5] – 5. [Tài liệu BTVN] Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào.pdf",
+      "size": 2199049,
+      "dstFileId": "1PGTC7EnfTMP-DlzBIXQdzU05X-MGp67s",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:27:55.259Z"
+    },
+    "1WENo4WokkCXyK9v5n7vevAXzBBP6F-MJ": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/5. Bài 5 – Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào/[Bài 5] – 6. [Đáp án BTVN] Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/5. bài 5 – tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào/[bài 5] – 6. [đáp án btvn] tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào.pdf",
+      "title": "UNI [Bài 5] – 6. [Đáp án BTVN] Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào.pdf",
+      "size": 308074,
+      "dstFileId": "1BWOy4XCykj-LApIxPQOShvZoNNBI4iqk",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:28:00.040Z"
+    },
+    "1Y9QFU8E9_wV5sdfjUrm-89VTmJEemi6m": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 6 – Tổng ôn căn bản về giảm phân và giao tử/[Bài 6] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử/[bài 6] – 1. [tài liệu thi online] tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "title": "UNI [Bài 6] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "size": 1764099,
+      "dstFileId": "1ElgLtZZnMAsTITbxzlfxSj1VgUKpYc5Z",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:03.233Z"
+    },
+    "1IHVX3umx0DrkA9la3jOlScIeakhVbpzn": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 6 – Tổng ôn căn bản về giảm phân và giao tử/[Bài 6] – 2. [Đáp án Thi Online] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử/[bài 6] – 2. [đáp án thi online] tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "title": "UNI [Bài 6] – 2. [Đáp án Thi Online] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "size": 310133,
+      "dstFileId": "13vyQJ-Y-sDpLL9mKqEQviLA2NSCLFORH",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:07.363Z"
+    },
+    "1UceHks_7OzcrZVFkyX3hjWKVR-253FNE": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 6 – Tổng ôn căn bản về giảm phân và giao tử/[Bài 6] – 4. [Bản viết tay] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử/[bài 6] – 4. [bản viết tay] tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "title": "UNI [Bài 6] – 4. [Bản viết tay] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "size": 2536639,
+      "dstFileId": "1fcXBngkzhGypwFguVNuZL6SsO4OlDe8m",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:14.904Z"
+    },
+    "1k9guWYItSVZiR0aLjfSjTZ6Ge72fOvXC": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 6 – Tổng ôn căn bản về giảm phân và giao tử/[Bài 6] – 5. [Tài liệu BTVN] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử/[bài 6] – 5. [tài liệu btvn] tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "title": "UNI [Bài 6] – 5. [Tài liệu BTVN] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "size": 1667359,
+      "dstFileId": "1AUatimAB-9w0ByUOSmwcCT-x7KK8m2m3",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:21.285Z"
+    },
+    "1BRw2rXhi70cVA8uw3-1OYIyzURtOtFWE": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 6 – Tổng ôn căn bản về giảm phân và giao tử/[Bài 6] – 6. [Đáp án BTVN] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử/[bài 6] – 6. [đáp án btvn] tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "title": "UNI [Bài 6] – 6. [Đáp án BTVN] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "size": 305472,
+      "dstFileId": "11Ml5I3nusHNpkKc2OHpfHGE2BlbLNCmP",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:25.489Z"
+    },
+    "1LHApeDu2lwGSOIrshm-L_P7Pb2axK0A2": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 7 – Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan)/[Bài 7] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan).pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 7 – tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan)/[bài 7] – 1. [tài liệu thi online] tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan).pdf",
+      "title": "UNI [Bài 7] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan).pdf",
+      "size": 1372704,
+      "dstFileId": "1wK2kzQEXCle-eyPe10_kFixvqLnoSCXl",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:37.694Z"
+    },
+    "1HTtAzIyQMVX4dGMmZ6c_994_3liLvqYq": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 7 – Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan)/[Bài 7] – 2. [Đáp án Thi Online] Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan).pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 7 – tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan)/[bài 7] – 2. [đáp án thi online] tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan).pdf",
+      "title": "UNI [Bài 7] – 2. [Đáp án Thi Online] Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan).pdf",
+      "size": 306733,
+      "dstFileId": "1aOu14259P4bpwpH4ghG1jznodU_FWwd9",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:41.615Z"
+    },
+    "11J1YQgOiEj0HwFf5Z_gIs39xgIg5PPk-": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 7 – Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan)/[Bài 7] – 4. [Bản viết tay] Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan).pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 7 – tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan)/[bài 7] – 4. [bản viết tay] tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan).pdf",
+      "title": "UNI [Bài 7] – 4. [Bản viết tay] Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan).pdf",
+      "size": 4355218,
+      "dstFileId": "1VRc2YjJloz-z5x_bSUBQbpWXMqfSAVyR",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:49.627Z"
+    },
+    "1F-9mDbPchzUNecTtFPlp4QKViEUCDLLd": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03/[Đề chuẩn cấu trúc TN THPT 2027 – Số 03] – 1. [Tài liệu Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03/[đề chuẩn cấu trúc tn thpt 2027 – số 03] – 1. [tài liệu thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03.pdf",
+      "title": "UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 03] – 1. [Tài liệu Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03.pdf",
+      "size": 1049719,
+      "dstFileId": "1uzudcrGyNtbb9Yok7AcymMSTaT0EiOBU",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:56.621Z"
+    },
+    "1GV3g-HLswSdutTGSCxadhjPcKuEbwtat": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03/[Đề chuẩn cấu trúc TN THPT 2027 – Số 03] – 2. [Đáp án Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03/[đề chuẩn cấu trúc tn thpt 2027 – số 03] – 2. [đáp án thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03.pdf",
+      "title": "UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 03] – 2. [Đáp án Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03.pdf",
+      "size": 585520,
+      "dstFileId": "1_T5xv60D8u3pGKyycMcYVI-3rAbOJoSe",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:39:00.973Z"
+    },
+    "1zOunrXzWbsscwlqLKqrQ9N1FKRmqPvRi": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03/[Đề chuẩn cấu trúc TN THPT 2027 – Số 03] – 4. [Bản viết tay] Chữa Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03/[đề chuẩn cấu trúc tn thpt 2027 – số 03] – 4. [bản viết tay] chữa đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03.pdf",
+      "title": "UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 03] – 4. [Bản viết tay] Chữa Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03.pdf",
+      "size": 3748044,
+      "dstFileId": "16ZIU86EGPL8RvQZPlgqfQubTCa6BBy1J",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:39:09.218Z"
+    },
+    "1zgpoTyG-m7p_7pVtIbpeRT5_wSwJ4h3w": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04/[Đề chuẩn cấu trúc TN THPT 2027 – Số 04] – 1. [Tài liệu Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04/[đề chuẩn cấu trúc tn thpt 2027 – số 04] – 1. [tài liệu thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04.pdf",
+      "title": "UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 04] – 1. [Tài liệu Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04.pdf",
+      "size": 959938,
+      "dstFileId": "1onO1IcaTEgEVF4tHw7kzvBbGEEbCyY3c",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:39:15.793Z"
+    },
+    "1bjgxIAXD3JxT086rFU1fKVJzbyTNF2Fh": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04/[Đề chuẩn cấu trúc TN THPT 2027 – Số 04] – 2. [Đáp án Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04/[đề chuẩn cấu trúc tn thpt 2027 – số 04] – 2. [đáp án thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04.pdf",
+      "title": "UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 04] – 2. [Đáp án Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04.pdf",
+      "size": 707212,
+      "dstFileId": "1T04JD3_OYSmw3TYJm3VgAUOP6WqbdwMh",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:39:20.078Z"
+    },
+    "1TvkaKb_lzEPYhtNykAJPv9wTI5mikGgQ": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04/[Đề chuẩn cấu trúc TN THPT 2027 – Số 04] – 4. [Bản viết tay] Chữa Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04.pdf",
+      "normRelPath": "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04/[đề chuẩn cấu trúc tn thpt 2027 – số 04] – 4. [bản viết tay] chữa đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04.pdf",
+      "title": "UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 04] – 4. [Bản viết tay] Chữa Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04.pdf",
+      "size": 3734525,
+      "dstFileId": "1RK3BX_vSoMEvzeSJXMwIyPu6l7bxGP7O",
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:39:28.362Z"
     }
   },
   "syncedNormPaths": {
@@ -501068,6 +501761,622 @@
       "size": 6720126,
       "isUni": true,
       "syncedAt": "2026-12-28T23:46:12.900Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay/handover - t3$12 phần 1 - ứng dụng tích phân tính thể tích khối tròn xoay.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay/UNI handover - T3$12 phần 1 - Ứng dụng tích phân tính thể tích khối tròn xoay.pdf",
+      "sourceFileId": "1X7GEtcKFwl3BwmWtnnIv0arn7xhTBDeE",
+      "dstFileId": "13KjSAljVFMg0Af-R4FGKenW3wVnGD19K",
+      "size": 5970565,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:04:53.100Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay - bản cách dòng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay/UNI T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay - Bản cách dòng.pdf",
+      "sourceFileId": "1ga45xFqzB2P9xe_lIXt3Q70rsNjNYQNU",
+      "dstFileId": "13Kb5FCGCkxT5MHFyFAj4wMiNBbKlI0DH",
+      "size": 1392135,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:04:58.566Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay - bản thường.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.2 LỘ TRÌNH T3 - CHUYÊN ĐỀ TOÁN THỰC TẾ/T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay/UNI T3$12 - Ứng dụng tích phân tính thể tích khối tròn xoay - Bản thường.pdf",
+      "sourceFileId": "1WxYj6KRhPQUtynVlEGZhz7pMMhbrToaQ",
+      "dstFileId": "1budlt_p49BIdLPivW8jywZ6tXSLgBTSU",
+      "size": 1228329,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:05:04.284Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e2 - phương trình đường thẳng/handover - t2e2 - phương trình đường thẳng phần 1 và 2.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.1 LỘ TRÌNH T2 - THÔNG HIỂU VÀ VẬN DỤNG/5. CHƯƠNG 5 - PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG, MẶT CẦU/T2E2 - Phương trình đường thẳng/UNI handover - T2E2 - Phương trình đường thẳng phần 1 và 2.pdf",
+      "sourceFileId": "1OYGkmEiQdjFgoY1vpv-3Syj6PyuCbrEM",
+      "dstFileId": "1gXXuD7LCX7kAqK6eq5hVOykQCcAPG2rX",
+      "size": 15850032,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:05:21.493Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e3 - phương trình mặt cầu/handover - t2e3 - phương trình mặt cầu.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.1 LỘ TRÌNH T2 - THÔNG HIỂU VÀ VẬN DỤNG/5. CHƯƠNG 5 - PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG, MẶT CẦU/T2E3 - Phương trình mặt cầu/UNI handover - T2E3 - Phương trình mặt cầu.pdf",
+      "sourceFileId": "1C7BvCcYfdQVQl0gDKAP2LOgruHwTNm_R",
+      "dstFileId": "1CXusuImvm-JBKeDyuhA-2F8k7i4bqBAf",
+      "size": 19512976,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:05:32.392Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e3 - phương trình mặt cầu/t2e3 - phương trình mặt cầu.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/1.1 LỘ TRÌNH T2 - THÔNG HIỂU VÀ VẬN DỤNG/5. CHƯƠNG 5 - PHƯƠNG TRÌNH MẶT PHẲNG, ĐƯỜNG THẲNG, MẶT CẦU/T2E3 - Phương trình mặt cầu/UNI T2E3 - Phương trình mặt cầu.pdf",
+      "sourceFileId": "1YlGcEbV_fj4Tp7Nf9dgb9epvbeJYTHCW",
+      "dstFileId": "1NJ1OL84TKpgzbnGJBveA606iy-SN6jG0",
+      "size": 4739008,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:05:39.695Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã b - kiến thức toán 11/book3b6 - góc và khoảng cách/book3b6 - đáp án chi tiết kèm video ai - câu 1-39 - trang 64-77.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ B - KIẾN THỨC TOÁN 11/BOOK3B6 - Góc và khoảng cách/UNI BOOK3B6 - Đáp án chi tiết kèm video AI - Câu 1-39 - trang 64-77.pdf",
+      "sourceFileId": "1x_7fdhK2qOysKbc7qXxvO9WdPAR9sQ3W",
+      "dstFileId": "1Jj07xxTM_ja0ur7G__MARA7st_He22ZF",
+      "size": 2011821,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:06:56.702Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã b - kiến thức toán 11/book3b6 - góc và khoảng cách/book3b6 - góc và khoảng cách.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ B - KIẾN THỨC TOÁN 11/BOOK3B6 - Góc và khoảng cách/UNI BOOK3B6 - Góc và khoảng cách.pdf",
+      "sourceFileId": "16QxoJQghUjjB_bvp00abbk5NYsWS9lzp",
+      "dstFileId": "1UFgy_VfiL7g65lukdHhu-UmO06TWvgDH",
+      "size": 1382452,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:07:01.765Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã c - kiến thức toán 12/book3c4 - oxyz/book3c4 - đáp án chi tiết kèm video ai - câu 8-80 - trang 150-175.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ C - KIẾN THỨC TOÁN 12/BOOK3C4 - Oxyz/UNI BOOK3C4 - Đáp án chi tiết kèm video AI - Câu 8-80 - trang 150-175.pdf",
+      "sourceFileId": "15vlXFrWNACOEEjrQUTN11g9-5oOYz9Sk",
+      "dstFileId": "1ip-hB4ytR6cmHg7Ns8K0NXXS3yteHZ3r",
+      "size": 5076598,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:07:09.118Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã b - kiến thức toán 11/book3b6 - góc và khoảng cách/btvn book3bt6 - góc và khoảng cách - bản cách dòng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ B - KIẾN THỨC TOÁN 11/BOOK3B6 - Góc và khoảng cách/UNI BTVN BOOK3BT6 - Góc và khoảng cách - bản cách dòng.pdf",
+      "sourceFileId": "104t25if20HMSxVJfeRt5LvGfrOxJgIwo",
+      "dstFileId": "19LBodeWtlvqL8qDTAZxieV74A29jdJF3",
+      "size": 942372,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:07:13.607Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã b - kiến thức toán 11/book3b6 - góc và khoảng cách/btvn book3bt6 - góc và khoảng cách - bản thường.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ B - KIẾN THỨC TOÁN 11/BOOK3B6 - Góc và khoảng cách/UNI BTVN BOOK3BT6 - Góc và khoảng cách - bản thường.pdf",
+      "sourceFileId": "1WJqRPFhnh64FA65PpHz1cxn_eHNWK2jW",
+      "dstFileId": "1ZfBxO6r7vpjaf8P-mR2yknCEHv__dqsC",
+      "size": 911587,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:07:18.242Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/book3d1 - đáp án chi tiết - đếm là một nghệ thuật.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/UNI BOOK3D1 - Đáp án chi tiết - Đếm là một nghệ thuật.pdf",
+      "sourceFileId": "1ziPfgrZcrJmpHSxDbl6WW7N3TbC7TVVy",
+      "dstFileId": "1fwb2ATI2pQ-i9G61QfzBU-jFsp-xrrLY",
+      "size": 784003,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:28.996Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/book3d1 - đáp án chi tiết kèm video ai - câu 1-30 - trang 177-183.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/UNI BOOK3D1 - Đáp án chi tiết kèm video AI - Câu 1-30 - trang 177-183.pdf",
+      "sourceFileId": "1Bqp_u0HE0IAJmJRfr3TxB0ibT4Sqtf-u",
+      "dstFileId": "1a0lqCd-ARAMBTz23VGNzb1QGlwS9iBOs",
+      "size": 1046033,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:33.632Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/book3d1 - đếm là một nghệ thuật.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/UNI BOOK3D1 - Đếm là một nghệ thuật.pdf",
+      "sourceFileId": "1hNsEuEaPuC119g0D4YXZHx41-LJ620DY",
+      "dstFileId": "1mO-8gw3P-Xk_zCCu0x4dZtwV5pCjyYQS",
+      "size": 718193,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:38.117Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/book3d2 - đáp án chi tiết - tính xác suất bằng phương pháp đếm.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/UNI BOOK3D2 - Đáp án chi tiết - Tính xác suất bằng phương pháp đếm.pdf",
+      "sourceFileId": "1TWIQxMUFUoXccuOc2asnf_SzguJXWtMJ",
+      "dstFileId": "1k_2KPuR5ZfuoOk5bAebATat-xLH11fog",
+      "size": 948322,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:44.418Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/book3d2 - đáp án chi tiết kèm video ai - câu 1-40 - trang 184-192.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/UNI BOOK3D2 - Đáp án chi tiết kèm video AI - Câu 1-40 - trang 184-192.pdf",
+      "sourceFileId": "1OCo7fF8B7IzOIoWI-z00_ZKh0SMMEuEi",
+      "dstFileId": "1wZ7nJic1JlNyVCGR9BWqwmZCuYnRG6Ha",
+      "size": 1286972,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:49.629Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/book3d2 - tính xác suất bằng phương pháp đếm - bản thường.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/UNI BOOK3D2 - Tính xác suất bằng phương pháp đếm - bản thường.pdf",
+      "sourceFileId": "1Fm2B7A7FWQSQwzMxhbn57XXtZUV8FFj4",
+      "dstFileId": "1v0ANcGsS2crVG9E4DZJJXJHj-bC8Wo9y",
+      "size": 1008816,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:09:54.041Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/book3d3 - các quy tắc tính xác suất.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/UNI BOOK3D3 - Các quy tắc tính xác suất.pdf",
+      "sourceFileId": "1RDBCcKoYldpYd6t2hkHACrcaeLsVZO9V",
+      "dstFileId": "1KEMtG2gaaPG3lyY7gvA0ZEHpjYBxWLi1",
+      "size": 792748,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:00.201Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/book3d3 - đáp án chi tiết - các quy tắc tính xác suất.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/UNI BOOK3D3 - Đáp án chi tiết - Các quy tắc tính xác suất.pdf",
+      "sourceFileId": "1OzAQEN810F1-0nX5OxJmXlcv9zvRI1Bj",
+      "dstFileId": "1Gt1Q1CTY3F7GG7QXT0BKdxQtqlFKTg2S",
+      "size": 867748,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:04.693Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/book3d3 - đáp án chi tiết kèm video ai - câu 1-21 - trang 193-199.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/UNI BOOK3D3 - Đáp án chi tiết kèm video AI - Câu 1-21 - trang 193-199.pdf",
+      "sourceFileId": "18rfk_mlNPABJSiR4goxtSmSkb4WjZr1D",
+      "dstFileId": "18edSzZSqLah-4ZIGahV0hlJ3A9eUKaFq",
+      "size": 1009519,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:09.255Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/book3d4 - đáp án chi tiết - xác suất có điều kiện.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/UNI BOOK3D4 - Đáp án chi tiết - Xác suất có điều kiện.pdf",
+      "sourceFileId": "1hQxcDa7Ki6hfIHQ1B6fAxd89YX5JFsU7",
+      "dstFileId": "1ju1JtcHOiI8siehq2Z-03V3RD3RDo92N",
+      "size": 1126421,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:16.287Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/book3d4 - đáp án chi tiết kèm video ai - câu 1-36 - trang 200-208.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/UNI BOOK3D4 - Đáp án chi tiết kèm video AI - Câu 1-36 - trang 200-208.pdf",
+      "sourceFileId": "1xcCjpwuNY1B-f4wlHxaj9Z2Y5M11Xr5i",
+      "dstFileId": "1q429z7Hm4IK1jA04tNmfc45zeFUg8ImF",
+      "size": 1679174,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:21.512Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/book3d4 - xác suất có điều kiện.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/UNI BOOK3D4 - Xác suất có điều kiện.pdf",
+      "sourceFileId": "1nn-nEBNS7CfKblPCR-vjv8k6Egh8Ecgd",
+      "dstFileId": "1I3YfUQ4KbPCJRRiXY8jI3qQbrflOgWhf",
+      "size": 909163,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:25.877Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/btvn book3d1 - đáp án chi tiết - đếm là một nghệ thuật.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/UNI BTVN BOOK3D1 - Đáp án chi tiết - Đếm là một nghệ thuật.pdf",
+      "sourceFileId": "162Wlpqd-oXggEoIzhKjWN6RhMFqur5TQ",
+      "dstFileId": "1_14VD2IbFAPeKygCdxdHCy8rEc4FaQpZ",
+      "size": 701287,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:30.696Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/btvn book3d1 - đếm là một nghệ thuật - bản cách dòng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/UNI BTVN BOOK3D1 - Đếm là một nghệ thuật - bản cách dòng.pdf",
+      "sourceFileId": "1bad7DqP7Tn291gsm9coGhaiTCebcTkpB",
+      "dstFileId": "19nJN9BI3LewL1OU4udWKispon5JQb13f",
+      "size": 698559,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:35.175Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật/btvn book3d1 - đếm là một nghệ thuật - bản thường.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D1 - Đếm là một nghệ thuật/UNI BTVN BOOK3D1 - Đếm là một nghệ thuật - bản thường.pdf",
+      "sourceFileId": "1RIh-glA10E2rH5iYJp-T75Oijwgm0zql",
+      "dstFileId": "1M87Ps-NF9ZJu256xxeUtqkExak1x1CM-",
+      "size": 663460,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:39.222Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/btvn book3d2 - đáp án chi tiết - tính xác suất bằng phương pháp đếm.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/UNI BTVN BOOK3D2 - Đáp án chi tiết - Tính xác suất bằng phương pháp đếm.pdf",
+      "sourceFileId": "180AgpDAIDoTwsRI4wKCtlESTAZ3Bm6_y",
+      "dstFileId": "1Mussw5BkCSjRVrSHJPJtL_zaLCiEzS2f",
+      "size": 744211,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:43.215Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/btvn book3d2 - tính xác suất bằng phương pháp đếm - bản cách dòng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/UNI BTVN BOOK3D2 - Tính xác suất bằng phương pháp đếm - bản cách dòng.pdf",
+      "sourceFileId": "1fmAEFOjOf7kd5DztiEUZBL9XivqmOgNv",
+      "dstFileId": "1tjfKpoN1_Jf4Kig35_W9iqPSdYR8pGwd",
+      "size": 713552,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:47.810Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm/btvn book3d2 - tính xác suất bằng phương pháp đếm - bản thường.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D2 - Tính xác suất bằng phương pháp đếm/UNI BTVN BOOK3D2 - Tính xác suất bằng phương pháp đếm - bản thường.pdf",
+      "sourceFileId": "1AzgvLh71VbTsJ1OyvSRTQJMO6jaFLbpx",
+      "dstFileId": "18QocMsJ0_FuPPFRYhQLTW8ACdxodLTQb",
+      "size": 670157,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:52.073Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/btvn book3d3 - các quy tắc tính xác suất - bản cách dòng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/UNI BTVN BOOK3D3 - Các quy tắc tính xác suất - Bản cách dòng.pdf",
+      "sourceFileId": "1iwEl4GXr8P1NSaJpjtW-i0Q5gt9ZQvCr",
+      "dstFileId": "1JCn9mTnMrNur1qWtncbt4Yo5x6OJnHY_",
+      "size": 802940,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:10:56.423Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/btvn book3d3 - các quy tắc tính xác suất - bản thường.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/UNI BTVN BOOK3D3 - Các quy tắc tính xác suất - Bản thường.pdf",
+      "sourceFileId": "1WZh9VDezcABvSzkrIw7RUhRoHWhIo_N4",
+      "dstFileId": "1-wzeNhM1bSysj96R7qfdKRz3eTZnf_xr",
+      "size": 732939,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:11:00.462Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất/btvn book3d3 - đáp án chi tiết - các quy tắc tính xác suất.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D3 - Các quy tắc tính xác suất/UNI BTVN BOOK3D3 - Đáp án chi tiết - Các quy tắc tính xác suất.pdf",
+      "sourceFileId": "1eZCq2g0tQIvfwo0bOwpEmP3c0p60QzKB",
+      "dstFileId": "1r1OfpVSrDtQWahs9lWHK1piWzeodDtJT",
+      "size": 715654,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:11:05.128Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/btvn book3d4 - đáp án chi tiết - xác suất có điều kiện.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/UNI BTVN BOOK3D4 - Đáp án chi tiết - Xác suất có điều kiện.pdf",
+      "sourceFileId": "1n1gV4uR_oMaKv-qYN8n7fLjowqPIHixz",
+      "dstFileId": "1zLwHRty01Ez8Bqu_UeYLJB2GN4Wpejhz",
+      "size": 680612,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:11:09.504Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/btvn book3d4 - xác suất có điều kiện - bản cách dòng.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/UNI BTVN BOOK3D4 - Xác suất có điều kiện - Bản cách dòng.pdf",
+      "sourceFileId": "1GTIfNlg1s9NS87ss7hNTtoOpulZUXz3p",
+      "dstFileId": "1L5F48-khIILLSgsA7yn1tkeNNFcs6mYm",
+      "size": 918819,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:11:13.997Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện/btvn book3d4 - xác suất có điều kiện - bản thường.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/4. Khóa Sách - Hành trình chinh phục Toán 12/BOOK 3 - Phân dạng chuyên đề Toán 10, 11, 12/BOOK3 - MÃ D - MỘT SỐ KIẾN THỨC TỔ HỢP XÁC SUẤT/BOOK3D4 - Xác suất có điều kiện/UNI BTVN BOOK3D4 - Xác suất có điều kiện - Bản thường.pdf",
+      "sourceFileId": "1oxWBJ96N6YjRug3XgPk_TfX5zXEvis2u",
+      "dstFileId": "1-tOQvSAavjDm6j_1YxX_hx1eSKatFDwf",
+      "size": 863927,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:11:18.303Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4c - bổ trợ luyện đề giữa kỳ 1/ns4c.9 - đề kscl giữa hk1 toán 12 sở hưng yên 2026-2027/handover - ns4c.9 - đề kscl giữa hk1 toán 12 sở hưng yên 2026-2027.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4C - BỔ TRỢ LUYỆN ĐỀ GIỮA KỲ 1/NS4C.9 - Đề KSCL giữa HK1 Toán 12 Sở Hưng Yên 2026-2027/UNI handover - NS4C.9 - Đề KSCL giữa HK1 Toán 12 Sở Hưng Yên 2026-2027.pdf",
+      "sourceFileId": "1KEvyb0uUd5BzXj_k5BVn4_4WMN9s2uam",
+      "dstFileId": "1_FBMr5rk70mSGnS0jfCZHiU3boViCVJu",
+      "size": 7198525,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:14:52.595Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4c - bổ trợ luyện đề giữa kỳ 1/ns4c.9 - đề kscl giữa hk1 toán 12 sở hưng yên 2026-2027/ns4c.9 - đề kscl giữa hk1 toán 12 sở hưng yên 2026-2027.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4C - BỔ TRỢ LUYỆN ĐỀ GIỮA KỲ 1/NS4C.9 - Đề KSCL giữa HK1 Toán 12 Sở Hưng Yên 2026-2027/UNI NS4C.9 - Đề KSCL giữa HK1 Toán 12 Sở Hưng Yên 2026-2027.pdf",
+      "sourceFileId": "1Wk7nf0RG4_3_PeytfQIaopSyvV4U3sfb",
+      "dstFileId": "1hTqutw-CKEv26jWZJ9E3oUFUOqkStwgX",
+      "size": 4129320,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:14:57.640Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.14 - đề thi hk1 toán 12 sở vĩnh long/ns4d.14 - đề thi hk1 toán 12 sở vĩnh long.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4D - BỔ TRỢ LUYỆN ĐỀ CUỐI KỲ 1/NS4D.14 - Đề thi HK1 Toán 12 Sở Vĩnh Long/UNI NS4D.14 - Đề thi HK1 Toán 12 Sở Vĩnh Long.pdf",
+      "sourceFileId": "1eOMBr_EBDdeqkT3dhHqxWNBHo0LtKlZq",
+      "dstFileId": "1IlMiK11n8QJJUf0bnE92TH1eVco5ZPer",
+      "size": 760376,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:15:03.890Z"
+    },
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.15 - đề thi hk1 toán 12 sở cà mau/ns4d.15 - đề thi hk1 toán 12 sở cà mau.pdf": {
+      "relPath": "TOÁN/TOÁN THẦY ĐỖ VĂN ĐỨC TENS 2K9/3. KHOÁ NS THỰC CHIẾN LUYỆN ĐỀ VÀ TỔNG ÔN TRỌNG ĐIỂM/NS4 - BỔ TRỢ LUYỆN ĐỀ GIỮA KÌ, CUỐI KÌ, KSCL, HSG, CHUYÊN ĐỀ/NS4D - BỔ TRỢ LUYỆN ĐỀ CUỐI KỲ 1/NS4D.15 - Đề thi HK1 Toán 12 Sở Cà Mau/UNI NS4D.15 - Đề thi HK1 Toán 12 Sở Cà Mau.pdf",
+      "sourceFileId": "1xWBLLrbuU7T08umOLusZqQAVulleh1fW",
+      "dstFileId": "1J9CbQrAkRNjph7VYtNhHjrLw7yfmBLJ9",
+      "size": 924510,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:15:10.048Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/đề cơ bản/đề cơ bản – đề số 06/[đề số 06] – 1. [file đề] đề số 06.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/ĐỀ CƠ BẢN/ĐỀ CƠ BẢN – Đề số 06/UNI [Đề số 06] – 1. [File đề] Đề số 06.pdf",
+      "sourceFileId": "11w0MhzxwkSlsRcFZee12_4pgOhMc51Iw",
+      "dstFileId": "14GeEqzaKsaOwANmpTuDVnYyEFotxkW7I",
+      "size": 3373534,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:19:42.638Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/đề cơ bản/đề cơ bản – đề số 06/[đề số 06] – 3. [bảng từ vựng] đề số 06.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/ĐỀ CƠ BẢN/ĐỀ CƠ BẢN – Đề số 06/UNI [Đề số 06] – 3. [Bảng từ vựng] Đề số 06.pdf",
+      "sourceFileId": "1-PtdLmiJx1QlGooc65mxw3CoAAiwyfpj",
+      "dstFileId": "14go9PzOL4j8rT4Fg5AlI4Hh5axKBnFtd",
+      "size": 1836331,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:19:47.640Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn ngữ pháp/5. giới từ/[5. giới từ] – 1. [file lý thuyết] giới từ.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN NGỮ PHÁP/5. Giới từ/UNI [5. Giới từ] – 1. [File lý thuyết] Giới từ.pdf",
+      "sourceFileId": "1o_SHMiGO0NFDxwr_5I3yQ9H1ZKHMcioI",
+      "dstFileId": "1cuD9SYjPW8fCWAIgL-MgmGCpicqEkXlU",
+      "size": 8903937,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:19:57.017Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn ngữ pháp/5. giới từ/[5. giới từ] – 3. [file pdf] giới từ.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN NGỮ PHÁP/5. Giới từ/UNI [5. Giới từ] – 3. [File PDF] Giới từ.pdf",
+      "sourceFileId": "1aH9Q-v1NrVTACSH5fcE881FAgui_Ewi9",
+      "dstFileId": "1wIbrj-wXJuomwYxf-kPYlFA2AsNjp25Y",
+      "size": 1804398,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:03.718Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn ngữ pháp/5. giới từ/[5. giới từ] – 4. [giải chi tiết] test mode – giới từ.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN NGỮ PHÁP/5. Giới từ/UNI [5. Giới từ] – 4. [Giải chi tiết] Test mode – Giới từ.pdf",
+      "sourceFileId": "11KpSudCZSLXEHMgKUazORgvmAgsXtyxA",
+      "dstFileId": "1uqTammMCHH07HF7h-7o_hlrXJKm05URb",
+      "size": 6175132,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:10.849Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.1. culture and society – test 1/[5.1. culture and society – test 1] – 1. [bảng từ vựng] test 1.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/5.1. Culture and Society – Test 1/UNI [5.1. Culture and Society – Test 1] – 1. [Bảng từ vựng] Test 1.pdf",
+      "sourceFileId": "136UPK_5NRTFcOa6mCKmQrhh4XLvVe-t1",
+      "dstFileId": "1i8ShVycPUTOqpMsu4ifPA-ebQ6VF3BwW",
+      "size": 2706569,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:17.702Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.1. culture and society – test 1/[5.1. culture and society – test 1] – 2. [file pdf] test 1.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/5.1. Culture and Society – Test 1/UNI [5.1. Culture and Society – Test 1] – 2. [File PDF] Test 1.pdf",
+      "sourceFileId": "1SNCGSqiSqPd4IoAo6PgXv3OeOeIbxBjK",
+      "dstFileId": "17pLoNPirUv7GQP4QAgKAtAak2oTQBVIo",
+      "size": 2403684,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:22.533Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.2. culture and society – test 2/[5.2. culture and society – test 2] – 1. [bảng từ vựng] test 2.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/5.2. Culture and Society – Test 2/UNI [5.2. Culture and Society – Test 2] – 1. [Bảng từ vựng] Test 2.pdf",
+      "sourceFileId": "1gKfYV4LICYl_xFJIP8yP29ZdZTxaMGKk",
+      "dstFileId": "1j144oz4QoOyA-Gi-T0x0vHE_wykQzLjn",
+      "size": 3023610,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:31.874Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.2. culture and society – test 2/[5.2. culture and society – test 2] – 2. [file pdf] test 2.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/5.2. Culture and Society – Test 2/UNI [5.2. Culture and Society – Test 2] – 2. [File PDF] Test 2.pdf",
+      "sourceFileId": "1pWWL6_rAkOnB8bAqfz2nZDf2Y5z2kNnY",
+      "dstFileId": "1KP4JWY_I0wvNZTL4DlPX0by1y-Q-s_4E",
+      "size": 1689507,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:36.635Z"
+    },
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.2. culture and society – test 2/[5.2. culture and society – test 2] – 3. [giải chi tiết] test 2 – test mode.pdf": {
+      "relPath": "TIẾNG ANH/ANH CÔ PHẠM LIỄU TENS 2K9/3. KHOÁ N TỔNG ÔN VÀ LUYỆN ĐỀ 8, 9+/TỔNG ÔN TỪ VỰNG/5.2. Culture and Society – Test 2/UNI [5.2. Culture and Society – Test 2] – 3. [Giải chi tiết] Test 2 – Test mode.pdf",
+      "sourceFileId": "1dRR9lXX9yD7-ELJigwKOazzVsW2ofqVl",
+      "dstFileId": "1LzBhYq8NNCYbdY5AMuor5Op3bceCqKZJ",
+      "size": 5842911,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:20:43.479Z"
+    },
+    "vật lý/lý thầy vũ ngọc anh mapstudy 2k9/1.3 live i (đợt 3) chuyên đề cơ bản/3. chương 3: từ trường - đợt 3/6. 0306 - dòng điện xoay chiều và máy điện xoay chiều/[0306] – 4. [tài liệu] bài tập máy phát điện và động cơ điện.pdf": {
+      "relPath": "VẬT LÝ/LÝ THẦY VŨ NGỌC ANH MAPSTUDY 2K9/1.3 LIVE I (ĐỢT 3) CHUYÊN ĐỀ CƠ BẢN/3. CHƯƠNG 3: TỪ TRƯỜNG - ĐỢT 3/6. 0306 - Dòng điện xoay chiều và Máy điện xoay chiều/UNI [0306] – 4. [Tài liệu] Bài tập máy phát điện và động cơ điện.pdf",
+      "sourceFileId": "166D_7HNce7ierX-135u99CT2PgcWnsZ4",
+      "dstFileId": "1SYglPfXfEurxK7KmjCYupnmPv9QP4mnZ",
+      "size": 981388,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:22:16.579Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi chuyên biệt về hydrocarbon số 02/100 câu hỏi chuyên biệt về hydrocarbon số 02-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/1. SERIES 100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ/100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02/UNI 100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02-ĐỀ.pdf",
+      "sourceFileId": "1ZOLscMEA69E9qFQxG-df6MgbSw2e6tal",
+      "dstFileId": "18ET90kJELw_pMHOIntVx7ku7RZnk9NSK",
+      "size": 773597,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:25:40.088Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi chuyên biệt về hydrocarbon số 02/100 câu hỏi chuyên biệt về hydrocarbon số 02-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/1. SERIES 100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ/100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02/UNI 100 CÂU HỎI CHUYÊN BIỆT VỀ HYDROCARBON SỐ 02-VIẾT TAY.pdf",
+      "sourceFileId": "1Lu4VEu30ofkiBMQE5MgT9t9SHHavUh-_",
+      "dstFileId": "1oTeWwjdk9OuGTSslU_pQjJDfcFMrr-pr",
+      "size": 17583378,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:25:51.605Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/sách thực chiến luyện đề 2026-2027 (40 đề)/đề 07-sách thực chiến luyện đề/[45-50] đề số 07-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/SÁCH THỰC CHIẾN LUYỆN ĐỀ 2026-2027 (40 ĐỀ)/ĐỀ 07-SÁCH THỰC CHIẾN LUYỆN ĐỀ/UNI [45-50] Đề số 07-VIẾT TAY.pdf",
+      "sourceFileId": "1XUpNcFWihXucgbOkQEWDBRIUCuHI7T7G",
+      "dstFileId": "1TBZBvpCUROyvtarGsMrQTW-GQcXwq62F",
+      "size": 7165323,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:01.977Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/sách thực chiến luyện đề 2026-2027 (40 đề)/đề 07-sách thực chiến luyện đề/[45-50] đề số 07.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/SÁCH THỰC CHIẾN LUYỆN ĐỀ 2026-2027 (40 ĐỀ)/ĐỀ 07-SÁCH THỰC CHIẾN LUYỆN ĐỀ/UNI [45-50] Đề số 07.pdf",
+      "sourceFileId": "1KQAOsxX0_YNx6K_TsQtrQsuoeYImyrM2",
+      "dstFileId": "1xT7IpTIXr6Z-M6D2wMerPANyXEIDzsEP",
+      "size": 700052,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:06.203Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi hóa hữu cơ số 05/100 câu lý thuyết cơ bản hóa hữu cơ số 05-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/1. SERIES 100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ/100 CÂU HỎI HÓA HỮU CƠ SỐ 05/UNI 100 CÂU LÝ THUYẾT CƠ BẢN HÓA HỮU CƠ SỐ 05-ĐỀ.pdf",
+      "sourceFileId": "1XSe870_irrnkEmnPjSCJi2Ie0LwPWUB-",
+      "dstFileId": "1CUk5-6HibrywyBCRhNYHw7SCmBtyFQFu",
+      "size": 960463,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:13.197Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi hóa hữu cơ số 05/100 câu lý thuyết cơ bản hóa hữu cơ số 05-viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/1. SERIES 100 CÂU HỎI CHUYÊN BIỆT HÓA HỮU CƠ/100 CÂU HỎI HÓA HỮU CƠ SỐ 05/UNI 100 CÂU LÝ THUYẾT CƠ BẢN HÓA HỮU CƠ SỐ 05-VIẾT TAY.pdf",
+      "sourceFileId": "16Gk2vs9GqrOjS5uBHztBe5HX_sS0_52Y",
+      "dstFileId": "1PemXOAsiLc6ibSo2DvXOJNuA1J00hEBj",
+      "size": 17278485,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:23.984Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 8-9 điểm 2026-2027 (15 đề)/đề 05-bộ đề 8-9 điểm 2026-2027/bộ 15 đề ôn tập kiến thức 8-9 điểm - đề 05- đáp án viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 8-9 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 05-BỘ ĐỀ 8-9 ĐIỂM 2026-2027/UNI BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 05- ĐÁP ÁN VIẾT TAY.pdf",
+      "sourceFileId": "1l-jcoY0FJxLSkgtc3YSyeEv-8B7v5HAS",
+      "dstFileId": "1Ky94cXBt98H-GztdOuvHQPXa5tEYZ9df",
+      "size": 4195309,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:32.382Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 8-9 điểm 2026-2027 (15 đề)/đề 05-bộ đề 8-9 điểm 2026-2027/bộ 15 đề ôn tập kiến thức 8-9 điểm - đề 05- đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 8-9 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 05-BỘ ĐỀ 8-9 ĐIỂM 2026-2027/UNI BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 05- ĐỀ.pdf",
+      "sourceFileId": "1eiuXsU0x1YiKCI8hkiqYXiP-x2f6-NQU",
+      "dstFileId": "1XGyhIQHv_Zau_Rt1Das7HXgzcXRpdpZQ",
+      "size": 902785,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:36.450Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 8-9 điểm 2026-2027 (15 đề)/đề 06-bộ đề 8-9 điểm 2026-2027/bộ 15 đề ôn tập kiến thức 8-9 điểm - đề 06- đáp án viết tay.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 8-9 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 06-BỘ ĐỀ 8-9 ĐIỂM 2026-2027/UNI BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 06- ĐÁP ÁN VIẾT TAY.pdf",
+      "sourceFileId": "1mdaEfjm1PIzTsPWllWFK3mBb8lsGcyw8",
+      "dstFileId": "1_Vam1ePKQ25BE2BBS6_RtdmTisur1ows",
+      "size": 5037345,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:44.411Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 8-9 điểm 2026-2027 (15 đề)/đề 06-bộ đề 8-9 điểm 2026-2027/bộ 15 đề ôn tập kiến thức 8-9 điểm - đề 06- đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/2. KHOÁ E VÀ N THỰC CHIẾN LUYỆN ĐỀ - TỔNG ÔN TRỌNG ĐIỂM/BỘ ĐỀ 8-9 ĐIỂM 2026-2027 (15 ĐỀ)/ĐỀ 06-BỘ ĐỀ 8-9 ĐIỂM 2026-2027/UNI BỘ 15 ĐỀ ÔN TẬP KIẾN THỨC 8-9 ĐIỂM - ĐỀ 06- ĐỀ.pdf",
+      "sourceFileId": "1sgsAQ9n5c9YMjFTHawcTIQsxH_K_I227",
+      "dstFileId": "1A0KxMjwhA5WSWqEIs4AcpLlQDiqe_MHx",
+      "size": 796039,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:26:48.598Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/5. bài 5 – tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào/[bài 5] – 4. [bản viết tay] tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/5. Bài 5 – Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào/UNI [Bài 5] – 4. [Bản viết tay] Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào.pdf",
+      "sourceFileId": "1PSUOOL7ME3cevsGemNf5PYCzHw9RfFgt",
+      "dstFileId": "1yFTDM5064S3DANWT6A2s3B281rBV9TbZ",
+      "size": 3273118,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:27:49.575Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/5. bài 5 – tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào/[bài 5] – 5. [tài liệu btvn] tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/5. Bài 5 – Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào/UNI [Bài 5] – 5. [Tài liệu BTVN] Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào.pdf",
+      "sourceFileId": "1lVGE3xvpF63AqyURpFN484nHDwFcUN9a",
+      "dstFileId": "1PGTC7EnfTMP-DlzBIXQdzU05X-MGp67s",
+      "size": 2199049,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:27:55.259Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/5. bài 5 – tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào/[bài 5] – 6. [đáp án btvn] tổng ôn căn bản về di truyền nst, nguyên phân và công nghệ tế bào.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/5. Bài 5 – Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào/UNI [Bài 5] – 6. [Đáp án BTVN] Tổng ôn căn bản về di truyền NST, Nguyên phân và công nghệ tế bào.pdf",
+      "sourceFileId": "1WENo4WokkCXyK9v5n7vevAXzBBP6F-MJ",
+      "dstFileId": "1BWOy4XCykj-LApIxPQOShvZoNNBI4iqk",
+      "size": 308074,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:28:00.040Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử/[bài 6] – 1. [tài liệu thi online] tổng ôn căn bản về giảm phân và giao tử.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 6 – Tổng ôn căn bản về giảm phân và giao tử/UNI [Bài 6] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "sourceFileId": "1Y9QFU8E9_wV5sdfjUrm-89VTmJEemi6m",
+      "dstFileId": "1ElgLtZZnMAsTITbxzlfxSj1VgUKpYc5Z",
+      "size": 1764099,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:03.234Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử/[bài 6] – 2. [đáp án thi online] tổng ôn căn bản về giảm phân và giao tử.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 6 – Tổng ôn căn bản về giảm phân và giao tử/UNI [Bài 6] – 2. [Đáp án Thi Online] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "sourceFileId": "1IHVX3umx0DrkA9la3jOlScIeakhVbpzn",
+      "dstFileId": "13vyQJ-Y-sDpLL9mKqEQviLA2NSCLFORH",
+      "size": 310133,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:07.363Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử/[bài 6] – 4. [bản viết tay] tổng ôn căn bản về giảm phân và giao tử.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 6 – Tổng ôn căn bản về giảm phân và giao tử/UNI [Bài 6] – 4. [Bản viết tay] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "sourceFileId": "1UceHks_7OzcrZVFkyX3hjWKVR-253FNE",
+      "dstFileId": "1fcXBngkzhGypwFguVNuZL6SsO4OlDe8m",
+      "size": 2536639,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:14.904Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử/[bài 6] – 5. [tài liệu btvn] tổng ôn căn bản về giảm phân và giao tử.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 6 – Tổng ôn căn bản về giảm phân và giao tử/UNI [Bài 6] – 5. [Tài liệu BTVN] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "sourceFileId": "1k9guWYItSVZiR0aLjfSjTZ6Ge72fOvXC",
+      "dstFileId": "1AUatimAB-9w0ByUOSmwcCT-x7KK8m2m3",
+      "size": 1667359,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:21.285Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử/[bài 6] – 6. [đáp án btvn] tổng ôn căn bản về giảm phân và giao tử.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 6 – Tổng ôn căn bản về giảm phân và giao tử/UNI [Bài 6] – 6. [Đáp án BTVN] Tổng ôn căn bản về giảm phân và giao tử.pdf",
+      "sourceFileId": "1BRw2rXhi70cVA8uw3-1OYIyzURtOtFWE",
+      "dstFileId": "11Ml5I3nusHNpkKc2OHpfHGE2BlbLNCmP",
+      "size": 305472,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:25.489Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 7 – tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan)/[bài 7] – 1. [tài liệu thi online] tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan).pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 7 – Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan)/UNI [Bài 7] – 1. [Tài liệu Thi Online] Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan).pdf",
+      "sourceFileId": "1LHApeDu2lwGSOIrshm-L_P7Pb2axK0A2",
+      "dstFileId": "1wK2kzQEXCle-eyPe10_kFixvqLnoSCXl",
+      "size": 1372704,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:37.695Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 7 – tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan)/[bài 7] – 2. [đáp án thi online] tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan).pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 7 – Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan)/UNI [Bài 7] – 2. [Đáp án Thi Online] Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan).pdf",
+      "sourceFileId": "1HTtAzIyQMVX4dGMmZ6c_994_3liLvqYq",
+      "dstFileId": "1aOu14259P4bpwpH4ghG1jznodU_FWwd9",
+      "size": 306733,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:41.615Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 7 – tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan)/[bài 7] – 4. [bản viết tay] tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan).pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/4. KHOÁ ZOOM VIP SINH VỀ ĐÍCH 2027 THẦY PHAN KHẮC NGHỆ/GIAI ĐOẠN 1: PHỤ ĐẠO VÀ ÔN TẬP KIẾN THỨC CĂN BẢN/Bài 7 – Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan)/UNI [Bài 7] – 4. [Bản viết tay] Tổng ôn căn bản về quy luật di truyền (Di truyền Mendel, Morgan).pdf",
+      "sourceFileId": "11J1YQgOiEj0HwFf5Z_gIs39xgIg5PPk-",
+      "dstFileId": "1VRc2YjJloz-z5x_bSUBQbpWXMqfSAVyR",
+      "size": 4355218,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:49.627Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03/[đề chuẩn cấu trúc tn thpt 2027 – số 03] – 1. [tài liệu thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03/UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 03] – 1. [Tài liệu Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03.pdf",
+      "sourceFileId": "1F-9mDbPchzUNecTtFPlp4QKViEUCDLLd",
+      "dstFileId": "1uzudcrGyNtbb9Yok7AcymMSTaT0EiOBU",
+      "size": 1049719,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:38:56.621Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03/[đề chuẩn cấu trúc tn thpt 2027 – số 03] – 2. [đáp án thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03/UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 03] – 2. [Đáp án Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03.pdf",
+      "sourceFileId": "1GV3g-HLswSdutTGSCxadhjPcKuEbwtat",
+      "dstFileId": "1_T5xv60D8u3pGKyycMcYVI-3rAbOJoSe",
+      "size": 585520,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:39:00.973Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03/[đề chuẩn cấu trúc tn thpt 2027 – số 03] – 4. [bản viết tay] chữa đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03/UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 03] – 4. [Bản viết tay] Chữa Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 03.pdf",
+      "sourceFileId": "1zOunrXzWbsscwlqLKqrQ9N1FKRmqPvRi",
+      "dstFileId": "16ZIU86EGPL8RvQZPlgqfQubTCa6BBy1J",
+      "size": 3748044,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:39:09.218Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04/[đề chuẩn cấu trúc tn thpt 2027 – số 04] – 1. [tài liệu thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04/UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 04] – 1. [Tài liệu Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04.pdf",
+      "sourceFileId": "1zgpoTyG-m7p_7pVtIbpeRT5_wSwJ4h3w",
+      "dstFileId": "1onO1IcaTEgEVF4tHw7kzvBbGEEbCyY3c",
+      "size": 959938,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:39:15.793Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04/[đề chuẩn cấu trúc tn thpt 2027 – số 04] – 2. [đáp án thi online] đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04/UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 04] – 2. [Đáp án Thi Online] Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04.pdf",
+      "sourceFileId": "1bjgxIAXD3JxT086rFU1fKVJzbyTNF2Fh",
+      "dstFileId": "1T04JD3_OYSmw3TYJm3VgAUOP6WqbdwMh",
+      "size": 707212,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:39:20.078Z"
+    },
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04/[đề chuẩn cấu trúc tn thpt 2027 – số 04] – 4. [bản viết tay] chữa đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04.pdf": {
+      "relPath": "SINH HỌC/SINH THẦY PHAN KHẮC NGHỆ MOON 2K9/2. GIAI ĐOẠN 2: LUYỆN ĐỀ TN THPT 2027/2. LIVE LUYỆN 30 ĐỀ TN THPT SINH HỌC THẦY PHAN KHẮC NGHỆ/Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04/UNI [Đề chuẩn cấu trúc TN THPT 2027 – Số 04] – 4. [Bản viết tay] Chữa Đề chuẩn cấu trúc TN THPT 2027 môn Sinh học – Số 04.pdf",
+      "sourceFileId": "1TvkaKb_lzEPYhtNykAJPv9wTI5mikGgQ",
+      "dstFileId": "1RK3BX_vSoMEvzeSJXMwIyPu6l7bxGP7O",
+      "size": 3734525,
+      "isUni": true,
+      "syncedAt": "2026-12-29T23:39:28.362Z"
     }
   },
   "dstFolderCache": {
@@ -518948,7 +520257,32 @@
     "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/1. toán logic/tổng ôn tiền giải đề": "1fbYH_Yn2WQp6babxLXuG4uBZ_1aK6FVs",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/2. toán phân tích số liệu/tổng ôn tiền giải đề": "1k_4kjPken2311UyJ1zJSrEolzAtk6JFW",
     "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/1. toán logic/tổng ôn tiền giải đề/tài liệu": "1vnX8skJ2EnJEAAFNP-U3CcE9SQsSaiTa",
-    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/2. toán phân tích số liệu/tổng ôn tiền giải đề/tài liệu": "1kPILHbXgWZJ38Tqla9SXewTih0Ll9gRC"
+    "đgnl - đgtd (hsa, tsa, v-act, spt)/v-act 2k9 empire team luyện thi đgnl tp.hcm 2027/khóa học đgnl v-act 2k9 khóa 1/1. chuyên đề nền tảng/4. tư duy khoa học/2. toán phân tích số liệu/tổng ôn tiền giải đề/tài liệu": "1kPILHbXgWZJ38Tqla9SXewTih0Ll9gRC",
+    "toán/toán thầy đỗ văn đức tens 2k9/1.2 lộ trình t3 - chuyên đề toán thực tế/t3$12 - ứng dụng tích phân tính thể tích khối tròn xoay": "1qioQYj59xl_dXVc40hPS0GWDzjTs9Shu",
+    "toán/toán thầy đỗ văn đức tens 2k9/1.1 lộ trình t2 - thông hiểu và vận dụng/5. chương 5 - phương trình mặt phẳng, đường thẳng, mặt cầu/t2e3 - phương trình mặt cầu": "1vKhsYvz4CS-tbE1_caU2bHTKSqQtI3sG",
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã b - kiến thức toán 11/book3b6 - góc và khoảng cách": "1Omiw4m43Fc_jC_FZvE_-tkCQt4NNh1tK",
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất": "1W--dvxnOucsWm1iRiRKg6B3lFXWRuunZ",
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d1 - đếm là một nghệ thuật": "1N_GWVNs3apz5hmyn9e9vhff7g9Y9KyH5",
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d2 - tính xác suất bằng phương pháp đếm": "161xRyWyubX4kRwuuoI3cPxpjcugy3wSW",
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d3 - các quy tắc tính xác suất": "1jFWRoGTZhg4_gAOS2Hsql7PRpxpb2aeB",
+    "toán/toán thầy đỗ văn đức tens 2k9/4. khóa sách - hành trình chinh phục toán 12/book 3 - phân dạng chuyên đề toán 10, 11, 12/book3 - mã d - một số kiến thức tổ hợp xác suất/book3d4 - xác suất có điều kiện": "1Pi_rik-_SUSEDP-BIsR3zT3SCOTB_wK-",
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4c - bổ trợ luyện đề giữa kỳ 1": "1Izmk9BEdeEOuk9sA9TKCOANhHM_TfRce",
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4c - bổ trợ luyện đề giữa kỳ 1/ns4c.9 - đề kscl giữa hk1 toán 12 sở hưng yên 2026-2027": "1fbX03ZyTjpu4g4O1dQlw9X_w9aOLGKF0",
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.14 - đề thi hk1 toán 12 sở vĩnh long": "1HOwvizHElVwyXk-mT8KvxpYEQOMUbsMI",
+    "toán/toán thầy đỗ văn đức tens 2k9/3. khoá ns thực chiến luyện đề và tổng ôn trọng điểm/ns4 - bổ trợ luyện đề giữa kì, cuối kì, kscl, hsg, chuyên đề/ns4d - bổ trợ luyện đề cuối kỳ 1/ns4d.15 - đề thi hk1 toán 12 sở cà mau": "1fuZ_QSvbdkRD6oXUcv1JdtUUhtma-rKX",
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/đề cơ bản/đề cơ bản – đề số 06": "13w9vkV8nq_8XiJnmVTUeFs8INZqakonA",
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn ngữ pháp/5. giới từ": "1BuWdWDCzickLG-vdzT91ZRuAwtCS0UUm",
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.1. culture and society – test 1": "1SSslYCtoy5ONDwen6ETvVQlrhn-fzCF0",
+    "tiếng anh/anh cô phạm liễu tens 2k9/3. khoá n tổng ôn và luyện đề 8, 9+/tổng ôn từ vựng/5.2. culture and society – test 2": "1jyXsnc9BUA0ia63eVDmbrifpyNDb9_L1",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi chuyên biệt về hydrocarbon số 02": "1ZJJTHqOknPqlNJm87QUKgIk1XkibQGxe",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/sách thực chiến luyện đề 2026-2027 (40 đề)/đề 07-sách thực chiến luyện đề": "1mDLDGvqqdSMJquXTz7FKKRIkg_Oa-aGM",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/1. series 100 câu hỏi chuyên biệt hóa hữu cơ/100 câu hỏi hóa hữu cơ số 05": "1y9NN9zTAzBrFSTeiTKg4D9TB-AWHl7BI",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 8-9 điểm 2026-2027 (15 đề)/đề 05-bộ đề 8-9 điểm 2026-2027": "1KNiRtDyRiNrt8F3yZfGFo8OeM-IP560s",
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/2. khoá e và n thực chiến luyện đề - tổng ôn trọng điểm/bộ đề 8-9 điểm 2026-2027 (15 đề)/đề 06-bộ đề 8-9 điểm 2026-2027": "1Iym_nyeplCvUGi1ZBSbk2p2DY_t1Azpg",
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 6 – tổng ôn căn bản về giảm phân và giao tử": "1v2t9OL51PfoGDnQ6si-eFr7GLvpaaGlG",
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/4. khoá zoom vip sinh về đích 2027 thầy phan khắc nghệ/giai đoạn 1: phụ đạo và ôn tập kiến thức căn bản/bài 7 – tổng ôn căn bản về quy luật di truyền (di truyền mendel, morgan)": "1e3sm1VA0EFlocVzWur9IEp9Npndy6kAi",
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 03": "1fe65g3FxqXLLS2gWYzPg-QZD9U_KU99k",
+    "sinh học/sinh thầy phan khắc nghệ moon 2k9/2. giai đoạn 2: luyện đề tn thpt 2027/2. live luyện 30 đề tn thpt sinh học thầy phan khắc nghệ/đề chuẩn cấu trúc tn thpt 2027 môn sinh học – số 04": "1fxVDKINly3UbRtoyFGFGSNyRqbJlOVNg"
   },
   "completedTeachers": {
     "1XRl6XoX3x69jII4sA4lgMHPKIbcYysiH": {
