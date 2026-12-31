@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T00:04:17.687Z",
+  "updatedAt": "2026-12-31T23:30:24.023Z",
   "syncedFileIds": {
     "1bXVJtFUX7qV3X09VsFRzwumQ80aobQsK": {
       "relPath": "TOÁN/TOÁN THẦY NGUYỄN ĐĂNG ÁI TDM 2K9/0. INFO THÔNG TIN VÀ HƯỚNG DẪN KHOÁ HỌC/THÔNG TIN XPS TOÁN 2K9_A1.pdf",
@@ -197828,6 +197828,42 @@
       "dstFileId": "13wVmZTRBEuKDgd6RfXkqKxq4HoPE6F7n",
       "isUni": true,
       "syncedAt": "2026-12-30T23:58:48.400Z"
+    },
+    "1qEl9itAMQm6wit7kBNrBvBAnAFYeaEt7": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ KHẢO SÁT KHỐI THI ĐUA PHÚ THỌ LẦN 1 NĂM 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề khảo sát khối thi đua phú thọ lần 1 năm 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ KHẢO SÁT KHỐI THI ĐUA PHÚ THỌ LẦN 1 NĂM 2026-2027-ĐỀ.pdf",
+      "size": 529414,
+      "dstFileId": "1ZfNjx420amS07mvZA9MXoYgPl5ppJRZa",
+      "isUni": true,
+      "syncedAt": "2026-12-31T23:12:38.640Z"
+    },
+    "14NvSkTOlf2nzCQvza8tI-Do0Trm_Y1Dj": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ THI CUỐI KÌ I LỚP 12 THPT NGUYỄN HIỀN TPHCM NĂM HỌC 2026-2027 -ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi cuối kì i lớp 12 thpt nguyễn hiền tphcm năm học 2026-2027 -đề.pdf",
+      "title": "UNI ĐỀ THI CUỐI KÌ I LỚP 12 THPT NGUYỄN HIỀN TPHCM NĂM HỌC 2026-2027 -ĐỀ.pdf",
+      "size": 493777,
+      "dstFileId": "1sy7ZEpQgp4eiZ0m9SPqm2LG31fV-CcgH",
+      "isUni": true,
+      "syncedAt": "2026-12-31T23:12:43.114Z"
+    },
+    "1LVGbqSaHPGUcp1AnNFvTgJJvEskoKdC2": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/ĐỀ THI THỬ MÔN HÓA-THPT CHUYÊN VĨNH PHÚC LẦN 1 NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử môn hóa-thpt chuyên vĩnh phúc lần 1 năm học 2026-2027-đề.pdf",
+      "title": "UNI ĐỀ THI THỬ MÔN HÓA-THPT CHUYÊN VĨNH PHÚC LẦN 1 NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "size": 536961,
+      "dstFileId": "1bx6eGOFupuMzDpR_atVpGfhIwBCK58bI",
+      "isUni": true,
+      "syncedAt": "2026-12-31T23:12:47.708Z"
+    },
+    "1YhDNdSh9H5a2u1B9jM5S4B2GSzNkJNPG": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/Đề Thi Thử TN THPT 2027- THPT Quang Trung-Đắk Lắk-Lần 3-ĐỀ.pdf",
+      "normRelPath": "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tn thpt 2027- thpt quang trung-đắk lắk-lần 3-đề.pdf",
+      "title": "UNI Đề Thi Thử TN THPT 2027- THPT Quang Trung-Đắk Lắk-Lần 3-ĐỀ.pdf",
+      "size": 447953,
+      "dstFileId": "1eb4x9fUmsqZaCGp82Djjac2Hem_XwHau",
+      "isUni": true,
+      "syncedAt": "2026-12-31T23:12:52.132Z"
     }
   },
   "syncedNormPaths": {
@@ -504271,6 +504307,38 @@
       "size": 418087,
       "isUni": true,
       "syncedAt": "2026-12-30T23:58:48.400Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề khảo sát khối thi đua phú thọ lần 1 năm 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ KHẢO SÁT KHỐI THI ĐUA PHÚ THỌ LẦN 1 NĂM 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1qEl9itAMQm6wit7kBNrBvBAnAFYeaEt7",
+      "dstFileId": "1ZfNjx420amS07mvZA9MXoYgPl5ppJRZa",
+      "size": 529414,
+      "isUni": true,
+      "syncedAt": "2026-12-31T23:12:38.640Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi cuối kì i lớp 12 thpt nguyễn hiền tphcm năm học 2026-2027 -đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ THI CUỐI KÌ I LỚP 12 THPT NGUYỄN HIỀN TPHCM NĂM HỌC 2026-2027 -ĐỀ.pdf",
+      "sourceFileId": "14NvSkTOlf2nzCQvza8tI-Do0Trm_Y1Dj",
+      "dstFileId": "1sy7ZEpQgp4eiZ0m9SPqm2LG31fV-CcgH",
+      "size": 493777,
+      "isUni": true,
+      "syncedAt": "2026-12-31T23:12:43.114Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử môn hóa-thpt chuyên vĩnh phúc lần 1 năm học 2026-2027-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI ĐỀ THI THỬ MÔN HÓA-THPT CHUYÊN VĨNH PHÚC LẦN 1 NĂM HỌC 2026-2027-ĐỀ.pdf",
+      "sourceFileId": "1LVGbqSaHPGUcp1AnNFvTgJJvEskoKdC2",
+      "dstFileId": "1bx6eGOFupuMzDpR_atVpGfhIwBCK58bI",
+      "size": 536961,
+      "isUni": true,
+      "syncedAt": "2026-12-31T23:12:47.708Z"
+    },
+    "hóa học/hoá thầy phạm văn trọng tens 2k9/1.1 một số series khác/3. đề thi thử môn hóa mới nhất 2026-2027/0. bộ đề thi 2026-2027 (cập nhật)/đề thi thử môn hóa tnthpt mùa thi 2026-2027/đề thi thử tn thpt 2027- thpt quang trung-đắk lắk-lần 3-đề.pdf": {
+      "relPath": "HÓA HỌC/HOÁ THẦY PHẠM VĂN TRỌNG TENS 2K9/1.1 MỘT SỐ SERIES KHÁC/3. ĐỀ THI THỬ MÔN HÓA MỚI NHẤT 2026-2027/0. BỘ ĐỀ THI 2026-2027 (Cập nhật)/ĐỀ THI THỬ MÔN HÓA TNTHPT MÙA THI 2026-2027/UNI Đề Thi Thử TN THPT 2027- THPT Quang Trung-Đắk Lắk-Lần 3-ĐỀ.pdf",
+      "sourceFileId": "1YhDNdSh9H5a2u1B9jM5S4B2GSzNkJNPG",
+      "dstFileId": "1eb4x9fUmsqZaCGp82Djjac2Hem_XwHau",
+      "size": 447953,
+      "isUni": true,
+      "syncedAt": "2026-12-31T23:12:52.132Z"
     }
   },
   "dstFolderCache": {
